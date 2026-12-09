@@ -1,0 +1,122 @@
+[
+{
+"q": "A man wakes with an exquisitely painful red swollen big toe after a party. Aspirate shows needle-shaped negatively birefringent crystals. Diagnosis:",
+"o": [
+"Septic arthritis",
+"Gout",
+"Psoriatic arthritis",
+"Reactive arthritis",
+"Pseudogout"
+],
+"a": 1,
+"e": "Monosodium urate crystals.",
+"k": "negatively birefringent urate crystals",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient on allopurinol for 2 years has an acute gout attack. Management:",
+"o": [
+"Double allopurinol",
+"Continue allopurinol and treat the attack",
+"Stop all drugs",
+"Add aspirin",
+"Stop allopurinol"
+],
+"a": 1,
+"e": "Never stop allopurinol during an attack.",
+"k": "never stop allopurinol during an attack",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man with gout and CKD stage 4 has an acute attack. The safest treatment is:",
+"o": [
+"Allopurinol alone",
+"Prednisolone 30–35 mg for 5 days",
+"Aspirin",
+"Indomethacin",
+"High-dose colchicine"
+],
+"a": 1,
+"e": "Steroids are preferred in kidney disease.",
+"k": "Steroids are preferred in kidney disease",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with gout on azathioprine starts allopurinol and develops pancytopenia. The mechanism is:",
+"o": [
+"Allergy",
+"Gout flare",
+"Folate deficiency",
+"Allopurinol blocks azathioprine breakdown",
+"Kidney failure"
+],
+"a": 3,
+"e": "Xanthine oxidase metabolises azathioprine.",
+"k": "blocks azathioprine breakdown",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 75-year-old woman has an acute hot knee after hip surgery; X-ray shows chondrocalcinosis; crystals are rhomboid and weakly positive. Diagnosis:",
+"o": [
+"Osteoarthritis",
+"Haemarthrosis",
+"Pseudogout",
+"Gout",
+"Septic arthritis"
+],
+"a": 2,
+"e": "Calcium pyrophosphate deposition disease.",
+"k": "Calcium pyrophosphate crystals",
+"s": "new",
+"d": 1
+},
+{
+"q": "What is the serum urate target for a patient with tophaceous gout?",
+"o": [
+"Below 5 mg/dL",
+"Below 6 mg/dL",
+"Below 3 mg/dL",
+"Below 7 mg/dL",
+"Below 8 mg/dL"
+],
+"a": 0,
+"e": "Below 5 mg/dL (0.30 mmol/L) with tophi.",
+"k": "below 5 mg/dL",
+"s": "new",
+"d": 2
+},
+{
+"q": "A hypertensive man with gout takes bendroflumethiazide. The best change is to:",
+"o": [
+"Atenolol",
+"Losartan",
+"Indapamide",
+"Furosemide",
+"No change"
+],
+"a": 1,
+"e": "Losartan lowers urate; thiazides raise it.",
+"k": "losartan lowers urate",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 45-year-old has pseudogout. Which condition should be sought?",
+"o": [
+"Sarcoidosis",
+"Psoriasis",
+"Haemochromatosis",
+"Hypothyroidism only",
+"Diabetes"
+],
+"a": 2,
+"e": "Pseudogout under 60 suggests a metabolic cause.",
+"k": "haemochromatosis",
+"s": "new",
+"d": 3
+}
+]

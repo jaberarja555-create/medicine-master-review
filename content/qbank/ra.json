@@ -1,0 +1,137 @@
+[
+{
+"q": "A 35-year-old woman has 3 months of symmetrical pain of the MCP and PIP joints with morning stiffness of 2 hours. The most specific test is:",
+"o": [
+"ESR",
+"ANA",
+"Anti-CCP antibodies",
+"Uric acid",
+"Rheumatoid factor"
+],
+"a": 2,
+"e": "Anti-CCP is about 95–98% specific.",
+"k": "The most specific test",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman newly diagnosed with RA has no contraindications. The first-line DMARD is:",
+"o": [
+"Adalimumab",
+"Daily methotrexate",
+"Methotrexate weekly with folic acid",
+"Hydroxychloroquine alone",
+"Prednisolone long term"
+],
+"a": 2,
+"e": "Methotrexate 15 mg weekly, rising to 20–25 mg.",
+"k": "Methotrexate 15 mg once weekly",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with RA has splenomegaly, neutropenia and leg ulcers. The diagnosis is:",
+"o": [
+"SLE",
+"Felty's syndrome",
+"Still's disease",
+"Lymphoma",
+"Sjögren's syndrome"
+],
+"a": 1,
+"e": "RA + splenomegaly + neutropenia.",
+"k": "Felty's syndrome",
+"s": "new",
+"d": 1
+},
+{
+"q": "Before starting adalimumab, the essential test is:",
+"o": [
+"Eye examination",
+"Echocardiogram",
+"Nerve conduction",
+"Screening for latent TB",
+"Bone density"
+],
+"a": 3,
+"e": "Biological drugs reactivate TB.",
+"k": "reactivation of TB",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman with RA on methotrexate is given trimethoprim for a urine infection and develops pancytopenia. The cause is:",
+"o": [
+"Interaction causing marrow failure",
+"Viral infection",
+"Iron deficiency",
+"RA flare",
+"Felty's syndrome"
+],
+"a": 0,
+"e": "Both are folate antagonists.",
+"k": "avoid alcohol and trimethoprim",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with long-standing RA needs a general anaesthetic. A specific check is:",
+"o": [
+"Schirmer test",
+"Hand X-ray",
+"Lateral cervical spine films for atlanto-axial subluxation",
+"Lung function only",
+"Bone scan"
+],
+"a": 2,
+"e": "Risk of cord compression on neck extension.",
+"k": "Atlanto-axial subluxation",
+"s": "new",
+"d": 2
+},
+{
+"q": "A woman with RA wishes to become pregnant. Which drug is safe to continue?",
+"o": [
+"Mycophenolate",
+"Sulfasalazine",
+"Leflunomide",
+"Methotrexate",
+"Cyclophosphamide"
+],
+"a": 1,
+"e": "Sulfasalazine and hydroxychloroquine are safe in pregnancy.",
+"k": "safe in pregnancy",
+"s": "new",
+"d": 2
+},
+{
+"q": "The rheumatoid pleural effusion characteristically has:",
+"o": [
+"Many eosinophils only",
+"Very low glucose",
+"High amylase",
+"Low protein",
+"High glucose"
+],
+"a": 1,
+"e": "An exudate with very low glucose.",
+"k": "very low glucose",
+"s": "new",
+"d": 3
+},
+{
+"q": "An RA patient fails methotrexate and sulfasalazine and has high anti-CCP and early erosions. Next step:",
+"o": [
+"Joint replacement",
+"Add a biological DMARD or JAK inhibitor",
+"Stop all DMARDs",
+"Increase steroids long term",
+"NSAIDs alone"
+],
+"a": 1,
+"e": "Poor prognostic factors: add a biological or targeted drug (EULAR 2022).",
+"k": "poor prognostic factors",
+"s": "new",
+"d": 3
+}
+]

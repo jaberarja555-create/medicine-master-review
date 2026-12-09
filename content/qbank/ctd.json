@@ -1,0 +1,77 @@
+[
+{
+"q": "A woman has Raynaud's phenomenon, tight finger skin, telangiectasia and difficulty swallowing. The antibody is:",
+"o": [
+"Anti-Scl-70",
+"Anti-centromere",
+"Anti-Jo-1",
+"Anti-U1 RNP",
+"Anti-dsDNA"
+],
+"a": 1,
+"e": "Limited systemic sclerosis (CREST).",
+"k": "Anti-centromere",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man with diffuse systemic sclerosis has sudden BP 210/120 and rising creatinine. Treatment:",
+"o": [
+"An ACE inhibitor",
+"Plasma exchange",
+"High-dose prednisolone",
+"β-blocker",
+"Furosemide alone"
+],
+"a": 0,
+"e": "Scleroderma renal crisis.",
+"k": "ACE inhibitor for renal crisis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman has dry eyes, dry mouth and persistent parotid swelling. The complication to exclude is:",
+"o": [
+"Pulmonary hypertension",
+"Renal crisis",
+"Myositis",
+"Aortitis",
+"B-cell lymphoma"
+],
+"a": 4,
+"e": "Sjögren's carries a raised lymphoma risk.",
+"k": "B-cell lymphoma",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which feature suggests secondary rather than primary Raynaud's phenomenon?",
+"o": [
+"Mild attacks",
+"Young woman",
+"Digital ulcers and abnormal nail-fold capillaries",
+"Negative ANA",
+"Symmetrical attacks"
+],
+"a": 2,
+"e": "Secondary Raynaud's shows ulcers and capillary changes.",
+"k": "abnormal nail-fold capillaries",
+"s": "new",
+"d": 2
+},
+{
+"q": "The first-line drug for troublesome Raynaud's phenomenon is:",
+"o": [
+"Warfarin",
+"Nifedipine (modified release)",
+"Iloprost",
+"Propranolol",
+"Prednisolone"
+],
+"a": 1,
+"e": "Nifedipine first, then sildenafil or others.",
+"k": "nifedipine (modified release) first",
+"s": "new",
+"d": 1
+}
+]

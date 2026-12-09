@@ -1,0 +1,92 @@
+[
+{
+"q": "A 60-year-old diabetic man has a hot, swollen, very painful knee and fever. The next step is:",
+"o": [
+"MRI",
+"Start colchicine",
+"Joint aspiration before antibiotics",
+"Intra-articular steroid",
+"X-ray only"
+],
+"a": 2,
+"e": "An acute hot joint is septic until proved otherwise.",
+"k": "the next step is joint aspiration",
+"s": "new",
+"d": 1
+},
+{
+"q": "A young sexually active woman has migratory arthralgia, tenosynovitis and pustules on the hands. The likely organism is:",
+"o": [
+"Brucella",
+"Staphylococcus aureus",
+"Streptococcus pyogenes",
+"Salmonella",
+"Neisseria gonorrhoeae"
+],
+"a": 4,
+"e": "Disseminated gonococcal infection; ceftriaxone.",
+"k": "gonococcus",
+"s": "new",
+"d": 1
+},
+{
+"q": "Synovial fluid from a knee has 85 000 white cells/µL, mostly neutrophils. The likely diagnosis is:",
+"o": [
+"Septic arthritis",
+"Normal",
+"Haemarthrosis",
+"Rheumatoid arthritis in remission",
+"Osteoarthritis"
+],
+"a": 0,
+"e": "Septic fluid usually over 50 000.",
+"k": "Usually over 50 000",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient has a hot knee; aspirate shows urate crystals and 60 000 neutrophils/µL. The correct step is:",
+"o": [
+"Start allopurinol",
+"Discharge on NSAIDs",
+"Send Gram stain and culture; crystals do not exclude infection",
+"Treat as gout only",
+"Intra-articular steroid"
+],
+"a": 2,
+"e": "Infection and crystals can coexist.",
+"k": "crystals do not exclude infection",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which feature suggests mechanical rather than inflammatory joint pain?",
+"o": [
+"Boggy swelling",
+"Raised CRP",
+"Better with use",
+"Worse with use and better with rest",
+"Morning stiffness over an hour"
+],
+"a": 3,
+"e": "Osteoarthritis is worse with use.",
+"k": "Worse with use, better with rest",
+"s": "new",
+"d": 1
+},
+{
+"q": "A child with sickle cell disease has septic arthritis. An organism to cover is:",
+"o": [
+"Gonococcus",
+"Pseudomonas",
+"Salmonella",
+"Mycoplasma",
+"Brucella"
+],
+"a": 2,
+"e": "Salmonella in sickle cell disease.",
+"k": "Salmonella in sickle cell disease",
+"s": "new",
+"d": 2
+}
+]

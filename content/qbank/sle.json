@@ -1,0 +1,122 @@
+[
+{
+"q": "A young woman has a facial rash sparing the nasolabial folds, painless oral ulcers, arthritis and proteinuria. The best screening test is:",
+"o": [
+"Anti-Smith",
+"Rheumatoid factor",
+"Complement",
+"ANA",
+"Anti-CCP"
+],
+"a": 3,
+"e": "ANA is positive in about 98%.",
+"k": "the most sensitive screening test",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which antibody is the most specific for SLE?",
+"o": [
+"Anti-dsDNA",
+"ANA",
+"Anti-histone",
+"Anti-Smith",
+"Anti-Ro"
+],
+"a": 3,
+"e": "Anti-Sm is the most specific but present in only a third.",
+"k": "The most specific antibody",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman with SLE has a flare with rising anti-dsDNA and low C3. She has fever; CRP is 150 mg/L. Think first of:",
+"o": [
+"Lupus flare only",
+"Drug-induced lupus",
+"Antiphospholipid syndrome",
+"Infection",
+"Lymphoma"
+],
+"a": 3,
+"e": "A high CRP suggests infection or serositis.",
+"k": "a high CRP suggests infection",
+"s": "new",
+"d": 2
+},
+{
+"q": "A baby is born with complete heart block. The mother's antibody is likely:",
+"o": [
+"Anti-histone",
+"Anti-Ro",
+"Anti-dsDNA",
+"Anti-centromere",
+"Anti-Jo-1"
+],
+"a": 1,
+"e": "Neonatal lupus with congenital heart block.",
+"k": "congenital heart block",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with SLE has proteinuria 2 g/day and red cell casts; biopsy shows class IV nephritis. Induction:",
+"o": [
+"Methylprednisolone pulses then mycophenolate or low-dose cyclophosphamide",
+"Hydroxychloroquine alone",
+"Prednisolone 5 mg",
+"NSAIDs",
+"Plasma exchange alone"
+],
+"a": 0,
+"e": "Organ-threatening lupus nephritis.",
+"k": "Induction",
+"s": "new",
+"d": 2
+},
+{
+"q": "A man on hydralazine develops arthralgia and a positive ANA. The likely positive antibody is:",
+"o": [
+"Anti-Smith",
+"Anti-Ro",
+"Anti-histone",
+"Anti-CCP",
+"Anti-dsDNA"
+],
+"a": 2,
+"e": "Drug-induced lupus.",
+"k": "Anti-histone",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which drug should every SLE patient receive unless contraindicated?",
+"o": [
+"Hydroxychloroquine",
+"Prednisolone",
+"Belimumab",
+"Warfarin",
+"Azathioprine"
+],
+"a": 0,
+"e": "It reduces flares, damage, clots and deaths.",
+"k": "Hydroxychloroquine (up to 5 mg/kg",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman with lupus nephritis on mycophenolate plans pregnancy. Change to:",
+"o": [
+"Azathioprine",
+"Leflunomide",
+"Cyclophosphamide",
+"Methotrexate",
+"Stop all treatment"
+],
+"a": 0,
+"e": "Mycophenolate is teratogenic.",
+"k": "change to azathioprine before pregnancy",
+"s": "new",
+"d": 2
+}
+]

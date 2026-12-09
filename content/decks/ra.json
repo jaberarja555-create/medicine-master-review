@@ -1,0 +1,284 @@
+[
+[
+"Basics",
+"What is the sex ratio of RA?",
+"Women three times more than men.",
+1
+],
+[
+"Basics",
+"Which HLA types are linked to RA?",
+"HLA-DR4 and DR1.",
+2
+],
+[
+"Basics",
+"How does smoking promote RA?",
+"It promotes citrullination and anti-CCP antibodies.",
+3
+],
+[
+"Basics",
+"Which cytokines drive RA inflammation?",
+"TNF-α and IL-6.",
+2
+],
+[
+"Basics",
+"What is pannus?",
+"Inflamed synovium that erodes cartilage and bone.",
+1
+],
+[
+"Joints",
+"Which joints are spared in RA?",
+"The DIP joints.",
+1
+],
+[
+"Joints",
+"Which joints are typical in RA?",
+"MCP, PIP, wrists and MTP joints, symmetrical.",
+1
+],
+[
+"Joints",
+"What is the squeeze test?",
+"Pain on squeezing the MCP or MTP joints.",
+2
+],
+[
+"Deformities",
+"What is a swan-neck deformity?",
+"PIP hyperextension with DIP flexion.",
+1
+],
+[
+"Deformities",
+"What is a boutonnière deformity?",
+"PIP flexion with DIP hyperextension.",
+1
+],
+[
+"Deformities",
+"What happens at the MCP joints?",
+"Ulnar deviation and volar subluxation.",
+1
+],
+[
+"Deformities",
+"What must be checked before intubation in RA?",
+"Atlanto-axial subluxation.",
+1
+],
+[
+"Extra-articular",
+"Where do rheumatoid nodules occur?",
+"Extensor forearm, elbow and pressure points.",
+1
+],
+[
+"Extra-articular",
+"Which patients get nodules?",
+"Seropositive patients (about 20%).",
+2
+],
+[
+"Extra-articular",
+"What is typical of a rheumatoid pleural effusion?",
+"An exudate with very low glucose.",
+2
+],
+[
+"Extra-articular",
+"What is Caplan's syndrome?",
+"Lung nodules in RA with pneumoconiosis.",
+2
+],
+[
+"Extra-articular",
+"What is the commonest eye feature of RA?",
+"Keratoconjunctivitis sicca (secondary Sjögren's).",
+1
+],
+[
+"Extra-articular",
+"What is scleromalacia perforans?",
+"Thinning of the sclera in RA.",
+3
+],
+[
+"Extra-articular",
+"What is Felty's syndrome?",
+"RA, splenomegaly and neutropenia.",
+1
+],
+[
+"Extra-articular",
+"Which amyloidosis occurs in RA?",
+"AA amyloidosis (nephrotic syndrome).",
+2
+],
+[
+"Extra-articular",
+"How does RA affect coronary risk?",
+"It doubles the risk of ischaemic heart disease.",
+2
+],
+[
+"Tests",
+"What is rheumatoid factor?",
+"IgM antibody against IgG.",
+1
+],
+[
+"Tests",
+"What proportion of RA patients are RF-positive?",
+"About 70%.",
+2
+],
+[
+"Tests",
+"What is the most specific test for RA?",
+"Anti-CCP antibodies.",
+1
+],
+[
+"Tests",
+"Name three non-RA causes of a positive RF.",
+"Sjögren's, SLE, hepatitis C, endocarditis, TB, the elderly.",
+2
+],
+[
+"Tests",
+"What are the early X-ray signs of RA?",
+"Soft-tissue swelling and periarticular osteopenia.",
+1
+],
+[
+"Tests",
+"What are later X-ray signs?",
+"Marginal erosions, joint space narrowing, subluxation.",
+1
+],
+[
+"Tests",
+"What score classifies RA (ACR/EULAR 2010)?",
+"6 or more of 10.",
+2
+],
+[
+"Tests",
+"What duration scores a point in the criteria?",
+"6 weeks or more.",
+3
+],
+[
+"Treatment",
+"What DAS28 defines remission?",
+"Below 2.6.",
+2
+],
+[
+"Treatment",
+"When should a DMARD be started?",
+"As soon as diagnosed, ideally within 3 months of symptoms.",
+1
+],
+[
+"Treatment",
+"What is the first-line DMARD?",
+"Methotrexate once weekly.",
+1
+],
+[
+"Treatment",
+"What is given with methotrexate?",
+"Folic acid 5 mg weekly on another day.",
+1
+],
+[
+"Treatment",
+"What is the role of steroids in RA?",
+"Short-term bridging while the DMARD starts.",
+2
+],
+[
+"Treatment",
+"Name three poor prognostic factors.",
+"High activity, high RF/anti-CCP, early erosions, failure of two DMARDs.",
+3
+],
+[
+"Treatment",
+"Name two TNF inhibitors.",
+"Adalimumab, etanercept, infliximab.",
+1
+],
+[
+"Treatment",
+"Name two JAK inhibitors.",
+"Tofacitinib, baricitinib.",
+2
+],
+[
+"Side effects",
+"Name three side effects of methotrexate.",
+"Marrow suppression, liver fibrosis, pneumonitis, mouth ulcers.",
+1
+],
+[
+"Side effects",
+"Which antibiotic must be avoided with methotrexate?",
+"Trimethoprim (marrow failure).",
+2
+],
+[
+"Side effects",
+"When is methotrexate stopped before conception?",
+"3 months before.",
+2
+],
+[
+"Side effects",
+"Which DMARD causes retinopathy?",
+"Hydroxychloroquine.",
+1
+],
+[
+"Side effects",
+"Which DMARD causes orange urine and low sperm count?",
+"Sulfasalazine.",
+2
+],
+[
+"Side effects",
+"Which DMARDs are safe in pregnancy?",
+"Sulfasalazine and hydroxychloroquine.",
+2
+],
+[
+"Side effects",
+"What is the washout for leflunomide?",
+"Cholestyramine.",
+3
+],
+[
+"Side effects",
+"What must be screened before biological drugs?",
+"Latent TB (CXR and IGRA) and hepatitis B.",
+1
+],
+[
+"Side effects",
+"Which conditions do TNF inhibitors worsen?",
+"Heart failure and demyelination.",
+2
+],
+[
+"Side effects",
+"What are the risks of JAK inhibitors?",
+"Zoster, thrombosis, cardiovascular events, cancer.",
+3
+]
+]

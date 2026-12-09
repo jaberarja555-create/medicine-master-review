@@ -1,0 +1,77 @@
+[
+{
+"q": "A 64-year-old obese woman has knee pain worse on walking, short stiffness and crepitus; ESR is normal. Treatment begins with:",
+"o": [
+"Oral steroids",
+"Methotrexate",
+"Arthroscopic washout",
+"Exercise, weight loss and topical NSAIDs",
+"Glucosamine"
+],
+"a": 3,
+"e": "Core treatment of osteoarthritis.",
+"k": "Exercise (muscle strengthening) and weight loss are the core",
+"s": "new",
+"d": 1
+},
+{
+"q": "Bony swellings at the DIP joints are:",
+"o": [
+"Osler's nodes",
+"Bouchard's nodes",
+"Heberden's nodes",
+"Tophi",
+"Rheumatoid nodules"
+],
+"a": 2,
+"e": "Heberden's nodes suggest osteoarthritis.",
+"k": "Heberden's nodes",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which X-ray finding is NOT a feature of osteoarthritis?",
+"o": [
+"Subchondral cysts",
+"Osteophytes",
+"Subchondral sclerosis",
+"Joint space loss",
+"Periarticular osteopenia"
+],
+"a": 4,
+"e": "Periarticular osteopenia is an early sign of RA.",
+"k": "(asymmetric)",
+"s": "new",
+"d": 2
+},
+{
+"q": "According to NICE 2022, which is NOT recommended for osteoarthritis?",
+"o": [
+"Joint replacement for severe disease",
+"Weight loss",
+"Topical NSAID",
+"Glucosamine",
+"Strengthening exercise"
+],
+"a": 3,
+"e": "Paracetamol alone and glucosamine are not recommended.",
+"k": "glucosamine are not recommended",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which hand joints are usually spared in osteoarthritis?",
+"o": [
+"None",
+"First carpometacarpal joint",
+"DIP joints",
+"MCP joints and wrists",
+"PIP joints"
+],
+"a": 3,
+"e": "MCP and wrist involvement suggests RA.",
+"k": "MCP joints and wrists are usually spared",
+"s": "new",
+"d": 2
+}
+]

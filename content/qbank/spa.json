@@ -1,0 +1,92 @@
+[
+{
+"q": "A 24-year-old man has 6 months of low back pain worse in the morning and at night, better with exercise. The first imaging is:",
+"o": [
+"X-ray of the sacroiliac joints (MRI if normal)",
+"No imaging",
+"Lumbar CT only",
+"Bone scan",
+"Myelogram"
+],
+"a": 0,
+"e": "MRI shows sacroiliitis years before X-ray changes.",
+"k": "MRI shows sacroiliitis",
+"s": "new",
+"d": 2
+},
+{
+"q": "A man with ankylosing spondylitis has a painful red eye with photophobia. The likely diagnosis is:",
+"o": [
+"Anterior uveitis",
+"Glaucoma",
+"Keratitis",
+"Episcleritis",
+"Conjunctivitis"
+],
+"a": 0,
+"e": "The commonest extra-articular feature; urgent ophthalmology.",
+"k": "Anterior uveitis (the commonest)",
+"s": "new",
+"d": 1
+},
+{
+"q": "Two weeks after dysentery, a man develops knee and ankle arthritis, conjunctivitis and dysuria. The diagnosis is:",
+"o": [
+"Reactive arthritis",
+"Gonococcal arthritis",
+"Septic arthritis",
+"Gout",
+"Rheumatoid arthritis"
+],
+"a": 0,
+"e": "Reactive arthritis with sterile joint fluid.",
+"k": "Reactive arthritis",
+"s": "new",
+"d": 1
+},
+{
+"q": "Ankylosing spondylitis remains active despite two NSAIDs over 4 weeks and exercise. Next step:",
+"o": [
+"Sulfasalazine",
+"Methotrexate",
+"Spinal fusion",
+"Long-term prednisolone",
+"TNF inhibitor or IL-17 inhibitor"
+],
+"a": 4,
+"e": "Conventional DMARDs do not help the spine.",
+"k": "if active after two NSAIDs over 4 weeks",
+"s": "new",
+"d": 2
+},
+{
+"q": "DIP arthritis with nail pitting and dactylitis suggests:",
+"o": [
+"Psoriatic arthritis",
+"SLE",
+"Gout",
+"Rheumatoid arthritis",
+"Osteoarthritis"
+],
+"a": 0,
+"e": "Psoriatic arthritis may precede the rash.",
+"k": "Psoriatic arthritis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 62-year-old man has new back pain, weight loss and night pain. The likely diagnosis to exclude first is:",
+"o": [
+"Ankylosing spondylitis",
+"Mechanical back pain",
+"Fibromyalgia",
+"Metastases, myeloma, TB or brucellosis",
+"Reactive arthritis"
+],
+"a": 3,
+"e": "Red flags suggest serious disease.",
+"k": "Red flags",
+"s": "new",
+"d": 2
+}
+]

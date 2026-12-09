@@ -1,0 +1,137 @@
+[
+{
+"q": "A 72-year-old woman has a new temporal headache, jaw pain on chewing and ESR 95 mm/h. The next step is:",
+"o": [
+"Temporal artery biopsy first, then steroids",
+"NSAIDs",
+"Prednisolone 40–60 mg at once, then biopsy or ultrasound",
+"Aspirin and review",
+"CT brain"
+],
+"a": 2,
+"e": "Steroids do not change the biopsy for 1–2 weeks; delay risks blindness.",
+"k": "give high-dose prednisolone immediately",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man has chronic sinusitis, saddle nose, lung cavities and haematuria with red cell casts. The likely antibody is:",
+"o": [
+"p-ANCA (MPO)",
+"ANA",
+"Anti-GBM",
+"c-ANCA (PR3)",
+"Anti-CCP"
+],
+"a": 3,
+"e": "Granulomatosis with polyangiitis.",
+"k": "Granulomatosis with polyangiitis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman with late-onset asthma, nasal polyps, eosinophilia and a foot drop has:",
+"o": [
+"EGPA",
+"PAN",
+"Sarcoidosis",
+"Microscopic polyangiitis",
+"GPA"
+],
+"a": 0,
+"e": "Eosinophilic granulomatosis with polyangiitis.",
+"k": "Eosinophilic granulomatosis with polyangiitis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A young woman has arm claudication, an absent left radial pulse and a 25 mmHg difference in arm BP. Diagnosis:",
+"o": [
+"Raynaud's",
+"Giant cell arteritis",
+"Takayasu arteritis",
+"Coarctation",
+"Behçet's"
+],
+"a": 2,
+"e": "Pulseless disease in young women.",
+"k": "Takayasu arteritis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man with hepatitis B has fever, mononeuritis multiplex, testicular pain and severe hypertension; ANCA is negative. Diagnosis:",
+"o": [
+"GPA",
+"Microscopic polyangiitis",
+"Cryoglobulinaemia",
+"SLE",
+"Polyarteritis nodosa"
+],
+"a": 4,
+"e": "PAN spares the lungs and glomeruli.",
+"k": "Polyarteritis nodosa",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with Behçet's disease has a DVT. Before anticoagulation:",
+"o": [
+"Exclude a pulmonary artery aneurysm with CT angiography",
+"Do a pathergy test",
+"Check ANCA",
+"Start warfarin directly",
+"Give colchicine"
+],
+"a": 0,
+"e": "Anticoagulation can cause fatal haemoptysis.",
+"k": "exclude a pulmonary artery aneurysm",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with purpura, arthralgia, neuropathy, low C4 and positive RF most likely has hepatitis:",
+"o": [
+"B",
+"A",
+"E",
+"D",
+"C"
+],
+"a": 4,
+"e": "Mixed cryoglobulinaemia is mostly due to hepatitis C.",
+"k": "caused by hepatitis C",
+"s": "new",
+"d": 2
+},
+{
+"q": "Induction treatment of organ-threatening ANCA vasculitis (EULAR 2022) is steroids plus:",
+"o": [
+"Colchicine",
+"Rituximab or IV cyclophosphamide",
+"Methotrexate",
+"Azathioprine",
+"Hydroxychloroquine"
+],
+"a": 1,
+"e": "Rituximab is preferred, especially for relapse.",
+"k": "rituximab (preferred",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 70-year-old has morning pain and stiffness of the shoulders and hips, ESR 60 and normal CK. Treatment:",
+"o": [
+"Methotrexate",
+"Prednisolone 60 mg",
+"Physiotherapy only",
+"Prednisolone 15 mg daily",
+"NSAIDs only"
+],
+"a": 3,
+"e": "Polymyalgia rheumatica responds within days.",
+"k": "prednisolone 15 mg daily",
+"s": "new",
+"d": 2
+}
+]

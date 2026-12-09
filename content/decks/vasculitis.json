@@ -1,0 +1,278 @@
+[
+[
+"Classification",
+"Which classification groups vasculitis by vessel size?",
+"Chapel Hill 2012.",
+2
+],
+[
+"Classification",
+"Name two large-vessel vasculitides.",
+"Giant cell arteritis, Takayasu arteritis.",
+1
+],
+[
+"Classification",
+"Name two medium-vessel vasculitides.",
+"Polyarteritis nodosa, Kawasaki disease.",
+1
+],
+[
+"Classification",
+"Name three ANCA-associated vasculitides.",
+"GPA, microscopic polyangiitis, EGPA.",
+1
+],
+[
+"Classification",
+"What was GPA formerly called?",
+"Wegener's granulomatosis.",
+1
+],
+[
+"Classification",
+"What was EGPA formerly called?",
+"Churg–Strauss syndrome.",
+1
+],
+[
+"Classification",
+"Name four clues to small-vessel vasculitis.",
+"Palpable purpura, mononeuritis multiplex, red cell casts, haemoptysis.",
+1
+],
+[
+"GCA",
+"Which age group gets giant cell arteritis?",
+"Over 50 years.",
+1
+],
+[
+"GCA",
+"What is jaw claudication?",
+"Pain on chewing.",
+1
+],
+[
+"GCA",
+"What is the main danger of GCA?",
+"Blindness (anterior ischaemic optic neuropathy).",
+1
+],
+[
+"GCA",
+"What proportion have polymyalgia rheumatica?",
+"About half.",
+2
+],
+[
+"GCA",
+"What is the ultrasound sign of GCA?",
+"The halo sign.",
+2
+],
+[
+"GCA",
+"Why take at least 1 cm of temporal artery?",
+"Skip lesions.",
+2
+],
+[
+"GCA",
+"What is the starting prednisolone dose in GCA?",
+"40–60 mg daily, at once.",
+1
+],
+[
+"GCA",
+"What is given with visual loss?",
+"IV methylprednisolone 500–1000 mg daily for 3 days.",
+2
+],
+[
+"GCA",
+"Which biologic spares steroids in GCA?",
+"Tocilizumab.",
+2
+],
+[
+"GCA",
+"How long is GCA treatment tapered?",
+"12–18 months.",
+2
+],
+[
+"PMR",
+"What is the dose of prednisolone in polymyalgia?",
+"15 mg daily.",
+1
+],
+[
+"PMR",
+"What is the CK in polymyalgia?",
+"Normal.",
+2
+],
+[
+"Takayasu",
+"Who gets Takayasu arteritis?",
+"Young women.",
+1
+],
+[
+"Takayasu",
+"What BP finding is typical?",
+"Arm difference over 10 mmHg.",
+2
+],
+[
+"Takayasu",
+"What is Takayasu also called?",
+"Pulseless disease.",
+1
+],
+[
+"PAN",
+"Which virus is linked with polyarteritis nodosa?",
+"Hepatitis B.",
+1
+],
+[
+"PAN",
+"Which organs does PAN spare?",
+"Lungs and glomeruli.",
+2
+],
+[
+"PAN",
+"What does angiography show in PAN?",
+"Microaneurysms in renal and mesenteric arteries.",
+2
+],
+[
+"PAN",
+"Is PAN ANCA positive?",
+"No.",
+2
+],
+[
+"Kawasaki",
+"What is the main complication of Kawasaki disease?",
+"Coronary artery aneurysms.",
+1
+],
+[
+"Kawasaki",
+"How is Kawasaki disease treated?",
+"IV immunoglobulin and aspirin.",
+1
+],
+[
+"ANCA",
+"Which ANCA goes with GPA?",
+"c-ANCA (PR3).",
+1
+],
+[
+"ANCA",
+"Which ANCA goes with microscopic polyangiitis?",
+"p-ANCA (MPO).",
+1
+],
+[
+"ANCA",
+"Name three upper airway features of GPA.",
+"Sinusitis, crusting, epistaxis, saddle nose, subglottic stenosis.",
+1
+],
+[
+"ANCA",
+"What does EGPA begin with?",
+"Late-onset asthma and nasal polyps.",
+1
+],
+[
+"ANCA",
+"What is the main cause of death in EGPA?",
+"Heart involvement.",
+2
+],
+[
+"ANCA",
+"What does the kidney biopsy show?",
+"Pauci-immune necrotising crescentic glomerulonephritis.",
+2
+],
+[
+"ANCA",
+"What is the preferred induction drug with steroids?",
+"Rituximab (or IV cyclophosphamide).",
+2
+],
+[
+"ANCA",
+"When is plasma exchange considered?",
+"Severe kidney failure or lung haemorrhage.",
+3
+],
+[
+"ANCA",
+"What prophylaxis is given during induction?",
+"Co-trimoxazole (Pneumocystis).",
+2
+],
+[
+"ANCA",
+"When does the cyclophosphamide nadir occur?",
+"At 10–14 days.",
+3
+],
+[
+"ANCA",
+"Is a rising ANCA alone a reason to treat?",
+"No.",
+2
+],
+[
+"Pulmonary-renal",
+"Name three causes of pulmonary–renal syndrome.",
+"ANCA vasculitis, anti-GBM disease, SLE.",
+2
+],
+[
+"Cryoglobulins",
+"What virus causes most mixed cryoglobulinaemia?",
+"Hepatitis C.",
+1
+],
+[
+"Cryoglobulins",
+"Which complement is low in cryoglobulinaemia?",
+"C4.",
+2
+],
+[
+"Behçet's",
+"Which HLA type goes with Behçet's?",
+"HLA-B51.",
+2
+],
+[
+"Behçet's",
+"What is the main feature of Behçet's?",
+"Recurrent painful oral ulcers.",
+1
+],
+[
+"Behçet's",
+"What is the pathergy test?",
+"A pustule 48 hours after a needle prick.",
+1
+],
+[
+"Behçet's",
+"What must be excluded before anticoagulation in Behçet's?",
+"Pulmonary artery aneurysm.",
+2
+]
+]
