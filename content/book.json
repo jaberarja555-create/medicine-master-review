@@ -237,14 +237,16 @@
      "title": "Chronic Liver Disease & Cirrhosis",
      "sub": "Ascites · varices · encephalopathy · SBP",
      "short": "Cirrhosis",
-     "no": "4.3"
+     "no": "4.3",
+     "nb": true
     },
     {
      "id": "ibd",
      "title": "Inflammatory Bowel Disease & Malabsorption",
      "sub": "Crohn's · UC · coeliac disease",
      "short": "IBD",
-     "no": "4.4"
+     "no": "4.4",
+     "nb": true
     }
    ]
   },
