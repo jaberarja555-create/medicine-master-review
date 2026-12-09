@@ -1,0 +1,92 @@
+[
+{
+"q": "A 68-year-old ex-smoker has progressive breathlessness, clubbing and fine basal velcro crackles. CT shows basal subpleural honeycombing. The treatment that slows progression is:",
+"o": [
+"Methotrexate",
+"Pirfenidone or nintedanib",
+"Prednisolone with azathioprine",
+"Prednisolone",
+"Inhaled steroids"
+],
+"a": 1,
+"e": "Antifibrotics slow the fall in FVC by about half; steroids are harmful in IPF.",
+"k": "Pirfenidone or nintedanib",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which is a cause of LOWER-zone pulmonary fibrosis?",
+"o": [
+"Silicosis",
+"Ankylosing spondylitis",
+"Tuberculosis",
+"Asbestosis",
+"Coal workers' pneumoconiosis"
+],
+"a": 3,
+"e": "Lower-zone: IPF, asbestosis, connective tissue disease and drugs; the others are upper-zone (CHARTS).",
+"k": "asbestosis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A pigeon breeder has fever, cough and crackles a few hours after cleaning the loft, settling the next day. The diagnosis is:",
+"o": [
+"IPF",
+"Hypersensitivity pneumonitis",
+"Occupational asthma",
+"Psittacosis",
+"Silicosis"
+],
+"a": 1,
+"e": "Bird fancier's lung: fever and crackles 4–8 hours after exposure.",
+"k": "bird fancier's lung",
+"s": "new",
+"d": 1
+},
+{
+"q": "A stone cutter has upper-zone nodules and eggshell calcification of the hilar nodes. He is at particular risk of:",
+"o": [
+"Mesothelioma",
+"Sarcoidosis",
+"Tuberculosis",
+"Asthma",
+"Pneumothorax"
+],
+"a": 2,
+"e": "Silicosis carries a high risk of tuberculosis (screen and treat latent TB) and lung cancer.",
+"k": "a high risk of tuberculosis",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient on long-term treatment for atrial fibrillation develops a dry cough and diffuse lung fibrosis. The drug most likely responsible is:",
+"o": [
+"Digoxin",
+"Warfarin",
+"Verapamil",
+"Bisoprolol",
+"Amiodarone"
+],
+"a": 4,
+"e": "Amiodarone causes dose-related pneumonitis and fibrosis.",
+"k": "Amiodarone",
+"s": "new",
+"d": 1
+},
+{
+"q": "The spirometry in idiopathic pulmonary fibrosis typically shows:",
+"o": [
+"FEV1/FVC below 0.70",
+"High total lung capacity",
+"Low FEV1 and FVC with normal or high FEV1/FVC",
+"Normal lung volumes",
+"High DLCO"
+],
+"a": 2,
+"e": "Restrictive pattern: FEV1 and FVC both low, ratio normal or high; low TLC and DLCO.",
+"k": "FEV1/FVC normal or high",
+"s": "new",
+"d": 1
+}
+]

@@ -1,0 +1,137 @@
+[
+{
+"q": "A 72-year-old man with pneumonia is confused, urea 9 mmol/L, RR 26/min, BP 110/70. His CURB-65 score is:",
+"o": [
+"3",
+"4",
+"1",
+"2",
+"5"
+],
+"a": 0,
+"e": "Confusion 1, urea over 7 mmol/L 1, age 65 or more 1; respiratory rate and BP do not score: total 3 (high severity).",
+"k": "Respiratory rate 30/min or more",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 20-year-old student has a dry cough, headache and bilateral patchy shadowing; he looks well. Haemolysis is found. The organism is:",
+"o": [
+"Pneumococcus",
+"Staph. aureus",
+"Mycoplasma pneumoniae",
+"Klebsiella",
+"Legionella"
+],
+"a": 2,
+"e": "Mycoplasma: young adults, X-ray worse than the patient looks, cold agglutinin haemolytic anaemia.",
+"k": "cold agglutinin haemolytic anaemia",
+"s": "new",
+"d": 1
+},
+{
+"q": "A hotel worker has pneumonia with confusion, diarrhoea, sodium 126 mmol/L and raised liver enzymes. The best test is:",
+"o": [
+"Legionella urinary antigen",
+"Sputum ZN stain",
+"Cold agglutinins",
+"Blood film",
+"Pneumococcal urinary antigen"
+],
+"a": 0,
+"e": "Legionella: water systems, confusion, diarrhoea, hyponatraemia, abnormal liver tests; urinary antigen.",
+"k": "Legionella",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 45-year-old with CURB-65 0, no comorbidity and SpO2 97% has right lower lobe pneumonia. The treatment is:",
+"o": [
+"IV co-amoxiclav and clarithromycin",
+"Admission for IV ceftriaxone",
+"Oral ciprofloxacin",
+"Oral amoxicillin for 5 days at home",
+"No antibiotic"
+],
+"a": 3,
+"e": "Low severity (0–1): oral amoxicillin 500 mg 8-hourly for 5 days at home.",
+"k": "Amoxicillin 500 mg 8-hourly orally for 5 days",
+"s": "new",
+"d": 1
+},
+{
+"q": "A chronic alcoholic has upper lobe consolidation with cavities and red currant jelly sputum. The organism is:",
+"o": [
+"Klebsiella pneumoniae",
+"Mycoplasma",
+"Pneumocystis",
+"Pneumococcus",
+"Legionella"
+],
+"a": 0,
+"e": "Klebsiella: alcoholics and diabetics, upper lobe cavities, red currant jelly sputum.",
+"k": "red currant jelly",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with pneumonia still has fever and a rising CRP on day 5 of correct antibiotics; there is a new pleural collection. The next step is:",
+"o": [
+"Ultrasound-guided pleural aspiration",
+"Bronchoscopy",
+"Discharge",
+"Add steroids",
+"Change antibiotics"
+],
+"a": 0,
+"e": "Persistent fever suggests empyema; aspirate the fluid and drain if pH below 7.2, pus or organisms.",
+"k": "Parapneumonic effusion and empyema",
+"s": "new",
+"d": 2
+},
+{
+"q": "After a stroke a patient aspirates while lying sitting up. The lobe most likely affected is:",
+"o": [
+"Right lower",
+"Left upper",
+"Right upper",
+"Lingula",
+"Left lower"
+],
+"a": 0,
+"e": "The right main bronchus is wider and more vertical, so aspiration favours the right lower lobe.",
+"k": "Commonest in the right lower lobe",
+"s": "new",
+"d": 1
+},
+{
+"q": "A chest X-ray shows consolidation obscuring the right heart border. The lobe involved is:",
+"o": [
+"Left lower lobe",
+"Right upper lobe",
+"Right lower lobe",
+"Lingula",
+"Right middle lobe"
+],
+"a": 4,
+"e": "The silhouette sign: loss of the right heart border means right middle lobe.",
+"k": "a lost right heart border = right middle lobe",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 58-year-old smoker treated for pneumonia is well at 6 weeks. The correct follow-up is:",
+"o": [
+"CT chest for everyone",
+"Bronchoscopy",
+"Repeat antibiotics",
+"No follow-up",
+"Repeat chest X-ray to confirm clearing"
+],
+"a": 4,
+"e": "Smokers over 50 have a 6-week chest X-ray to exclude an underlying lung cancer.",
+"k": "A chest X-ray at 6 weeks",
+"s": "new",
+"d": 2
+}
+]

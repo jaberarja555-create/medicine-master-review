@@ -1,0 +1,218 @@
+[
+[
+"Chest signs",
+"Which lung lesion pulls the trachea towards it?",
+"Collapse (blocked bronchus).",
+1
+],
+[
+"Chest signs",
+"Which lesion gives stony dull percussion?",
+"Pleural effusion.",
+1
+],
+[
+"Chest signs",
+"Which lesion gives increased vocal resonance?",
+"Consolidation.",
+1
+],
+[
+"Causes",
+"What is the commonest cause of all pleural effusions?",
+"Heart failure.",
+1
+],
+[
+"Causes",
+"Name four causes of a transudate.",
+"Heart failure, cirrhosis, nephrotic syndrome, hypothyroidism, Meigs' syndrome.",
+1
+],
+[
+"Causes",
+"Name four causes of an exudate.",
+"Parapneumonic effusion, TB, malignancy, PE, rheumatoid arthritis, pancreatitis.",
+1
+],
+[
+"Causes",
+"What is Meigs' syndrome?",
+"Ascites and pleural effusion with an ovarian fibroma.",
+2
+],
+[
+"Investigations",
+"How much fluid blunts the costophrenic angle on a PA film?",
+"About 200 mL.",
+2
+],
+[
+"Investigations",
+"What does a large effusion without mediastinal shift suggest?",
+"A collapsed lung behind it (bronchial tumour) or a fixed mediastinum (mesothelioma).",
+3
+],
+[
+"Investigations",
+"What guides every pleural procedure?",
+"Ultrasound.",
+1
+],
+[
+"Light's criteria",
+"What protein separates transudate from exudate?",
+"Below 2.5 g/dL transudate; above 3.5 g/dL exudate.",
+1
+],
+[
+"Light's criteria",
+"State Light's criteria.",
+"Pleural/serum protein over 0.5; pleural/serum LDH over 0.6; pleural LDH over two-thirds of the serum upper limit.",
+2
+],
+[
+"Light's criteria",
+"How is a heart failure effusion on diuretics confirmed as a transudate?",
+"Serum–pleural albumin gradient over 1.2 g/dL.",
+3
+],
+[
+"Fluid",
+"What defines a haemothorax?",
+"Pleural haematocrit over half that of blood.",
+2
+],
+[
+"Fluid",
+"What triglyceride level diagnoses a chylothorax?",
+"Over 110 mg/dL (1.24 mmol/L).",
+2
+],
+[
+"Fluid",
+"What pleural pH needs drainage of a parapneumonic effusion?",
+"Below 7.2.",
+1
+],
+[
+"Fluid",
+"Which effusion has a very low glucose?",
+"Rheumatoid arthritis (also empyema, TB, malignancy).",
+2
+],
+[
+"Fluid",
+"What adenosine deaminase supports TB pleurisy?",
+"Over 40 U/L in a lymphocytic exudate.",
+2
+],
+[
+"Fluid",
+"Name two causes of a high pleural amylase.",
+"Pancreatitis, oesophageal rupture.",
+2
+],
+[
+"Management",
+"What is the maximum volume removed at one therapeutic aspiration?",
+"1.5 L.",
+1
+],
+[
+"Management",
+"Why is aspiration limited?",
+"To avoid re-expansion pulmonary oedema.",
+2
+],
+[
+"Management",
+"What is given for a loculated empyema that drains poorly?",
+"Intrapleural tPA + DNase.",
+2
+],
+[
+"Management",
+"How is a recurrent malignant effusion managed?",
+"Talc pleurodesis or an indwelling pleural catheter.",
+2
+],
+[
+"Pneumothorax",
+"Who gets primary spontaneous pneumothorax?",
+"Tall thin young men, smokers.",
+1
+],
+[
+"Pneumothorax",
+"What is the commonest cause of secondary pneumothorax?",
+"COPD.",
+1
+],
+[
+"Pneumothorax",
+"What size defines a large pneumothorax (BTS)?",
+"A rim of 2 cm or more at the hilum.",
+1
+],
+[
+"Pneumothorax",
+"Is an X-ray needed before treating tension pneumothorax?",
+"No: it is a clinical diagnosis; decompress at once.",
+1
+],
+[
+"Pneumothorax",
+"Where is needle decompression done in adults (ATLS)?",
+"4th–5th space just anterior to the mid-axillary line (or 2nd space mid-clavicular).",
+2
+],
+[
+"Pneumothorax",
+"How is a primary pneumothorax with few symptoms managed?",
+"Conservatively, whatever the size.",
+2
+],
+[
+"Pneumothorax",
+"Which pneumothorax patients are all admitted?",
+"Secondary pneumothorax.",
+2
+],
+[
+"Pneumothorax",
+"What are the borders of the safe triangle?",
+"Latissimus dorsi, pectoralis major, a line at the nipple (5th space).",
+1
+],
+[
+"Pneumothorax",
+"Why is a bubbling drain never clamped?",
+"It can cause tension pneumothorax.",
+1
+],
+[
+"Pneumothorax",
+"When is surgery referred for pneumothorax?",
+"Air leak beyond 3–5 days, recurrence, contralateral or bilateral, high-risk job.",
+2
+],
+[
+"Pneumothorax",
+"Which activity is forbidden after pneumothorax unless pleurectomy is done?",
+"Scuba diving.",
+1
+],
+[
+"Mesothelioma",
+"What causes mesothelioma, and after how long?",
+"Asbestos exposure, 20–40 years before.",
+1
+],
+[
+"Mesothelioma",
+"How is mesothelioma diagnosed?",
+"Thoracoscopic biopsy (cytology often negative).",
+2
+]
+]

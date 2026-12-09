@@ -1,0 +1,137 @@
+[
+{
+"q": "A woman 10 days after hip replacement has sudden breathlessness, HR 115, a swollen tender calf and no other likely diagnosis. The next step is:",
+"o": [
+"D-dimer",
+"CT pulmonary angiography",
+"Chest X-ray only",
+"Echocardiography",
+"V/Q scan"
+],
+"a": 1,
+"e": "Wells over 4 (DVT signs 3, PE most likely 3, HR 1.5, surgery 1.5): CTPA at once, anticoagulating while waiting.",
+"k": "CT pulmonary angiography (CTPA) at once",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 30-year-old with pleuritic pain has a Wells score of 1.5 and a negative D-dimer. The correct action is:",
+"o": [
+"CTPA",
+"V/Q scan",
+"PE excluded; look for another cause",
+"Leg ultrasound",
+"Start anticoagulation"
+],
+"a": 2,
+"e": "With PE unlikely (4 or less), a negative D-dimer excludes PE.",
+"k": "if negative, PE is excluded",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with confirmed PE has BP 75/40 mmHg despite fluids. The treatment is:",
+"o": [
+"LMWH only",
+"Apixaban",
+"IVC filter",
+"Alteplase thrombolysis",
+"Warfarin"
+],
+"a": 3,
+"e": "High-risk (massive) PE with shock: systemic thrombolysis, alteplase 100 mg over 2 hours.",
+"k": "Systemic thrombolysis",
+"s": "new",
+"d": 1
+},
+{
+"q": "The commonest ECG finding in pulmonary embolism is:",
+"o": [
+"Atrial fibrillation",
+"Right bundle branch block",
+"S1Q3T3",
+"Sinus tachycardia",
+"ST elevation"
+],
+"a": 3,
+"e": "Sinus tachycardia is the commonest; S1Q3T3 is uncommon.",
+"k": "Sinus tachycardia (the commonest finding)",
+"s": "new",
+"d": 1
+},
+{
+"q": "A pregnant woman at 30 weeks has a proven PE. The anticoagulant is:",
+"o": [
+"Aspirin",
+"Rivaroxaban",
+"Warfarin",
+"Low-molecular-weight heparin",
+"Apixaban"
+],
+"a": 3,
+"e": "LMWH throughout pregnancy; warfarin and DOACs cross the placenta.",
+"k": "Low-molecular-weight heparin throughout",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with PE and antiphospholipid syndrome needs long-term anticoagulation. The best drug is:",
+"o": [
+"Apixaban",
+"Aspirin",
+"Rivaroxaban",
+"Dabigatran",
+"Warfarin"
+],
+"a": 4,
+"e": "DOACs are less effective in antiphospholipid syndrome; warfarin is used.",
+"k": "Warfarin (DOACs are less effective)",
+"s": "new",
+"d": 2
+},
+{
+"q": "A man had PE 2 weeks after a knee operation, with no other risk factor. Anticoagulation should be given for:",
+"o": [
+"3 months",
+"6 weeks",
+"6 months",
+"12 months",
+"Life"
+],
+"a": 0,
+"e": "PE provoked by a major transient factor: 3 months.",
+"k": "Provoked by a major transient factor",
+"s": "new",
+"d": 1
+},
+{
+"q": "On day 7 of heparin for PE, the platelet count falls from 300 to 120 × 10⁹/L. The most likely cause is:",
+"o": [
+"DIC",
+"Laboratory error",
+"ITP",
+"Heparin-induced thrombocytopenia",
+"Bleeding"
+],
+"a": 3,
+"e": "A fall of half between days 5 and 10 suggests HIT; stop heparin and use a non-heparin anticoagulant.",
+"k": "heparin-induced thrombocytopenia",
+"s": "new",
+"d": 2
+},
+{
+"q": "Why should a D-dimer not be requested in a patient with a high clinical probability of PE?",
+"o": [
+"It is too expensive",
+"It delays thrombolysis",
+"It is always negative",
+"A negative result cannot exclude PE",
+"It is only for DVT"
+],
+"a": 3,
+"e": "With a high probability a negative D-dimer cannot exclude PE, so CTPA is the next step.",
+"k": "a negative result cannot exclude PE",
+"s": "new",
+"d": 2
+}
+]

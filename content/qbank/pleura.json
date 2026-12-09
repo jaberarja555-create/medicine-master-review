@@ -1,0 +1,137 @@
+[
+{
+"q": "Pleural fluid protein 3.0 g/dL; serum protein 6.4 g/dL; pleural LDH 260 U/L; serum LDH 300 U/L (upper limit 250). The fluid is:",
+"o": [
+"Chylothorax",
+"Exudate",
+"Cannot be classified",
+"Transudate",
+"Haemothorax"
+],
+"a": 1,
+"e": "Pleural/serum LDH 0.87 is over 0.6, so one Light's criterion is met: exudate.",
+"k": "Pleural LDH ÷ serum LDH over 0.6",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with pneumonia has a pleural effusion with clear fluid and pH 7.05. The management is:",
+"o": [
+"Antibiotics alone",
+"Steroids",
+"Therapeutic aspiration only",
+"Chest drain",
+"Talc pleurodesis"
+],
+"a": 3,
+"e": "pH below 7.2 means a complicated parapneumonic effusion: drain it.",
+"k": "pH below 7.2",
+"s": "new",
+"d": 1
+},
+{
+"q": "A young man from an endemic area has a lymphocytic exudate with adenosine deaminase 75 U/L and negative cytology. The most likely diagnosis is:",
+"o": [
+"Malignant effusion",
+"Rheumatoid effusion",
+"Empyema",
+"Heart failure",
+"Tuberculous pleurisy"
+],
+"a": 4,
+"e": "ADA over 40 U/L strongly supports TB in a lymphocytic exudate.",
+"k": "Adenosine deaminase over 40 U/L",
+"s": "new",
+"d": 1
+},
+{
+"q": "A trauma patient has severe distress, hypotension, a deviated trachea and absent breath sounds on the left. The next step is:",
+"o": [
+"Needle decompression",
+"Chest X-ray",
+"Pericardiocentesis",
+"Intubation",
+"CT chest"
+],
+"a": 0,
+"e": "Tension pneumothorax is a clinical diagnosis: decompress at once.",
+"k": "Do not wait for an X-ray",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 22-year-old tall smoker has a 3 cm primary pneumothorax and is not breathless. The management is:",
+"o": [
+"Admission with oxygen",
+"Needle aspiration",
+"Chest drain",
+"Surgery",
+"Conservative observation with follow-up"
+],
+"a": 4,
+"e": "BTS 2023: a primary pneumothorax with few symptoms is managed conservatively whatever its size.",
+"k": "Conservative whatever the size",
+"s": "new",
+"d": 2
+},
+{
+"q": "During therapeutic aspiration of a large effusion the patient starts coughing with chest tightness. You should:",
+"o": [
+"Continue to 3 L",
+"Give morphine",
+"Insert a chest drain",
+"Stop the aspiration",
+"Give furosemide"
+],
+"a": 3,
+"e": "Stop when coughing or tightness begins and remove no more than 1.5 L: risk of re-expansion pulmonary oedema.",
+"k": "re-expansion pulmonary oedema",
+"s": "new",
+"d": 1
+},
+{
+"q": "A retired shipyard worker has dull chest pain, weight loss and a unilateral blood-stained effusion with pleural thickening. Cytology is negative. The next step is:",
+"o": [
+"Anti-TB treatment",
+"Bronchoscopy",
+"Talc pleurodesis",
+"Repeat cytology",
+"Thoracoscopic pleural biopsy"
+],
+"a": 4,
+"e": "Mesothelioma is diagnosed by thoracoscopic biopsy; cytology is often negative.",
+"k": "thoracoscopic biopsy",
+"s": "new",
+"d": 2
+},
+{
+"q": "A chest drain is bubbling. A nurse asks whether to clamp it for transfer. The answer is:",
+"o": [
+"Never clamp a bubbling drain",
+"Clamp for 1 hour",
+"Remove it",
+"Clamp it",
+"Clamp and give oxygen"
+],
+"a": 0,
+"e": "A clamped bubbling drain can cause tension pneumothorax.",
+"k": "A drain is never clamped while it is bubbling",
+"s": "new",
+"d": 1
+},
+{
+"q": "Milky pleural fluid with triglycerides of 250 mg/dL after oesophageal surgery is:",
+"o": [
+"Chylothorax",
+"Empyema",
+"Transudate",
+"Haemothorax",
+"Pseudochylothorax"
+],
+"a": 0,
+"e": "Triglycerides over 110 mg/dL = chylothorax (thoracic duct injury, lymphoma).",
+"k": "Chylothorax",
+"s": "new",
+"d": 1
+}
+]

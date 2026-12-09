@@ -1,0 +1,122 @@
+[
+{
+"q": "A 60-year-old smoker has confusion and sodium 118 mmol/L with concentrated urine. A central lung mass is seen. The likely tumour is:",
+"o": [
+"Small cell carcinoma",
+"Adenocarcinoma",
+"Squamous cell",
+"Carcinoid",
+"Large cell"
+],
+"a": 0,
+"e": "SIADH with hyponatraemia is typical of small cell carcinoma.",
+"k": "SIADH (hyponatraemia)",
+"s": "new",
+"d": 1
+},
+{
+"q": "A smoker with a central lung mass has calcium 13.5 mg/dL (3.4 mmol/L) and no bone metastases. The likely tumour and mechanism are:",
+"o": [
+"Large cell; β-hCG",
+"Adenocarcinoma; vitamin D",
+"Small cell; ectopic ACTH",
+"Squamous cell; PTH-related peptide",
+"Carcinoid; serotonin"
+],
+"a": 3,
+"e": "Squamous cell carcinoma causes hypercalcaemia by secreting PTH-related peptide.",
+"k": "PTH-related peptide (or bone metastases)",
+"s": "new",
+"d": 1
+},
+{
+"q": "A smoker has right shoulder pain, wasting of the small hand muscles and a right ptosis with a small pupil. The diagnosis is:",
+"o": [
+"Cervical rib",
+"Brachial neuritis",
+"Pancoast tumour",
+"Syringomyelia",
+"Motor neurone disease"
+],
+"a": 2,
+"e": "Pancoast tumour at the apex involves T1 and the sympathetic chain (Horner's).",
+"k": "Pancoast tumour",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 45-year-old non-smoking woman has advanced adenocarcinoma with an EGFR mutation. The best first treatment is:",
+"o": [
+"Lobectomy",
+"Cisplatin + etoposide",
+"Radiotherapy alone",
+"Pembrolizumab",
+"Osimertinib"
+],
+"a": 4,
+"e": "Driver mutation: targeted tablets (osimertinib for EGFR).",
+"k": "osimertinib for EGFR",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which finding makes a lung cancer inoperable?",
+"o": [
+"Peripheral 3 cm tumour",
+"Hoarseness from vocal cord paralysis",
+"Age 70",
+"Haemoptysis",
+"FEV1 75% predicted"
+],
+"a": 1,
+"e": "Vocal cord paralysis means mediastinal invasion of the recurrent laryngeal nerve: a contraindication to surgery.",
+"k": "vocal cord paralysis (hoarseness)",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with lung cancer has proximal leg weakness that improves after repeated effort and reduced reflexes. The cause is:",
+"o": [
+"Spinal metastasis",
+"Lambert–Eaton syndrome",
+"Myasthenia gravis",
+"Cerebellar degeneration",
+"Polymyositis"
+],
+"a": 1,
+"e": "Antibodies to presynaptic calcium channels, usually with small cell cancer.",
+"k": "Lambert–Eaton myasthenic syndrome",
+"s": "new",
+"d": 2
+},
+{
+"q": "A smoker has facial swelling, headache on bending, distended non-pulsatile neck veins and dilated chest-wall veins. The diagnosis is:",
+"o": [
+"Cushing's syndrome",
+"Right heart failure",
+"Cardiac tamponade",
+"Angioedema",
+"Superior vena cava obstruction"
+],
+"a": 4,
+"e": "SVC obstruction: dexamethasone and an endovascular stent.",
+"k": "Superior vena cava obstruction",
+"s": "new",
+"d": 1
+},
+{
+"q": "The single best step to prevent lung cancer is:",
+"o": [
+"Antioxidant vitamins",
+"Low-dose CT for everyone",
+"Yearly chest X-ray",
+"Avoiding air pollution",
+"Stopping smoking"
+],
+"a": 4,
+"e": "Risk falls steadily after stopping and approaches a non-smoker's after 15–20 years.",
+"k": "stopping smoking",
+"s": "new",
+"d": 1
+}
+]

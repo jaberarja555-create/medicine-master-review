@@ -1,0 +1,212 @@
+[
+[
+"Definition",
+"What separates pneumonia from a lower respiratory tract infection?",
+"New shadowing on the chest X-ray.",
+1
+],
+[
+"Organisms",
+"What is the commonest cause of community-acquired pneumonia?",
+"Streptococcus pneumoniae.",
+1
+],
+[
+"Organisms",
+"When does pneumonia count as hospital-acquired?",
+"When it starts 48 hours or more after admission.",
+1
+],
+[
+"Organisms",
+"Which organisms cause late hospital-acquired pneumonia?",
+"Gram-negative bacilli (Pseudomonas, Klebsiella, E. coli) and MRSA.",
+2
+],
+[
+"Organisms",
+"Which organism causes pneumonia after influenza?",
+"Staphylococcus aureus.",
+1
+],
+[
+"Clinical features",
+"What is the most sensitive sign of pneumonia?",
+"Tachypnoea.",
+2
+],
+[
+"Clinical features",
+"How may pneumonia present in the elderly?",
+"Confusion or falls alone.",
+1
+],
+[
+"Clinical features",
+"Name four signs of consolidation.",
+"Dull percussion, bronchial breathing, increased vocal resonance, coarse crackles.",
+1
+],
+[
+"Clinical features",
+"Which way does the trachea move in collapse and in effusion?",
+"Towards a collapse; away from a large effusion.",
+2
+],
+[
+"Organisms",
+"Which pneumonia gives rusty sputum and herpes labialis?",
+"Pneumococcal pneumonia.",
+1
+],
+[
+"Organisms",
+"Name three extrapulmonary features of Mycoplasma.",
+"Cold agglutinin haemolysis, erythema multiforme, myocarditis, Guillain–Barré, encephalitis.",
+2
+],
+[
+"Organisms",
+"Name three laboratory clues to Legionella.",
+"Hyponatraemia, lymphopenia, raised liver enzymes and CK.",
+2
+],
+[
+"Organisms",
+"How is Legionella spread?",
+"Contaminated water systems; no person-to-person spread.",
+1
+],
+[
+"Organisms",
+"Which pneumonia gives \"red currant jelly\" sputum?",
+"Klebsiella (alcoholics, diabetics).",
+1
+],
+[
+"Organisms",
+"Which pneumonia causes cavitation, abscesses and pneumothorax?",
+"Staphylococcus aureus.",
+2
+],
+[
+"Investigations",
+"What does loss of the right heart border indicate?",
+"Right middle lobe consolidation.",
+1
+],
+[
+"Investigations",
+"What does loss of the left heart border indicate?",
+"Lingular consolidation.",
+1
+],
+[
+"Investigations",
+"Which urinary antigen tests are used?",
+"Pneumococcal and Legionella.",
+1
+],
+[
+"CURB-65",
+"What are the five items of CURB-65?",
+"Confusion, urea over 7 mmol/L, respiratory rate 30 or more, BP systolic below 90 or diastolic 60 or less, age 65 or more.",
+1
+],
+[
+"CURB-65",
+"What CURB-65 score allows home treatment?",
+"0–1.",
+1
+],
+[
+"CURB-65",
+"At what CURB-65 score is ICU considered?",
+"4–5.",
+2
+],
+[
+"CURB-65",
+"What is used in the community instead of CURB-65?",
+"CRB-65 (no urea).",
+1
+],
+[
+"Treatment",
+"What is the antibiotic for low-severity CAP?",
+"Amoxicillin 500 mg 8-hourly for 5 days.",
+1
+],
+[
+"Treatment",
+"What is the antibiotic for high-severity CAP?",
+"IV co-amoxiclav + clarithromycin.",
+1
+],
+[
+"Treatment",
+"Within what time must antibiotics be given in CAP?",
+"4 hours (1 hour in sepsis).",
+2
+],
+[
+"Treatment",
+"How long is Legionella treated?",
+"14–21 days with a macrolide or fluoroquinolone.",
+2
+],
+[
+"Treatment",
+"Which patients with CAP benefit from hydrocortisone?",
+"Severe CAP in ICU.",
+3
+],
+[
+"Monitoring",
+"By how much should CRP fall by day 3–4?",
+"By half.",
+2
+],
+[
+"Monitoring",
+"When is IV changed to oral?",
+"Afebrile for 24–48 hours and able to swallow.",
+1
+],
+[
+"Monitoring",
+"Name four causes of failure to respond.",
+"Empyema, lung abscess, resistant organism (TB, Staph.), obstructing tumour, wrong diagnosis.",
+2
+],
+[
+"Follow-up",
+"Who needs a chest X-ray at 6 weeks?",
+"Persistent symptoms or high cancer risk (smokers over 50).",
+2
+],
+[
+"Aspiration",
+"Where is aspiration pneumonia commonest, and why?",
+"Right lower lobe: the right main bronchus is wider and more vertical.",
+1
+],
+[
+"Aspiration",
+"What is Mendelson's syndrome?",
+"Chemical pneumonitis from aspirated gastric acid; supportive care, not antibiotics.",
+2
+],
+[
+"HAP",
+"What is the treatment of late or high-risk HAP?",
+"Piperacillin–tazobactam (or meropenem); add vancomycin or linezolid for MRSA.",
+2
+],
+[
+"Complications",
+"Which pleural fluid pH needs a chest drain?",
+"Below 7.2.",
+2
+]
+]

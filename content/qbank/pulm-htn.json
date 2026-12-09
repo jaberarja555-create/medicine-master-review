@@ -1,0 +1,92 @@
+[
+{
+"q": "Pulmonary hypertension is defined (ESC/ERS 2022) as a mean pulmonary arterial pressure at rest of more than:",
+"o": [
+"40 mmHg",
+"30 mmHg",
+"20 mmHg",
+"25 mmHg",
+"15 mmHg"
+],
+"a": 2,
+"e": "The threshold was lowered from 25 to 20 mmHg; confirmed by right heart catheterisation.",
+"k": "over 20 mmHg at rest",
+"s": "new",
+"d": 1
+},
+{
+"q": "The commonest cause of pulmonary hypertension is:",
+"o": [
+"Idiopathic PAH",
+"Chronic thromboembolism",
+"Left heart disease",
+"Schistosomiasis",
+"Sarcoidosis"
+],
+"a": 2,
+"e": "Group 2 (left heart disease) is the commonest.",
+"k": "The commonest: heart failure",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman with systemic sclerosis has exertional breathlessness, a loud P2 and a dilated right ventricle on echo. The confirmatory test is:",
+"o": [
+"Right heart catheterisation",
+"Lung biopsy",
+"V/Q scan",
+"Spirometry",
+"CT chest"
+],
+"a": 0,
+"e": "Echo screens; right heart catheterisation confirms and measures resistance.",
+"k": "Right heart catheterisation",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient has persistent breathlessness 6 months after a PE; echo shows pulmonary hypertension. The best potentially curative treatment is:",
+"o": [
+"Sildenafil",
+"Thrombolysis",
+"Pulmonary endarterectomy",
+"Bosentan",
+"Long-term oxygen"
+],
+"a": 2,
+"e": "CTEPH: lifelong anticoagulation and pulmonary endarterectomy; balloon angioplasty or riociguat if inoperable.",
+"k": "pulmonary endarterectomy (potentially curative)",
+"s": "new",
+"d": 2
+},
+{
+"q": "A COPD patient with cor pulmonale asks about sildenafil. The correct statement is:",
+"o": [
+"It is first-line for cor pulmonale",
+"Prostacyclin is first-line",
+"Specific vasodilators are not used in lung-disease pulmonary hypertension",
+"Bosentan is preferred",
+"Nifedipine is preferred"
+],
+"a": 2,
+"e": "Group 3 is treated by treating the lung disease and hypoxia (LTOT); vasodilators are not used.",
+"k": "specific vasodilators are not used",
+"s": "new",
+"d": 2
+},
+{
+"q": "A man from the Gezira has hepatosplenomegaly, periportal fibrosis and pulmonary hypertension. The likely cause is:",
+"o": [
+"Sarcoidosis",
+"Sickle cell disease",
+"COPD",
+"CTEPH",
+"Schistosomiasis"
+],
+"a": 4,
+"e": "Schistosomiasis is a major cause of PAH worldwide.",
+"k": "schistosomiasis (a major cause worldwide)",
+"s": "new",
+"d": 2
+}
+]

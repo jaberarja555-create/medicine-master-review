@@ -1,0 +1,137 @@
+[
+{
+"q": "A 25-year-old has episodic wheeze. FEV1 rises from 2.1 L to 2.5 L 15 minutes after salbutamol. This shows:",
+"o": [
+"Restrictive defect",
+"Normal variation",
+"COPD",
+"Significant reversibility",
+"Fixed obstruction"
+],
+"a": 3,
+"e": "A rise of 19% and 400 mL is more than 12% and 200 mL: significant reversibility, supporting asthma.",
+"k": "more than 12% and more than 200 mL",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with acute asthma has PEF 28% of predicted, SpO2 91% and a PaCO2 of 42 mmHg (5.6 kPa). The severity is:",
+"o": [
+"Life-threatening",
+"Near-fatal",
+"Acute severe",
+"Mild",
+"Moderate"
+],
+"a": 0,
+"e": "PEF below 33%, SpO2 below 92% and a normal PaCO2 are life-threatening features.",
+"k": "Life-threatening",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which treatment is NOT recommended for adult asthma according to GINA?",
+"o": [
+"SABA alone without an inhaled corticosteroid",
+"Daily low-dose ICS",
+"ICS–LABA",
+"Tiotropium at step 5",
+"As-needed budesonide–formoterol"
+],
+"a": 0,
+"e": "SABA-only treatment does not treat inflammation and increases severe attacks and death.",
+"k": "Treatment with a SABA alone is not recommended",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman with asthma and nasal polyps becomes breathless after ibuprofen. The best add-on controller is:",
+"o": [
+"Montelukast",
+"Salmeterol alone",
+"Theophylline",
+"Propranolol",
+"Cromoglycate"
+],
+"a": 0,
+"e": "Aspirin-exacerbated respiratory disease: leukotriene receptor antagonists help.",
+"k": "Leukotriene receptor antagonists help",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with acute severe asthma has not improved after nebulised salbutamol, ipratropium and steroids. The next drug is:",
+"o": [
+"Oral montelukast",
+"IV antibiotics",
+"IV salbutamol bolus",
+"IV magnesium sulfate",
+"IV aminophylline"
+],
+"a": 3,
+"e": "IV magnesium 1.2–2 g over 20 minutes, one dose, for acute severe asthma not responding to nebulisers.",
+"k": "Magnesium sulfate 1.2–2 g IV",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient on theophylline for asthma is given ciprofloxacin and develops palpitations and a seizure. The cause is:",
+"o": [
+"Hypokalaemia from salbutamol",
+"Theophylline toxicity",
+"Hypoglycaemia",
+"Ciprofloxacin allergy",
+"Asthma attack"
+],
+"a": 1,
+"e": "Ciprofloxacin and macrolides raise theophylline levels, causing arrhythmias and seizures.",
+"k": "its level rises with ciprofloxacin",
+"s": "new",
+"d": 2
+},
+{
+"q": "Before increasing treatment in a patient with poorly controlled asthma, the first step is:",
+"o": [
+"Add a biologic",
+"Check inhaler technique and adherence",
+"Add theophylline",
+"Start oral steroids",
+"Order a CT chest"
+],
+"a": 1,
+"e": "Technique, adherence, diagnosis, triggers and smoking are checked first.",
+"k": "first check inhaler technique",
+"s": "new",
+"d": 1
+},
+{
+"q": "In acute asthma, a \"silent chest\" means:",
+"o": [
+"Pneumothorax only",
+"Almost no air moving: life-threatening",
+"Anxiety",
+"Improvement",
+"Normal finding"
+],
+"a": 1,
+"e": "A silent chest is a life-threatening feature: almost no air is moving.",
+"k": "A silent chest means almost no air is moving",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 30-year-old woman with a dry cough and wheeze has normal spirometry with no reversibility, and FeNO 15 ppb. The next test to confirm or exclude asthma is:",
+"o": [
+"Bronchial challenge test",
+"Chest X-ray",
+"Sputum culture",
+"High-resolution CT",
+"Skin-prick tests"
+],
+"a": 0,
+"e": "When the other tests are normal, a bronchial challenge (methacholine or exercise) is used.",
+"k": "Bronchial challenge",
+"s": "new",
+"d": 3
+}
+]

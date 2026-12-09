@@ -1,0 +1,206 @@
+[
+[
+"Types",
+"What defines type 1 respiratory failure?",
+"PaO2 below 60 mmHg (8 kPa) with normal or low PaCO2.",
+1
+],
+[
+"Types",
+"What defines type 2 respiratory failure?",
+"PaO2 below 60 mmHg with PaCO2 over 45 mmHg (6 kPa).",
+1
+],
+[
+"Types",
+"What is the commonest mechanism of type 1 failure?",
+"Ventilation–perfusion mismatch.",
+1
+],
+[
+"Types",
+"What is the mechanism of type 2 failure?",
+"Alveolar hypoventilation.",
+1
+],
+[
+"Causes",
+"Name four neuromuscular causes of type 2 failure.",
+"Guillain–Barré, myasthenia gravis, motor neurone disease, high cervical cord lesion.",
+2
+],
+[
+"Clinical",
+"Name four signs of CO2 retention.",
+"Morning headache, warm hands, bounding pulse, flapping tremor, drowsiness, papilloedema.",
+1
+],
+[
+"Types",
+"How is chronic type 2 failure recognised on the gas?",
+"Normal pH with high bicarbonate.",
+2
+],
+[
+"Blood gas",
+"What is the normal PaCO2?",
+"35–45 mmHg (4.7–6.0 kPa).",
+1
+],
+[
+"Blood gas",
+"What is the normal bicarbonate?",
+"22–26 mmol/L.",
+1
+],
+[
+"Blood gas",
+"What PaO2 is expected on 40% oxygen?",
+"About 30 kPa (10 less than the inspired %).",
+3
+],
+[
+"Blood gas",
+"How is a respiratory cause recognised from the gas?",
+"PaCO2 moves opposite to pH.",
+2
+],
+[
+"Blood gas",
+"Can compensation correct the pH past normal?",
+"No.",
+1
+],
+[
+"A–a gradient",
+"Which hypoxaemia has a normal A–a gradient?",
+"Pure hypoventilation (opioid overdose, neuromuscular weakness).",
+2
+],
+[
+"Oxygen",
+"What is the target saturation for most acutely ill patients?",
+"94–98%.",
+1
+],
+[
+"Oxygen",
+"What is the target saturation in patients at risk of hypercapnia?",
+"88–92%.",
+1
+],
+[
+"Oxygen",
+"What oxygen do critically ill patients receive first?",
+"15 L/min by reservoir mask.",
+1
+],
+[
+"Oxygen",
+"Which device gives a fixed oxygen concentration?",
+"Venturi mask.",
+1
+],
+[
+"Oxygen",
+"Why must a simple face mask run at 5 L/min or more?",
+"Lower flows cause CO2 rebreathing.",
+2
+],
+[
+"Oxygen",
+"When is the gas repeated after changing oxygen in at-risk patients?",
+"Within 30–60 minutes.",
+2
+],
+[
+"NIV",
+"How does CPAP work?",
+"One constant pressure opens alveoli and improves oxygenation.",
+1
+],
+[
+"NIV",
+"Name three uses of CPAP.",
+"Cardiogenic pulmonary oedema, obstructive sleep apnoea, type 1 failure.",
+1
+],
+[
+"NIV",
+"What is the main use of bilevel NIV?",
+"COPD with respiratory acidosis.",
+1
+],
+[
+"NIV",
+"Name four contraindications to NIV.",
+"Respiratory arrest, unprotected airway, facial trauma, untreated pneumothorax, copious secretions.",
+2
+],
+[
+"Intubation",
+"Name four indications for intubation.",
+"Arrest, GCS 8 or less, hypoxaemia despite oxygen/CPAP, worsening acidosis despite NIV, exhaustion.",
+1
+],
+[
+"Intubation",
+"What vital capacity indicates ventilation in neuromuscular disease?",
+"Below 15–20 mL/kg.",
+2
+],
+[
+"ARDS",
+"What is the commonest cause of ARDS?",
+"Pneumonia.",
+1
+],
+[
+"ARDS",
+"Name three indirect causes of ARDS.",
+"Sepsis, pancreatitis, major trauma, massive transfusion, burns, falciparum malaria.",
+1
+],
+[
+"ARDS",
+"What PaO2/FiO2 ratio defines severe ARDS?",
+"100 mmHg or less.",
+2
+],
+[
+"ARDS",
+"What tidal volume is used in ARDS?",
+"6 mL/kg of predicted body weight, plateau pressure below 30 cmH2O.",
+2
+],
+[
+"ARDS",
+"How long is prone positioning given in ARDS?",
+"12–16 hours a day.",
+2
+],
+[
+"ARDS",
+"What is the mortality of ARDS?",
+"30–40%.",
+1
+],
+[
+"Sleep apnoea",
+"What Epworth score shows daytime sleepiness?",
+"Over 10.",
+2
+],
+[
+"Sleep apnoea",
+"What apnoea–hypopnoea index defines severe sleep apnoea?",
+"30 or more.",
+2
+],
+[
+"Sleep apnoea",
+"What is the main treatment of sleep apnoea?",
+"CPAP at night, with weight loss.",
+1
+]
+]

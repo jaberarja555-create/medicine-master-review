@@ -1,0 +1,200 @@
+[
+[
+"Risk factors",
+"What proportion of lung cancer is caused by smoking?",
+"About 85–90%.",
+1
+],
+[
+"Risk factors",
+"How are pack-years calculated?",
+"Packs a day × years smoked.",
+1
+],
+[
+"Risk factors",
+"Which occupational exposure multiplies the risk with smoking?",
+"Asbestos.",
+2
+],
+[
+"Histology",
+"What is the commonest type of lung cancer?",
+"Adenocarcinoma.",
+1
+],
+[
+"Histology",
+"Which lung cancer is commonest in non-smokers and women?",
+"Adenocarcinoma.",
+1
+],
+[
+"Histology",
+"Which lung cancer causes hypercalcaemia, and how?",
+"Squamous cell, by PTH-related peptide.",
+1
+],
+[
+"Histology",
+"Which lung cancer may cavitate?",
+"Squamous cell carcinoma.",
+1
+],
+[
+"Histology",
+"Which lung cancer causes gynaecomastia?",
+"Large cell (β-hCG).",
+2
+],
+[
+"Histology",
+"Name three paraneoplastic syndromes of small cell cancer.",
+"SIADH, ectopic ACTH, Lambert–Eaton syndrome.",
+1
+],
+[
+"Histology",
+"Which lung cancer is linked to hypertrophic pulmonary osteoarthropathy?",
+"Adenocarcinoma.",
+2
+],
+[
+"Clinical features",
+"Why does lung cancer cause hoarseness?",
+"Left recurrent laryngeal nerve involvement.",
+1
+],
+[
+"Clinical features",
+"What does a raised hemidiaphragm suggest?",
+"Phrenic nerve palsy.",
+1
+],
+[
+"Pancoast tumour",
+"What are the features of a Pancoast tumour?",
+"Shoulder and arm pain, wasting of small hand muscles (T1), Horner's syndrome.",
+1
+],
+[
+"Pancoast tumour",
+"What are the features of Horner's syndrome?",
+"Ptosis, miosis, anhidrosis.",
+1
+],
+[
+"SVC obstruction",
+"Name four features of SVC obstruction.",
+"Swelling of face, neck and arms; headache on bending; non-pulsatile neck veins; dilated chest-wall veins.",
+1
+],
+[
+"SVC obstruction",
+"How is SVC obstruction treated?",
+"Dexamethasone and an endovascular stent, then radiotherapy or chemotherapy.",
+2
+],
+[
+"Paraneoplastic",
+"How does Lambert–Eaton weakness differ from myasthenia?",
+"It improves with repeated effort; reflexes are reduced.",
+2
+],
+[
+"Paraneoplastic",
+"What biochemistry suggests ectopic ACTH?",
+"Hypokalaemic alkalosis.",
+2
+],
+[
+"Investigations",
+"Which scan is done before biopsy for staging?",
+"Contrast CT of chest and upper abdomen (liver, adrenals).",
+2
+],
+[
+"Investigations",
+"What is the main risk of CT-guided lung biopsy?",
+"Pneumothorax.",
+1
+],
+[
+"Investigations",
+"Which test diagnoses and stages mediastinal nodes together?",
+"EBUS-guided needle aspiration.",
+2
+],
+[
+"Investigations",
+"Which molecular tests are done in non-squamous NSCLC?",
+"EGFR, ALK, ROS1, KRAS; PD-L1 for immunotherapy.",
+2
+],
+[
+"Treatment",
+"What is the curative treatment of early NSCLC?",
+"Lobectomy with node sampling.",
+1
+],
+[
+"Treatment",
+"What is given to an early NSCLC patient unfit for surgery?",
+"Stereotactic ablative radiotherapy.",
+2
+],
+[
+"Treatment",
+"What is the treatment of unresectable stage III NSCLC?",
+"Concurrent chemoradiotherapy, then durvalumab for one year.",
+2
+],
+[
+"Treatment",
+"Which drug treats EGFR-mutated NSCLC?",
+"Osimertinib.",
+2
+],
+[
+"Treatment",
+"When is pembrolizumab given alone in advanced NSCLC?",
+"PD-L1 expression 50% or more, without a driver mutation.",
+3
+],
+[
+"Contraindications",
+"Name four contraindications to lung cancer surgery.",
+"Metastases, malignant effusion, SVC obstruction, vocal cord paralysis, tumour within 2 cm of the carina, poor lung function.",
+2
+],
+[
+"Small cell",
+"Why is surgery rarely used in small cell lung cancer?",
+"It has usually spread by diagnosis.",
+1
+],
+[
+"Small cell",
+"What is the chemotherapy for small cell lung cancer?",
+"Platinum + etoposide.",
+1
+],
+[
+"Nodules",
+"What X-ray appearance suggests a hamartoma?",
+"Popcorn calcification.",
+2
+],
+[
+"Nodules",
+"How long must a solid nodule be stable to be called benign?",
+"2 years.",
+2
+],
+[
+"Screening",
+"Who is offered low-dose CT screening?",
+"Ages 50–80 with 20 pack-years or more.",
+2
+]
+]

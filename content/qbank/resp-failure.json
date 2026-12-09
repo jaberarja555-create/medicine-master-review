@@ -1,0 +1,122 @@
+[
+{
+"q": "A heroin user is drowsy with pinpoint pupils; gas shows PaO2 55 mmHg and PaCO2 70 mmHg with a normal A–a gradient. The mechanism is:",
+"o": [
+"Low inspired oxygen",
+"Diffusion defect",
+"Alveolar hypoventilation",
+"V/Q mismatch",
+"Shunt"
+],
+"a": 2,
+"e": "Pure hypoventilation gives type 2 failure with a normal A–a gradient.",
+"k": "normal in pure hypoventilation",
+"s": "new",
+"d": 2
+},
+{
+"q": "Gas: pH 7.36, PaCO2 65 mmHg, bicarbonate 36 mmol/L in a stable COPD patient. This is:",
+"o": [
+"Type 1 failure",
+"Acute on chronic failure",
+"Chronic (compensated) type 2 failure",
+"Acute type 2 failure",
+"Metabolic alkalosis"
+],
+"a": 2,
+"e": "Chronic respiratory failure: normal pH with high bicarbonate (renal compensation).",
+"k": "chronic (normal pH with high bicarbonate)",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which device is best to give a fixed 28% oxygen to a hypercapnic COPD patient?",
+"o": [
+"Simple face mask",
+"Non-rebreathing mask",
+"Venturi mask",
+"High-flow nasal oxygen",
+"Nasal cannula 4 L/min"
+],
+"a": 2,
+"e": "A Venturi mask delivers a fixed concentration: the choice in COPD.",
+"k": "the choice in COPD and hypercapnia",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with cardiogenic pulmonary oedema remains hypoxic on 15 L/min oxygen but is alert. The best ventilatory support is:",
+"o": [
+"High-flow oxygen only",
+"Intubation",
+"CPAP",
+"Bilevel NIV",
+"Doxapram"
+],
+"a": 2,
+"e": "CPAP opens collapsed alveoli; its main uses include cardiogenic pulmonary oedema.",
+"k": "Cardiogenic pulmonary oedema",
+"s": "new",
+"d": 2
+},
+{
+"q": "A septic patient develops bilateral infiltrates with PaO2/FiO2 of 90 mmHg on PEEP 8, and a normal echo. The ventilation strategy is:",
+"o": [
+"Tidal volume 10 mL/kg",
+"Supine positioning only",
+"No PEEP",
+"Tidal volume 6 mL/kg with plateau below 30 cmH2O and prone positioning",
+"High-dose diuretics"
+],
+"a": 3,
+"e": "Severe ARDS: lung-protective ventilation and prone positioning 12–16 hours a day.",
+"k": "lung-protective ventilation",
+"s": "new",
+"d": 2
+},
+{
+"q": "A man with Guillain–Barré syndrome has a vital capacity of 12 mL/kg. The next step is:",
+"o": [
+"Repeat in 24 hours",
+"Intubation and ventilation",
+"Oxygen by mask",
+"Steroids",
+"CPAP"
+],
+"a": 1,
+"e": "Neuromuscular disease with a vital capacity below 15–20 mL/kg needs ventilation.",
+"k": "falling vital capacity (below 15–20 mL/kg)",
+"s": "new",
+"d": 2
+},
+{
+"q": "The target oxygen saturation for an acutely ill patient with no risk of hypercapnia is:",
+"o": [
+"94–98%",
+"88–92%",
+"90–94%",
+"Over 85%",
+"100%"
+],
+"a": 0,
+"e": "BTS: 94–98% for most; 88–92% for those at risk of hypercapnia.",
+"k": "94–98% for most acutely ill patients",
+"s": "new",
+"d": 1
+},
+{
+"q": "An obese man with loud snoring, witnessed apnoeas, daytime sleepiness and resistant hypertension. The diagnostic test is:",
+"o": [
+"Spirometry",
+"Sleep study",
+"Thyroid function",
+"Echo",
+"Chest X-ray"
+],
+"a": 1,
+"e": "Obstructive sleep apnoea is diagnosed by a sleep study (apnoea–hypopnoea index).",
+"k": "Diagnosis by sleep study",
+"s": "new",
+"d": 1
+}
+]

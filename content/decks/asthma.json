@@ -1,0 +1,230 @@
+[
+[
+"Definition",
+"What is asthma?",
+"A chronic inflammatory airway disease with bronchial hyper-responsiveness and reversible narrowing.",
+1
+],
+[
+"Definition",
+"What three processes narrow the airway in asthma?",
+"Smooth muscle spasm, mucosal oedema, mucus plugging.",
+1
+],
+[
+"Types",
+"What separates extrinsic from intrinsic asthma?",
+"Atopy: positive skin-prick tests and raised IgE in extrinsic asthma.",
+1
+],
+[
+"Triggers",
+"What is the commonest trigger of asthma attacks?",
+"Viral respiratory infection.",
+1
+],
+[
+"Triggers",
+"Which two drug groups trigger asthma?",
+"β-blockers (also eye drops) and aspirin/NSAIDs.",
+1
+],
+[
+"Triggers",
+"What clue suggests occupational asthma?",
+"Symptoms improve on holidays and away from work.",
+1
+],
+[
+"Triggers",
+"What is Samter's triad?",
+"Asthma, nasal polyps and aspirin sensitivity.",
+1
+],
+[
+"Triggers",
+"Why do leukotriene antagonists help aspirin-sensitive asthma?",
+"Aspirin shifts arachidonic acid towards leukotriene production.",
+3
+],
+[
+"Diagnosis",
+"What FEV1/FVC ratio shows obstruction?",
+"Below 0.70.",
+1
+],
+[
+"Diagnosis",
+"What rise in FEV1 shows bronchodilator reversibility?",
+"More than 12% and more than 200 mL.",
+1
+],
+[
+"Diagnosis",
+"What peak flow variability supports asthma?",
+"Average diurnal variation over 10% for 2 weeks.",
+2
+],
+[
+"Diagnosis",
+"What FeNO supports asthma in adults?",
+"50 ppb or more.",
+2
+],
+[
+"Diagnosis",
+"Does normal spirometry between attacks exclude asthma?",
+"No: the obstruction is variable.",
+2
+],
+[
+"Spirometry",
+"What is the FEV1/FVC ratio in restrictive disease?",
+"Normal or high (over 0.80).",
+1
+],
+[
+"Spirometry",
+"What happens to gas transfer in asthma?",
+"Normal or high (low in emphysema).",
+2
+],
+[
+"Control",
+"What four questions assess asthma control?",
+"Daytime symptoms more than twice a week, night waking, reliever more than twice a week, activity limitation.",
+2
+],
+[
+"Control",
+"What must be checked before stepping up treatment?",
+"Inhaler technique, adherence, the diagnosis, triggers, smoking.",
+1
+],
+[
+"Treatment",
+"What is the preferred reliever in GINA Track 1?",
+"As-needed low-dose budesonide–formoterol.",
+1
+],
+[
+"Treatment",
+"Why is SABA-only treatment not recommended for adults?",
+"It does not treat inflammation and raises the risk of severe attacks and death.",
+2
+],
+[
+"Treatment",
+"What is MART?",
+"Maintenance and reliever therapy with one ICS–formoterol inhaler (step 3–4).",
+2
+],
+[
+"Treatment",
+"What is added at step 5?",
+"A LAMA (tiotropium) and referral for biologics.",
+2
+],
+[
+"Treatment",
+"Name an anti-IgE and an anti-IL-5 biologic.",
+"Omalizumab; mepolizumab or benralizumab.",
+2
+],
+[
+"Treatment",
+"What psychiatric side effect does montelukast cause?",
+"Mood changes and nightmares.",
+2
+],
+[
+"Treatment",
+"Which antibiotics raise theophylline levels?",
+"Ciprofloxacin, erythromycin, clarithromycin.",
+2
+],
+[
+"Treatment",
+"How long must asthma be controlled before stepping down?",
+"3 months; never stop the ICS completely.",
+2
+],
+[
+"Acute severity",
+"What PEF defines acute severe asthma?",
+"33–50% of best or predicted.",
+1
+],
+[
+"Acute severity",
+"Name three other features of acute severe asthma.",
+"Respiratory rate 25 or more, heart rate 110 or more, cannot complete sentences.",
+1
+],
+[
+"Acute severity",
+"What PEF and SpO2 define life-threatening asthma?",
+"PEF below 33%; SpO2 below 92%.",
+1
+],
+[
+"Acute severity",
+"What does a normal PaCO2 mean in an acute attack?",
+"Life-threatening: the patient is tiring.",
+2
+],
+[
+"Acute severity",
+"What defines near-fatal asthma?",
+"Raised PaCO2 or the need for ventilation.",
+1
+],
+[
+"Acute management",
+"What is the SpO2 target in acute asthma?",
+"94–98%.",
+1
+],
+[
+"Acute management",
+"What is the nebulised salbutamol dose in acute asthma?",
+"5 mg, oxygen-driven, every 15–30 minutes.",
+1
+],
+[
+"Acute management",
+"What steroid dose is given in acute asthma?",
+"Prednisolone 40–50 mg daily for at least 5 days (or IV hydrocortisone 100 mg 6-hourly).",
+1
+],
+[
+"Acute management",
+"What is the dose of IV magnesium in acute severe asthma?",
+"1.2–2 g over 20 minutes, one dose.",
+2
+],
+[
+"Acute management",
+"Is sedation used in acute asthma?",
+"Never.",
+1
+],
+[
+"Monitoring",
+"Which electrolyte falls with salbutamol and steroids?",
+"Potassium.",
+2
+],
+[
+"Monitoring",
+"What PEF is needed before discharge?",
+"Over 75% of best or predicted.",
+2
+],
+[
+"Monitoring",
+"When is follow-up after discharge?",
+"Within 2 working days.",
+2
+]
+]

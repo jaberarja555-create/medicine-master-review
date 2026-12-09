@@ -1,0 +1,92 @@
+[
+{
+"q": "A 28-year-old woman has fever, tender red nodules on the shins, painful ankles and bilateral hilar lymphadenopathy. The best management is:",
+"o": [
+"Prednisolone 40 mg",
+"Methotrexate",
+"Anti-TB treatment",
+"NSAIDs and observation",
+"Lymph node excision"
+],
+"a": 3,
+"e": "Löfgren's syndrome resolves without treatment in most patients.",
+"k": "Löfgren's syndrome",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with sarcoidosis has calcium 12 mg/dL (3.0 mmol/L). The mechanism is:",
+"o": [
+"Bone metastases",
+"PTHrP",
+"Activated vitamin D made by granulomas",
+"Renal failure",
+"PTH from granulomas"
+],
+"a": 2,
+"e": "Granulomas convert vitamin D to its active form, causing hypercalcaemia and hypercalciuria.",
+"k": "granulomas make active vitamin D",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with sarcoidosis has syncope and complete heart block. Besides steroids, the patient needs:",
+"o": [
+"Verapamil",
+"Observation",
+"A pacemaker or ICD",
+"Atropine only",
+"Digoxin"
+],
+"a": 2,
+"e": "Cardiac sarcoidosis causes heart block and ventricular arrhythmias; pacing or an ICD is needed.",
+"k": "implantable cardioverter-defibrillator or pacemaker",
+"s": "new",
+"d": 2
+},
+{
+"q": "Before starting steroids for suspected sarcoidosis in Sudan, which must be excluded?",
+"o": [
+"Histoplasmosis",
+"Lymphoma",
+"Asbestosis",
+"Silicosis",
+"Tuberculosis"
+],
+"a": 4,
+"e": "In a TB-endemic area, TB must always be excluded (stains and culture of the biopsy).",
+"k": "TB must always be excluded before steroids",
+"s": "new",
+"d": 1
+},
+{
+"q": "A young man has uveitis, bilateral parotid swelling, fever and a facial nerve palsy. The diagnosis is:",
+"o": [
+"Heerfordt's syndrome",
+"Behçet's disease",
+"Sjögren's syndrome",
+"Mumps",
+"Lyme disease"
+],
+"a": 0,
+"e": "Heerfordt's syndrome (uveoparotid fever) is a form of sarcoidosis.",
+"k": "Heerfordt's syndrome",
+"s": "new",
+"d": 2
+},
+{
+"q": "Chest X-ray in sarcoidosis shows lung infiltrates with bilateral hilar nodes. The stage is:",
+"o": [
+"IV",
+"II",
+"III",
+"I",
+"0"
+],
+"a": 1,
+"e": "Stage II: nodes with lung infiltrates; stage III infiltrates without nodes; IV fibrosis.",
+"k": "II nodes with lung infiltrates",
+"s": "new",
+"d": 1
+}
+]

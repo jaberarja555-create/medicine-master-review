@@ -1,0 +1,137 @@
+[
+{
+"q": "A 60-year-old smoker has FEV1/FVC 0.58 after bronchodilator and FEV1 42% predicted. The GOLD grade is:",
+"o": [
+"GOLD 3",
+"GOLD 1",
+"GOLD 2",
+"Not COPD",
+"GOLD 4"
+],
+"a": 0,
+"e": "With FEV1/FVC below 0.70, FEV1 30–49% predicted is GOLD 3 (severe).",
+"k": "GOLD 3 (severe)",
+"s": "new",
+"d": 1
+},
+{
+"q": "A non-smoking 50-year-old woman who cooks over charcoal in a closed kitchen has chronic cough and fixed obstruction. The most likely cause is:",
+"o": [
+"Biomass fuel smoke",
+"α1-antitrypsin deficiency",
+"Bronchiectasis",
+"Asthma",
+"Tuberculosis"
+],
+"a": 0,
+"e": "Biomass smoke is the main cause of COPD in non-smoking women.",
+"k": "Biomass fuel smoke",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 38-year-old non-smoker has basal panacinar emphysema and abnormal liver function. The test is:",
+"o": [
+"IgE",
+"Ceruloplasmin",
+"ANCA",
+"Serum α1-antitrypsin",
+"Sweat chloride"
+],
+"a": 3,
+"e": "α1-antitrypsin deficiency gives lower-lobe emphysema in young people, sometimes with cirrhosis.",
+"k": "α1-antitrypsin deficiency",
+"s": "new",
+"d": 1
+},
+{
+"q": "A COPD patient on air has PaO2 52 mmHg (6.9 kPa) on two stable readings 3 weeks apart and has stopped smoking. The best treatment to prolong survival is:",
+"o": [
+"Oral theophylline",
+"Azithromycin",
+"Daily prednisolone",
+"Long-term oxygen at least 15 hours a day",
+"Home nebulisers"
+],
+"a": 3,
+"e": "Resting PaO2 55 mmHg or less on two readings: LTOT at least 15 hours a day, which prolongs survival.",
+"k": "At least 15 hours a day",
+"s": "new",
+"d": 1
+},
+{
+"q": "A COPD patient in exacerbation receives 15 L/min oxygen and becomes drowsy with a flapping tremor. The cause is:",
+"o": [
+"Hyponatraemia",
+"Hepatic encephalopathy",
+"Stroke",
+"Hypoglycaemia",
+"CO2 narcosis"
+],
+"a": 4,
+"e": "High-flow oxygen in chronic hypercapnia raises PaCO2 causing narcosis; titrate to 88–92%.",
+"k": "CO2 narcosis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A COPD exacerbation: after 1 hour of nebulisers, steroids and controlled oxygen, gas shows pH 7.29 and PaCO2 64 mmHg (8.5 kPa); the patient is alert. The next step is:",
+"o": [
+"Non-invasive ventilation",
+"IV aminophylline",
+"Doxapram",
+"Intubation",
+"High-flow oxygen"
+],
+"a": 0,
+"e": "Persistent respiratory acidosis after 1 hour of optimal treatment is the indication for bilevel NIV.",
+"k": "Bilevel NIV for respiratory acidosis",
+"s": "new",
+"d": 2
+},
+{
+"q": "A COPD patient in GOLD group E (two exacerbations last year) has blood eosinophils of 350/µL. The initial treatment is:",
+"o": [
+"LABA + LAMA + ICS",
+"ICS alone",
+"LAMA alone",
+"Roflumilast",
+"LABA + LAMA"
+],
+"a": 0,
+"e": "In group E, an ICS is added to LABA + LAMA when eosinophils are 300/µL or more.",
+"k": "add an ICS (triple therapy)",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which single measure most effectively slows decline in COPD?",
+"o": [
+"Mucolytics",
+"Long-acting bronchodilators",
+"Smoking cessation",
+"Inhaled corticosteroids",
+"Annual antibiotics"
+],
+"a": 2,
+"e": "Smoking cessation is the single most effective measure.",
+"k": "the single most effective measure",
+"s": "new",
+"d": 1
+},
+{
+"q": "In a COPD exacerbation, antibiotics are indicated when:",
+"o": [
+"CRP is normal",
+"Sputum becomes purulent with more sputum or breathlessness",
+"The patient is a smoker",
+"Every exacerbation",
+"Fever alone"
+],
+"a": 1,
+"e": "Antibiotics for purulent sputum (with increased sputum or breathlessness) or need for ventilation, for 5 days.",
+"k": "When sputum becomes purulent",
+"s": "new",
+"d": 2
+}
+]

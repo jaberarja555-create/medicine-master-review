@@ -1,0 +1,107 @@
+[
+{
+"q": "A young man has bronchiectasis, chronic sinusitis, infertility and a heart sounding loudest on the right. The diagnosis is:",
+"o": [
+"ABPA",
+"Kartagener's syndrome",
+"Young's syndrome",
+"Hypogammaglobulinaemia",
+"Cystic fibrosis"
+],
+"a": 1,
+"e": "Kartagener's syndrome: primary ciliary dyskinesia with situs inversus, sinusitis, bronchiectasis and infertility.",
+"k": "Kartagener's syndrome",
+"s": "new",
+"d": 1
+},
+{
+"q": "The investigation of choice to diagnose bronchiectasis is:",
+"o": [
+"Spirometry",
+"Bronchography",
+"Bronchoscopy",
+"High-resolution CT",
+"Chest X-ray"
+],
+"a": 3,
+"e": "HRCT shows the signet-ring sign, non-tapering bronchi and tram lines.",
+"k": "High-resolution CT",
+"s": "new",
+"d": 1
+},
+{
+"q": "An asthmatic has worsening control, eosinophilia, very high IgE and proximal bronchiectasis. The treatment is:",
+"o": [
+"Inhaled colistin",
+"Anti-TB treatment",
+"Long-term azithromycin",
+"Prednisolone and itraconazole",
+"Surgical resection"
+],
+"a": 3,
+"e": "Allergic bronchopulmonary aspergillosis is treated with prednisolone and itraconazole.",
+"k": "ABPA: prednisolone and itraconazole",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 19-year-old with bronchiectasis, Pseudomonas in the sputum, steatorrhoea and poor growth. The diagnostic test is:",
+"o": [
+"α1-antitrypsin",
+"Sweat chloride test",
+"HRCT",
+"Immunoglobulins",
+"Nasal nitric oxide"
+],
+"a": 1,
+"e": "Cystic fibrosis: sweat chloride 60 mmol/L or more.",
+"k": "sweat chloride of 60 mmol/L or more",
+"s": "new",
+"d": 1
+},
+{
+"q": "An alcoholic with poor teeth has a swinging fever and foul-smelling sputum. Chest X-ray shows a thick-walled cavity with a fluid level. The treatment is:",
+"o": [
+"Anti-TB drugs",
+"Surgical lobectomy now",
+"Chest drain",
+"Amoxicillin for 5 days",
+"Co-amoxiclav for 4–6 weeks with postural drainage"
+],
+"a": 4,
+"e": "Lung abscess after aspiration: co-amoxiclav (or clindamycin) for 4–6 weeks until the cavity resolves.",
+"k": "for 4–6 weeks, until the cavity resolves",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 62-year-old heavy smoker has haemoptysis and a thick-walled cavity in the right upper lobe. The first diagnosis to exclude is:",
+"o": [
+"Hydatid cyst",
+"Squamous cell carcinoma",
+"Aspergilloma",
+"Bronchiectasis",
+"Lung abscess"
+],
+"a": 1,
+"e": "A cavitating lesion in a smoker over 50 is squamous cell carcinoma until proven otherwise (also TB here).",
+"k": "squamous cell carcinoma until proven otherwise",
+"s": "new",
+"d": 2
+},
+{
+"q": "A bronchiectasis patient has 4 exacerbations a year despite physiotherapy. The best preventive treatment is:",
+"o": [
+"Daily prednisolone",
+"Montelukast",
+"Inhaled salbutamol",
+"Long-term azithromycin",
+"Theophylline"
+],
+"a": 3,
+"e": "Long-term azithromycin (or inhaled antibiotic for Pseudomonas) for 3 or more exacerbations a year.",
+"k": "Long-term azithromycin",
+"s": "new",
+"d": 2
+}
+]

@@ -1,0 +1,224 @@
+[
+[
+"Risk factors",
+"What is Virchow's triad?",
+"Stasis, vessel wall injury, hypercoagulability.",
+1
+],
+[
+"Risk factors",
+"Name three major transient risk factors for VTE.",
+"Surgery (hip/knee replacement), major trauma, leg fracture, bed rest 3 days or more.",
+1
+],
+[
+"Risk factors",
+"Name four inherited or acquired thrombophilias.",
+"Factor V Leiden, protein C or S deficiency, antithrombin deficiency, antiphospholipid syndrome.",
+2
+],
+[
+"Clinical features",
+"What is the commonest symptom of PE?",
+"Sudden breathlessness.",
+1
+],
+[
+"Clinical features",
+"What causes haemoptysis and pleuritic pain in PE?",
+"Pulmonary infarction.",
+2
+],
+[
+"Clinical features",
+"Name four signs of massive PE.",
+"Shock, cyanosis, raised JVP, right ventricular heave, loud P2.",
+2
+],
+[
+"Clinical features",
+"Which cardiac arrest rhythm is typical of massive PE?",
+"Pulseless electrical activity.",
+2
+],
+[
+"Clinical features",
+"What clue should always raise PE?",
+"Breathlessness and low saturation with a clear chest and near-normal X-ray.",
+2
+],
+[
+"Investigations",
+"What is the commonest ECG finding in PE?",
+"Sinus tachycardia.",
+1
+],
+[
+"Investigations",
+"What is S1Q3T3?",
+"Deep S in I, Q wave and inverted T in III; right heart strain, uncommon.",
+1
+],
+[
+"Investigations",
+"What is Hampton's hump?",
+"A wedge-shaped peripheral opacity from infarction.",
+2
+],
+[
+"Investigations",
+"What is the Westermark sign?",
+"An area of oligaemia on chest X-ray.",
+2
+],
+[
+"Investigations",
+"What blood gas pattern is typical of PE?",
+"Hypoxaemia with low PaCO2.",
+1
+],
+[
+"Wells score",
+"Which Wells items score 3 points?",
+"Clinical signs of DVT; another diagnosis less likely than PE.",
+2
+],
+[
+"Wells score",
+"What is the next step when the Wells score is over 4?",
+"CTPA at once (anticoagulate while waiting).",
+1
+],
+[
+"Wells score",
+"What is the next step when the Wells score is 4 or less?",
+"D-dimer; if negative PE is excluded, if positive CTPA.",
+1
+],
+[
+"D-dimer",
+"Why is D-dimer used only when probability is low?",
+"It is sensitive but not specific; a negative result cannot exclude PE with high probability.",
+2
+],
+[
+"D-dimer",
+"What is the age-adjusted D-dimer cut-off over 50?",
+"Age × 10 µg/L.",
+2
+],
+[
+"Imaging",
+"What is the imaging test of choice for PE?",
+"CT pulmonary angiography.",
+1
+],
+[
+"Imaging",
+"When is a V/Q scan preferred?",
+"Contrast allergy, kidney failure, pregnancy with a normal chest X-ray.",
+2
+],
+[
+"Imaging",
+"Which test supports massive PE at the bedside when CTPA cannot be done?",
+"Echocardiography: dilated, poorly moving right ventricle.",
+2
+],
+[
+"Risk",
+"What defines high-risk (massive) PE?",
+"Shock or systolic BP below 90 mmHg for 15 minutes or more, or cardiac arrest.",
+1
+],
+[
+"Risk",
+"What is the treatment of massive PE?",
+"Systemic thrombolysis: alteplase 100 mg over 2 hours.",
+1
+],
+[
+"Risk",
+"What is done for massive PE when thrombolysis is contraindicated?",
+"Surgical or catheter embolectomy.",
+2
+],
+[
+"Risk",
+"What defines intermediate-high risk PE?",
+"Normal BP with a dilated right ventricle and raised troponin.",
+3
+],
+[
+"Risk",
+"Why are fluids limited in massive PE?",
+"An overfilled right ventricle fails (no more than 500 mL).",
+3
+],
+[
+"Anticoagulation",
+"What is the apixaban regimen for PE?",
+"10 mg twice daily for 7 days, then 5 mg twice daily.",
+2
+],
+[
+"Anticoagulation",
+"What is the rivaroxaban regimen for PE?",
+"15 mg twice daily for 21 days, then 20 mg daily.",
+2
+],
+[
+"Anticoagulation",
+"How long is LMWH overlapped with warfarin?",
+"At least 5 days and until INR is 2–3 for 24 hours.",
+1
+],
+[
+"Anticoagulation",
+"Which anticoagulant is used in antiphospholipid syndrome?",
+"Warfarin.",
+2
+],
+[
+"Anticoagulation",
+"Which anticoagulant is used in pregnancy?",
+"Low-molecular-weight heparin.",
+1
+],
+[
+"Anticoagulation",
+"When is an IVC filter used?",
+"When anticoagulation is impossible.",
+2
+],
+[
+"Duration",
+"How long is anticoagulation for PE provoked by surgery?",
+"3 months.",
+1
+],
+[
+"Duration",
+"How long is anticoagulation for unprovoked PE?",
+"At least 3 months, then long-term if bleeding risk is acceptable.",
+2
+],
+[
+"Monitoring",
+"What platelet change suggests heparin-induced thrombocytopenia?",
+"A fall of half between days 5 and 10.",
+2
+],
+[
+"Monitoring",
+"What reverses dabigatran?",
+"Idarucizumab.",
+2
+],
+[
+"Follow-up",
+"What must be looked for when breathlessness persists 3–6 months after PE?",
+"Chronic thromboembolic pulmonary hypertension (echocardiography).",
+2
+]
+]
