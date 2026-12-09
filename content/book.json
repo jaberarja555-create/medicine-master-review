@@ -518,7 +518,8 @@
      "title": "History Taking in Medicine",
      "sub": "Structure · systems review · Arabic phrases",
      "short": "History",
-     "no": "11.1"
+     "no": "11.1",
+     "nb": true
     },
     {
      "id": "osce-cvs",
