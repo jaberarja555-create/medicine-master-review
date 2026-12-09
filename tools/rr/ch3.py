@@ -20,7 +20,7 @@ card('diabetes', 'Diabetes mellitus is <b>chronic hyperglycaemia from lack of in
  S('Treatment plan for type 2 diabetes (ADA 2025)', ['Metformin and lifestyle for most',
    '<b>Heart failure, chronic kidney disease or atherosclerotic disease</b>: add an <b>SGLT2 inhibitor or GLP-1 agonist</b> regardless of HbA1c',
    'Very high glucose (HbA1c over 10%, glucose 300 mg/dL or more) or symptoms: insulin'],
-   tr=['"Second tablet at HbA1c over 6.5%, insulin over 7.5%" is an older local rule', 'Local sequence where new drugs are costly: metformin, sulfonylurea (gliclazide), premixed insulin']),
+   tr=['"Second tablet at HbA1c over 6.5%, insulin over 7.5%" is an outdated rule', 'Local sequence where new drugs are costly: metformin, sulfonylurea (gliclazide), premixed insulin']),
  S('Insulin', ['Rapid-acting (aspart, lispro) and soluble (regular) with meals; intermediate (isophane, NPH); long-acting (glargine, degludec)',
    'Regimens: <b>basal–bolus</b> (type 1), premixed 70/30 twice daily, basal insulin added to tablets in type 2',
    'Starting total dose about 0.5 units/kg/day', 'Morning hyperglycaemia: <b>Somogyi effect</b> (rebound after night hypoglycaemia) versus <b>dawn phenomenon</b>: check glucose at 3 am'],

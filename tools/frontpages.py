@@ -524,7 +524,7 @@ def references():
         return ''.join(f'<div class="fp-c fp-rf">{ic(k, "fp-ti")}<div><b class="en">{html.escape(a)}</b><p>{d}</p></div></div>' for a, d in lst)
     b = head('مراجع الكتاب', 'References', sub='المراجع العلمية والمصادر التعليمية التي استند إليها إعداد المحتوى.', sub_en='The scientific references and teaching sources used to prepare this book.')
     b += sec(L('الكتب المرجعية', 'Textbooks'), f'<div class="fp-g2">{items(books, "book")}</div>', 'book')
-    b += sec(L('المذكّرات والمصادر المحلية', 'Local notes and sources'), f'<div class="fp-g2">{items(local, "note")}</div>', 'note')
+    b += sec(L('المذكّرات والمصادر المحلية', 'Local sources'), f'<div class="fp-g2">{items(local, "note")}</div>', 'note')
     b += sec(L('الفحص السريري ومحطات OSCE', 'Clinical examination and OSCE'), f'<div class="fp-g2 fp-g1">{items(osce, "clip")}</div>', 'steth')
     b += sec(L('الإرشادات والبرامج', 'Guidelines and programmes'), f'<div class="fp-g2">{items(guides, "shield")}</div>', 'shield')
     b += ('<p class="fp-motto fp-sm">الصور السريرية من مصادر مفتوحة ومجموعات تعليمية، وكل صورة بجانب نصّها؛ والرسوم والمخطّطات رُسمت لهذا '

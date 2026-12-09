@@ -86,7 +86,7 @@ card('kala-azar', 'Visceral leishmaniasis (kala-azar) is a <b>systemic infection
    'WHO 2022: <b>paromomycin with miltefosine</b> for 14 days (miltefosine contraindicated in pregnancy)',
    '<b>Liposomal amphotericin B</b>: pregnancy, HIV, severe disease, age over 50, relapse',
    'Supportive: nutrition, transfusion, treat infections'],
-   tr=['SSG alone for 28–30 days is the older local regimen', 'SSG: ECG monitoring (QT prolongation, arrhythmia), pancreatitis, hepatitis; paromomycin: deafness and kidney toxicity']),
+   tr=['SSG alone for 28–30 days is the former regimen', 'SSG: ECG monitoring (QT prolongation, arrhythmia), pancreatitis, hepatitis; paromomycin: deafness and kidney toxicity']),
  S('Monitoring the response', ['Fever settles in <b>5–7 days</b>; spleen shrinks, Hb and weight rise', 'Initial cure at the end of treatment; <b>definitive cure at 6 months</b> without relapse']),
  S('Post-kala-azar dermal leishmaniasis (PKDL)', ['Rash (macules, papules, nodules) starting on the face, during or months after treatment; common in Sudan', 'Most heal by themselves; treat severe or persistent PKDL']),
  S('Other forms of leishmaniasis', ['<b>Cutaneous</b> (L. major): painless ulcer with raised edge on exposed skin, heals with a scar; intralesional SSG, cryotherapy', 'Mucocutaneous (L. braziliensis, South America)']),
