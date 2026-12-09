@@ -1,0 +1,27 @@
+{
+ "lead": "Sepsis is <b>life-threatening organ dysfunction from a dysregulated response to infection</b>.",
+ "f": [
+  [
+   "Definitions and recognition",
+   "<b>Sepsis-3</b>: infection with organ dysfunction (rise in SOFA score of 2 or more) · <b>Septic shock</b>: vasopressors needed for MAP 65 mmHg and <b>lactate over 2 mmol/L</b> despite fluids · Screening: <b>qSOFA</b> (respiratory rate 22 or more, altered mentation, systolic 100 or less) or NEWS2",
+   {
+    "tr": [
+     "SIRS criteria are not used to define sepsis"
+    ]
+   }
+  ],
+  [
+   "Initial management (Surviving Sepsis Campaign 2021)",
+   "Within <b>1 hour</b>: blood cultures before antibiotics, <b>broad-spectrum IV antibiotics</b>, measure lactate, <b>30 mL/kg crystalloid</b> for hypotension or lactate 4 or more, vasopressors for MAP under 65 · Source control (drain abscesses, remove infected lines) · Empirical antibiotics by source: pneumonia (see 2.3), urinary, abdominal (with anaerobic cover), meningitis, unknown source (piperacillin–tazobactam or a carbapenem)",
+   {
+    "tr": [
+     "Locally ceftriaxone with metronidazole is the usual empirical choice for unknown or abdominal sources"
+    ]
+   }
+  ],
+  [
+   "Monitoring the response",
+   "First signs: <b>rising BP, falling heart rate</b>, better mental state, <b>urine output over 0.5 mL/kg/hour</b> · Lactate rechecked within 2–4 hours; aim to normalise · <b>De-escalate</b> antibiotics with culture results; usual course 5–7 days · Failure: rising lactate, more vasopressor, new organ failure: look for an undrained source, resistant organism, fungal infection"
+  ]
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "lead": "Bronchiectasis is <b>permanent dilatation of the bronchi with chronic purulent sputum</b>; a lung abscess is a <b>pus-filled cavity of necrotic lung</b>.",
+ "f": [
+  [
+   "Bronchiectasis",
+   "Permanent dilatation of bronchi: post-infective (TB, measles, whooping cough), cystic fibrosis, immune deficiency, ABPA, Kartagener syndrome · Large volumes of purulent sputum, haemoptysis, <b>clubbing</b>, coarse crackles; <b>high-resolution CT</b> (signet-ring sign) · Airway clearance, antibiotics for exacerbations (Pseudomonas: ciprofloxacin), long-term macrolide for frequent exacerbations",
+   {
+    "sc": [
+     "Young patient with bronchiectasis, Pseudomonas, steatorrhoea and infertility → <b>cystic fibrosis</b>: sweat chloride 60 mmol/L or more"
+    ]
+   }
+  ],
+  [
+   "Lung abscess",
+   "Causes: aspiration (anaerobes), S. aureus, Klebsiella, obstruction by a tumour · Swinging fever, foul sputum, clubbing; cavity with an <b>air–fluid level</b> · Treatment: prolonged antibiotics (4–6 weeks), postural drainage",
+   {
+    "tr": [
+     "A cavity in a smoker over 50 is squamous carcinoma until proven otherwise; in a TB area also TB"
+    ]
+   }
+  ]
+ ]
+}

@@ -179,3 +179,6 @@ card('calcium', 'Calcium disorders are <b>hypercalcaemia</b> (mostly primary hyp
    tr=['Vitamin D deficiency is common locally in covered women, those indoors and the elderly despite sunshine']),
 ])
 print('ch3 done')
+
+import ch2_11_split
+ch2_11_split.run(3)

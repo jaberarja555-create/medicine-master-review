@@ -1,0 +1,18 @@
+{
+ "lead": "Joint disease is diagnosed from its <b>pattern</b>; one acutely hot, swollen joint is <b>septic arthritis</b> until proved otherwise.",
+ "f": [
+  [
+   "Approach to joint disease",
+   "Inflammatory: morning stiffness over 30 minutes, swelling, improves with activity · Mechanical: pain worse with use, short stiffness · Monoarthritis: <b>septic arthritis</b>, gout, pseudogout, trauma · Polyarthritis: RA, SLE, viral, psoriatic, reactive · Synovial fluid white cells: normal under 200, non-inflammatory under 2000, inflammatory 2000–50 000, <b>septic usually over 50 000</b>/mm³"
+  ],
+  [
+   "Septic arthritis",
+   "Hot, swollen, very painful joint with fever; <b>S. aureus</b> commonest, gonococcus in young sexually active adults, Salmonella in sickle cell disease · <b>Aspirate the joint before antibiotics</b>: Gram stain, culture, crystals; blood cultures · IV <b>flucloxacillin</b> (vancomycin for MRSA) for 2 weeks, then oral for about 4 weeks; joint washout",
+   {
+    "sc": [
+     "A single hot swollen knee with fever → <b>aspirate first</b> to exclude septic arthritis"
+    ]
+   }
+  ]
+ ]
+}

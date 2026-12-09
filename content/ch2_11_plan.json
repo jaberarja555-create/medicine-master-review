@@ -1,0 +1,464 @@
+{
+ "2": [
+  [
+   "asthma",
+   "Asthma",
+   "Asthma",
+   "Definition · diagnosis · control · stepwise treatment · acute severe asthma"
+  ],
+  [
+   "copd",
+   "Chronic Obstructive Pulmonary Disease",
+   "COPD",
+   "Definition · risk factors · investigations · stable treatment · exacerbations"
+  ],
+  [
+   "pneumonia",
+   "Pneumonia",
+   "Pneumonia",
+   "Classification · organisms · CURB-65 · antibiotics · complications"
+  ],
+  [
+   "bronchiectasis",
+   "Bronchiectasis and Lung Abscess",
+   "Bronchiectasis",
+   "Causes · clinical features · CT diagnosis · treatment · lung abscess"
+  ],
+  [
+   "ild",
+   "Interstitial Lung Disease",
+   "ILD",
+   "Causes · idiopathic pulmonary fibrosis · occupational and drug-induced disease"
+  ],
+  [
+   "sarcoidosis",
+   "Sarcoidosis",
+   "Sarcoidosis",
+   "Clinical features · investigations · treatment"
+  ],
+  [
+   "pe",
+   "Pulmonary Embolism",
+   "PE",
+   "Virchow's triad · clinical features · Wells score · imaging · anticoagulation"
+  ],
+  [
+   "pulm-htn",
+   "Pulmonary Hypertension",
+   "Pulmonary hypertension",
+   "Definition · classification · clinical features · treatment"
+  ],
+  [
+   "pleura",
+   "Diseases of the Pleura",
+   "Pleura",
+   "Chest signs · pleural effusion · Light's criteria · pneumothorax · mesothelioma"
+  ],
+  [
+   "lung-cancer",
+   "Lung Cancer",
+   "Lung cancer",
+   "Risk factors · types · clinical features · staging · treatment"
+  ],
+  [
+   "resp-failure",
+   "Respiratory Failure",
+   "Respiratory failure",
+   "Types · blood gases · oxygen · ventilation · ARDS · sleep apnoea"
+  ]
+ ],
+ "3": [
+  [
+   "diabetes",
+   "Diabetes Mellitus",
+   "Diabetes",
+   "Classification · diagnosis · targets · drugs · insulin · chronic complications"
+  ],
+  [
+   "dm-emergencies",
+   "Hyperglycaemic Emergencies",
+   "DKA and HHS",
+   "Diabetic ketoacidosis · hyperosmolar hyperglycaemic state"
+  ],
+  [
+   "hypoglycaemia",
+   "Hypoglycaemia",
+   "Hypoglycaemia",
+   "Definition · causes · features · treatment"
+  ],
+  [
+   "thyrotoxicosis",
+   "Thyrotoxicosis",
+   "Thyrotoxicosis",
+   "Thyroid function tests · Graves' disease · treatment · eye disease · thyroid storm · thyroiditis"
+  ],
+  [
+   "hypothyroidism",
+   "Hypothyroidism",
+   "Hypothyroidism",
+   "Causes · clinical features · thyroxine treatment · myxoedema coma"
+  ],
+  [
+   "pituitary",
+   "Pituitary Disease",
+   "Pituitary",
+   "Pituitary tumours · prolactinoma · acromegaly · hypopituitarism · SIADH · diabetes insipidus"
+  ],
+  [
+   "cushing",
+   "Cushing's Syndrome",
+   "Cushing's",
+   "Causes · clinical features · investigations · treatment"
+  ],
+  [
+   "adrenal-insufficiency",
+   "Adrenal Insufficiency",
+   "Adrenal insufficiency",
+   "Addison's disease · Synacthen test · replacement · adrenal crisis"
+  ],
+  [
+   "endocrine-htn",
+   "Endocrine Hypertension",
+   "Endocrine hypertension",
+   "Conn's syndrome · phaeochromocytoma · adrenal incidentaloma"
+  ],
+  [
+   "calcium",
+   "Disorders of Calcium Metabolism",
+   "Calcium",
+   "Hypercalcaemia · hypocalcaemia · hyperparathyroidism · osteoporosis · osteomalacia"
+  ]
+ ],
+ "4": [
+  [
+   "peptic",
+   "Dyspepsia and Peptic Ulcer Disease",
+   "Peptic ulcer",
+   "Dyspepsia · GORD · Helicobacter pylori · peptic ulcer"
+  ],
+  [
+   "ugib",
+   "Upper Gastrointestinal Bleeding",
+   "GI bleeding",
+   "Causes · risk scores · resuscitation · endoscopy · variceal bleeding"
+  ],
+  [
+   "jaundice",
+   "Jaundice",
+   "Jaundice",
+   "Pre-hepatic, hepatic and obstructive jaundice · investigation"
+  ],
+  [
+   "hepatitis",
+   "Viral Hepatitis",
+   "Hepatitis",
+   "Hepatitis A–E · hepatitis B serology and treatment · hepatitis C · acute liver failure"
+  ],
+  [
+   "cirrhosis",
+   "Cirrhosis",
+   "Cirrhosis",
+   "Causes · clinical features · Child–Pugh · ascites · SBP · encephalopathy · varices"
+  ],
+  [
+   "ibd",
+   "Inflammatory Bowel Disease",
+   "IBD",
+   "Crohn's disease and ulcerative colitis · investigations · treatment · surveillance"
+  ],
+  [
+   "malabsorption",
+   "Malabsorption",
+   "Malabsorption",
+   "Causes and features · coeliac disease · other causes · irritable bowel syndrome"
+  ]
+ ],
+ "5": [
+  [
+   "aki",
+   "Acute Kidney Injury",
+   "AKI",
+   "KDIGO staging · causes · assessment · management · hyperkalaemia · dialysis"
+  ],
+  [
+   "ckd",
+   "Chronic Kidney Disease",
+   "CKD",
+   "KDIGO staging · causes · features · slowing progression · complications · dialysis"
+  ],
+  [
+   "nephrotic",
+   "Nephrotic Syndrome",
+   "Nephrotic syndrome",
+   "Nephrotic and nephritic syndromes · causes · complications · management"
+  ],
+  [
+   "glomerulonephritis",
+   "Glomerulonephritis",
+   "Glomerulonephritis",
+   "Post-streptococcal GN · IgA nephropathy · RPGN · other types"
+  ],
+  [
+   "electrolytes",
+   "Disorders of Sodium and Potassium",
+   "Sodium and potassium",
+   "Hyponatraemia · SIADH · hypernatraemia · hypokalaemia · hyperkalaemia"
+  ],
+  [
+   "acid-base",
+   "Acid–Base Disorders",
+   "Acid–base",
+   "Reading an arterial blood gas · anion gap · causes"
+  ]
+ ],
+ "6": [
+  [
+   "stroke",
+   "Stroke and Transient Ischaemic Attack",
+   "Stroke",
+   "Types · arterial syndromes · thrombolysis · secondary prevention · haemorrhage"
+  ],
+  [
+   "epilepsy",
+   "Epilepsy",
+   "Epilepsy",
+   "Causes · ILAE classification · differential · drugs · status epilepticus"
+  ],
+  [
+   "headache",
+   "Headache",
+   "Headache",
+   "Red flags · migraine · tension-type and cluster headache · idiopathic intracranial hypertension"
+  ],
+  [
+   "cns-infection",
+   "Infections of the Nervous System",
+   "CNS infection",
+   "Bacterial meningitis · CSF findings · tuberculous meningitis · encephalitis · brain abscess"
+  ],
+  [
+   "spinal-cord",
+   "Diseases of the Spinal Cord",
+   "Spinal cord",
+   "Localising a lesion · paraparesis · cord compression · myelopathies · motor neuron disease"
+  ],
+  [
+   "neuropathy",
+   "Peripheral Neuropathy",
+   "Neuropathy",
+   "Locating weakness · causes of neuropathy · Guillain–Barré syndrome"
+  ],
+  [
+   "neuromuscular",
+   "Myasthenia Gravis and Myopathies",
+   "Myasthenia and myopathy",
+   "Myasthenia gravis · crises · inflammatory and other myopathies"
+  ],
+  [
+   "parkinson",
+   "Parkinson's Disease",
+   "Parkinson's",
+   "Parkinsonism · causes · treatment"
+  ],
+  [
+   "ms",
+   "Multiple Sclerosis",
+   "MS",
+   "Clinical features · courses · McDonald criteria · treatment"
+  ],
+  [
+   "other-neuro",
+   "Other Neurological Disorders",
+   "Other disorders",
+   "Bell's palsy · Wernicke's encephalopathy · cerebellar syndrome · dementia · subdural haematoma"
+  ]
+ ],
+ "7": [
+  [
+   "anaemia",
+   "Anaemia",
+   "Anaemia",
+   "Approach by MCV · iron deficiency · megaloblastic anaemia · aplastic anaemia · transfusion"
+  ],
+  [
+   "haemolytic",
+   "Haemolytic Anaemia",
+   "Haemolysis",
+   "Recognition of haemolysis · inherited and acquired causes"
+  ],
+  [
+   "sickle",
+   "Sickle Cell Disease",
+   "Sickle cell",
+   "Genetics · diagnosis · acute crises · chronic complications · long-term care"
+  ],
+  [
+   "thalassaemia",
+   "Thalassaemia",
+   "Thalassaemia",
+   "Types · diagnosis · transfusion and iron chelation"
+  ],
+  [
+   "bleeding",
+   "Bleeding Disorders",
+   "Bleeding",
+   "Coagulation tests · thrombocytopenia · ITP · haemophilia · von Willebrand disease · DIC"
+  ],
+  [
+   "thrombosis",
+   "Thrombophilia and Anticoagulant Therapy",
+   "Thrombosis",
+   "Thrombophilia · antiphospholipid syndrome · heparin · warfarin · DOACs"
+  ],
+  [
+   "haem-malignancy",
+   "Haematological Malignancies",
+   "Haematological cancer",
+   "Leukaemia · lymphoma · myeloma · myeloproliferative neoplasms · emergencies"
+  ]
+ ],
+ "8": [
+  [
+   "malaria",
+   "Malaria",
+   "Malaria",
+   "Species · clinical features · diagnosis · severe malaria · treatment · prevention"
+  ],
+  [
+   "tb",
+   "Tuberculosis",
+   "TB",
+   "Pathogenesis · clinical features · investigations · treatment · prevention"
+  ],
+  [
+   "hiv",
+   "HIV Infection",
+   "HIV",
+   "Virology · WHO stages · diagnosis · opportunistic infections · ART · prevention"
+  ],
+  [
+   "kala-azar",
+   "Visceral Leishmaniasis",
+   "Kala-azar",
+   "Transmission · clinical features · diagnosis · treatment · PKDL"
+  ],
+  [
+   "schisto",
+   "Schistosomiasis",
+   "Schistosomiasis",
+   "Life cycle · clinical stages · investigations · praziquantel"
+  ],
+  [
+   "gi-infection",
+   "Dysentery and Intestinal Parasites",
+   "Dysentery",
+   "Amoebic and bacillary dysentery · amoebic liver abscess · intestinal worms"
+  ],
+  [
+   "typhoid",
+   "Enteric Fever",
+   "Typhoid",
+   "Typhoid and paratyphoid fever · complications · diagnosis · treatment"
+  ],
+  [
+   "brucellosis",
+   "Brucellosis",
+   "Brucellosis",
+   "Transmission · clinical features · complications · diagnosis · treatment"
+  ],
+  [
+   "viral-fevers",
+   "Dengue and Viral Haemorrhagic Fevers",
+   "Viral fevers",
+   "Dengue (WHO classification) · yellow fever · other viral fevers"
+  ],
+  [
+   "puo",
+   "Pyrexia of Unknown Origin",
+   "PUO",
+   "Definition · causes · stepwise assessment"
+  ]
+ ],
+ "9": [
+  [
+   "joint-approach",
+   "Approach to Joint Disease and Septic Arthritis",
+   "Joint disease",
+   "Patterns of joint involvement · synovial fluid · septic arthritis"
+  ],
+  [
+   "ra",
+   "Rheumatoid Arthritis",
+   "RA",
+   "Clinical features · investigations · ACR/EULAR criteria · DMARDs"
+  ],
+  [
+   "osteoarthritis",
+   "Osteoarthritis",
+   "Osteoarthritis",
+   "Risk factors · joints affected · X-ray · treatment"
+  ],
+  [
+   "sle",
+   "Systemic Lupus Erythematosus",
+   "SLE",
+   "Clinical features · antibodies · treatment · lupus nephritis · pregnancy"
+  ],
+  [
+   "ctd",
+   "Systemic Sclerosis and Other Connective Tissue Diseases",
+   "Connective tissue",
+   "Systemic sclerosis · Sjögren's syndrome · myositis · Raynaud's phenomenon"
+  ],
+  [
+   "spa",
+   "Spondyloarthritis",
+   "Spondyloarthritis",
+   "Common features · ankylosing spondylitis · psoriatic and reactive arthritis"
+  ],
+  [
+   "gout",
+   "Gout and Pseudogout",
+   "Gout",
+   "Causes · clinical features · diagnosis · treatment · calcium pyrophosphate disease"
+  ],
+  [
+   "vasculitis",
+   "Vasculitis",
+   "Vasculitis",
+   "Classification · giant cell arteritis · Takayasu · PAN · ANCA vasculitis · Behçet's"
+  ]
+ ],
+ "10": [
+  [
+   "poisoning",
+   "Poisoning",
+   "Poisoning",
+   "General approach · toxidromes · organophosphates · hair dye · paracetamol · antidotes"
+  ],
+  [
+   "envenomation",
+   "Snake Bite and Scorpion Sting",
+   "Envenomation",
+   "Snake bite · antivenom · scorpion sting"
+  ],
+  [
+   "shock",
+   "Shock",
+   "Shock",
+   "Types of shock · general management"
+  ],
+  [
+   "sepsis",
+   "Sepsis",
+   "Sepsis",
+   "Definitions · recognition · Surviving Sepsis Campaign · antibiotics · monitoring"
+  ],
+  [
+   "anaphylaxis",
+   "Anaphylaxis",
+   "Anaphylaxis",
+   "Triggers · clinical features · adrenaline · monitoring"
+  ]
+ ]
+}

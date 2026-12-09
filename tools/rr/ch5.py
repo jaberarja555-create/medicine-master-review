@@ -98,3 +98,6 @@ card('electrolytes', 'Electrolyte and acid–base disorders are common in every 
    tr=['Salicylate: early respiratory alkalosis then high anion gap acidosis', 'RTA type 1 and 2: low potassium; type 4: high potassium (diabetic kidney disease)']),
 ])
 print('ch5 done')
+
+import ch2_11_split
+ch2_11_split.run(5)

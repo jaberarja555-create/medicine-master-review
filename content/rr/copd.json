@@ -1,0 +1,40 @@
+{
+ "lead": "COPD is <b>persistent, progressive airflow limitation from long exposure to smoke</b>, with chronic bronchitis and emphysema.",
+ "f": [
+  [
+   "Definition, types and investigations",
+   "Risk factors: <b>smoking</b>, <b>biomass smoke</b> (cooking fires), occupational dust, <b>α1-antitrypsin deficiency</b> (young, lower-lobe emphysema) · Chronic bronchitis: productive cough for 3 months in 2 consecutive years (\"blue bloater\") · Emphysema: destruction of alveolar walls (\"pink puffer\") · Diagnosis: <b>post-bronchodilator FEV1/FVC under 0.7</b>; severity by FEV1: GOLD 1 (80% or more), 2 (50–79%), 3 (30–49%), 4 (under 30%) · Chest X-ray: hyperinflation, flat diaphragms; blood count (polycythaemia)"
+  ],
+  [
+   "Drug treatment of stable COPD (GOLD 2025)",
+   "Group A: a bronchodilator · Group B: <b>LABA + LAMA</b> · Group E (exacerbations): LABA + LAMA, add an ICS if eosinophils are 300/µL or more · Add roflumilast or azithromycin for frequent exacerbations · Vaccines: influenza, pneumococcal, COVID-19, RSV",
+   {
+    "tr": [
+     "Groups C and D are now joined as E; LABA + LAMA, not ICS + LABA, is the first choice"
+    ]
+   }
+  ],
+  [
+   "Non-drug treatment and long-term oxygen",
+   "<b>Stopping smoking</b> is the only measure that slows the decline in FEV1; <b>pulmonary rehabilitation</b> · <b>Long-term oxygen</b> (at least 15 hours a day) for PaO2 <b>7.3 kPa (55 mmHg) or less</b>, or 7.3–8 kPa with polycythaemia, pulmonary hypertension or oedema, in a non-smoker · Long-term oxygen and stopping smoking improve survival"
+  ],
+  [
+   "Acute exacerbation of COPD",
+   "Causes: viral or bacterial infection (H. influenzae, S. pneumoniae, Moraxella) · Controlled oxygen: target saturation <b>88–92%</b> with a Venturi mask; nebulised bronchodilators; <b>prednisolone 40 mg for 5 days</b>; antibiotics if sputum is purulent · <b>NIV</b> for pH <b>7.35 or less</b> with PaCO2 over 6.5 kPa despite treatment",
+   {
+    "tr": [
+     "High-flow oxygen in chronic hypercapnia causes CO2 narcosis (drowsiness, flapping tremor, bounding pulse)"
+    ]
+   }
+  ],
+  [
+   "Asthma and COPD compared",
+   "Asthma: young, atopic, variable symptoms, reversible obstruction, eosinophils · COPD: over 35, smoker, progressive symptoms, little reversibility",
+   {
+    "tr": [
+     "Clubbing is not a feature of asthma or COPD: look for cancer, bronchiectasis or fibrosis"
+    ]
+   }
+  ]
+ ]
+}

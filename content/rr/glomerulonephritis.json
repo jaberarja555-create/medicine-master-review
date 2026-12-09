@@ -1,0 +1,31 @@
+{
+ "lead": "Glomerulonephritis is <b>immune inflammation of the glomeruli</b>, presenting as the nephritic syndrome, haematuria or rapidly progressive kidney failure.",
+ "f": [
+  [
+   "Post-streptococcal glomerulonephritis",
+   "Child or young adult <b>1–3 weeks after a throat</b> (or 3–6 weeks after skin) infection · Cola-coloured urine, periorbital oedema, hypertension; raised ASO, <b>low C3</b> (normal by 8 weeks) · Supportive: salt and fluid restriction, diuretics, antihypertensives; good prognosis"
+  ],
+  [
+   "IgA nephropathy and IgA vasculitis",
+   "<b>IgA nephropathy</b>: commonest glomerulonephritis worldwide; <b>visible haematuria within 1–2 days</b> of a throat infection; normal complement · Treatment: ACE inhibitor or ARB; steroids for persistent proteinuria · <b>IgA vasculitis (Henoch–Schönlein)</b>: palpable purpura on the buttocks and legs, arthritis, abdominal pain, nephritis",
+   {
+    "tr": [
+     "IgA nephropathy: 1–2 days after infection, normal C3, recurrent; post-streptococcal: 1–3 weeks, low C3, single episode"
+    ]
+   }
+  ],
+  [
+   "Other glomerulonephritides",
+   "<b>Lupus nephritis</b> (see 9.4), membranoproliferative (hepatitis C, cryoglobulinaemia; low complement) · Low complement: post-streptococcal, lupus, membranoproliferative, cryoglobulinaemia, endocarditis"
+  ],
+  [
+   "Rapidly progressive glomerulonephritis",
+   "Loss of kidney function over days to weeks with <b>crescents</b> on biopsy · Causes: <b>ANCA vasculitis</b> (granulomatosis with polyangiitis, microscopic polyangiitis), <b>anti-GBM disease</b> (Goodpasture: lung haemorrhage), lupus · Treatment: <b>IV methylprednisolone</b>, cyclophosphamide or rituximab, <b>plasma exchange</b> for anti-GBM disease",
+   {
+    "sc": [
+     "Haemoptysis, rising creatinine and blood and protein in the urine → <b>pulmonary–renal syndrome</b>: urgent ANCA and anti-GBM, IV methylprednisolone, biopsy"
+    ]
+   }
+  ]
+ ]
+}

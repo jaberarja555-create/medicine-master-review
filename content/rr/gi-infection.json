@@ -1,0 +1,22 @@
+{
+ "lead": "Dysentery is <b>diarrhoea with blood and mucus</b> from Shigella or Entamoeba histolytica; amoebae may cause a liver abscess.",
+ "f": [
+  [
+   "Amoebic and bacillary dysentery",
+   "<b>Amoebic</b> (Entamoeba histolytica): gradual, bloody mucoid stools, little fever, flask-shaped ulcers; <b>metronidazole 750 mg 8-hourly</b> for 5–10 days, then a <b>luminal agent</b> (diloxanide or paromomycin) · <b>Bacillary</b> (Shigella): sudden, fever, frequent small bloody stools; <b>ciprofloxacin 500 mg twice daily for 3 days</b> (or azithromycin) · Oral rehydration for all; no antimotility drugs in dysentery"
+  ],
+  [
+   "Amoebic liver abscess",
+   "Fever, <b>right upper quadrant pain</b>, tender liver, right basal signs; may follow dysentery months earlier · Ultrasound (right lobe), amoebic serology; \"anchovy sauce\" pus · <b>Metronidazole</b> then a luminal agent; aspirate if large (over 5–10 cm), left lobe, or no response in 72 hours"
+  ],
+  [
+   "Common intestinal parasites",
+   "<b>Giardia</b>: greasy diarrhoea, bloating, malabsorption; metronidazole or tinidazole · <b>Ascaris</b>: intestinal obstruction, biliary colic; albendazole · <b>Hookworm</b>: iron deficiency anaemia; albendazole · <b>Strongyloides</b>: larva currens, hyperinfection with steroids; ivermectin · Tapeworms (Taenia): praziquantel; neurocysticercosis",
+   {
+    "tr": [
+     "Eosinophilia points to helminths (schistosomiasis, Strongyloides, hookworm), not protozoa"
+    ]
+   }
+  ]
+ ]
+}

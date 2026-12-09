@@ -1,5 +1,5 @@
 {
- "lead": "Schistosomiasis (bilharzia) is a <b>trematode infection</b> acquired by skin contact with fresh water containing cercariae from snails; S. mansoni affects the gut and liver and S. haematobium the urinary tract. Dysentery and intestinal parasites are covered in the same topic.",
+ "lead": "Schistosomiasis is infection with <b>blood flukes whose trapped eggs cause granulomas and fibrosis</b> of the liver, gut or bladder.",
  "f": [
   [
    "Life cycle and pathogenesis",
@@ -16,23 +16,6 @@
   [
    "Treatment and monitoring",
    "<b>Praziquantel 40 mg/kg</b> single dose (or divided), repeated after 6–8 weeks in Katayama fever (it kills adults, not young worms) · Steroids with praziquantel for Katayama fever and neuroschistosomiasis · Check for eggs 3 months after treatment; portal hypertension managed as in cirrhosis"
-  ],
-  [
-   "Amoebic and bacillary dysentery",
-   "<b>Amoebic</b> (Entamoeba histolytica): gradual, bloody mucoid stools, little fever, flask-shaped ulcers; <b>metronidazole 750 mg 8-hourly</b> for 5–10 days, then a <b>luminal agent</b> (diloxanide or paromomycin) · <b>Bacillary</b> (Shigella): sudden, fever, frequent small bloody stools; <b>ciprofloxacin 500 mg twice daily for 3 days</b> (or azithromycin) · Oral rehydration for all; no antimotility drugs in dysentery"
-  ],
-  [
-   "Amoebic liver abscess",
-   "Fever, <b>right upper quadrant pain</b>, tender liver, right basal signs; may follow dysentery months earlier · Ultrasound (right lobe), amoebic serology; \"anchovy sauce\" pus · <b>Metronidazole</b> then a luminal agent; aspirate if large (over 5–10 cm), left lobe, or no response in 72 hours"
-  ],
-  [
-   "Common intestinal parasites",
-   "<b>Giardia</b>: greasy diarrhoea, bloating, malabsorption; metronidazole or tinidazole · <b>Ascaris</b>: intestinal obstruction, biliary colic; albendazole · <b>Hookworm</b>: iron deficiency anaemia; albendazole · <b>Strongyloides</b>: larva currens, hyperinfection with steroids; ivermectin · Tapeworms (Taenia): praziquantel; neurocysticercosis",
-   {
-    "tr": [
-     "Eosinophilia points to helminths (schistosomiasis, Strongyloides, hookworm), not protozoa"
-    ]
-   }
   ]
  ]
 }

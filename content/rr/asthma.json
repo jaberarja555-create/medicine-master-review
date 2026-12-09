@@ -1,0 +1,51 @@
+{
+ "lead": "Asthma is <b>chronic airway inflammation with variable, reversible airflow obstruction</b> and over-reactive bronchi.",
+ "f": [
+  [
+   "Definition and triggers",
+   "Triggers: allergens (dust mite, pollen, animals), viral infection, exercise, cold air, smoke, <b>NSAIDs and β-blockers</b>, occupational agents · Atopy: eczema, allergic rhinitis, family history",
+   {
+    "tr": [
+     "<b>Samter's triad</b>: asthma, nasal polyps and aspirin sensitivity; leukotriene antagonists help"
+    ]
+   }
+  ],
+  [
+   "Clinical features and diagnosis",
+   "Wheeze, breathlessness, chest tightness and cough, <b>worse at night and early morning</b>, variable over time · Spirometry: FEV1/FVC under 0.7 with <b>reversibility of 12% and 200 mL</b> after a bronchodilator · Peak-flow diurnal variation <b>over 10%</b>; raised FeNO (over 40–50 ppb); bronchial challenge test"
+  ],
+  [
+   "Spirometry: obstructive and restrictive patterns",
+   "Obstructive: <b>FEV1/FVC under 0.7</b> (asthma, COPD, bronchiectasis) · Restrictive: FEV1/FVC normal or high, low FVC and TLC (fibrosis, chest-wall and neuromuscular disease, obesity) · Low transfer factor (DLCO): emphysema, fibrosis, pulmonary vascular disease; high: asthma, pulmonary haemorrhage"
+  ],
+  [
+   "Stepwise treatment (GINA 2024)",
+   "Preferred reliever at every step: <b>as-needed low-dose budesonide–formoterol</b> (Track 1) · Steps 1–2: as-needed budesonide–formoterol · Step 3: low-dose maintenance and reliever therapy · Step 4: medium dose · Step 5: add LAMA, refer for biologics (anti-IgE, anti-IL-5) · Before stepping up: check <b>inhaler technique, adherence</b>, diagnosis, triggers and smoking",
+   {
+    "tr": [
+     "A SABA alone is not recommended for adults: it raises the risk of severe attacks",
+     "Track 2 locally: salbutamol reliever with a daily beclometasone or fluticasone inhaler and a spacer"
+    ]
+   }
+  ],
+  [
+   "Severity of acute asthma (BTS/SIGN)",
+   "<b>Moderate</b>: PEF 50–75% of best · <b>Acute severe</b>: PEF 33–50%, respiratory rate 25/min or more, pulse 110/min or more, cannot complete sentences · <b>Life-threatening</b>: PEF under 33%, saturation under 92%, PaO2 under 8 kPa, <b>normal PaCO2</b>, <b>silent chest</b>, cyanosis, poor effort, arrhythmia, hypotension, exhaustion, confusion · <b>Near-fatal</b>: raised PaCO2 or need for ventilation",
+   {
+    "tr": [
+     "A normal PaCO2 in an acute attack means the patient is tiring: ICU review",
+     "Never sedate a patient with acute asthma"
+    ]
+   }
+  ],
+  [
+   "Management of acute asthma",
+   "Oxygen to saturation <b>94–98%</b>; <b>nebulised salbutamol 5 mg</b> (back-to-back if severe), <b>ipratropium 0.5 mg</b> 4–6 hourly · <b>Prednisolone 40–50 mg</b> for at least 5 days (or IV hydrocortisone 100 mg 6-hourly) · Severe or life-threatening: <b>IV magnesium sulphate 1.2–2 g</b> over 20 minutes; then ICU for intubation · Discharge when PEF over 75% of best, with an inhaled steroid, a plan and review in 2 working days",
+   {
+    "sc": [
+     "Acute asthma, PEF 30%, saturation 91% and a normal PaCO2 → <b>life-threatening asthma</b>: IV magnesium and ICU review"
+    ]
+   }
+  ]
+ ]
+}

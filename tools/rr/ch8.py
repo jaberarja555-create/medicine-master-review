@@ -135,3 +135,6 @@ card('fevers', 'Other important tropical fevers are <b>enteric (typhoid) fever</
    sc=['Fever for 6 weeks with sweats and back pain in a herdsman who drinks raw milk → <b>brucellosis</b>']),
 ])
 print('ch8 done')
+
+import ch2_11_split
+ch2_11_split.run(8)

@@ -194,3 +194,6 @@ card('resp-failure', 'Respiratory failure is <b>failure of gas exchange</b>: typ
  S('Obstructive sleep apnoea', ['Obesity, snoring, witnessed apnoeas, daytime sleepiness (Epworth score)', 'Diagnosis: sleep study; treatment: weight loss, <b>CPAP</b>, no driving while sleepy']),
 ])
 print('ch2 done')
+
+import ch2_11_split
+ch2_11_split.run(2)

@@ -33,10 +33,24 @@ def title(b):
     return re.sub(r'<[^>]+>', '', m.group(1)) if m else None
 
 
+REV = None   # a git commit to read the source files from (so a restructure can be re-run)
+
+
 def load(tid):
-    src = (T / f'{tid}.html').read_text()
+    if REV:
+        import subprocess
+        src = subprocess.run(['git', 'show', f'{REV}:content/topics/{tid}.html'], cwd=T.parent.parent, capture_output=True, text=True, check=True).stdout
+    else:
+        src = (T / f'{tid}.html').read_text()
     bl = blocks(src)
-    secs = {title(b): b for b in bl if title(b)}
+    secs = {}
+    for b in bl:
+        t = title(b)
+        if t:
+            k, n = t, 1
+            while k in secs:      # a title used twice (under two bands) is keyed "Title #2"
+                n += 1; k = f'{t} #{n}'
+            secs[k] = b
     lead = next((b for b in bl if b.startswith('<p class="nblead"')), '')
     SRC[tid] = set(secs)
     return {'secs': secs, 'lead': lead, 'id': tid}
@@ -70,3 +84,27 @@ def check_used():
             if USED[(tid, n)] != 1:
                 bad.append((tid, n, USED[(tid, n)]))
     assert not bad, bad
+
+
+def sec(title_, inner):
+    return f'<div class="mnb nbs"><div class="nbhd"><span class="nbn"></span>{title_}</div>\n{inner.strip()}\n</div>'
+
+
+def split_at(src, old, first, cuts):
+    """Cut one section into several: `first` is the title of the part before the first cut; cuts = [(text that starts the next part,
+    its title)], in order. A cut on '<h4>Title</h4>' drops that small title (it becomes the section title)."""
+    b = src['secs'][old]
+    USED[(src['id'], old)] += 1
+    inner = re.sub(r'^<div class="mnb nbs"><div class="nbhd"><span class="nbn"></span>.*?</div>', '', b, count=1, flags=re.S)
+    inner = inner[:inner.rstrip().rfind('</div>')]
+    out, title_ = [], first
+    for mark, nt in cuts:
+        i = inner.find(mark)
+        assert i > 0, (old, mark)
+        out.append(sec(title_, inner[:i]))
+        inner = inner[i:]
+        if mark.startswith('<h4>'):
+            inner = inner[len(mark):]
+        title_ = nt
+    out.append(sec(title_, inner))
+    return out

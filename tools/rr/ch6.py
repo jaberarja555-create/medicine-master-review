@@ -144,3 +144,6 @@ card('movement', 'Parkinsonism is <b>bradykinesia with rest tremor, rigidity or 
    tr=['UMN facial palsy spares the forehead; LMN palsy affects the whole half of the face']),
 ])
 print('ch6 done')
+
+import ch2_11_split
+ch2_11_split.run(6)

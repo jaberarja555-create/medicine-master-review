@@ -91,3 +91,6 @@ card('vasculitis', 'Vasculitis is <b>inflammation of blood vessel walls</b>, cla
  S('Cryoglobulinaemic vasculitis', ['<b>Hepatitis C</b>; purpura, arthralgia, neuropathy, glomerulonephritis, <b>low C4</b>; treat hepatitis C, rituximab']),
 ])
 print('ch9 done')
+
+import ch2_11_split
+ch2_11_split.run(9)

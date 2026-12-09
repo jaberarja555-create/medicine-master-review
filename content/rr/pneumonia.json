@@ -50,26 +50,8 @@
    "Early hospital-acquired: co-amoxiclav; late or high risk: <b>piperacillin–tazobactam</b> or a carbapenem, add vancomycin for MRSA · Aspiration: stroke, alcohol, seizures, dysphagia; co-amoxiclav or ceftriaxone with metronidazole"
   ],
   [
-   "Complications of pneumonia",
+   "Complications",
    "Parapneumonic effusion and <b>empyema</b> (pH under 7.2: drain) · Lung abscess, sepsis, respiratory failure, acute kidney injury, hyponatraemia"
-  ],
-  [
-   "Lung abscess",
-   "Causes: aspiration (anaerobes), S. aureus, Klebsiella, obstruction by a tumour · Swinging fever, foul sputum, clubbing; cavity with an <b>air–fluid level</b> · Treatment: prolonged antibiotics (4–6 weeks), postural drainage",
-   {
-    "tr": [
-     "A cavity in a smoker over 50 is squamous carcinoma until proven otherwise; in a TB area also TB"
-    ]
-   }
-  ],
-  [
-   "Bronchiectasis",
-   "Permanent dilatation of bronchi: post-infective (TB, measles, whooping cough), cystic fibrosis, immune deficiency, ABPA, Kartagener syndrome · Large volumes of purulent sputum, haemoptysis, <b>clubbing</b>, coarse crackles; <b>high-resolution CT</b> (signet-ring sign) · Airway clearance, antibiotics for exacerbations (Pseudomonas: ciprofloxacin), long-term macrolide for frequent exacerbations",
-   {
-    "sc": [
-     "Young patient with bronchiectasis, Pseudomonas, steatorrhoea and infertility → <b>cystic fibrosis</b>: sweat chloride 60 mmol/L or more"
-    ]
-   }
   ]
  ]
 }

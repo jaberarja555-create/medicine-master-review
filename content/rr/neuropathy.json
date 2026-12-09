@@ -1,0 +1,23 @@
+{
+ "lead": "Peripheral neuropathy is <b>disease of the peripheral nerves</b>: distal weakness, glove-and-stocking sensory loss, reduced reflexes.",
+ "f": [
+  [
+   "Locating lower motor neuron weakness",
+   "<b>Nerve</b>: distal weakness, sensory loss, reduced reflexes · <b>Neuromuscular junction</b>: <b>fatigable</b> weakness, eyes and bulbar muscles, normal reflexes and sensation · <b>Muscle</b>: <b>proximal</b> weakness, normal sensation, reflexes kept until late"
+  ],
+  [
+   "Causes and clinical features",
+   "Causes: <b>diabetes</b> (commonest), alcohol, <b>B12 deficiency</b>, drugs (<b>isoniazid</b> without pyridoxine, vincristine, metronidazole), HIV, <b>leprosy</b>, uraemia, hypothyroidism, Guillain–Barré · Glove-and-stocking sensory loss, absent ankle jerks · Mononeuritis multiplex: diabetes, vasculitis (PAN), leprosy, HIV"
+  ],
+  [
+   "Guillain–Barré syndrome",
+   "Post-infectious (<b>Campylobacter jejuni</b>, CMV, Zika) acute demyelinating polyneuropathy · <b>Ascending</b> symmetrical weakness, <b>areflexia</b>, mild sensory symptoms, facial palsy, autonomic instability · CSF: <b>high protein with normal cells</b> (albuminocytological dissociation); nerve conduction studies · Monitor <b>FVC</b> every 4–6 hours; <b>ICU and ventilation</b> if FVC under 20 mL/kg or falling quickly · Treatment: <b>IV immunoglobulin</b> 0.4 g/kg/day for 5 days or plasma exchange; LMWH",
+   {
+    "tr": [
+     "Steroids are not used in Guillain–Barré syndrome (used in CIDP, over 8 weeks)",
+     "Peak flow and saturation are poor guides: use FVC"
+    ]
+   }
+  ]
+ ]
+}

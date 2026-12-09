@@ -1,0 +1,22 @@
+{
+ "lead": "Cushing's syndrome is <b>long exposure to too much glucocorticoid</b>; steroid treatment is the commonest cause.",
+ "f": [
+  [
+   "Causes and clinical features",
+   "Commonest cause: <b>exogenous steroids</b>; endogenous: <b>pituitary adenoma (Cushing's disease)</b>, ectopic ACTH (small cell lung cancer), adrenal adenoma or carcinoma · Central obesity, moon face, buffalo hump, <b>purple striae</b>, thin skin, bruising, <b>proximal myopathy</b>, hypertension, diabetes, osteoporosis, depression"
+  ],
+  [
+   "Investigations",
+   "Confirm: <b>overnight dexamethasone suppression test</b> (1 mg; cortisol not suppressed), 24-hour urine free cortisol, late-night salivary cortisol · Then <b>ACTH</b>: low → adrenal cause (CT adrenals); high → pituitary or ectopic · High-dose dexamethasone test or CRH test: pituitary suppresses, ectopic does not; MRI pituitary, inferior petrosal sinus sampling · Ectopic ACTH: <b>hypokalaemic alkalosis</b>, pigmentation, rapid onset"
+  ],
+  [
+   "Treatment of Cushing's syndrome",
+   "<b>Trans-sphenoidal surgery</b> for Cushing's disease; adrenalectomy for adrenal tumours; resection of ectopic source · Metyrapone or ketoconazole before surgery",
+   {
+    "tr": [
+     "Prednisolone for over 3 weeks suppresses the adrenals: taper it, steroid card, double the dose when ill"
+    ]
+   }
+  ]
+ ]
+}

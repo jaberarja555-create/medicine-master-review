@@ -1,0 +1,23 @@
+{
+ "lead": "In thalassaemia <b>too little of one globin chain is made</b>: small, pale red cells; the major form needs transfusion and chelation.",
+ "f": [
+  [
+   "Types of thalassaemia",
+   "<b>β-thalassaemia major</b>: severe anaemia from 6 months, hepatosplenomegaly, <b>frontal bossing</b> (\"hair-on-end\" skull X-ray), growth failure; HbF high · β-thalassaemia trait: mild microcytic anaemia, <b>raised HbA2</b> · α-thalassaemia: HbH disease (3 genes lost); hydrops fetalis (4 genes lost)",
+   {
+    "tr": [
+     "Thalassaemia trait: very low MCV for a mild anaemia, high red cell count, normal ferritin (Mentzer index under 13)"
+    ]
+   }
+  ],
+  [
+   "Treatment of transfusion-dependent thalassaemia",
+   "Regular transfusion to keep Hb 9.5–10.5 g/dL, <b>iron chelation</b> (when ferritin is over 1000 µg/L), folic acid, splenectomy for hypersplenism, stem cell transplant · Iron overload: heart failure, diabetes, hypogonadism, liver cirrhosis",
+   {
+    "tr": [
+     "Deferasirox and deferiprone are oral; <b>deferoxamine is given by injection</b>"
+    ]
+   }
+  ]
+ ]
+}

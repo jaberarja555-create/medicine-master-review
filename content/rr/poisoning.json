@@ -40,19 +40,6 @@
   [
    "Other common poisons and antidotes",
    "Opioids: <b>naloxone</b> · Benzodiazepines: flumazenil (rarely; seizure risk) · Warfarin: vitamin K · Heparin: protamine · β-blockers: glucagon · Digoxin: digoxin-specific antibody · Iron: desferrioxamine · Methanol and ethylene glycol: <b>fomepizole</b> or ethanol, dialysis · Tricyclics: <b>sodium bicarbonate</b> for wide QRS · Salicylates: urine alkalinisation, dialysis · Carbon monoxide: <b>100% oxygen</b>, saturation readings are falsely normal"
-  ],
-  [
-   "Snake bite",
-   "Local swelling, <b>bleeding</b> (gums, wounds: viper), neurotoxicity (ptosis, paralysis: cobra, mamba) · <b>20-minute whole blood clotting test (20WBCT)</b>: blood still liquid at 20 minutes = coagulopathy · Immobilise the limb; no tourniquet, cutting or sucking · <b>Antivenom</b> for systemic envenoming (coagulopathy, neurotoxicity, shock, AKI) or rapidly spreading swelling; adrenaline ready; repeat 20WBCT every 6 hours",
-   {
-    "tr": [
-     "Antivenom is not given for a bite without signs of envenoming"
-    ]
-   }
-  ],
-  [
-   "Scorpion sting",
-   "Severe local pain; autonomic storm in children: sweating, vomiting, hypertension, pulmonary oedema, myocarditis · Local anaesthetic for pain; <b>prazosin</b> for autonomic storm; antivenom where available"
   ]
  ]
 }

@@ -30,25 +30,6 @@
   [
    "Disseminated intravascular coagulation",
    "Causes: <b>sepsis</b>, obstetric (abruption, amniotic fluid embolism), trauma, malignancy (APL), snake bite · Low platelets, <b>prolonged PT and APTT</b>, <b>low fibrinogen</b>, <b>raised D-dimer</b>, fragments on film · Treatment: treat the cause; platelets, FFP and cryoprecipitate (fibrinogen under 150 mg/dL) only if bleeding"
-  ],
-  [
-   "Thrombophilia and antiphospholipid syndrome",
-   "Inherited: <b>factor V Leiden</b> (commonest), prothrombin gene mutation, protein C, protein S and antithrombin deficiency · <b>Antiphospholipid syndrome</b>: venous or arterial thrombosis, recurrent miscarriage; lupus anticoagulant, anticardiolipin, anti-β2-glycoprotein I; lifelong <b>warfarin</b> (DOACs avoided)",
-   {
-    "tr": [
-     "Warfarin skin necrosis in the first days points to protein C deficiency: start warfarin with heparin cover"
-    ]
-   }
-  ],
-  [
-   "Anticoagulant drugs",
-   "<b>Warfarin</b>: vitamin K antagonist; INR 2–3 (2.5–3.5 for mechanical mitral valves); many interactions (antibiotics, amiodarone) · High INR without bleeding: omit doses (oral vitamin K if INR over 8); major bleeding: <b>IV vitamin K 5–10 mg</b> and prothrombin complex concentrate (or FFP) · <b>Heparin</b>: unfractionated (APTT monitoring, reversed by protamine) or LMWH (enoxaparin; reduce in kidney failure) · <b>DOACs</b>: apixaban, rivaroxaban (factor Xa), dabigatran (thrombin; reversed by idarucizumab)",
-   {
-    "tr": [
-     "<b>Heparin-induced thrombocytopenia</b>: platelets fall over 50% at 5–10 days with new thrombosis: stop heparin, give a non-heparin anticoagulant",
-     "Warfarin is the usual local anticoagulant: regular INR checks and counselling"
-    ]
-   }
   ]
  ]
 }

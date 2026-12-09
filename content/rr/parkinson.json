@@ -1,0 +1,25 @@
+{
+ "lead": "Parkinson's disease is <b>degeneration of the dopamine neurons of the substantia nigra</b>: bradykinesia, rigidity and resting tremor.",
+ "f": [
+  [
+   "Clinical features and causes",
+   "Loss of dopaminergic neurons in the <b>substantia nigra</b> · <b>Bradykinesia</b> (essential), <b>rest tremor</b> (pill-rolling, asymmetrical), <b>rigidity</b> (cogwheel), postural instability (late) · Non-motor: loss of smell, constipation, depression, REM sleep disorder, dementia · Causes: idiopathic Parkinson's disease; <b>drugs</b> (haloperidol, metoclopramide); vascular (legs, symmetrical); Parkinson-plus (progressive supranuclear palsy: vertical gaze palsy and early falls; multiple system atrophy: autonomic failure)",
+   {
+    "tr": [
+     "Essential tremor: postural, bilateral, familial, head and voice, improves with alcohol; propranolol"
+    ]
+   }
+  ],
+  [
+   "Treatment of Parkinson's disease",
+   "<b>Levodopa with carbidopa or benserazide</b>: most effective; late problems: wearing-off, on–off, <b>dyskinesia</b> · Dopamine agonists (pramipexole, ropinirole): impulse-control disorders, sleepiness; MAO-B inhibitors (rasagiline); COMT inhibitors (entacapone) · Advanced: apomorphine, deep brain stimulation · Exercise and physiotherapy for all",
+   {
+    "tr": [
+     "Never stop levodopa suddenly (parkinsonism-hyperpyrexia syndrome): give doses on time, by nasogastric tube if needed",
+     "Avoid haloperidol and metoclopramide; use domperidone for nausea",
+     "Benzhexol is used locally for tremor but avoided in older patients"
+    ]
+   }
+  ]
+ ]
+}

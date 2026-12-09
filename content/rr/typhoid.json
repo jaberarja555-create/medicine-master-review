@@ -1,0 +1,31 @@
+{
+ "lead": "Enteric fever is <b>systemic infection with Salmonella Typhi or Paratyphi</b>, spread by contaminated food and water.",
+ "f": [
+  [
+   "Cause, clinical features and complications",
+   "<b>Salmonella Typhi and Paratyphi</b>, faeco-oral · Week 1: rising fever, headache, <b>relative bradycardia</b>, constipation · Week 2: <b>rose spots</b>, splenomegaly, coated tongue, diarrhoea, delirium · Week 3: complications · Complications: <b>intestinal perforation</b> and haemorrhage (terminal ileum, Peyer's patches), myocarditis, encephalopathy · Chronic carriers: gallbladder"
+  ],
+  [
+   "Diagnosis",
+   "<b>Blood culture</b> (week 1, best test); <b>bone marrow culture</b> (most sensitive, even after antibiotics); stool culture later · Leucopenia, raised liver enzymes",
+   {
+    "tr": [
+     "The <b>Widal test</b> is unreliable (false positives in endemic areas): it should not be used to diagnose typhoid"
+    ]
+   }
+  ],
+  [
+   "Treatment",
+   "Uncomplicated: <b>azithromycin 1 g on day 1, then 500 mg daily for 7 days</b> · Severe or complicated: <b>ceftriaxone 2 g IV daily for 10–14 days</b> · <b>Dexamethasone</b> for severe typhoid with delirium or shock · Perforation: surgery",
+   {
+    "tr": [
+     "Ciprofloxacin is used locally but resistance is common"
+    ]
+   }
+  ],
+  [
+   "Monitoring the response",
+   "Fever settles slowly over <b>4–6 days</b> even on the right antibiotic · New abdominal pain or a sudden fall in BP in week 2–3: perforation or bleeding"
+  ]
+ ]
+}

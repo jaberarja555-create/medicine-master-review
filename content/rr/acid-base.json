@@ -1,0 +1,19 @@
+{
+ "lead": "The arterial pH is kept at <b>7.35–7.45</b> by the lungs (carbon dioxide) and the kidneys (bicarbonate).",
+ "f": [
+  [
+   "Reading an arterial blood gas",
+   "Step 1 pH (acidaemia or alkalaemia) · Step 2 PaCO2 (respiratory) and bicarbonate (metabolic) · Step 3 compensation · Step 4 anion gap in metabolic acidosis · Expected PaCO2 in metabolic acidosis (Winter's formula) = 1.5 × bicarbonate + 8 (± 2) mmHg"
+  ],
+  [
+   "Causes of acid–base disorders",
+   "<b>High anion gap acidosis</b>: lactate, <b>ketoacidosis</b>, kidney failure, toxins (methanol, ethylene glycol, salicylate) · <b>Normal anion gap acidosis</b>: <b>diarrhoea</b>, renal tubular acidosis, acetazolamide, saline excess · Metabolic alkalosis: <b>vomiting</b>, diuretics, Conn's syndrome · Respiratory acidosis: hypoventilation · Respiratory alkalosis: anxiety, PE, early salicylate, pregnancy",
+   {
+    "tr": [
+     "Salicylate: early respiratory alkalosis then high anion gap acidosis",
+     "RTA type 1 and 2: low potassium; type 4: high potassium (diabetic kidney disease)"
+    ]
+   }
+  ]
+ ]
+}

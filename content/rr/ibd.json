@@ -1,8 +1,8 @@
 {
- "lead": "Inflammatory bowel disease (ulcerative colitis and Crohn's disease) is <b>chronic relapsing inflammation of the gut</b>; malabsorption is failure to absorb nutrients, most often from coeliac disease, pancreatic insufficiency and infection.",
+ "lead": "Inflammatory bowel disease is <b>chronic relapsing gut inflammation</b>: ulcerative colitis (colon, mucosa) and Crohn's disease (any part, whole wall).",
  "f": [
   [
-   "Crohn's disease versus ulcerative colitis",
+   "Crohn's disease and ulcerative colitis compared",
    "Crohn's: <b>mouth to anus</b> (terminal ileum commonest), <b>skip lesions</b>, transmural, <b>non-caseating granulomas</b>, fistulas, strictures, perianal disease; smoking worsens it · UC: <b>rectum upwards, continuous</b>, mucosal only, crypt abscesses, <b>goblet cell depletion</b>; bloody diarrhoea; smoking protects · Crohn's: cobblestone mucosa, string sign on barium · UC: lead-pipe colon, pseudopolyps",
    {
     "tr": [
@@ -39,30 +39,8 @@
    }
   ],
   [
-   "Colorectal cancer surveillance in IBD",
+   "Colorectal cancer surveillance",
    "Colonoscopy from <b>8 years</b> after onset of extensive colitis; yearly with primary sclerosing cholangitis"
-  ],
-  [
-   "Malabsorption: causes and features",
-   "Steatorrhoea (pale, bulky, floating stools), weight loss, bloating, anaemia (iron, folate, B12), bruising (vitamin K), osteomalacia (vitamin D) · Causes: <b>coeliac disease</b>, chronic pancreatitis, tropical sprue, giardiasis, Crohn's, bacterial overgrowth, short bowel, Whipple's disease"
-  ],
-  [
-   "Coeliac disease",
-   "Immune reaction to <b>gluten</b> (wheat, barley, rye); HLA-DQ2/DQ8 · Associations: <b>dermatitis herpetiformis</b>, type 1 diabetes, thyroid disease, IgA deficiency · Test: <b>IgA tissue transglutaminase</b> with total IgA, on a gluten-containing diet; confirm by <b>duodenal biopsy</b> (villous atrophy, crypt hyperplasia, intraepithelial lymphocytes) · Treatment: lifelong <b>gluten-free diet</b>; complications: enteropathy-associated T-cell lymphoma, hyposplenism",
-   {
-    "tr": [
-     "Negative tTG in IgA deficiency is a false negative; a gluten-free diet before testing makes results falsely normal"
-    ]
-   }
-  ],
-  [
-   "Irritable bowel syndrome (differential diagnosis)",
-   "Recurrent abdominal pain linked to defecation with change in stool form or frequency, for at least 3 months, without red flags",
-   {
-    "tr": [
-     "Red flags against IBS: age over 50, bleeding, weight loss, nocturnal diarrhoea, anaemia, raised calprotectin, family history of bowel cancer or IBD"
-    ]
-   }
   ]
  ]
 }

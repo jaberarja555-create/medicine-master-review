@@ -1,0 +1,18 @@
+{
+ "lead": "Multiple sclerosis is <b>autoimmune demyelination of the central nervous system</b>, with lesions separated in time and space.",
+ "f": [
+  [
+   "Clinical features",
+   "Young women; <b>optic neuritis</b> (painful visual loss, relative afferent pupillary defect), sensory symptoms, weakness, diplopia (<b>internuclear ophthalmoplegia</b>), ataxia, bladder symptoms · <b>Uhthoff's phenomenon</b> (worse with heat), <b>Lhermitte's sign</b> (electric shock on neck flexion) · Types: relapsing–remitting (commonest), secondary progressive, primary progressive"
+  ],
+  [
+   "Diagnosis and treatment",
+   "<b>McDonald criteria</b>: lesions disseminated in space and time; <b>MRI</b> (periventricular plaques); CSF <b>oligoclonal bands</b> · Acute relapse: <b>methylprednisolone</b> 500 mg–1 g daily for 3–5 days (shortens relapse, no long-term effect) · Disease-modifying: interferon-β, glatiramer, dimethyl fumarate, natalizumab, ocrelizumab · Symptoms: baclofen for spasticity, gabapentin, bladder care",
+   {
+    "tr": [
+     "Neuromyelitis optica (aquaporin-4 antibodies, long myelitis): MS drugs can worsen it"
+    ]
+   }
+  ]
+ ]
+}

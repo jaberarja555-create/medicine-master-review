@@ -1,0 +1,22 @@
+{
+ "lead": "Hypothyroidism is the <b>clinical state caused by too little thyroid hormone</b>, most often from Hashimoto's thyroiditis or iodine deficiency.",
+ "f": [
+  [
+   "Causes and clinical features",
+   "Causes: <b>Hashimoto's thyroiditis</b> (TPO antibodies), iodine deficiency (endemic goitre), after radioiodine or surgery, drugs (amiodarone, lithium), congenital · Tiredness, weight gain, cold intolerance, constipation, menorrhagia, depression, dry skin, hoarseness · Signs: bradycardia, <b>slow-relaxing reflexes</b>, dry hair, carpal tunnel syndrome, non-pitting oedema; raised cholesterol and CK, hyponatraemia, anaemia"
+  ],
+  [
+   "Treatment of hypothyroidism",
+   "<b>Levothyroxine</b> 1.6 µg/kg/day; start <b>25 µg</b> in the elderly or ischaemic heart disease · Check TSH <b>6–8 weeks</b> after each dose change; target TSH in the normal range · Pregnancy: increase the dose by about 30% as soon as pregnancy is confirmed"
+  ],
+  [
+   "Myxoedema coma",
+   "Hypothermia, coma, bradycardia, hypoventilation, hyponatraemia, hypoglycaemia; precipitated by infection, cold, sedatives · <b>IV hydrocortisone first</b>, then IV levothyroxine (or T3), passive rewarming, ventilation",
+   {
+    "tr": [
+     "Give hydrocortisone before thyroxine: thyroxine can precipitate an adrenal crisis"
+    ]
+   }
+  ]
+ ]
+}

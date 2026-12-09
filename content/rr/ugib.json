@@ -1,0 +1,21 @@
+{
+ "lead": "Upper GI bleeding is <b>bleeding from the oesophagus, stomach or duodenum</b>, shown by haematemesis or melaena.",
+ "f": [
+  [
+   "Causes and assessment",
+   "Causes: <b>peptic ulcer</b> (commonest), <b>varices</b>, Mallory–Weiss tear, oesophagitis, cancer · Haematemesis, coffee-ground vomit, <b>melaena</b>; raised urea out of proportion to creatinine · <b>Glasgow–Blatchford score</b> before endoscopy (0 = outpatient care); <b>Rockall score</b> after endoscopy (rebleeding and death)"
+  ],
+  [
+   "Management of upper GI bleeding",
+   "Resuscitation: two large cannulae, crystalloid; transfuse when <b>Hb under 7 g/dL</b> (under 8 with heart disease) · Endoscopy within <b>24 hours</b> (immediately after resuscitation if unstable) · Ulcer: endoscopic therapy (adrenaline injection with clips or thermal), then <b>high-dose PPI</b> after endoscopy; H. pylori eradication · Varices: <b>terlipressin</b> and <b>antibiotics</b> (ceftriaxone) before endoscopy, then <b>band ligation</b>; balloon tamponade (Sengstaken–Blakemore) as a bridge; TIPS for failure · Rebleeding after endoscopic therapy: repeat endoscopy, then interventional radiology or surgery",
+   {
+    "sc": [
+     "Haematemesis, huge spleen, firm left lobe and no stigmata in a farmer from an irrigated area → <b>variceal bleeding from schistosomal periportal fibrosis</b>"
+    ],
+    "tr": [
+     "A PPI before endoscopy is not required by guidelines; it is given after endoscopic therapy"
+    ]
+   }
+  ]
+ ]
+}

@@ -53,7 +53,7 @@ def chapter_css(no, c):
 # Topic references with their names (owner, 14 Nov 2026: "show the topic name with all of them"): a topic number used as a
 # cross-reference ("(10.1)", "see 9.4", "described in 2.2") is written "10.1 <topic title>" as a link (a.xr data-t, page set by app.js);
 # measurements (BMI below 18.5, ABPI over 1.3, 2.2–2.6 mmol/L) and figure numbers are left alone.
-XR_UNIT=r'\s*(?:or less|or more|or lower|or higher|=|mmol|mg|g\b|kg|cm|mm|mL|L\b|%|°|µ|ng|U\b|x\b|×|h\b|hours|days|weeks|years|mmHg|kPa|IU|/|–|-)'
+XR_UNIT=r'\s*(?:times|or less|or more|or lower|or higher|=|mmol|mg|g\b|kg|cm|mm|mL|L\b|%|°|µ|ng|U\b|x\b|×|h\b|hours|days|weeks|years|mmHg|kPa|IU|/|–|-)'
 XR_BAD=re.compile(r'(?:over|below|above|under|pH|ABPI|INR|BMI|Figure|Table|version|edition|to|than|activity|score|–|−|-|<|>|≥|≤|&gt;|&lt;|±|×|\d)\s*$',re.I)
 XR_GOOD=re.compile(r'(?:\bsee|\bin|\bat|\band|\bor|:|·|,)\s*$',re.I)
 def xrname(src, titles, own, log=None):
@@ -1006,13 +1006,21 @@ ICO = {
 }
 TICO = {'angina': 'heart', 'acs': 'heartpulse', 'heart-failure': 'heart', 'rheumatic-fever': 'joint', 'valvular': 'heart', 'endocarditis': 'virus',
         'arrhythmias': 'pulse', 'hypertension': 'gauge', 'cardiomyopathy': 'heart', 'pericardial': 'heart', 'aorta': 'aorta',
-        'airways': 'lungs', 'pneumonia': 'virus', 'pleura': 'lungs', 'pe': 'drop', 'ild': 'lungs', 'lung-cancer': 'lungs', 'resp-failure': 'gauge',
-        'diabetes': 'syringe', 'dm-emergencies': 'siren', 'thyroid': 'thyroid', 'pituitary': 'brain', 'adrenal': 'kidney', 'calcium': 'bone',
-        'upper-gi': 'stomach', 'hepatitis': 'liver', 'cirrhosis': 'liver', 'ibd': 'stomach', 'aki': 'kidney', 'ckd': 'kidney',
-        'glomerular': 'kidney', 'electrolytes': 'flask', 'stroke': 'brain', 'epilepsy': 'bolt', 'cns-infection': 'brain', 'spinal-cord': 'spine',
-        'neuromuscular': 'bolt', 'movement': 'brain', 'anaemia': 'drop', 'sickle': 'cells', 'bleeding': 'drop', 'haem-malignancy': 'cells',
-        'malaria': 'virus', 'tb': 'lungs', 'hiv': 'shield', 'kala-azar': 'virus', 'schisto': 'drop', 'fevers': 'thermo', 'ra': 'joint',
-        'sle': 'shield', 'spondylo': 'bone', 'vasculitis': 'drop', 'poisoning': 'poison', 'shock-sepsis': 'siren', 'osce-history': 'clip'}
+        'asthma': 'lungs', 'copd': 'lungs', 'pneumonia': 'virus', 'bronchiectasis': 'lungs', 'ild': 'lungs', 'sarcoidosis': 'lungs', 'pe': 'drop',
+        'pulm-htn': 'gauge', 'pleura': 'lungs', 'lung-cancer': 'lungs', 'resp-failure': 'gauge',
+        'diabetes': 'syringe', 'dm-emergencies': 'siren', 'hypoglycaemia': 'syringe', 'thyrotoxicosis': 'thyroid', 'hypothyroidism': 'thyroid',
+        'pituitary': 'brain', 'cushing': 'kidney', 'adrenal-insufficiency': 'kidney', 'endocrine-htn': 'gauge', 'calcium': 'bone',
+        'peptic': 'stomach', 'ugib': 'drop', 'jaundice': 'liver', 'hepatitis': 'virus', 'cirrhosis': 'liver', 'ibd': 'stomach', 'malabsorption': 'stomach',
+        'aki': 'kidney', 'ckd': 'kidney', 'nephrotic': 'kidney', 'glomerulonephritis': 'kidney', 'electrolytes': 'flask', 'acid-base': 'flask',
+        'stroke': 'brain', 'epilepsy': 'bolt', 'headache': 'brain', 'cns-infection': 'virus', 'spinal-cord': 'spine', 'neuropathy': 'bolt',
+        'neuromuscular': 'bolt', 'parkinson': 'brain', 'ms': 'brain', 'other-neuro': 'brain',
+        'anaemia': 'drop', 'haemolytic': 'cells', 'sickle': 'cells', 'thalassaemia': 'cells', 'bleeding': 'drop', 'thrombosis': 'drop',
+        'haem-malignancy': 'cells',
+        'malaria': 'virus', 'tb': 'lungs', 'hiv': 'shield', 'kala-azar': 'virus', 'schisto': 'drop', 'gi-infection': 'stomach', 'typhoid': 'thermo',
+        'brucellosis': 'thermo', 'viral-fevers': 'thermo', 'puo': 'thermo',
+        'joint-approach': 'joint', 'ra': 'joint', 'osteoarthritis': 'bone', 'sle': 'shield', 'ctd': 'shield', 'spa': 'bone', 'gout': 'joint',
+        'vasculitis': 'drop', 'poisoning': 'poison', 'envenomation': 'poison', 'shock': 'siren', 'sepsis': 'virus', 'anaphylaxis': 'siren',
+        'osce-history': 'clip'}
 CHICO = {1: 'heartpulse', 2: 'lungs', 3: 'thyroid', 4: 'liver', 5: 'kidney', 6: 'brain', 7: 'drop', 8: 'virus', 9: 'joint', 10: 'siren', 11: 'steth'}
 
 

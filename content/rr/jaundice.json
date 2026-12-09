@@ -1,0 +1,18 @@
+{
+ "lead": "Jaundice is <b>yellow skin and sclerae from a raised bilirubin</b>: pre-hepatic, hepatic or obstructive.",
+ "f": [
+  [
+   "Types of jaundice",
+   "<b>Pre-hepatic</b> (haemolysis, Gilbert's): unconjugated bilirubin, no bilirubin in urine, raised urobilinogen · <b>Hepatic</b>: hepatitis, cirrhosis, drugs; raised ALT and AST · <b>Post-hepatic</b> (obstructive): pale stools, dark urine, itching; raised ALP and GGT; dilated ducts on ultrasound",
+   {
+    "tr": [
+     "<b>Gilbert's syndrome</b>: mild unconjugated hyperbilirubinaemia with fasting or illness, normal enzymes: reassure"
+    ]
+   }
+  ],
+  [
+   "Investigation of jaundice",
+   "Liver tests, blood count and film (haemolysis), INR, albumin, <b>ultrasound</b> (dilated ducts mean obstruction) · Then viral serology, autoantibodies, MRCP, ERCP, CT or biopsy as indicated · Drugs: paracetamol, isoniazid, rifampicin, co-amoxiclav, valproate, methotrexate"
+  ]
+ ]
+}

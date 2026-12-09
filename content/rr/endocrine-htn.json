@@ -1,0 +1,22 @@
+{
+ "lead": "Endocrine hypertension is <b>high blood pressure caused by hormone excess</b>, above all primary hyperaldosteronism and phaeochromocytoma.",
+ "f": [
+  [
+   "Primary hyperaldosteronism (Conn's syndrome)",
+   "Commonest cause of secondary hypertension: bilateral adrenal hyperplasia or adenoma · Hypertension with <b>hypokalaemia</b> (often normal potassium), metabolic alkalosis · Screen: <b>aldosterone–renin ratio</b> (high); confirm by saline suppression; CT and adrenal vein sampling · Treatment: adenoma → laparoscopic adrenalectomy; hyperplasia → <b>spironolactone</b>"
+  ],
+  [
+   "Phaeochromocytoma",
+   "Catecholamine tumour (rule of 10s): episodic <b>headache, sweating, palpitations</b> with hypertension · Associations: MEN 2, von Hippel–Lindau, neurofibromatosis · Diagnosis: <b>plasma or urine metanephrines</b>, then CT or MRI · Treatment: <b>α-blocker (phenoxybenzamine) first</b>, then β-blocker, then surgery",
+   {
+    "tr": [
+     "Never give a β-blocker alone or first: unopposed α-vasoconstriction causes a hypertensive crisis"
+    ]
+   }
+  ],
+  [
+   "Adrenal incidentaloma",
+   "Check for hormone excess (dexamethasone suppression, metanephrines, aldosterone–renin ratio if hypertensive) · Remove if functioning or over 4 cm or with suspicious features"
+  ]
+ ]
+}

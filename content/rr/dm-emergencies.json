@@ -1,12 +1,12 @@
 {
- "lead": "The diabetic emergencies are <b>diabetic ketoacidosis (DKA)</b>, the <b>hyperosmolar hyperglycaemic state (HHS)</b> and <b>hypoglycaemia</b>; all are common causes of admission and death in diabetics.",
+ "lead": "The hyperglycaemic emergencies are <b>diabetic ketoacidosis</b> (no insulin, ketoacidosis) and the <b>hyperosmolar hyperglycaemic state</b> (severe dehydration, high osmolality).",
  "f": [
   [
-   "DKA: pathophysiology and precipitants",
+   "Pathophysiology and precipitating factors",
    "Absolute insulin lack → lipolysis and <b>ketone production</b> → metabolic acidosis; hyperglycaemia → osmotic diuresis and dehydration · Precipitants: <b>infection</b> (commonest), missed insulin, new type 1 diabetes, MI, pancreatitis, SGLT2 inhibitors"
   ],
   [
-   "DKA: clinical features and diagnosis",
+   "Clinical features and diagnosis of DKA",
    "Polyuria, vomiting, <b>abdominal pain</b>, dehydration, <b>Kussmaul breathing</b>, ketotic breath, drowsiness · Diagnosis: <b>ketones 3 mmol/L or more</b> (or urine 2+), <b>glucose over 200 mg/dL (11 mmol/L)</b> or known diabetes, <b>pH under 7.3 or bicarbonate under 15 mmol/L</b> · Severe: pH under 7.0, ketones over 6, bicarbonate under 5, potassium under 3.5, GCS under 12",
    {
     "tr": [
@@ -30,7 +30,7 @@
    "Hourly glucose and ketones; potassium at 1, 2 and then 4-hourly · Targets: ketones fall <b>0.5 mmol/L/hour</b>, glucose falls 54 mg/dL (3 mmol/L) per hour, bicarbonate rises 3 mmol/L/hour; otherwise increase insulin · Complications: <b>hypokalaemia</b> (commonest cause of death during treatment), hypoglycaemia, <b>cerebral oedema</b> (children: mannitol), fluid overload, aspiration, VTE"
   ],
   [
-   "Hyperosmolar hyperglycaemic state",
+   "Clinical features and diagnosis of HHS",
    "Older type 2 diabetics; develops over days; severe dehydration, confusion, seizures, thrombosis · Diagnosis: glucose <b>600 mg/dL (33 mmol/L) or more</b>, serum osmolality <b>320 mOsm/kg or more</b>, no significant ketosis (under 3) or acidosis · Osmolality = 2 × sodium + glucose (mmol/L) + urea (mmol/L)"
   ],
   [
@@ -39,26 +39,6 @@
    {
     "tr": [
      "HHS is not treated \"like DKA\": a fast fall in osmolality causes cerebral oedema and osmotic demyelination"
-    ]
-   }
-  ],
-  [
-   "Hypoglycaemia: causes and features",
-   "Glucose <b>under 70 mg/dL (4 mmol/L)</b>; severe if help is needed · Causes: insulin or sulfonylurea excess, missed meal, exercise, alcohol, kidney failure, adrenal insufficiency, insulinoma · Adrenergic (sweating, tremor, palpitations, hunger) then neuroglycopenic (confusion, fits, coma)",
-   {
-    "tr": [
-     "Check capillary glucose in every confused, fitting or unconscious patient",
-     "β-blockers and long diabetes hide the warning symptoms"
-    ]
-   }
-  ],
-  [
-   "Treatment of hypoglycaemia (JBDS)",
-   "Conscious: <b>15–20 g fast-acting carbohydrate</b> (glucose tablets, juice); recheck in 10–15 minutes, repeat up to 3 times, then a long-acting carbohydrate · Unconscious: <b>IV 10% glucose 150–200 mL</b> (or 20% 75–100 mL) over 15 minutes, or <b>glucagon 1 mg IM</b> · Sulfonylurea overdose: admit for prolonged infusion (long-lasting)",
-   {
-    "tr": [
-     "Glucagon fails in starvation, liver disease and alcohol excess",
-     "Recurrent hypoglycaemia in a diabetic whose control seems to \"improve\": think chronic kidney disease or adrenal insufficiency"
     ]
    }
   ]

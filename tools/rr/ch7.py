@@ -100,3 +100,6 @@ card('haem-malignancy', 'Haematological malignancies are <b>leukaemias</b> (marr
    tr=['Locally patients are referred to national cancer centres; imatinib often comes through support programmes']),
 ])
 print('ch7 done')
+
+import ch2_11_split
+ch2_11_split.run(7)

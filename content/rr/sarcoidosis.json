@@ -1,0 +1,18 @@
+{
+ "lead": "Sarcoidosis is a <b>multisystem disease of non-caseating granulomas</b>, mainly in the lungs and hilar nodes of young adults.",
+ "f": [
+  [
+   "Clinical features and investigations",
+   "Young adults; <b>non-caseating granulomas</b> · <b>Bilateral hilar lymphadenopathy</b>, erythema nodosum, uveitis, lupus pernio, parotid swelling, facial palsy, arrhythmias · <b>Löfgren syndrome</b>: fever, erythema nodosum, bilateral hilar nodes, arthralgia; good prognosis · Raised ACE and <b>calcium</b> (granulomas make vitamin D); biopsy confirms",
+   {
+    "tr": [
+     "Bilateral hilar nodes in a TB area: TB must always be excluded first"
+    ]
+   }
+  ],
+  [
+   "Treatment",
+   "Many resolve without treatment (stage I) · <b>Steroids</b> (prednisolone 20–40 mg) for progressive lung disease, hypercalcaemia, eye, heart or nervous system involvement · Steroid-sparing: methotrexate"
+  ]
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "lead": "Malabsorption is <b>failure to digest or absorb nutrients</b> in the small intestine, with steatorrhoea, weight loss and deficiencies.",
+ "f": [
+  [
+   "Causes and clinical features",
+   "Steatorrhoea (pale, bulky, floating stools), weight loss, bloating, anaemia (iron, folate, B12), bruising (vitamin K), osteomalacia (vitamin D) · Causes: <b>coeliac disease</b>, chronic pancreatitis, tropical sprue, giardiasis, Crohn's, bacterial overgrowth, short bowel, Whipple's disease"
+  ],
+  [
+   "Coeliac disease",
+   "Immune reaction to <b>gluten</b> (wheat, barley, rye); HLA-DQ2/DQ8 · Associations: <b>dermatitis herpetiformis</b>, type 1 diabetes, thyroid disease, IgA deficiency · Test: <b>IgA tissue transglutaminase</b> with total IgA, on a gluten-containing diet; confirm by <b>duodenal biopsy</b> (villous atrophy, crypt hyperplasia, intraepithelial lymphocytes) · Treatment: lifelong <b>gluten-free diet</b>; complications: enteropathy-associated T-cell lymphoma, hyposplenism",
+   {
+    "tr": [
+     "Negative tTG in IgA deficiency is a false negative; a gluten-free diet before testing makes results falsely normal"
+    ]
+   }
+  ],
+  [
+   "Irritable bowel syndrome",
+   "Recurrent abdominal pain linked to defecation with change in stool form or frequency, for at least 3 months, without red flags",
+   {
+    "tr": [
+     "Red flags against IBS: age over 50, bleeding, weight loss, nocturnal diarrhoea, anaemia, raised calprotectin, family history of bowel cancer or IBD"
+    ]
+   }
+  ]
+ ]
+}

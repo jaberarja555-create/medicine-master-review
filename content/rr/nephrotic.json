@@ -1,0 +1,27 @@
+{
+ "lead": "Nephrotic syndrome is <b>proteinuria over 3.5 g a day, albumin below 3 g/dL and oedema</b>, usually with high cholesterol.",
+ "f": [
+  [
+   "Nephrotic and nephritic syndromes compared",
+   "<b>Nephrotic</b>: proteinuria over <b>3.5 g/day</b> (protein–creatinine ratio over 3 g/g), albumin <b>under 3 g/dL</b>, <b>oedema</b>, hyperlipidaemia · <b>Nephritic</b>: <b>haematuria with red cell casts</b>, hypertension, oliguria, rising creatinine, mild proteinuria"
+  ],
+  [
+   "Causes of nephrotic syndrome",
+   "<b>Minimal change</b>: commonest in children; steroid responsive; NSAIDs, Hodgkin lymphoma · <b>Membranous</b>: commonest primary cause in adults (PLA2R antibodies); hepatitis B, malignancy, drugs · <b>FSGS</b>: HIV, obesity, heroin; often steroid resistant · Secondary: <b>diabetes</b>, amyloidosis, SLE",
+   {
+    "tr": [
+     "Tropical causes: <b>quartan malaria</b> (no response to antimalarials or steroids), hepatosplenic schistosomiasis, hepatitis B, HIV"
+    ]
+   }
+  ],
+  [
+   "Complications and management",
+   "<b>Thrombosis</b> (renal vein thrombosis, loss of antithrombin), infection (loss of immunoglobulins), hyperlipidaemia, AKI · Salt restriction, <b>loop diuretic</b>, <b>ACE inhibitor or ARB</b>, statin, anticoagulation if albumin is very low (membranous, under 2–2.5 g/dL) · Treat the cause: steroids for minimal change; rituximab or immunosuppression for membranous",
+   {
+    "tr": [
+     "A high-protein diet does not raise albumin and worsens proteinuria: give a normal protein intake"
+    ]
+   }
+  ]
+ ]
+}

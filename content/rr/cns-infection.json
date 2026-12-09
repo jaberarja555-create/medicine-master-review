@@ -1,23 +1,6 @@
 {
- "lead": "Headache is common and usually benign; <b>red flags</b> point to serious causes. CNS infections (bacterial and tuberculous meningitis, encephalitis, brain abscess) are emergencies that need treatment before every test is back.",
+ "lead": "Meningitis is <b>inflammation of the meninges</b>, encephalitis <b>inflammation of the brain</b>; bacterial meningitis needs antibiotics at once.",
  "f": [
-  [
-   "Red flags in headache",
-   "<b>Thunderclap</b> onset, new headache over 50, fever with neck stiffness, focal signs, papilloedema, worse lying or with coughing, cancer or HIV, jaw claudication"
-  ],
-  [
-   "Primary headaches",
-   "<b>Migraine</b>: unilateral throbbing, nausea, photophobia, aura; acute: NSAID or paracetamol with a <b>triptan</b> and antiemetic; prevention: <b>propranolol</b>, amitriptyline, topiramate · <b>Tension</b>: bilateral band-like; simple analgesia · <b>Cluster</b>: men, severe orbital pain with tearing and red eye, nightly bouts; <b>100% oxygen</b> and SC sumatriptan; verapamil prevention · <b>Trigeminal neuralgia</b>: electric-shock facial pain; <b>carbamazepine</b> · Medication-overuse headache: analgesics on 15 or more days a month",
-   {
-    "tr": [
-     "Triptans are contraindicated in ischaemic heart disease; the combined pill is avoided in migraine with aura"
-    ]
-   }
-  ],
-  [
-   "Raised intracranial pressure without a mass",
-   "<b>Idiopathic intracranial hypertension</b>: obese young women, headache, <b>papilloedema</b>, sixth nerve palsy; normal MRI, high opening pressure · Treatment: weight loss, <b>acetazolamide</b>, shunt or optic nerve sheath fenestration if vision fails"
-  ],
   [
    "Bacterial meningitis",
    "Organisms: <b>Neisseria meningitidis</b> (rash, epidemics in the meningitis belt), <b>Streptococcus pneumoniae</b>, Listeria (elderly, pregnant, immunosuppressed) · Fever, headache, <b>neck stiffness</b>, photophobia, confusion; <b>non-blanching petechial rash</b>; Kernig's and Brudzinski's signs · Treatment: <b>IV ceftriaxone 2 g 12-hourly</b> at once (add amoxicillin for Listeria), <b>dexamethasone 10 mg 6-hourly for 4 days</b> with or before the first antibiotic · CT before lumbar puncture only for focal signs, seizures, papilloedema or GCS under 12 · Contacts of meningococcal disease: <b>ciprofloxacin</b> single dose or rifampicin",

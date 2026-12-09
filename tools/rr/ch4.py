@@ -107,3 +107,6 @@ card('ibd', 'Inflammatory bowel disease (ulcerative colitis and Crohn\'s disease
    tr=['Red flags against IBS: age over 50, bleeding, weight loss, nocturnal diarrhoea, anaemia, raised calprotectin, family history of bowel cancer or IBD']),
 ])
 print('ch4 done')
+
+import ch2_11_split
+ch2_11_split.run(4)

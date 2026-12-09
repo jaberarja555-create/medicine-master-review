@@ -46,3 +46,6 @@ card('shock-sepsis', '<b>Shock</b> is acute circulatory failure with inadequate 
    tr=['Antihistamines and steroids are not first-line treatment', 'IV bolus adrenaline is for cardiac arrest or experts only']),
 ])
 print('ch10 done')
+
+import ch2_11_split
+ch2_11_split.run(10)

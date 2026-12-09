@@ -1,0 +1,36 @@
+{
+ "lead": "Dyspepsia is <b>upper abdominal pain or discomfort</b>; a peptic ulcer is a <b>break in the gastric or duodenal mucosa</b>, mainly from H. pylori or NSAIDs.",
+ "f": [
+  [
+   "Dyspepsia and alarm features",
+   "Alarm features needing urgent <b>endoscopy</b>: dysphagia, weight loss, GI bleeding or anaemia, persistent vomiting, epigastric mass, age 55 or over with new symptoms · Without alarm features: test and treat H. pylori, or a 4-week PPI trial"
+  ],
+  [
+   "Gastro-oesophageal reflux disease",
+   "Heartburn and regurgitation worse lying down and after meals; risk factors: obesity, hiatus hernia, smoking, pregnancy · Treatment: weight loss, raise the head of the bed, <b>PPI for 4–8 weeks</b> · Complications: oesophagitis, stricture, <b>Barrett's oesophagus</b> (adenocarcinoma risk)",
+   {
+    "tr": [
+     "Long-term PPIs cause low magnesium, B12 deficiency, C. difficile, pneumonia and fractures"
+    ]
+   }
+  ],
+  [
+   "Helicobacter pylori",
+   "Causes duodenal ulcer (90%), gastric ulcer, gastric cancer and <b>MALT lymphoma</b> · Tests: <b>urea breath test</b> or stool antigen (stop PPI 2 weeks and antibiotics 4 weeks before); biopsy urease test at endoscopy · Treatment for <b>14 days</b>: PPI + amoxicillin + clarithromycin (or metronidazole); bismuth quadruple therapy where resistance is high · <b>Test of cure</b> at least 4 weeks after treatment",
+   {
+    "tr": [
+     "Locally bismuth is often unavailable: 14-day PPI triple therapy with a test of cure"
+    ]
+   }
+  ],
+  [
+   "Peptic ulcer disease",
+   "Causes: <b>H. pylori</b> and <b>NSAIDs</b>; also smoking, stress (burns: Curling's ulcer; head injury: Cushing's ulcer) · Duodenal: pain relieved by eating, at night · Gastric: pain worse with eating, weight loss; biopsy and repeat endoscopy to exclude cancer · Complications: <b>bleeding</b> (commonest), perforation, gastric outlet obstruction",
+   {
+    "tr": [
+     "<b>Zollinger–Ellison</b>: multiple refractory ulcers with diarrhoea; very high fasting gastrin (stop PPI first); MEN 1"
+    ]
+   }
+  ]
+ ]
+}

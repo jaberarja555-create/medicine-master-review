@@ -1,0 +1,27 @@
+{
+ "lead": "Adrenal insufficiency is a <b>lack of cortisol</b>, with a lack of aldosterone too when the adrenals are destroyed (Addison's disease).",
+ "f": [
+  [
+   "Causes and clinical features",
+   "Primary (Addison's): <b>autoimmune</b> (commonest), <b>tuberculosis</b> (important locally), HIV, metastases, haemorrhage (Waterhouse–Friderichsen) · Secondary: <b>stopping long-term steroids</b>, pituitary disease · Fatigue, weight loss, vomiting, abdominal pain, postural hypotension, salt craving, <b>pigmentation</b> (palmar creases, buccal mucosa, scars) · <b>Hyponatraemia, hyperkalaemia</b>, hypoglycaemia, eosinophilia",
+   {
+    "tr": [
+     "Secondary insufficiency has no pigmentation (low ACTH) and no hyperkalaemia (aldosterone is controlled by renin)"
+    ]
+   }
+  ],
+  [
+   "Investigations and treatment",
+   "<b>Short Synacthen test</b>: peak cortisol at 30 minutes <b>below about 15–18 µg/dL (420–500 nmol/L)</b> · Low 9 am cortisol, high ACTH (primary), adrenal antibodies, CT adrenals · Treatment: <b>hydrocortisone</b> 15–25 mg/day in divided doses with <b>fludrocortisone</b> (primary); sick-day rules (double the dose), steroid card, injection kit"
+  ],
+  [
+   "Adrenal crisis",
+   "Shock, vomiting, abdominal pain, confusion · Treatment: <b>IV hydrocortisone 100 mg</b> at once (do not wait for results), then 200 mg/day; <b>0.9% saline</b> 1 L in the first hour; glucose; treat the cause",
+   {
+    "sc": [
+     "Collapse with hypotension, low sodium and high potassium in a patient on long-term prednisolone who stopped it → <b>adrenal crisis</b>: IV hydrocortisone"
+    ]
+   }
+  ]
+ ]
+}

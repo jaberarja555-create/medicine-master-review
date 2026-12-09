@@ -1,21 +1,8 @@
 {
- "lead": "Rheumatoid arthritis is a <b>chronic autoimmune symmetrical inflammatory polyarthritis</b> of small joints that destroys cartilage and bone if untreated; septic arthritis and osteoarthritis are the other main joint diseases.",
+ "lead": "Rheumatoid arthritis is a <b>chronic autoimmune synovitis</b>: symmetrical small-joint polyarthritis that erodes bone unless treated early.",
  "f": [
   [
-   "Approach to joint disease",
-   "Inflammatory: morning stiffness over 30 minutes, swelling, improves with activity · Mechanical: pain worse with use, short stiffness · Monoarthritis: <b>septic arthritis</b>, gout, pseudogout, trauma · Polyarthritis: RA, SLE, viral, psoriatic, reactive · Synovial fluid white cells: normal under 200, non-inflammatory under 2000, inflammatory 2000–50 000, <b>septic usually over 50 000</b>/mm³"
-  ],
-  [
-   "Septic arthritis",
-   "Hot, swollen, very painful joint with fever; <b>S. aureus</b> commonest, gonococcus in young sexually active adults, Salmonella in sickle cell disease · <b>Aspirate the joint before antibiotics</b>: Gram stain, culture, crystals; blood cultures · IV <b>flucloxacillin</b> (vancomycin for MRSA) for 2 weeks, then oral for about 4 weeks; joint washout",
-   {
-    "sc": [
-     "A single hot swollen knee with fever → <b>aspirate first</b> to exclude septic arthritis"
-    ]
-   }
-  ],
-  [
-   "Rheumatoid arthritis: clinical features",
+   "Clinical features",
    "Women, 30–50 years; symmetrical <b>MCP, PIP and wrist</b> joints (DIP spared), morning stiffness · Deformities: <b>ulnar deviation</b>, <b>swan-neck</b>, <b>boutonnière</b>, Z-thumb; atlanto-axial subluxation · Extra-articular: <b>nodules</b>, pulmonary fibrosis, pleural effusion (low glucose), scleritis, <b>Sjögren's</b>, vasculitis, anaemia, <b>Felty's syndrome</b> (splenomegaly and neutropenia), amyloidosis"
   ],
   [
@@ -23,7 +10,7 @@
    "<b>Anti-CCP</b> (most specific), <b>rheumatoid factor</b>, ESR, CRP · X-ray: soft-tissue swelling, <b>periarticular osteopenia</b>, <b>erosions</b>, joint space narrowing; ultrasound for early synovitis · <b>ACR/EULAR 2010</b> criteria: joints, serology, acute-phase reactants, duration (6 or more points of 10)"
   ],
   [
-   "Treatment of rheumatoid arthritis (EULAR 2022)",
+   "Treatment (EULAR 2022)",
    "Start a DMARD as soon as the diagnosis is made: <b>methotrexate 15 mg weekly</b>, rising to <b>25 mg weekly</b>, with <b>folic acid</b> · Short bridging steroids; alternatives: leflunomide, sulfasalazine, hydroxychloroquine · Target not reached in 3–6 months with poor prognostic factors: add a <b>biologic</b> (anti-TNF, tocilizumab, rituximab, abatacept) or JAK inhibitor · Screen for <b>TB and hepatitis B</b> before biologics",
    {
     "tr": [
@@ -35,10 +22,6 @@
   [
    "Monitoring the response",
    "Treat to target: <b>remission</b> or low disease activity (DAS28) within 6 months; review every 1–3 months · Methotrexate: blood count, liver tests and creatinine every 2–4 weeks at first, then every 3 months; side effects: <b>marrow suppression, hepatotoxicity, pneumonitis</b>, teratogenic · Hydroxychloroquine: <b>retinopathy</b> (yearly eye checks after 5 years) · Sulfasalazine: oligospermia, rash"
-  ],
-  [
-   "Osteoarthritis",
-   "Older age; <b>knees, hips, DIP (Heberden's nodes) and PIP (Bouchard's nodes)</b>, base of thumb · X-ray <b>LOSS</b>: loss of joint space, osteophytes, subchondral sclerosis, subchondral cysts · Treatment (NICE 2022): <b>exercise and weight loss</b>, topical NSAIDs for the knee, oral NSAIDs with PPI, intra-articular steroids, joint replacement"
   ]
  ]
 }

@@ -83,7 +83,7 @@ in everything": no "exam", "MCQ" or "expected answer" in the text; Rapid Review 
   `tools/ch1_structure.py` (already run; old ihd / myo-peri files removed). Rapid Review cards follow (`tools/rr/ch1_split.py`, called from ch1.py).
   Every chapter in book.json has an `intro`: a chapter without a chcover picture opens with a typographic page (build.py `chapter_cover`, class
   `chop`: big chapter number, intro, "In this chapter" with each topic's sub line; CSS "Medicine chapter opening page"). Contents shows no
-  tap-meaning marks (`.toc` in TSKIP). Other chapters: same treatment after the owner approves chapter 1.
+  tap-meaning marks (`.toc` in TSKIP). Chapters 2–10: same treatment (owner, 9 Dec 2026: "yes do that"), see below.
 - **Professional wording, no old guidelines (owner, 9 Dec 2026: "we should [not] say such things [as] Older local notes; use professional
   language", then "we don't need to say what older guideline or things no longer used: remove them; if local guidelines, just say local
   guideline"):** never write "older notes", "local notes", "local MCQs", "earlier guidelines gave …", "the earlier definition …", "no longer
@@ -110,3 +110,19 @@ in everything": no "exam", "MCQ" or "expected answer" in the text; Rapid Review 
   comparison table is never split; the last page of each topic has class `tend` and only it may end short (fillNb lets other pages open up
   to --ft 7 and --fgap 40). Rapid Review (paginate.js): every topic starts on a new page and is shared evenly over its pages; fillRq opens
   the lines and sections (CSS "Medicine Rapid Review" at the end of src/app.css).
+- **Textbook structure, chapters 2–10 (owner, 9 Dec 2026: "yes do that", after chapter 1):** 75 → 85 topics (book 667 pages). Joined topics
+  were split into one disease per topic (2 Asthma · COPD · Pneumonia · Bronchiectasis and Lung Abscess · ILD · Sarcoidosis · PE · Pulmonary
+  Hypertension · Diseases of the Pleura · Lung Cancer · Respiratory Failure; 3 Diabetes · Hyperglycaemic Emergencies · Hypoglycaemia ·
+  Thyrotoxicosis · Hypothyroidism · Pituitary · Cushing's · Adrenal Insufficiency · Endocrine Hypertension · Calcium; 4 Dyspepsia and Peptic
+  Ulcer · Upper GI Bleeding · Jaundice · Viral Hepatitis · Cirrhosis · IBD · Malabsorption; 5 AKI · CKD · Nephrotic Syndrome ·
+  Glomerulonephritis · Sodium and Potassium · Acid–Base; 6 Stroke and TIA · Epilepsy · Headache · CNS Infections · Spinal Cord · Peripheral
+  Neuropathy · Myasthenia and Myopathies · Parkinson's · MS · Other Neurological Disorders; 7 Anaemia · Haemolytic · Sickle Cell ·
+  Thalassaemia · Bleeding Disorders · Thrombophilia and Anticoagulants · Haematological Malignancies; 8 Malaria · TB · HIV · Kala-azar ·
+  Schistosomiasis · Dysentery and Intestinal Parasites · Enteric Fever · Brucellosis · Dengue and VHF · PUO; 9 Approach to Joint Disease and
+  Septic Arthritis · RA · Osteoarthritis · SLE · Systemic Sclerosis and Other CTD · Spondyloarthritis · Gout and Pseudogout · Vasculitis;
+  10 Poisoning · Snake Bite and Scorpion Sting · Shock · Sepsis · Anaphylaxis), with new opening paragraphs and part bands. Done by
+  `tools/ch2_11_structure.py` (reads the sources from commit 95155a2 through `restructure.REV`, so it can be re-run; `split_at` cuts one
+  section into several; a title used twice in a file is keyed "Title #2"). Rapid Review cards split by `tools/rr/ch2_11_split.py` (called at
+  the end of ch2.py … ch10.py). Free topics = first topic of each chapter. 67 cross-references renumbered; figure captions renumbered;
+  `tools/addfigs.py` rows point at the new topics (do not run addfigs without the extracted source folder). "N times" is never a topic
+  link (XR_UNIT). Mid-topic pages may now open to --ft 12 and --fgap 56 (fillNb) so pages end near the footer.

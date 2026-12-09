@@ -122,59 +122,91 @@
    "color": "#0e6e8c",
    "topics": [
     {
-     "id": "airways",
-     "title": "Asthma & COPD",
-     "sub": "Diagnosis · stepwise treatment · exacerbations",
-     "short": "Asthma & COPD",
+     "id": "asthma",
+     "title": "Asthma",
+     "sub": "Definition · diagnosis · control · stepwise treatment · acute severe asthma",
+     "short": "Asthma",
      "no": "2.1",
      "nb": true
     },
     {
-     "id": "pneumonia",
-     "title": "Pneumonia & Suppurative Lung Disease",
-     "sub": "CAP · HAP · CURB-65 · bronchiectasis · abscess",
-     "short": "Pneumonia",
+     "id": "copd",
+     "title": "Chronic Obstructive Pulmonary Disease",
+     "sub": "Definition · risk factors · investigations · stable treatment · exacerbations",
+     "short": "COPD",
      "no": "2.2",
      "nb": true
     },
     {
-     "id": "pleura",
-     "title": "Pleural Disease",
-     "sub": "Effusion · Light's criteria · pneumothorax",
-     "short": "Pleura",
+     "id": "pneumonia",
+     "title": "Pneumonia",
+     "sub": "Classification · organisms · CURB-65 · antibiotics · complications",
+     "short": "Pneumonia",
      "no": "2.3",
      "nb": true
     },
     {
-     "id": "pe",
-     "title": "Pulmonary Embolism & Pulmonary Hypertension",
-     "sub": "Wells · CTPA · anticoagulation",
-     "short": "PE",
+     "id": "bronchiectasis",
+     "title": "Bronchiectasis and Lung Abscess",
+     "sub": "Causes · clinical features · CT diagnosis · treatment · lung abscess",
+     "short": "Bronchiectasis",
      "no": "2.4",
      "nb": true
     },
     {
      "id": "ild",
-     "title": "Interstitial Lung Disease & Sarcoidosis",
-     "sub": "IPF · occupational · sarcoidosis",
+     "title": "Interstitial Lung Disease",
+     "sub": "Causes · idiopathic pulmonary fibrosis · occupational and drug-induced disease",
      "short": "ILD",
      "no": "2.5",
      "nb": true
     },
     {
-     "id": "lung-cancer",
-     "title": "Lung Cancer",
-     "sub": "Types · paraneoplastic syndromes · staging",
-     "short": "Lung cancer",
+     "id": "sarcoidosis",
+     "title": "Sarcoidosis",
+     "sub": "Clinical features · investigations · treatment",
+     "short": "Sarcoidosis",
      "no": "2.6",
      "nb": true
     },
     {
-     "id": "resp-failure",
-     "title": "Respiratory Failure & Oxygen Therapy",
-     "sub": "Type 1 and 2 · ABG · NIV",
-     "short": "Resp failure",
+     "id": "pe",
+     "title": "Pulmonary Embolism",
+     "sub": "Virchow's triad · clinical features · Wells score · imaging · anticoagulation",
+     "short": "PE",
      "no": "2.7",
+     "nb": true
+    },
+    {
+     "id": "pulm-htn",
+     "title": "Pulmonary Hypertension",
+     "sub": "Definition · classification · clinical features · treatment",
+     "short": "Pulmonary hypertension",
+     "no": "2.8",
+     "nb": true
+    },
+    {
+     "id": "pleura",
+     "title": "Diseases of the Pleura",
+     "sub": "Chest signs · pleural effusion · Light's criteria · pneumothorax · mesothelioma",
+     "short": "Pleura",
+     "no": "2.9",
+     "nb": true
+    },
+    {
+     "id": "lung-cancer",
+     "title": "Lung Cancer",
+     "sub": "Risk factors · types · clinical features · staging · treatment",
+     "short": "Lung cancer",
+     "no": "2.10",
+     "nb": true
+    },
+    {
+     "id": "resp-failure",
+     "title": "Respiratory Failure",
+     "sub": "Types · blood gases · oxygen · ventilation · ARDS · sleep apnoea",
+     "short": "Respiratory failure",
+     "no": "2.11",
      "nb": true
     }
    ],
@@ -189,49 +221,81 @@
     {
      "id": "diabetes",
      "title": "Diabetes Mellitus",
-     "sub": "Types · diagnosis · treatment · complications",
+     "sub": "Classification · diagnosis · targets · drugs · insulin · chronic complications",
      "short": "Diabetes",
      "no": "3.1",
      "nb": true
     },
     {
      "id": "dm-emergencies",
-     "title": "Diabetic Emergencies",
-     "sub": "DKA · HHS · hypoglycaemia",
-     "short": "DM emergencies",
+     "title": "Hyperglycaemic Emergencies",
+     "sub": "Diabetic ketoacidosis · hyperosmolar hyperglycaemic state",
+     "short": "DKA and HHS",
      "no": "3.2",
      "nb": true
     },
     {
-     "id": "thyroid",
-     "title": "Thyroid Disease",
-     "sub": "Thyrotoxicosis · hypothyroidism · thyroiditis",
-     "short": "Thyroid",
+     "id": "hypoglycaemia",
+     "title": "Hypoglycaemia",
+     "sub": "Definition · causes · features · treatment",
+     "short": "Hypoglycaemia",
      "no": "3.3",
+     "nb": true
+    },
+    {
+     "id": "thyrotoxicosis",
+     "title": "Thyrotoxicosis",
+     "sub": "Thyroid function tests · Graves' disease · treatment · eye disease · thyroid storm · thyroiditis",
+     "short": "Thyrotoxicosis",
+     "no": "3.4",
+     "nb": true
+    },
+    {
+     "id": "hypothyroidism",
+     "title": "Hypothyroidism",
+     "sub": "Causes · clinical features · thyroxine treatment · myxoedema coma",
+     "short": "Hypothyroidism",
+     "no": "3.5",
      "nb": true
     },
     {
      "id": "pituitary",
      "title": "Pituitary Disease",
-     "sub": "Prolactinoma · acromegaly · SIADH · DI",
+     "sub": "Pituitary tumours · prolactinoma · acromegaly · hypopituitarism · SIADH · diabetes insipidus",
      "short": "Pituitary",
-     "no": "3.4",
+     "no": "3.6",
      "nb": true
     },
     {
-     "id": "adrenal",
-     "title": "Adrenal Disease",
-     "sub": "Cushing · Addison · Conn · phaeochromocytoma",
-     "short": "Adrenal",
-     "no": "3.5",
+     "id": "cushing",
+     "title": "Cushing's Syndrome",
+     "sub": "Causes · clinical features · investigations · treatment",
+     "short": "Cushing's",
+     "no": "3.7",
+     "nb": true
+    },
+    {
+     "id": "adrenal-insufficiency",
+     "title": "Adrenal Insufficiency",
+     "sub": "Addison's disease · Synacthen test · replacement · adrenal crisis",
+     "short": "Adrenal insufficiency",
+     "no": "3.8",
+     "nb": true
+    },
+    {
+     "id": "endocrine-htn",
+     "title": "Endocrine Hypertension",
+     "sub": "Conn's syndrome · phaeochromocytoma · adrenal incidentaloma",
+     "short": "Endocrine hypertension",
+     "no": "3.9",
      "nb": true
     },
     {
      "id": "calcium",
-     "title": "Calcium & Parathyroid",
-     "sub": "Hyper- and hypocalcaemia",
+     "title": "Disorders of Calcium Metabolism",
+     "sub": "Hypercalcaemia · hypocalcaemia · hyperparathyroidism · osteoporosis · osteomalacia",
      "short": "Calcium",
-     "no": "3.6",
+     "no": "3.10",
      "nb": true
     }
    ],
@@ -244,35 +308,59 @@
    "color": "#8a5a00",
    "topics": [
     {
-     "id": "upper-gi",
-     "title": "Upper GI Disease & GI Bleeding",
-     "sub": "GERD · peptic ulcer · upper GI bleeding",
-     "short": "Upper GI",
+     "id": "peptic",
+     "title": "Dyspepsia and Peptic Ulcer Disease",
+     "sub": "Dyspepsia · GORD · Helicobacter pylori · peptic ulcer",
+     "short": "Peptic ulcer",
      "no": "4.1",
      "nb": true
     },
     {
-     "id": "hepatitis",
-     "title": "Jaundice & Viral Hepatitis",
-     "sub": "Approach to jaundice · hepatitis A–E",
-     "short": "Hepatitis",
+     "id": "ugib",
+     "title": "Upper Gastrointestinal Bleeding",
+     "sub": "Causes · risk scores · resuscitation · endoscopy · variceal bleeding",
+     "short": "GI bleeding",
      "no": "4.2",
      "nb": true
     },
     {
-     "id": "cirrhosis",
-     "title": "Chronic Liver Disease & Cirrhosis",
-     "sub": "Ascites · varices · encephalopathy · SBP",
-     "short": "Cirrhosis",
+     "id": "jaundice",
+     "title": "Jaundice",
+     "sub": "Pre-hepatic, hepatic and obstructive jaundice · investigation",
+     "short": "Jaundice",
      "no": "4.3",
      "nb": true
     },
     {
-     "id": "ibd",
-     "title": "Inflammatory Bowel Disease & Malabsorption",
-     "sub": "Crohn's · UC · coeliac disease",
-     "short": "IBD",
+     "id": "hepatitis",
+     "title": "Viral Hepatitis",
+     "sub": "Hepatitis A–E · hepatitis B serology and treatment · hepatitis C · acute liver failure",
+     "short": "Hepatitis",
      "no": "4.4",
+     "nb": true
+    },
+    {
+     "id": "cirrhosis",
+     "title": "Cirrhosis",
+     "sub": "Causes · clinical features · Child–Pugh · ascites · SBP · encephalopathy · varices",
+     "short": "Cirrhosis",
+     "no": "4.5",
+     "nb": true
+    },
+    {
+     "id": "ibd",
+     "title": "Inflammatory Bowel Disease",
+     "sub": "Crohn's disease and ulcerative colitis · investigations · treatment · surveillance",
+     "short": "IBD",
+     "no": "4.6",
+     "nb": true
+    },
+    {
+     "id": "malabsorption",
+     "title": "Malabsorption",
+     "sub": "Causes and features · coeliac disease · other causes · irritable bowel syndrome",
+     "short": "Malabsorption",
+     "no": "4.7",
      "nb": true
     }
    ],
@@ -287,7 +375,7 @@
     {
      "id": "aki",
      "title": "Acute Kidney Injury",
-     "sub": "Causes · assessment · dialysis indications",
+     "sub": "KDIGO staging · causes · assessment · management · hyperkalaemia · dialysis",
      "short": "AKI",
      "no": "5.1",
      "nb": true
@@ -295,25 +383,41 @@
     {
      "id": "ckd",
      "title": "Chronic Kidney Disease",
-     "sub": "Stages · complications · treatment",
+     "sub": "KDIGO staging · causes · features · slowing progression · complications · dialysis",
      "short": "CKD",
      "no": "5.2",
      "nb": true
     },
     {
-     "id": "glomerular",
-     "title": "Glomerular Disease",
-     "sub": "Nephrotic · nephritic · IgA · post-streptococcal",
-     "short": "Glomerular",
+     "id": "nephrotic",
+     "title": "Nephrotic Syndrome",
+     "sub": "Nephrotic and nephritic syndromes · causes · complications · management",
+     "short": "Nephrotic syndrome",
      "no": "5.3",
      "nb": true
     },
     {
-     "id": "electrolytes",
-     "title": "Electrolyte & Acid–Base Disorders",
-     "sub": "Na⁺ · K⁺ · blood gases",
-     "short": "Electrolytes",
+     "id": "glomerulonephritis",
+     "title": "Glomerulonephritis",
+     "sub": "Post-streptococcal GN · IgA nephropathy · RPGN · other types",
+     "short": "Glomerulonephritis",
      "no": "5.4",
+     "nb": true
+    },
+    {
+     "id": "electrolytes",
+     "title": "Disorders of Sodium and Potassium",
+     "sub": "Hyponatraemia · SIADH · hypernatraemia · hypokalaemia · hyperkalaemia",
+     "short": "Sodium and potassium",
+     "no": "5.5",
+     "nb": true
+    },
+    {
+     "id": "acid-base",
+     "title": "Acid–Base Disorders",
+     "sub": "Reading an arterial blood gas · anion gap · causes",
+     "short": "Acid–base",
+     "no": "5.6",
      "nb": true
     }
    ],
@@ -327,50 +431,82 @@
    "topics": [
     {
      "id": "stroke",
-     "title": "Stroke & TIA",
-     "sub": "Types · thrombolysis · prevention",
+     "title": "Stroke and Transient Ischaemic Attack",
+     "sub": "Types · arterial syndromes · thrombolysis · secondary prevention · haemorrhage",
      "short": "Stroke",
      "no": "6.1",
      "nb": true
     },
     {
      "id": "epilepsy",
-     "title": "Epilepsy & Status Epilepticus",
-     "sub": "Seizure types · drugs · status",
+     "title": "Epilepsy",
+     "sub": "Causes · ILAE classification · differential · drugs · status epilepticus",
      "short": "Epilepsy",
      "no": "6.2",
      "nb": true
     },
     {
-     "id": "cns-infection",
-     "title": "Headache & CNS Infections",
-     "sub": "Meningitis · encephalitis · migraine",
-     "short": "CNS infection",
+     "id": "headache",
+     "title": "Headache",
+     "sub": "Red flags · migraine · tension-type and cluster headache · idiopathic intracranial hypertension",
+     "short": "Headache",
      "no": "6.3",
      "nb": true
     },
     {
-     "id": "spinal-cord",
-     "title": "Spinal Cord Disorders",
-     "sub": "Compression · cord syndromes · MND",
-     "short": "Spinal cord",
+     "id": "cns-infection",
+     "title": "Infections of the Nervous System",
+     "sub": "Bacterial meningitis · CSF findings · tuberculous meningitis · encephalitis · brain abscess",
+     "short": "CNS infection",
      "no": "6.4",
      "nb": true
     },
     {
-     "id": "neuromuscular",
-     "title": "Peripheral Neuropathy & Neuromuscular Disease",
-     "sub": "GBS · myasthenia · myopathy",
-     "short": "Neuromuscular",
+     "id": "spinal-cord",
+     "title": "Diseases of the Spinal Cord",
+     "sub": "Localising a lesion · paraparesis · cord compression · myelopathies · motor neuron disease",
+     "short": "Spinal cord",
      "no": "6.5",
      "nb": true
     },
     {
-     "id": "movement",
-     "title": "Parkinsonism & Multiple Sclerosis",
-     "sub": "Parkinson's disease · MS",
-     "short": "Parkinson & MS",
+     "id": "neuropathy",
+     "title": "Peripheral Neuropathy",
+     "sub": "Locating weakness · causes of neuropathy · Guillain–Barré syndrome",
+     "short": "Neuropathy",
      "no": "6.6",
+     "nb": true
+    },
+    {
+     "id": "neuromuscular",
+     "title": "Myasthenia Gravis and Myopathies",
+     "sub": "Myasthenia gravis · crises · inflammatory and other myopathies",
+     "short": "Myasthenia and myopathy",
+     "no": "6.7",
+     "nb": true
+    },
+    {
+     "id": "parkinson",
+     "title": "Parkinson's Disease",
+     "sub": "Parkinsonism · causes · treatment",
+     "short": "Parkinson's",
+     "no": "6.8",
+     "nb": true
+    },
+    {
+     "id": "ms",
+     "title": "Multiple Sclerosis",
+     "sub": "Clinical features · courses · McDonald criteria · treatment",
+     "short": "MS",
+     "no": "6.9",
+     "nb": true
+    },
+    {
+     "id": "other-neuro",
+     "title": "Other Neurological Disorders",
+     "sub": "Bell's palsy · Wernicke's encephalopathy · cerebellar syndrome · dementia · subdural haematoma",
+     "short": "Other disorders",
+     "no": "6.10",
      "nb": true
     }
    ],
@@ -385,33 +521,57 @@
     {
      "id": "anaemia",
      "title": "Anaemia",
-     "sub": "Iron deficiency · megaloblastic · haemolytic",
+     "sub": "Approach by MCV · iron deficiency · megaloblastic anaemia · aplastic anaemia · transfusion",
      "short": "Anaemia",
      "no": "7.1",
      "nb": true
     },
     {
-     "id": "sickle",
-     "title": "Sickle Cell Disease & Thalassaemia",
-     "sub": "Crises · hydroxyurea · transfusion",
-     "short": "Sickle cell",
+     "id": "haemolytic",
+     "title": "Haemolytic Anaemia",
+     "sub": "Recognition of haemolysis · inherited and acquired causes",
+     "short": "Haemolysis",
      "no": "7.2",
      "nb": true
     },
     {
-     "id": "bleeding",
-     "title": "Bleeding & Thrombosis",
-     "sub": "Platelets · haemophilia · DIC · anticoagulants",
-     "short": "Bleeding",
+     "id": "sickle",
+     "title": "Sickle Cell Disease",
+     "sub": "Genetics · diagnosis · acute crises · chronic complications · long-term care",
+     "short": "Sickle cell",
      "no": "7.3",
      "nb": true
     },
     {
-     "id": "haem-malignancy",
-     "title": "Leukaemia, Lymphoma & Myeloma",
-     "sub": "Acute and chronic leukaemia · lymphoma · myeloma",
-     "short": "Malignancy",
+     "id": "thalassaemia",
+     "title": "Thalassaemia",
+     "sub": "Types · diagnosis · transfusion and iron chelation",
+     "short": "Thalassaemia",
      "no": "7.4",
+     "nb": true
+    },
+    {
+     "id": "bleeding",
+     "title": "Bleeding Disorders",
+     "sub": "Coagulation tests · thrombocytopenia · ITP · haemophilia · von Willebrand disease · DIC",
+     "short": "Bleeding",
+     "no": "7.5",
+     "nb": true
+    },
+    {
+     "id": "thrombosis",
+     "title": "Thrombophilia and Anticoagulant Therapy",
+     "sub": "Thrombophilia · antiphospholipid syndrome · heparin · warfarin · DOACs",
+     "short": "Thrombosis",
+     "no": "7.6",
+     "nb": true
+    },
+    {
+     "id": "haem-malignancy",
+     "title": "Haematological Malignancies",
+     "sub": "Leukaemia · lymphoma · myeloma · myeloproliferative neoplasms · emergencies",
+     "short": "Haematological cancer",
+     "no": "7.7",
      "nb": true
     }
    ],
@@ -426,7 +586,7 @@
     {
      "id": "malaria",
      "title": "Malaria",
-     "sub": "Falciparum · severe malaria · artesunate",
+     "sub": "Species · clinical features · diagnosis · severe malaria · treatment · prevention",
      "short": "Malaria",
      "no": "8.1",
      "nb": true
@@ -434,7 +594,7 @@
     {
      "id": "tb",
      "title": "Tuberculosis",
-     "sub": "Pulmonary and extrapulmonary TB · treatment",
+     "sub": "Pathogenesis · clinical features · investigations · treatment · prevention",
      "short": "TB",
      "no": "8.2",
      "nb": true
@@ -442,33 +602,65 @@
     {
      "id": "hiv",
      "title": "HIV Infection",
-     "sub": "Staging · opportunistic infections · ART",
+     "sub": "Virology · WHO stages · diagnosis · opportunistic infections · ART · prevention",
      "short": "HIV",
      "no": "8.3",
      "nb": true
     },
     {
      "id": "kala-azar",
-     "title": "Visceral Leishmaniasis (Kala-azar)",
-     "sub": "Diagnosis · SSG and paromomycin · PKDL",
+     "title": "Visceral Leishmaniasis",
+     "sub": "Transmission · clinical features · diagnosis · treatment · PKDL",
      "short": "Kala-azar",
      "no": "8.4",
      "nb": true
     },
     {
      "id": "schisto",
-     "title": "Schistosomiasis, Dysentery & Intestinal Worms",
-     "sub": "S. mansoni · S. haematobium · amoebiasis · worms",
-     "short": "Schisto",
+     "title": "Schistosomiasis",
+     "sub": "Life cycle · clinical stages · investigations · praziquantel",
+     "short": "Schistosomiasis",
      "no": "8.5",
      "nb": true
     },
     {
-     "id": "fevers",
-     "title": "Typhoid, Brucellosis & Viral Fevers",
-     "sub": "Enteric fever · brucella · dengue · VHF",
-     "short": "Fevers",
+     "id": "gi-infection",
+     "title": "Dysentery and Intestinal Parasites",
+     "sub": "Amoebic and bacillary dysentery · amoebic liver abscess · intestinal worms",
+     "short": "Dysentery",
      "no": "8.6",
+     "nb": true
+    },
+    {
+     "id": "typhoid",
+     "title": "Enteric Fever",
+     "sub": "Typhoid and paratyphoid fever · complications · diagnosis · treatment",
+     "short": "Typhoid",
+     "no": "8.7",
+     "nb": true
+    },
+    {
+     "id": "brucellosis",
+     "title": "Brucellosis",
+     "sub": "Transmission · clinical features · complications · diagnosis · treatment",
+     "short": "Brucellosis",
+     "no": "8.8",
+     "nb": true
+    },
+    {
+     "id": "viral-fevers",
+     "title": "Dengue and Viral Haemorrhagic Fevers",
+     "sub": "Dengue (WHO classification) · yellow fever · other viral fevers",
+     "short": "Viral fevers",
+     "no": "8.9",
+     "nb": true
+    },
+    {
+     "id": "puo",
+     "title": "Pyrexia of Unknown Origin",
+     "sub": "Definition · causes · stepwise assessment",
+     "short": "PUO",
+     "no": "8.10",
      "nb": true
     }
    ],
@@ -481,35 +673,67 @@
    "color": "#4b5320",
    "topics": [
     {
-     "id": "ra",
-     "title": "Rheumatoid Arthritis & Osteoarthritis",
-     "sub": "Criteria · DMARDs · osteoarthritis · septic arthritis",
-     "short": "RA",
+     "id": "joint-approach",
+     "title": "Approach to Joint Disease and Septic Arthritis",
+     "sub": "Patterns of joint involvement · synovial fluid · septic arthritis",
+     "short": "Joint disease",
      "no": "9.1",
      "nb": true
     },
     {
-     "id": "sle",
-     "title": "SLE & Connective Tissue Disease",
-     "sub": "SLE · scleroderma · Sjögren",
-     "short": "SLE",
+     "id": "ra",
+     "title": "Rheumatoid Arthritis",
+     "sub": "Clinical features · investigations · ACR/EULAR criteria · DMARDs",
+     "short": "RA",
      "no": "9.2",
      "nb": true
     },
     {
-     "id": "spondylo",
-     "title": "Spondyloarthropathies & Crystal Arthritis",
-     "sub": "Ankylosing spondylitis · gout · pseudogout",
-     "short": "SpA & gout",
+     "id": "osteoarthritis",
+     "title": "Osteoarthritis",
+     "sub": "Risk factors · joints affected · X-ray · treatment",
+     "short": "Osteoarthritis",
      "no": "9.3",
+     "nb": true
+    },
+    {
+     "id": "sle",
+     "title": "Systemic Lupus Erythematosus",
+     "sub": "Clinical features · antibodies · treatment · lupus nephritis · pregnancy",
+     "short": "SLE",
+     "no": "9.4",
+     "nb": true
+    },
+    {
+     "id": "ctd",
+     "title": "Systemic Sclerosis and Other Connective Tissue Diseases",
+     "sub": "Systemic sclerosis · Sjögren's syndrome · myositis · Raynaud's phenomenon",
+     "short": "Connective tissue",
+     "no": "9.5",
+     "nb": true
+    },
+    {
+     "id": "spa",
+     "title": "Spondyloarthritis",
+     "sub": "Common features · ankylosing spondylitis · psoriatic and reactive arthritis",
+     "short": "Spondyloarthritis",
+     "no": "9.6",
+     "nb": true
+    },
+    {
+     "id": "gout",
+     "title": "Gout and Pseudogout",
+     "sub": "Causes · clinical features · diagnosis · treatment · calcium pyrophosphate disease",
+     "short": "Gout",
+     "no": "9.7",
      "nb": true
     },
     {
      "id": "vasculitis",
      "title": "Vasculitis",
-     "sub": "Large · medium · small vessel",
+     "sub": "Classification · giant cell arteritis · Takayasu · PAN · ANCA vasculitis · Behçet's",
      "short": "Vasculitis",
-     "no": "9.4",
+     "no": "9.8",
      "nb": true
     }
    ],
@@ -523,18 +747,42 @@
    "topics": [
     {
      "id": "poisoning",
-     "title": "Poisoning & Envenomation",
-     "sub": "Organophosphate · paracetamol · snake bite",
+     "title": "Poisoning",
+     "sub": "General approach · toxidromes · organophosphates · hair dye · paracetamol · antidotes",
      "short": "Poisoning",
      "no": "10.1",
      "nb": true
     },
     {
-     "id": "shock-sepsis",
-     "title": "Shock, Sepsis & Anaphylaxis",
-     "sub": "Recognition · resuscitation · monitoring",
-     "short": "Shock",
+     "id": "envenomation",
+     "title": "Snake Bite and Scorpion Sting",
+     "sub": "Snake bite · antivenom · scorpion sting",
+     "short": "Envenomation",
      "no": "10.2",
+     "nb": true
+    },
+    {
+     "id": "shock",
+     "title": "Shock",
+     "sub": "Types of shock · general management",
+     "short": "Shock",
+     "no": "10.3",
+     "nb": true
+    },
+    {
+     "id": "sepsis",
+     "title": "Sepsis",
+     "sub": "Definitions · recognition · Surviving Sepsis Campaign · antibiotics · monitoring",
+     "short": "Sepsis",
+     "no": "10.4",
+     "nb": true
+    },
+    {
+     "id": "anaphylaxis",
+     "title": "Anaphylaxis",
+     "sub": "Triggers · clinical features · adrenaline · monitoring",
+     "short": "Anaphylaxis",
+     "no": "10.5",
      "nb": true
     }
    ],
@@ -595,14 +843,14 @@
  "access": {
   "free_topics": [
    "angina",
-   "airways",
+   "asthma",
    "diabetes",
-   "upper-gi",
+   "peptic",
    "aki",
    "stroke",
    "anaemia",
    "malaria",
-   "ra",
+   "joint-approach",
    "poisoning",
    "osce-history"
   ],

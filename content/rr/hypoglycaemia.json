@@ -1,0 +1,25 @@
+{
+ "lead": "Hypoglycaemia is a <b>blood glucose below 70 mg/dL (3.9 mmol/L)</b>, usually from insulin or a sulfonylurea.",
+ "f": [
+  [
+   "Definition, causes and clinical features",
+   "Glucose <b>under 70 mg/dL (4 mmol/L)</b>; severe if help is needed · Causes: insulin or sulfonylurea excess, missed meal, exercise, alcohol, kidney failure, adrenal insufficiency, insulinoma · Adrenergic (sweating, tremor, palpitations, hunger) then neuroglycopenic (confusion, fits, coma)",
+   {
+    "tr": [
+     "Check capillary glucose in every confused, fitting or unconscious patient",
+     "β-blockers and long diabetes hide the warning symptoms"
+    ]
+   }
+  ],
+  [
+   "Treatment of hypoglycaemia (JBDS)",
+   "Conscious: <b>15–20 g fast-acting carbohydrate</b> (glucose tablets, juice); recheck in 10–15 minutes, repeat up to 3 times, then a long-acting carbohydrate · Unconscious: <b>IV 10% glucose 150–200 mL</b> (or 20% 75–100 mL) over 15 minutes, or <b>glucagon 1 mg IM</b> · Sulfonylurea overdose: admit for prolonged infusion (long-lasting)",
+   {
+    "tr": [
+     "Glucagon fails in starvation, liver disease and alcohol excess",
+     "Recurrent hypoglycaemia in a diabetic whose control seems to \"improve\": think chronic kidney disease or adrenal insufficiency"
+    ]
+   }
+  ]
+ ]
+}
