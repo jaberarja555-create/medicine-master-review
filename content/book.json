@@ -373,7 +373,8 @@
      "title": "Bleeding & Thrombosis",
      "sub": "Platelets · haemophilia · DIC · anticoagulants",
      "short": "Bleeding",
-     "no": "7.3"
+     "no": "7.3",
+     "nb": true
     },
     {
      "id": "haem-malignancy",
