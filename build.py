@@ -755,9 +755,9 @@ def rq_card(t, d, chno):
         if not items:
             return ''
         if kind == 'sc':
-            lab = 'Exam scenario' + ('s' if len(items) > 1 else '')
+            lab = 'Clinical scenario' + ('s' if len(items) > 1 else '')
             return f'<div class="rqc rqcs"><div class="rqch"><span class="nbi">🩺</span>{lab}</div><ul>{"".join(fact(x) for x in items)}</ul></div>'
-        lab = 'Exam trap' + ('s' if len(items) > 1 else '')
+        lab = 'Pitfall' + ('s' if len(items) > 1 else '')
         return f'<div class="rqc rqct"><div class="rqch"><span class="nbi">⚠️</span>{lab}</div><ul>{"".join(fact(x) for x in items)}</ul></div>'
 
     groups = []
@@ -1039,8 +1039,8 @@ def contents_pages(book, rr_page):
                  f'<b>{ch["title"]}</b><span class="tpg">{len(w)} topic{"s" * (len(w) > 1)} · p {start}–{last}</span></div>'
                  f'<div class="tcg">{cells}</div></div></div>')
         blocks.append((80 + 32 * (-(-len(w) // 3) - 1) + (26 if part else 0), html_))
-    rr = (f'<div class="trr"><div class="tc" data-p="{rr_page}"><i>RR</i><span>Rapid review · an exam recap card for every topic: '
-          f'scenarios, key facts, numbers and exam traps, chapter by chapter</span><em>{rr_page}</em></div></div>')
+    rr = (f'<div class="trr"><div class="tc" data-p="{rr_page}"><i>RR</i><span>Rapid review · a summary of every topic: '
+          f'key facts, numbers, clinical scenarios and pitfalls, chapter by chapter</span><em>{rr_page}</em></div></div>')
     blocks.append((56, rr))
     total = sum(h for h, _ in blocks)  # share the chapters evenly over N_CONTENTS pages (each ≤ 960 px estimated)
     lim = max(total // N_CONTENTS, max(h for h, _ in blocks))
@@ -1343,7 +1343,7 @@ def build():
                     src = re.sub(r'(<div class="nbx \w+ nbxw"><span>(?:(?!</span>).)*</span><div>(?:(?!</div>).)*</div></div>\s*)<div class="nbx (\w+)">', r'\1<div class="nbx \2 nbxw">', src, flags=re.S)
                 # each callout label carries a small sign of its kind (owner, 13 Nov 2026: the round discs looked bad; "write Mnemonic,
                 # not Memory aid, with a symbol such as 💡")
-                NBI = {'exam point': '🎯', 'exam trap': '⚠️', 'exam traps': '⚠️', 'clinical caution': '🚩', 'key point': '🔑',
+                NBI = {'pitfall': '⚠️', 'pitfalls': '⚠️', 'key points': '🔑', 'next step in management': '👉', 'exam point': '🎯', 'exam trap': '⚠️', 'exam traps': '⚠️', 'clinical caution': '🚩', 'key point': '🔑',
                        'best next step': '👉', 'mnemonic': '💡', 'distinguishing features': '🔍', 'end-points of resuscitation': '✅', 'local practice': '🏥', 'local guideline': '🏥', 'sudanese practice': '🏥'}
                 src = re.sub(r'(<div class="nbx \w+(?: nbxw)?"><span>)(.*?)(</span>)',
                              lambda m: m.group(1) + f'<i class="nbi">{NBI.get(text(m.group(2)).strip().lower(), "📌")}</i>' + m.group(2) + m.group(3), src)
@@ -1382,7 +1382,7 @@ def build():
             continue
         if not rs:
             rr_ch = ch
-            rs.append(('title', '<h1 class="mzt rrh"><img class="rrlogo" src="img/logo3.webp" alt="">Rapid Review<small>Exam recap of every topic, chapter by chapter</small></h1>', True, 'Rapid Review', tps[0]))
+            rs.append(('title', '<h1 class="mzt rrh"><img class="rrlogo" src="img/logo3.webp" alt="">Rapid Review<small>Summary of every topic, chapter by chapter</small></h1>', True, 'Rapid Review', tps[0]))
         cv = f'<img src="img/chcover_{ch["no"]}.jpg" alt="">' if (CONTENT / 'img' / f'chcover_{ch["no"]}.jpg').exists() else ''
         rs.append(('rvb', f'<div class="rrb c{ch["no"]}">{cv}<div class="rcn"><small>Chapter</small>{ch["no"]}</div><div class="rct">{ch["title"]}</div></div>', False, 'Rapid Review', tps[0]))
         rs.extend(('rvt', r, w, 'Rapid Review', t) for (r, w), t in exam)

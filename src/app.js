@@ -761,7 +761,7 @@ function contentsHtml(){return META.contents.map(function(ch){
     if(!t.p)return '<div class="trow soon c'+ch.no+'"><span class="n">'+esc(t.no)+'</span><span class="l">'+esc(t.title)+'<small>Coming soon</small></span><span class="p"></span></div>';
     var tt=TOPICS.filter(function(x){return x.id===t.id})[0],ok=tt&&topicRead(tt)===tt.pages.length;
     return '<button class="trow c'+ch.no+'" type="button" data-p="'+t.p+'"><span class="n">'+esc(t.no)+'</span><span class="l">'+esc(t.title)+'<small>'+esc(t.sub||'')+'</small></span><span class="p'+(ok?' ok':'')+'">'+(ok?'✓ ':'')+'p '+t.p+'</span></button>'}).join('')}).join('')+
-  '<button class="trow rr" type="button" data-p="'+META.rr+'"><span class="n">RR</span><span class="l">Rapid review<small>Exam recap card of every topic</small></span><span class="p">p '+META.rr+'</span></button>'}
+  '<button class="trow rr" type="button" data-p="'+META.rr+'"><span class="n">RR</span><span class="l">Rapid review<small>Summary of every topic</small></span><span class="p">p '+META.rr+'</span></button>'}
 /* Contents as a side panel, like the bookmarks panel of Adobe Reader (owner, Nov 2026): chapters in their colours, tap a chapter
    to open its topics, tap a topic to go there; the chapter and topic being read are open and marked */
 var TDOPEN={};
@@ -792,7 +792,7 @@ function tocDrawer(){var cur=tocCur(),cs=META.contents,curCh=null,curT=null;
       ls+='<div class="tdrrb" style="--tc:'+(ch.color||'#1f4e8c')+'"><div class="tdrrc"><span class="tdn">'+ch.no+'</span>'+esc(ch.title)+'</div>'+its.map(function(q){
         return '<button type="button" class="tdi'+(inRR&&q[0].no===curR?' cur':'')+'" data-tp="'+q[1]+'"><span class="tdin">'+esc(q[0].no)+'</span><span class="tdl">'+esc(q[0].title)+'</span><span class="tdp">'+q[1]+'</span></button>'}).join('')+'</div>'});
     h+='<div class="tdch tdrrg'+(TDOPEN.rr?' open':'')+(inRR?' cur':'')+'" style="--tc:#0e2547"><button type="button" class="tdhd" data-tch="rr"><span class="tdn">RR</span><span class="tdt">Rapid review'+
-      '<small>Exam recap of every topic · p '+META.rr+'</small></span><svg class="tdv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button><div class="tdls">'+ls+'</div></div>'}
+      '<small>Summary of every topic · p '+META.rr+'</small></span><svg class="tdv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button><div class="tdls">'+ls+'</div></div>'}
   var d=$('tocDr');if(!d){d=document.createElement('div');d.id='tocDr';d.className='tocdr';d.hidden=true;document.body.appendChild(d);
     d.addEventListener('click',function(e){if(e.target===d||e.target.closest('#tdX')){closeToc();return}
       var c=e.target.closest('[data-tch]');if(c){var n=c.dataset.tch,box=c.parentNode;TDOPEN[n]=TDOPEN[n]?0:1;box.classList.toggle('open',!!TDOPEN[n]);return}
