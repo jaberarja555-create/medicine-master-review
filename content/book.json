@@ -381,7 +381,8 @@
      "title": "Leukaemia, Lymphoma & Myeloma",
      "sub": "Acute and chronic leukaemia · lymphoma · myeloma",
      "short": "Malignancy",
-     "no": "7.4"
+     "no": "7.4",
+     "nb": true
     }
    ]
   },
