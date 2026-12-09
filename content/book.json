@@ -197,14 +197,16 @@
      "title": "Adrenal Disease",
      "sub": "Cushing · Addison · Conn · phaeochromocytoma",
      "short": "Adrenal",
-     "no": "3.5"
+     "no": "3.5",
+     "nb": true
     },
     {
      "id": "calcium",
      "title": "Calcium & Parathyroid",
      "sub": "Hyper- and hypocalcaemia",
      "short": "Calcium",
-     "no": "3.6"
+     "no": "3.6",
+     "nb": true
     }
    ]
   },
