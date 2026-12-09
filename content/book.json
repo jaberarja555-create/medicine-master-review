@@ -325,7 +325,8 @@
      "title": "Spinal Cord Disorders",
      "sub": "Compression · cord syndromes · MND",
      "short": "Spinal cord",
-     "no": "6.4"
+     "no": "6.4",
+     "nb": true
     },
     {
      "id": "neuromuscular",
