@@ -273,14 +273,30 @@ def nb_tidy(src):
         if len(cells) < 2:
             return m.group(0)
         out = m.group(0)
+        # Medicine (owner, 9 Dec 2026: "disorganized text"): in a comparison table (3+ columns) the cells of one row are laid out alike: when
+        # one cell shows its points one per line, so does every other cell of that row that holds two or more points
+        def pts(c):
+            ps = [x.strip() for x in split_top(c, '; ')]
+            if len(ps) < 3 or len(text(c)) < 90:
+                ps = sentences(c)
+                if len(ps) < 2 or len(text(c)) < 140:
+                    return None
+            return ps
+        cmp_ = len(cells) >= 3 and any(k and not re.search(r'<(ul|ol|br|table|div)\b', c) and pts(c) for k, (a, c, z) in enumerate(cells))
         for k, (a, c, z) in enumerate(cells):
             if k == 0 or re.search(r'<(ul|ol|br|table|div)\b', c):
                 continue
-            ps = [x.strip() for x in split_top(c, '; ')]
-            if len(ps) < 3 or len(text(c)) < 90:
-                ps = sentences(c)   # or two or more long sentences: one per line
-                if len(ps) < 2 or len(text(c)) < 140:
-                    continue
+            ps = pts(c)
+            if not ps and cmp_:
+                ps = [x.strip() for x in split_top(c, '; ')]
+                if len(ps) < 2:
+                    ps = sentences(c)
+                    if len(ps) < 2:
+                        continue
+            elif not ps:
+                continue
+            if len(ps) == len(split_top(c, '; ')) and not re.search(r'[.!?](?:</\w+>)*\s*\S.*\.\s*$', text(ps[-1])):
+                ps[-1] = re.sub(r'\.((?:</\w+>)*)\s*$', r'\1', ps[-1])   # points (not sentences): no full stop after the last one only
             new = a + '<span class="nbcl">' + '</span><span class="nbcl">'.join(cap1(x) for x in ps) + '</span>' + z
             ln = sorted(len(text(x)) for x in ps)
             if len(cells) == 2 and len(ps) >= 5 and ln[-1] <= 50 and ln[len(ln) // 2] <= 26:   # Medicine (Dec 2026): short points run in two columns
@@ -480,7 +496,7 @@ def nb_split(body):
                 ncol = len(re.findall(r'<th', hd.group(3))) if hd else 0
                 # owner, 15 Nov 2026 (text 13 pt everywhere): a comparison table that would fill most of a page may now continue on the next
                 # page too (header shown again), otherwise it cannot fit at the larger size
-                big = hd and len(rows) >= 2 and tab_h(tb, ncol) > 200   # Medicine (Dec 2026): tall tables of few long rows were unbreakable blocks that left big gaps
+                big = hd and len(rows) >= 2 and tab_h(tb, ncol) > (560 if (ncol >= 3 or re.search(r'<th>\s*</th>', hd.group(3))) else 200)   # owner, 9 Dec 2026: a short comparison table stays whole   # Medicine (Dec 2026): tall tables of few long rows were unbreakable blocks that left big gaps
                 if hd and ((len(rows) >= 4 and ncol <= 3 and not re.search(r'<th>\s*</th>', hd.group(3))) or big):
                     op, cg, th = hd.group(1), hd.group(2) or '', hd.group(3)
                     grp = [[r] for r in rows]   # Medicine (Dec 2026): any row boundary may be a page break (paginate.js charges for it)
@@ -1527,6 +1543,7 @@ def build():
     topic_pages = {}
     # where each Rapid Review card starts (owner, 15 Nov 2026: "the contents bar should have the Rapid Review's sub-chapters to move fast")
     rr_topics = [[m, it[4]] for it in paged if len(it) > 5 and it[5] == 'rr' for m in re.findall(r'<div class="rqh"><span class="rvn">([\d.]+)</span>', it[3])]
+    TLAST = {}
     for item in paged:
         if item[0] == 'rrcover':
             _, ch, n = item
@@ -1548,6 +1565,8 @@ def build():
         ch, t0, sub, body, n, key, tids = item
         pid = f'p{n}'
         html_pages.append(mosaic_page(book, ch, sub, body, n, pid, key, t0))
+        if sub != 'Rapid Review':
+            TLAST[t0['id']] = len(html_pages) - 1   # last page of each topic (class tend: only that page may end short)
         meta_pages.append({'id': pid, 'label': f'{t0["no"]} · {text(sub)}', 'topic': t0['id'], 'ch': ch['no'], **({'ex': 1} if sub == 'Rapid Review' else {})})
         for tid in tids:
             topic_pages.setdefault(tid, []).append(pid)
@@ -1660,6 +1679,8 @@ def build():
             return s
         h = hashlib.sha1(s.encode()).hexdigest()[:10]
         return s.replace('<section', '<section data-h="%s"' % h + (' data-fl="%s"' % fl[h] if h in fl else ''), 1)
+    for k_ in TLAST.values():
+        html_pages[k_] = html_pages[k_].replace('class="page mz ', 'class="page mz tend ', 1)
     html_pages = [_mark(s) for s in html_pages]
     meta['flcss'] = flcss
     page = (SRC / 'shell.html').read_text()

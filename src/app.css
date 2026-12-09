@@ -3600,3 +3600,12 @@ html:not([data-lang=en]) .fp[lang=en],html[data-lang=en] .fp[lang=ar]{display:no
 .fpimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .page:has(>.fp.fpimg) .ftr{display:none}
 /* fp:end */
+
+/* Medicine textbook tables (owner, 9 Dec 2026: "not like textbook design … bad empty space and disorganized text"): columns keep the
+   widths the author set (label column) and share the rest equally, so a comparison table no longer gives one column a sliver and the other
+   a wide empty space; a split table lines up on both pages; text after a table and a titled table get clear space. */
+html .page.mz.nb table.nbtab{table-layout:fixed}
+html .page.mz.nb table.nbtab td,html .page.mz.nb table.nbtab th{overflow-wrap:break-word;hyphens:auto}
+html .page.mz.nb table.nbtab+p,html .page.mz.nb table.nbtab+ul,html .page.mz.nb table.nbtab+ol{margin-top:calc(12px + var(--ft,0)*1px)}
+html .page.mz.nb table.nbtab+h4{margin-top:calc(16px + var(--ft,0)*1.2px)}
+html .page.mz.nb h4+table.nbtab{margin-top:0}
