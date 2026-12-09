@@ -1,0 +1,218 @@
+[
+[
+"Definition",
+"What creatinine rise defines AKI within 48 hours (KDIGO)?",
+"0.3 mg/dL (26.5 µmol/L) or more.",
+1
+],
+[
+"Definition",
+"What urine output defines AKI?",
+"Below 0.5 mL/kg/h for 6 hours.",
+1
+],
+[
+"Definition",
+"What defines stage 3 AKI?",
+"Creatinine 3 times baseline or 4.0 mg/dL, dialysis, or anuria for 12 hours.",
+2
+],
+[
+"Definition",
+"What is the difference between azotaemia and uraemia?",
+"Uraemia is azotaemia with symptoms.",
+1
+],
+[
+"Definition",
+"Name three causes of a high urea without kidney failure.",
+"Upper GI bleeding, high protein intake, steroids, catabolic states.",
+2
+],
+[
+"Causes",
+"What is the commonest group of causes of AKI?",
+"Pre-renal (about 70%).",
+1
+],
+[
+"Causes",
+"Name three drug groups that reduce glomerular pressure.",
+"NSAIDs, ACE inhibitors, ARBs.",
+1
+],
+[
+"Causes",
+"Name four causes of acute tubular necrosis.",
+"Prolonged hypoperfusion, sepsis, aminoglycosides, contrast, rhabdomyolysis.",
+1
+],
+[
+"Causes",
+"Name three drugs causing acute interstitial nephritis.",
+"Penicillins, NSAIDs, PPIs.",
+2
+],
+[
+"Causes",
+"Which local poisoning causes airway oedema and rhabdomyolysis?",
+"Hair dye (paraphenylenediamine).",
+2
+],
+[
+"Pre-renal vs ATN",
+"What is the urine sodium in pre-renal AKI?",
+"Below 20 mmol/L.",
+1
+],
+[
+"Pre-renal vs ATN",
+"What FENa suggests pre-renal AKI?",
+"Below 1%.",
+1
+],
+[
+"Pre-renal vs ATN",
+"What casts are seen in ATN?",
+"Muddy-brown granular casts.",
+1
+],
+[
+"Pre-renal vs ATN",
+"Which drugs make FENa unreliable?",
+"Diuretics.",
+2
+],
+[
+"Pre-renal vs ATN",
+"What urea:creatinine ratio suggests pre-renal AKI?",
+"Over 20:1 (mg/dL).",
+2
+],
+[
+"Assessment",
+"When should a kidney ultrasound be done in AKI?",
+"Within 24 hours.",
+2
+],
+[
+"Assessment",
+"What does dipstick blood without red cells on microscopy suggest?",
+"Myoglobin or haemoglobin.",
+2
+],
+[
+"Assessment",
+"Name three features suggesting chronic rather than acute kidney disease.",
+"Small kidneys under 9 cm, anaemia, high phosphate with high PTH.",
+2
+],
+[
+"Management",
+"What fluid bolus is given in hypovolaemic AKI?",
+"500 mL crystalloid over 15 minutes (250 mL if heart failure possible).",
+1
+],
+[
+"Management",
+"Name four drugs to stop in AKI.",
+"NSAIDs, ACE inhibitors, ARBs, diuretics, metformin.",
+1
+],
+[
+"Management",
+"Does furosemide treat AKI?",
+"No; only for fluid overload.",
+2
+],
+[
+"Management",
+"What happens in the polyuric phase of AKI recovery?",
+"Large losses of water, sodium and potassium; replace them.",
+2
+],
+[
+"Hyperkalaemia",
+"What potassium is severe hyperkalaemia?",
+"6.5 mmol/L or more (or any level with ECG changes).",
+1
+],
+[
+"Hyperkalaemia",
+"What is the first ECG sign of hyperkalaemia?",
+"Tall tented T waves.",
+1
+],
+[
+"Hyperkalaemia",
+"What dose of calcium gluconate is given for hyperkalaemia?",
+"10% calcium gluconate 30 mL over 10 minutes.",
+2
+],
+[
+"Hyperkalaemia",
+"Does calcium gluconate lower potassium?",
+"No; it stabilises the heart muscle only.",
+1
+],
+[
+"Hyperkalaemia",
+"What insulin-glucose dose shifts potassium?",
+"10 units soluble insulin with 25 g glucose IV.",
+1
+],
+[
+"Hyperkalaemia",
+"How much does insulin-glucose lower potassium?",
+"About 1 mmol/L.",
+2
+],
+[
+"Hyperkalaemia",
+"What is pseudohyperkalaemia?",
+"A false high from a haemolysed or delayed sample.",
+2
+],
+[
+"Dialysis",
+"What are the indications for urgent dialysis (AEIOU)?",
+"Acidosis, Electrolytes (K), Intoxication, Overload, Uraemia.",
+1
+],
+[
+"Dialysis",
+"Name four dialysable poisons.",
+"Lithium, salicylates, methanol, ethylene glycol.",
+2
+],
+[
+"Special causes",
+"What CK level is typical of rhabdomyolysis?",
+"Over 5 times normal, often over 10 000 U/L.",
+2
+],
+[
+"Special causes",
+"What urine output is the aim in rhabdomyolysis?",
+"About 200–300 mL/h.",
+3
+],
+[
+"Special causes",
+"When does contrast AKI appear?",
+"48–72 hours after contrast.",
+2
+],
+[
+"Special causes",
+"Name three features of acute interstitial nephritis.",
+"Fever, rash, eosinophilia (white cell casts).",
+2
+],
+[
+"Special causes",
+"Should antibiotics be given in E. coli O157 HUS?",
+"No.",
+2
+]
+]

@@ -1,0 +1,92 @@
+[
+{
+"q": "A 6-year-old has generalised oedema, heavy proteinuria and normal BP and complement. The likely biopsy finding is:",
+"o": [
+"Tram-track membrane",
+"Foot process effacement on electron microscopy",
+"Subepithelial humps",
+"Mesangial IgA",
+"Crescents"
+],
+"a": 1,
+"e": "Minimal change disease: normal light microscopy, foot process effacement.",
+"k": "podocyte foot process effacement",
+"s": "new",
+"d": 1
+},
+{
+"q": "An adult with nephrotic syndrome has positive anti-PLA2R antibodies. The diagnosis is:",
+"o": [
+"Primary membranous nephropathy",
+"IgA nephropathy",
+"Amyloidosis",
+"FSGS",
+"Minimal change"
+],
+"a": 0,
+"e": "Anti-PLA2R in 70% of primary membranous nephropathy.",
+"k": "anti-PLA2R antibodies",
+"s": "new",
+"d": 2
+},
+{
+"q": "A nephrotic patient with albumin 1.8 g/dL suddenly develops left loin pain and haematuria. The likely cause is:",
+"o": [
+"Renal vein thrombosis",
+"Pyelonephritis",
+"Papillary necrosis",
+"Renal stone",
+"Renal infarct from AF"
+],
+"a": 0,
+"e": "Hypercoagulability from loss of antithrombin III; membranous most at risk.",
+"k": "renal vein thrombosis",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with long-standing bronchiectasis develops nephrotic syndrome with large kidneys. The likely cause is:",
+"o": [
+"Amyloidosis",
+"Alport syndrome",
+"IgA nephropathy",
+"Post-streptococcal GN",
+"Minimal change"
+],
+"a": 0,
+"e": "AA amyloidosis from chronic inflammation; Congo red stain.",
+"k": "Amyloidosis",
+"s": "new",
+"d": 2
+},
+{
+"q": "Nephrotic syndrome in a man with chronic hepatitis B is most likely due to:",
+"o": [
+"Membranous nephropathy",
+"Anti-GBM disease",
+"Minimal change",
+"Thin membrane disease",
+"Alport syndrome"
+],
+"a": 0,
+"e": "Hepatitis B causes membranous nephropathy.",
+"k": "hepatitis B (membranous)",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which statement about nephrotic syndrome is correct?",
+"o": [
+"Infections are rare",
+"A high-protein diet raises albumin",
+"Hypertension is required for diagnosis",
+"Haematuria with red cell casts is typical",
+"Hyperlipidaemia is common"
+],
+"a": 4,
+"e": "The liver makes more lipoproteins; high protein intake worsens proteinuria.",
+"k": "Hyperlipidaemia",
+"s": "new",
+"d": 1
+}
+]

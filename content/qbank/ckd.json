@@ -1,0 +1,122 @@
+[
+{
+"q": "A diabetic with eGFR 48 and urine ACR 450 mg/g. Which combination best slows progression?",
+"o": [
+"High-protein diet",
+"β-blocker",
+"ACE inhibitor plus SGLT2 inhibitor",
+"Amlodipine alone",
+"Furosemide"
+],
+"a": 2,
+"e": "ACE inhibitor or ARB for albuminuria plus an SGLT2 inhibitor (finerenone in diabetic disease).",
+"k": "SGLT2 inhibitor",
+"s": "new",
+"d": 1
+},
+{
+"q": "A CKD patient starts ramipril; creatinine rises from 1.8 to 2.1 mg/dL (17%), potassium 5.2. The action is:",
+"o": [
+"Stop ramipril",
+"Start dialysis",
+"Halve the dose",
+"Add spironolactone",
+"Continue ramipril"
+],
+"a": 4,
+"e": "A rise up to 30% is accepted; stop if higher or potassium over 6.",
+"k": "up to 30% after starting is accepted",
+"s": "new",
+"d": 2
+},
+{
+"q": "A dialysis patient has calcium 11.2 mg/dL, phosphate high and PTH very high. The diagnosis is:",
+"o": [
+"Milk-alkali syndrome",
+"Vitamin D toxicity",
+"Secondary hyperparathyroidism",
+"Tertiary hyperparathyroidism",
+"Primary hyperparathyroidism"
+],
+"a": 3,
+"e": "High calcium after years of dialysis = autonomous glands (tertiary).",
+"k": "tertiary hyperparathyroidism",
+"s": "new",
+"d": 2
+},
+{
+"q": "A CKD stage 4 patient has Hb 8.5 g/dL, ferritin 60 ng/mL. The first treatment is:",
+"o": [
+"Erythropoietin",
+"Blood transfusion",
+"Iron (often IV)",
+"Vitamin B12",
+"Folic acid"
+],
+"a": 2,
+"e": "Replace iron first, then erythropoietin.",
+"k": "Replace iron first",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 35-year-old has haematuria, hypertension, palpable bilateral flank masses and a mother on dialysis. The likely diagnosis is:",
+"o": [
+"Wilms tumour",
+"Amyloidosis",
+"Adult polycystic kidney disease",
+"Hydronephrosis",
+"Renal cell carcinoma"
+],
+"a": 2,
+"e": "Autosomal dominant polycystic kidney disease: large kidneys, haematuria, hypertension.",
+"k": "Adult polycystic kidney disease",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which CKD patient is likely to have SMALL kidneys on ultrasound?",
+"o": [
+"Polycystic disease",
+"Diabetic kidney disease",
+"Amyloidosis",
+"Hypertensive nephrosclerosis",
+"HIV nephropathy"
+],
+"a": 3,
+"e": "Most causes give small kidneys; diabetes, amyloid, polycystic, HIV, myeloma and obstruction keep size.",
+"k": "small kidneys",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient becomes confused with headache during his first haemodialysis session. The likely cause is:",
+"o": [
+"Hyperkalaemia",
+"Stroke",
+"Hypoglycaemia",
+"Air embolism",
+"Dialysis disequilibrium syndrome"
+],
+"a": 4,
+"e": "Disequilibrium: cerebral oedema from rapid urea removal at the first sessions.",
+"k": "disequilibrium syndrome",
+"s": "new",
+"d": 2
+},
+{
+"q": "A peritoneal dialysis patient has abdominal pain and cloudy effluent. Treatment is:",
+"o": [
+"Oral antifungals",
+"Laparotomy",
+"Intraperitoneal antibiotics",
+"Remove the catheter at once",
+"Stop dialysis"
+],
+"a": 2,
+"e": "PD peritonitis: cloudy fluid, intraperitoneal antibiotics.",
+"k": "intraperitoneal antibiotics",
+"s": "new",
+"d": 2
+}
+]

@@ -1,0 +1,116 @@
+[
+[
+"Normal values",
+"What is the normal arterial pH?",
+"7.35–7.45.",
+1
+],
+[
+"Normal values",
+"What is the normal PaCO₂?",
+"35–45 mmHg (4.7–6.0 kPa).",
+1
+],
+[
+"Normal values",
+"What is the normal bicarbonate?",
+"22–26 mmol/L.",
+1
+],
+[
+"Normal values",
+"What is the normal anion gap?",
+"8–12 mmol/L.",
+1
+],
+[
+"ABG reading",
+"How is the anion gap calculated?",
+"Na − (Cl + HCO₃).",
+1
+],
+[
+"ABG reading",
+"How is the anion gap corrected for albumin?",
+"Add 2.5 mmol/L per 1 g/dL fall in albumin below 4.",
+3
+],
+[
+"ABG reading",
+"What is Winter's formula?",
+"Expected PaCO₂ = 1.5 × HCO₃ + 8 (± 2).",
+2
+],
+[
+"ABG reading",
+"What does a PaCO₂ above Winter's formula mean?",
+"A second, respiratory acidosis.",
+3
+],
+[
+"ABG reading",
+"Does compensation over-correct the pH?",
+"Never.",
+2
+],
+[
+"Causes",
+"Name four causes of high anion gap acidosis.",
+"Lactic acidosis, ketoacidosis, kidney failure, toxins (methanol, ethylene glycol, salicylate).",
+1
+],
+[
+"Causes",
+"Name three causes of normal anion gap acidosis.",
+"Diarrhoea, renal tubular acidosis, acetazolamide, large volumes of saline.",
+1
+],
+[
+"Causes",
+"What causes metabolic alkalosis in vomiting?",
+"Loss of acid with low chloride and potassium.",
+1
+],
+[
+"Causes",
+"Name four causes of respiratory acidosis.",
+"COPD, opioid overdose, Guillain–Barré, myasthenia, chest wall disease.",
+1
+],
+[
+"Causes",
+"Name four causes of respiratory alkalosis.",
+"Anxiety, PE, early asthma, pregnancy, high altitude.",
+1
+],
+[
+"Causes",
+"What is the acid–base pattern of salicylate poisoning?",
+"Early respiratory alkalosis then high anion gap metabolic acidosis.",
+2
+],
+[
+"Causes",
+"Which poisonings give a high osmolar gap?",
+"Methanol and ethylene glycol.",
+2
+],
+[
+"RTA",
+"What are the features of type 1 (distal) RTA?",
+"Hypokalaemia, urine pH over 5.5, kidney stones.",
+2
+],
+[
+"RTA",
+"Which RTA has hyperkalaemia?",
+"Type 4 (hypoaldosteronism; diabetic kidney disease).",
+2
+],
+[
+"RTA",
+"Which RTA is linked to Fanconi syndrome?",
+"Type 2 (proximal).",
+3
+]
+]

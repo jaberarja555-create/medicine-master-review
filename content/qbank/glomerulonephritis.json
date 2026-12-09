@@ -1,0 +1,107 @@
+[
+{
+"q": "A 9-year-old has cola-coloured urine and periorbital oedema 2 weeks after a sore throat. BP 150/95, C3 low. The diagnosis is:",
+"o": [
+"IgA nephropathy",
+"Minimal change disease",
+"HSP",
+"Post-streptococcal GN",
+"Alport syndrome"
+],
+"a": 3,
+"e": "Haematuria 1–3 weeks after the throat infection with low C3.",
+"k": "Post-streptococcal glomerulonephritis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 22-year-old man has visible haematuria the day after a sore throat. Complement normal. Similar episodes before. The diagnosis is:",
+"o": [
+"Anti-GBM disease",
+"Renal stone",
+"IgA nephropathy",
+"Post-streptococcal GN",
+"Lupus nephritis"
+],
+"a": 2,
+"e": "Synpharyngitic haematuria, normal C3, recurrent: IgA nephropathy.",
+"k": "IgA nephropathy",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man has haemoptysis and creatinine rising over a week. Biopsy shows linear IgG along the basement membrane. Treatment includes:",
+"o": [
+"Steroids alone",
+"Plasma exchange, steroids and cyclophosphamide",
+"Dialysis alone",
+"ACE inhibitor alone",
+"Penicillin"
+],
+"a": 1,
+"e": "Goodpasture (anti-GBM) disease: plasma exchange with immunosuppression.",
+"k": "plasma exchange for anti-GBM disease",
+"s": "new",
+"d": 2
+},
+{
+"q": "A young man has haematuria, hearing loss and an uncle on dialysis. The likely diagnosis is:",
+"o": [
+"IgA nephropathy",
+"Fabry disease",
+"Thin basement membrane disease",
+"Polycystic kidney disease",
+"Alport syndrome"
+],
+"a": 4,
+"e": "X-linked type IV collagen defect: haematuria, deafness, eye lesions.",
+"k": "Alport syndrome",
+"s": "new",
+"d": 2
+},
+{
+"q": "A child has purpura on the buttocks and legs, knee pain, colicky abdominal pain and haematuria. The diagnosis is:",
+"o": [
+"ITP",
+"SLE",
+"HUS",
+"IgA vasculitis (Henoch–Schönlein)",
+"Meningococcal sepsis"
+],
+"a": 3,
+"e": "Palpable purpura, arthritis, abdominal pain and nephritis = IgA vasculitis.",
+"k": "Henoch–Schönlein purpura",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with RPGN has pauci-immune crescents and positive MPO-ANCA. The diagnosis is:",
+"o": [
+"IgA nephropathy",
+"PSGN",
+"Microscopic polyangiitis",
+"Goodpasture syndrome",
+"Lupus nephritis"
+],
+"a": 2,
+"e": "Pauci-immune crescentic GN with MPO-ANCA: microscopic polyangiitis (PR3 for GPA).",
+"k": "ANCA (PR3, MPO)",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient presents with haemoptysis, rapidly rising creatinine and active urine sediment. The best immediate step is:",
+"o": [
+"Bronchoscopy first",
+"Wait for biopsy",
+"Start antibiotics only",
+"Oral prednisolone next week",
+"Send ANCA and anti-GBM and give IV methylprednisolone"
+],
+"a": 4,
+"e": "Pulmonary–renal syndrome: treat without waiting for results.",
+"k": "without waiting",
+"s": "new",
+"d": 3
+}
+]

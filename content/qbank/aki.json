@@ -1,0 +1,122 @@
+[
+{
+"q": "A man with vomiting for 3 days has creatinine 2.4 mg/dL, urine sodium 10 mmol/L and FENa 0.4%. The type of AKI is:",
+"o": [
+"Post-renal",
+"Interstitial nephritis",
+"Glomerulonephritis",
+"Acute tubular necrosis",
+"Pre-renal"
+],
+"a": 4,
+"e": "Low urine sodium and FENa below 1%: tubules are conserving sodium (pre-renal).",
+"k": "Below 1%",
+"s": "new",
+"d": 1
+},
+{
+"q": "Potassium 7.1 mmol/L with peaked T waves and wide QRS. The FIRST drug is:",
+"o": [
+"Insulin and glucose",
+"Furosemide",
+"Calcium resonium",
+"IV calcium gluconate",
+"Salbutamol"
+],
+"a": 3,
+"e": "Calcium protects the heart first; then shift and remove potassium.",
+"k": "Protect the heart",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man found after lying on the floor for 2 days has dark urine, dipstick blood +++ but no red cells on microscopy. The diagnosis is:",
+"o": [
+"Haemolytic uraemic syndrome",
+"Rhabdomyolysis",
+"Glomerulonephritis",
+"Interstitial nephritis",
+"Renal stone"
+],
+"a": 1,
+"e": "Myoglobin gives a positive blood dipstick without red cells; CK is very high.",
+"k": "Rhabdomyolysis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman develops fever, rash, eosinophilia and AKI 10 days after starting amoxicillin. The diagnosis is:",
+"o": [
+"Post-streptococcal GN",
+"ATN",
+"Acute interstitial nephritis",
+"Pre-renal AKI",
+"Contrast nephropathy"
+],
+"a": 2,
+"e": "Drug-induced interstitial nephritis: stop the drug; steroids if no recovery.",
+"k": "Acute interstitial nephritis",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which is NOT an indication for urgent dialysis?",
+"o": [
+"Creatinine 3.0 mg/dL alone",
+"Refractory hyperkalaemia",
+"Uraemic pericarditis",
+"Methanol poisoning",
+"Pulmonary oedema resistant to diuretics"
+],
+"a": 0,
+"e": "A creatinine value alone is not an indication; acidosis, potassium, intoxication, overload and uraemic complications are.",
+"k": "Indications for urgent dialysis",
+"s": "new",
+"d": 2
+},
+{
+"q": "A child develops bloody diarrhoea, then pallor, low platelets and AKI. The film shows fragmented red cells. The diagnosis is:",
+"o": [
+"ITP",
+"Malaria",
+"TTP",
+"DIC",
+"Haemolytic uraemic syndrome"
+],
+"a": 4,
+"e": "HUS after E. coli O157: supportive care and dialysis, no antibiotics.",
+"k": "Haemolytic uraemic syndrome",
+"s": "new",
+"d": 2
+},
+{
+"q": "An elderly man with AKI has a palpable bladder. The first step is:",
+"o": [
+"Urinary catheter",
+"Dialysis",
+"Renal biopsy",
+"IV furosemide",
+"CT with contrast"
+],
+"a": 0,
+"e": "Relieve post-renal obstruction with a catheter.",
+"k": "Relieve obstruction",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with oliguric AKI is given IV furosemide 80 mg. What is true?",
+"o": [
+"It prevents dialysis",
+"It speeds kidney recovery",
+"It must be given with dopamine",
+"It treats ATN",
+"It may raise urine volume but does not improve recovery"
+],
+"a": 4,
+"e": "Furosemide is for fluid overload only; renal-dose dopamine is of no benefit.",
+"k": "Furosemide does not treat AKI",
+"s": "new",
+"d": 2
+}
+]

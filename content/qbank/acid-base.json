@@ -1,0 +1,107 @@
+[
+{
+"q": "pH 7.21, PaCO₂ 28 mmHg, HCO₃ 11 mmol/L, Na 140, Cl 104. The disorder is:",
+"o": [
+"High anion gap metabolic acidosis",
+"Respiratory alkalosis",
+"Metabolic alkalosis",
+"Respiratory acidosis",
+"Normal anion gap metabolic acidosis"
+],
+"a": 0,
+"e": "Anion gap 140 − (104 + 11) = 25: high anion gap metabolic acidosis with respiratory compensation.",
+"k": "High anion gap metabolic acidosis",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with profuse diarrhoea has pH 7.28, HCO₃ 14, Na 138, Cl 114. The disorder is:",
+"o": [
+"Metabolic alkalosis",
+"Normal anion gap (hyperchloraemic) acidosis",
+"Lactic acidosis",
+"Respiratory acidosis",
+"High anion gap acidosis"
+],
+"a": 1,
+"e": "Anion gap 10: normal; bicarbonate lost in stool.",
+"k": "Normal anion gap (hyperchloraemic) metabolic acidosis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man with pyloric obstruction and repeated vomiting has pH 7.52, HCO₃ 36. Chloride and potassium are low. The disorder is:",
+"o": [
+"Respiratory alkalosis",
+"Metabolic alkalosis",
+"Mixed acidosis",
+"Metabolic acidosis",
+"Respiratory acidosis"
+],
+"a": 1,
+"e": "Loss of gastric acid: hypochloraemic, hypokalaemic metabolic alkalosis.",
+"k": "Metabolic alkalosis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A drowsy heroin user has pH 7.22, PaCO₂ 70 mmHg, HCO₃ 27. The disorder is:",
+"o": [
+"Chronic respiratory acidosis",
+"Metabolic alkalosis",
+"Metabolic acidosis",
+"Respiratory alkalosis",
+"Acute respiratory acidosis"
+],
+"a": 4,
+"e": "Hypoventilation from opioids; bicarbonate not yet raised (acute).",
+"k": "opioid or sedative overdose",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with metabolic acidosis has HCO₃ 12 mmol/L. By Winter's formula, the expected PaCO₂ is about:",
+"o": [
+"18 mmHg",
+"50 mmHg",
+"40 mmHg",
+"26 mmHg",
+"35 mmHg"
+],
+"a": 3,
+"e": "1.5 × 12 + 8 = 26 (± 2) mmHg.",
+"k": "Winter's formula",
+"s": "new",
+"d": 2
+},
+{
+"q": "An aspirin overdose patient first shows which acid–base change?",
+"o": [
+"Respiratory alkalosis",
+"No change",
+"Respiratory acidosis",
+"Normal anion gap acidosis",
+"Metabolic alkalosis"
+],
+"a": 0,
+"e": "Salicylates stimulate breathing first; metabolic acidosis follows.",
+"k": "early respiratory alkalosis",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient has normal anion gap acidosis, potassium 2.9, urine pH 6.5 and kidney stones. The diagnosis is:",
+"o": [
+"Type 4 RTA",
+"Diabetic ketoacidosis",
+"Lactic acidosis",
+"Conn's syndrome",
+"Type 1 (distal) RTA"
+],
+"a": 4,
+"e": "Distal RTA: cannot acidify urine (pH over 5.5), hypokalaemia, stones.",
+"k": "type 1 (distal)",
+"s": "new",
+"d": 3
+}
+]

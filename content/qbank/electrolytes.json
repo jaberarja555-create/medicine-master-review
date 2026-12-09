@@ -1,0 +1,107 @@
+[
+{
+"q": "A man with small cell lung cancer has sodium 122 mmol/L, serum osmolality 255, urine osmolality 450, urine sodium 50, euvolaemic. The first treatment is:",
+"o": [
+"Hydrocortisone",
+"Furosemide alone",
+"Fluid restriction",
+"0.9% saline",
+"3% saline"
+],
+"a": 2,
+"e": "SIADH: fluid restriction first; saline may worsen it.",
+"k": "fluid restriction (500–1000 mL a day) first",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman with sodium 112 mmol/L is having seizures. The treatment is:",
+"o": [
+"Tolvaptan",
+"Desmopressin",
+"0.9% saline 1 L",
+"Fluid restriction",
+"3% saline 150 mL over 20 minutes"
+],
+"a": 4,
+"e": "Severe symptoms: hypertonic saline bolus, repeated until sodium rises 5 mmol/L.",
+"k": "3% hypertonic saline 150 mL IV",
+"s": "new",
+"d": 1
+},
+{
+"q": "Sodium 110 mmol/L is corrected to 132 in 24 hours. Three days later the patient cannot speak or swallow and has quadriparesis. The cause is:",
+"o": [
+"Stroke",
+"Osmotic demyelination syndrome",
+"Wernicke's encephalopathy",
+"Guillain–Barré",
+"Hypoglycaemia"
+],
+"a": 1,
+"e": "Correction over 10 mmol/L in 24 hours causes osmotic demyelination 2–6 days later.",
+"k": "osmotic demyelination syndrome",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with glucose 900 mg/dL has sodium 128 mmol/L; the sodium corrected for glucose is normal. The low sodium is due to:",
+"o": [
+"SIADH",
+"Heart failure",
+"Hyperglycaemia drawing water out of cells",
+"Pseudohyponatraemia from lipids",
+"Addison's disease"
+],
+"a": 2,
+"e": "Sodium falls about 1.6 mmol/L per 100 mg/dL rise in glucose.",
+"k": "hyperglycaemia",
+"s": "new",
+"d": 2
+},
+{
+"q": "Hypokalaemia (2.8 mmol/L) persists despite 3 days of IV potassium in a patient on furosemide. The next step is:",
+"o": [
+"Check and correct magnesium",
+"Start insulin",
+"Give calcium",
+"More potassium as a bolus",
+"Stop all fluids"
+],
+"a": 0,
+"e": "Low magnesium causes refractory hypokalaemia.",
+"k": "check and correct magnesium first",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient on lithium has thirst, polyuria and sodium 152 mmol/L. The likely cause is:",
+"o": [
+"Primary polydipsia",
+"Cranial diabetes insipidus",
+"Nephrogenic diabetes insipidus",
+"Conn's syndrome",
+"SIADH"
+],
+"a": 2,
+"e": "Lithium causes nephrogenic diabetes insipidus.",
+"k": "nephrogenic: lithium",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which ECG finding is typical of hypokalaemia?",
+"o": [
+"Short QT",
+"Tall tented T waves",
+"Wide QRS sine wave",
+"U waves",
+"Delta waves"
+],
+"a": 3,
+"e": "Flat T waves, ST depression and U waves.",
+"k": "U waves",
+"s": "new",
+"d": 1
+}
+]

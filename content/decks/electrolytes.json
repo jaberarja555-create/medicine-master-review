@@ -1,0 +1,206 @@
+[
+[
+"Normal values",
+"What is the normal serum sodium?",
+"135–145 mmol/L.",
+1
+],
+[
+"Normal values",
+"What is the normal serum potassium?",
+"3.5–5.0 mmol/L.",
+1
+],
+[
+"Normal values",
+"What is the normal serum osmolality?",
+"275–295 mOsm/kg.",
+1
+],
+[
+"Normal values",
+"How is serum osmolality calculated?",
+"2 × Na + glucose (mg/dL)/18 + urea (mg/dL)/6.",
+2
+],
+[
+"Hyponatraemia",
+"What does serum sodium mainly reflect?",
+"Water balance.",
+1
+],
+[
+"Hyponatraemia",
+"What sodium is severe hyponatraemia?",
+"Below 125 mmol/L.",
+1
+],
+[
+"Hyponatraemia",
+"What is the first test in hyponatraemia?",
+"Serum osmolality.",
+1
+],
+[
+"Hyponatraemia",
+"How much does sodium fall per 100 mg/dL rise in glucose?",
+"About 1.6 mmol/L.",
+2
+],
+[
+"Hyponatraemia",
+"What causes pseudohyponatraemia?",
+"High lipids or protein.",
+2
+],
+[
+"Hyponatraemia",
+"Name three causes of euvolaemic hyponatraemia.",
+"SIADH, hypothyroidism, glucocorticoid deficiency, primary polydipsia.",
+1
+],
+[
+"Hyponatraemia",
+"Name three causes of hypervolaemic hyponatraemia.",
+"Heart failure, cirrhosis, nephrotic syndrome.",
+1
+],
+[
+"Hyponatraemia",
+"What urine sodium suggests a gut loss?",
+"Below 20 mmol/L.",
+2
+],
+[
+"SIADH",
+"What are the diagnostic criteria of SIADH?",
+"Low serum osmolality, urine over 100 mOsm/kg, urine Na over 30, euvolaemia, normal thyroid/adrenal/kidney.",
+2
+],
+[
+"SIADH",
+"Name three lung causes of SIADH.",
+"Pneumonia, TB, small cell carcinoma.",
+1
+],
+[
+"SIADH",
+"Name three drugs that cause SIADH.",
+"Carbamazepine, SSRIs, antipsychotics (also vincristine, cyclophosphamide).",
+2
+],
+[
+"SIADH",
+"What is the first treatment of SIADH?",
+"Fluid restriction 500–1000 mL a day.",
+1
+],
+[
+"SIADH",
+"Why may 0.9% saline worsen SIADH?",
+"The kidney excretes the salt and keeps the water.",
+3
+],
+[
+"Treatment",
+"What is given for severe symptomatic hyponatraemia?",
+"3% saline 150 mL IV over 20 minutes, repeated until sodium rises 5 mmol/L.",
+1
+],
+[
+"Treatment",
+"What is the maximum sodium rise in the first 24 hours?",
+"10 mmol/L (8 if high risk).",
+1
+],
+[
+"Treatment",
+"What does over-rapid correction cause?",
+"Osmotic demyelination syndrome (central pontine myelinolysis).",
+1
+],
+[
+"Treatment",
+"When do features of osmotic demyelination appear?",
+"2–6 days after correction.",
+2
+],
+[
+"Treatment",
+"How is over-correction of sodium reversed?",
+"Stop hypertonic saline, give 5% glucose, consider desmopressin.",
+3
+],
+[
+"Treatment",
+"Who is at high risk of osmotic demyelination?",
+"Alcohol, malnutrition, hypokalaemia, liver disease.",
+2
+],
+[
+"Hypernatraemia",
+"What usually causes hypernatraemia?",
+"A water deficit in someone who cannot drink.",
+1
+],
+[
+"Hypernatraemia",
+"Name two causes of nephrogenic diabetes insipidus.",
+"Lithium, hypercalcaemia.",
+2
+],
+[
+"Hypernatraemia",
+"What is the maximum fall of sodium in chronic hypernatraemia?",
+"10 mmol/L in 24 hours.",
+2
+],
+[
+"Hypernatraemia",
+"What does too-rapid correction of hypernatraemia cause?",
+"Cerebral oedema.",
+2
+],
+[
+"Potassium",
+"Name four causes of hypokalaemia.",
+"Diuretics, vomiting, diarrhoea, insulin, alkalosis, Conn's.",
+1
+],
+[
+"Potassium",
+"What ECG changes occur in hypokalaemia?",
+"Flat T waves, ST depression, U waves, long QT.",
+1
+],
+[
+"Potassium",
+"What is the maximum peripheral IV potassium rate?",
+"10 mmol/h (up to 20 with cardiac monitoring).",
+2
+],
+[
+"Potassium",
+"Why may hypokalaemia not correct?",
+"Low magnesium.",
+2
+],
+[
+"Potassium",
+"Can potassium be given as an IV push?",
+"Never: it causes cardiac arrest.",
+1
+],
+[
+"Potassium",
+"Which drug toxicity is worsened by hypokalaemia?",
+"Digoxin.",
+2
+],
+[
+"Potassium",
+"Name four drugs that cause hyperkalaemia.",
+"ACE inhibitors, ARBs, spironolactone, NSAIDs, trimethoprim.",
+1
+]
+]
