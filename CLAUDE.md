@@ -87,3 +87,8 @@ Best next step · Mnemonic · Distinguishing features · Local practice; callout
   "older notes", "local notes", "local MCQs", "local exam answers" or "some notes say". An outdated point is an Exam trap phrased as "Earlier
   guidelines gave …", "The earlier definition of … was …", "Earlier teaching gave …", "… still appears in examination questions"; a plain
   error is stated correctly ("Goblet cells are not increased in Crohn's disease"). "Local practice" notes stay for practical local differences.
+- **Pictures from the resources (owner, 9 Dec 2026: "can't you add images from the resources I gave you"):** 71 pictures from the owner's
+  OneNote notes and the Kibreet notes (clinical signs, X-rays, CT, ECGs, blood films, drawings) placed by `tools/addfigs.py <extracted dir>`
+  (list F: source, name, topic, section, caption, crop; files `content/img/r_*.jpg`; re-running replaces them and renumbers every topic's
+  figures). Printed labels, slide titles, copyright lines and eye bars cropped; shutterstock-marked ECGs not used. Not used: the published MRCP
+  books and El-Zohry (copyrighted). Picture rows are compact for Medicine (build.py figruns: single 280 px, rows 240 px high).

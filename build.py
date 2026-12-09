@@ -431,7 +431,7 @@ def figruns(src):
         P = [int(re.search(r'data-px="(\d+)"', f).group(1)) for f in figs]
         k = len(figs)
         H = (W - G * (k - 1)) / sum(A)
-        H = min(H, 420 if k == 1 else 380, *[2.2 * px / x for px, x in zip(P, A)])   # owner's mock-ups, 23 Nov 2026: larger pictures
+        H = min(H, 280 if k == 1 else 240, *[2.2 * px / x for px, x in zip(P, A)])   # Medicine: compact pictures (owner: no wasted space)   # owner's mock-ups, 23 Nov 2026: larger pictures
         H = max(H, 120)
         out = []
         for f, x in zip(figs, A):
