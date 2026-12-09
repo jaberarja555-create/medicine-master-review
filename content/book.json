@@ -461,7 +461,8 @@
      "title": "SLE & Connective Tissue Disease",
      "sub": "SLE · scleroderma · Sjögren",
      "short": "SLE",
-     "no": "9.2"
+     "no": "9.2",
+     "nb": true
     },
     {
      "id": "spondylo",
