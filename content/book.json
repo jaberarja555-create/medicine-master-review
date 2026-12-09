@@ -36,21 +36,24 @@
      "title": "Heart Failure",
      "sub": "Causes · classification · acute and chronic treatment",
      "short": "Heart failure",
-     "no": "1.2"
+     "no": "1.2",
+     "nb": true
     },
     {
      "id": "valvular",
      "title": "Rheumatic Fever & Valvular Heart Disease",
      "sub": "Rheumatic fever · MS · MR · AS · AR",
      "short": "Valves",
-     "no": "1.3"
+     "no": "1.3",
+     "nb": true
     },
     {
      "id": "endocarditis",
      "title": "Infective Endocarditis",
      "sub": "Duke criteria · organisms · antibiotics",
      "short": "Endocarditis",
-     "no": "1.4"
+     "no": "1.4",
+     "nb": true
     },
     {
      "id": "arrhythmias",
