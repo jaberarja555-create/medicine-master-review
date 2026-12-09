@@ -110,7 +110,7 @@ in everything": no "exam", "MCQ" or "expected answer" in the text; Rapid Review 
   comparison table is never split; the last page of each topic has class `tend` and only it may end short (fillNb lets other pages open up
   to --ft 7 and --fgap 40). Rapid Review (paginate.js): every topic starts on a new page and is shared evenly over its pages; fillRq opens
   the lines and sections (CSS "Medicine Rapid Review" at the end of src/app.css).
-- **Textbook structure, chapters 2–10 (owner, 9 Dec 2026: "yes do that", after chapter 1):** 75 → 85 topics (book 667 pages). Joined topics
+- **Textbook structure, chapters 2–10 (owner, 9 Dec 2026: "yes do that", after chapter 1):** 59 → 90 topics in the book (667 pages). Joined topics
   were split into one disease per topic (2 Asthma · COPD · Pneumonia · Bronchiectasis and Lung Abscess · ILD · Sarcoidosis · PE · Pulmonary
   Hypertension · Diseases of the Pleura · Lung Cancer · Respiratory Failure; 3 Diabetes · Hyperglycaemic Emergencies · Hypoglycaemia ·
   Thyrotoxicosis · Hypothyroidism · Pituitary · Cushing's · Adrenal Insufficiency · Endocrine Hypertension · Calcium; 4 Dyspepsia and Peptic
