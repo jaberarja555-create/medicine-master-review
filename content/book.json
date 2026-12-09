@@ -437,7 +437,8 @@
      "title": "Typhoid, Brucellosis & Viral Fevers",
      "sub": "Enteric fever · brucella · dengue · VHF",
      "short": "Fevers",
-     "no": "8.6"
+     "no": "8.6",
+     "nb": true
     }
    ]
   },
