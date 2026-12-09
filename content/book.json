@@ -405,7 +405,8 @@
      "title": "Tuberculosis",
      "sub": "Pulmonary and extrapulmonary TB · treatment",
      "short": "TB",
-     "no": "8.2"
+     "no": "8.2",
+     "nb": true
     },
     {
      "id": "hiv",
