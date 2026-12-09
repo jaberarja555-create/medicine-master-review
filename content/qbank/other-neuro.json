@@ -1,0 +1,77 @@
+[
+{
+"q": "A man wakes with inability to close his right eye or wrinkle his right forehead, with loss of taste. Seen within 24 hours. Treatment:",
+"o": [
+"Surgery",
+"Aciclovir alone",
+"Prednisolone 50 mg for 10 days and eye protection",
+"Aspirin",
+"No treatment"
+],
+"a": 2,
+"e": "Bell's palsy: steroids within 72 hours and eye care.",
+"k": "Prednisolone 50 mg daily for 10 days",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient has facial weakness sparing the forehead and arm weakness on the same side. The lesion is:",
+"o": [
+"Facial nerve",
+"Middle ear",
+"Parotid gland",
+"Pons LMN",
+"Contralateral cerebral hemisphere (UMN)"
+],
+"a": 4,
+"e": "UMN facial palsy spares the forehead because of bilateral supply.",
+"k": "spares the forehead",
+"s": "new",
+"d": 1
+},
+{
+"q": "An alcoholic man is confused and ataxic with nystagmus. The first treatment is:",
+"o": [
+"IV glucose",
+"Haloperidol",
+"Diazepam",
+"Naloxone",
+"IV thiamine"
+],
+"a": 4,
+"e": "Wernicke's: thiamine before glucose.",
+"k": "Give IV thiamine (Pabrinex) before glucose",
+"s": "new",
+"d": 1
+},
+{
+"q": "An 80-year-old on aspirin has fluctuating confusion and headache 3 weeks after a minor fall. CT will most likely show:",
+"o": [
+"Lens-shaped haematoma",
+"Crescent-shaped collection",
+"Ring-enhancing lesion",
+"Enlarged ventricles only",
+"Normal brain"
+],
+"a": 1,
+"e": "Chronic subdural haematoma.",
+"k": "crescent-shaped collection",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man with facial palsy has vesicles in the external ear. Add to steroids:",
+"o": [
+"Antifungal",
+"Nothing",
+"Carbamazepine",
+"Aciclovir",
+"Antibiotics"
+],
+"a": 3,
+"e": "Ramsay Hunt syndrome (zoster).",
+"k": "Ramsay Hunt syndrome",
+"s": "new",
+"d": 2
+}
+]

@@ -1,0 +1,308 @@
+[
+[
+"Definition",
+"How is stroke defined?",
+"A sudden focal deficit of vascular origin lasting over 24 hours or causing death.",
+1
+],
+[
+"Definition",
+"What proportion of strokes are ischaemic?",
+"About 85%.",
+1
+],
+[
+"Causes",
+"What is the commonest cardiac source of embolic stroke?",
+"Atrial fibrillation.",
+1
+],
+[
+"Causes",
+"Which arteries are damaged in lacunar stroke?",
+"Small penetrating (lenticulostriate) arteries.",
+2
+],
+[
+"Causes",
+"What clues suggest carotid dissection?",
+"Young patient, neck pain, Horner's syndrome.",
+2
+],
+[
+"Causes",
+"What is the most important risk factor for stroke?",
+"Hypertension.",
+1
+],
+[
+"Causes",
+"Where do hypertensive haemorrhages occur?",
+"Basal ganglia, thalamus, pons, cerebellum.",
+2
+],
+[
+"Causes",
+"Which haemorrhage is lobar in the elderly?",
+"Amyloid angiopathy.",
+2
+],
+[
+"Arteries",
+"Which artery stroke affects face and arm more than leg?",
+"Middle cerebral artery.",
+1
+],
+[
+"Arteries",
+"Which artery stroke affects the leg more than arm?",
+"Anterior cerebral artery.",
+1
+],
+[
+"Arteries",
+"What is amaurosis fugax?",
+"Transient monocular blindness from the ophthalmic artery (internal carotid).",
+2
+],
+[
+"Arteries",
+"What field defect is seen in posterior cerebral artery stroke?",
+"Contralateral homonymous hemianopia with macular sparing.",
+2
+],
+[
+"Arteries",
+"What are crossed signs?",
+"Cranial nerve palsy on one side, limb signs on the other (brainstem).",
+2
+],
+[
+"Arteries",
+"Which signs are absent in lacunar stroke?",
+"Cortical signs: aphasia, neglect, field loss.",
+2
+],
+[
+"Brainstem",
+"Which artery causes lateral medullary syndrome?",
+"Posterior inferior cerebellar (or vertebral) artery.",
+2
+],
+[
+"Brainstem",
+"Name four ipsilateral features of Wallenberg syndrome.",
+"Facial pain/temperature loss, Horner's, ataxia, dysphagia/hoarseness.",
+3
+],
+[
+"Brainstem",
+"What is Weber's syndrome?",
+"Ipsilateral third nerve palsy with contralateral hemiparesis (midbrain).",
+2
+],
+[
+"Brainstem",
+"Which cranial nerves are in the pons?",
+"V–VIII.",
+2
+],
+[
+"Emergency",
+"Which test must be done at once to exclude a stroke mimic?",
+"Blood glucose.",
+1
+],
+[
+"Emergency",
+"What is the key question of the urgent CT?",
+"Bleed or no bleed.",
+1
+],
+[
+"Emergency",
+"Which MRI sequence is most sensitive for early infarct?",
+"Diffusion-weighted imaging.",
+2
+],
+[
+"Thrombolysis",
+"What is the time window for thrombolysis?",
+"Within 4.5 hours of onset.",
+1
+],
+[
+"Thrombolysis",
+"What is the alteplase dose?",
+"0.9 mg/kg (maximum 90 mg), 10% bolus, rest over 60 minutes.",
+2
+],
+[
+"Thrombolysis",
+"What BP must be reached before thrombolysis?",
+"Below 185/110.",
+1
+],
+[
+"Thrombolysis",
+"Name four contraindications to thrombolysis.",
+"Haemorrhage, recent GI bleed or surgery, platelets below 100, INR over 1.7.",
+2
+],
+[
+"Thrombolysis",
+"When is mechanical thrombectomy done?",
+"Anterior large vessel occlusion within 6 hours (up to 24 with imaging).",
+2
+],
+[
+"Thrombolysis",
+"Which thrombolytic has no role in stroke?",
+"Streptokinase.",
+2
+],
+[
+"Acute care",
+"What aspirin dose is given in ischaemic stroke?",
+"300 mg for 2 weeks once haemorrhage is excluded.",
+1
+],
+[
+"Acute care",
+"When is aspirin started after thrombolysis?",
+"After 24 hours (repeat CT).",
+2
+],
+[
+"Acute care",
+"When is BP lowered in ischaemic stroke without thrombolysis?",
+"Only if over 220/120 or another emergency.",
+2
+],
+[
+"Acute care",
+"What must be done before any oral intake after stroke?",
+"Swallow screen.",
+1
+],
+[
+"Acute care",
+"Is heparin given for acute ischaemic stroke with AF?",
+"No.",
+2
+],
+[
+"Acute care",
+"Who gets decompressive hemicraniectomy?",
+"Malignant MCA infarct, within 48 hours, up to 60 years.",
+3
+],
+[
+"Prevention",
+"What is the long-term antiplatelet after ischaemic stroke?",
+"Clopidogrel 75 mg daily.",
+1
+],
+[
+"Prevention",
+"When is aspirin plus clopidogrel used?",
+"Minor stroke or high-risk TIA, for 21 days.",
+2
+],
+[
+"Prevention",
+"When is carotid endarterectomy indicated?",
+"Symptomatic stenosis 50–99%, within 2 weeks.",
+2
+],
+[
+"Prevention",
+"What anticoagulant is preferred after stroke with AF?",
+"A DOAC.",
+1
+],
+[
+"Prevention",
+"When is a DOAC started after a severe stroke?",
+"6–14 days.",
+3
+],
+[
+"TIA",
+"What is the early stroke risk after TIA?",
+"Up to 10% in the first week.",
+2
+],
+[
+"TIA",
+"How soon should a TIA be assessed?",
+"Within 24 hours, with aspirin 300 mg at once.",
+1
+],
+[
+"ICH",
+"What BP target is used in intracerebral haemorrhage?",
+"Systolic 130–140 within 1 hour.",
+2
+],
+[
+"ICH",
+"How is warfarin reversed in brain haemorrhage?",
+"Prothrombin complex concentrate plus IV vitamin K.",
+1
+],
+[
+"ICH",
+"Which drug reverses dabigatran?",
+"Idarucizumab.",
+2
+],
+[
+"ICH",
+"When is cerebellar haemorrhage operated on?",
+"Over 3 cm, brainstem compression or hydrocephalus.",
+3
+],
+[
+"SAH",
+"What is the commonest cause of subarachnoid haemorrhage?",
+"Ruptured berry aneurysm (85%).",
+1
+],
+[
+"SAH",
+"Name two diseases associated with berry aneurysms.",
+"Polycystic kidney disease, coarctation (Ehlers–Danlos, Marfan).",
+2
+],
+[
+"SAH",
+"What does a third nerve palsy with a dilated pupil suggest in SAH?",
+"Posterior communicating artery aneurysm.",
+2
+],
+[
+"SAH",
+"When is LP done if CT is normal?",
+"At least 12 hours after onset, for xanthochromia.",
+1
+],
+[
+"SAH",
+"Which drug prevents vasospasm?",
+"Nimodipine 60 mg 4-hourly for 21 days.",
+1
+],
+[
+"SAH",
+"When does vasospasm occur?",
+"Days 4–14.",
+2
+],
+[
+"SAH",
+"What is the main early cause of death in SAH?",
+"Rebleeding.",
+2
+]
+]

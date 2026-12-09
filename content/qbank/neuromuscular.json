@@ -1,0 +1,92 @@
+[
+{
+"q": "A 28-year-old woman has drooping eyelids and double vision worse in the evening; reflexes normal. The best confirmatory test is:",
+"o": [
+"Anti-acetylcholine receptor antibodies",
+"Muscle biopsy",
+"CK",
+"Nerve conduction velocity",
+"MRI brain"
+],
+"a": 0,
+"e": "Fatigable ocular weakness: AChR antibodies are the most specific test.",
+"k": "Anti-acetylcholine receptor antibodies",
+"s": "new",
+"d": 1
+},
+{
+"q": "A smoker has proximal leg weakness that improves briefly with exercise, dry mouth and absent reflexes that return after exercise. Diagnosis:",
+"o": [
+"Lambert–Eaton syndrome",
+"Polymyositis",
+"Myasthenia gravis",
+"MND",
+"GBS"
+],
+"a": 0,
+"e": "Presynaptic calcium channel antibodies; small cell lung cancer.",
+"k": "Lambert–Eaton myasthenic syndrome",
+"s": "new",
+"d": 1
+},
+{
+"q": "A myasthenic patient with pneumonia is given gentamicin and becomes breathless with FVC 15 mL/kg. The likely cause is:",
+"o": [
+"GBS",
+"Myasthenic crisis worsened by gentamicin",
+"Pulmonary embolism",
+"Asthma",
+"Cholinergic crisis"
+],
+"a": 1,
+"e": "Infection and aminoglycosides precipitate myasthenic crisis: ICU, IVIG or plasma exchange.",
+"k": "Myasthenic crisis",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 50-year-old woman has proximal weakness, a purple rash on the eyelids and raised CK. The next step after diagnosis is:",
+"o": [
+"Thymectomy",
+"Pyridostigmine",
+"IVIG only",
+"Amifampridine",
+"Screen for cancer"
+],
+"a": 4,
+"e": "Dermatomyositis over 40 is linked to ovarian, lung and GI cancer.",
+"k": "Screen for cancer",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 4-year-old boy climbs up his legs with his hands to stand and has large calves. CK is very high. Diagnosis:",
+"o": [
+"Polymyositis",
+"Myasthenia",
+"Duchenne muscular dystrophy",
+"Spinal muscular atrophy",
+"Myotonic dystrophy"
+],
+"a": 2,
+"e": "X-linked dystrophin deficiency with Gowers' sign and calf pseudohypertrophy.",
+"k": "Duchenne muscular dystrophy",
+"s": "new",
+"d": 1
+},
+{
+"q": "A myasthenic patient on high-dose pyridostigmine has weakness with small pupils, sweating and excess salivation. Management:",
+"o": [
+"Increase pyridostigmine",
+"Stop pyridostigmine; atropine",
+"IVIG",
+"Magnesium",
+"Thymectomy"
+],
+"a": 1,
+"e": "Cholinergic crisis: stop the cholinesterase inhibitor.",
+"k": "Cholinergic crisis",
+"s": "new",
+"d": 3
+}
+]

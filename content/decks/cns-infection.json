@@ -1,0 +1,206 @@
+[
+[
+"Bacterial",
+"What is the commonest cause of bacterial meningitis in adults?",
+"Streptococcus pneumoniae.",
+1
+],
+[
+"Bacterial",
+"Which organism causes meningitis epidemics in the meningitis belt?",
+"Neisseria meningitidis.",
+1
+],
+[
+"Bacterial",
+"Who is at risk of Listeria meningitis?",
+"Over 60, pregnancy, alcohol, immunosuppression, diabetes.",
+1
+],
+[
+"Bacterial",
+"What does a non-blanching petechial rash mean in meningitis?",
+"Meningococcal disease.",
+1
+],
+[
+"Bacterial",
+"What is Waterhouse–Friderichsen syndrome?",
+"Adrenal haemorrhage in meningococcal septicaemia.",
+2
+],
+[
+"Treatment",
+"What is the first antibiotic for adult bacterial meningitis?",
+"IV ceftriaxone 2 g 12-hourly within 1 hour.",
+1
+],
+[
+"Treatment",
+"What is added for Listeria cover?",
+"Amoxicillin or ampicillin 2 g 4-hourly.",
+1
+],
+[
+"Treatment",
+"What is given in the community for a petechial rash?",
+"IM or IV benzylpenicillin 1.2 g before transfer.",
+2
+],
+[
+"Treatment",
+"What is the dexamethasone dose in meningitis?",
+"10 mg IV 6-hourly for 4 days, with or before the first antibiotic.",
+2
+],
+[
+"Treatment",
+"What does dexamethasone reduce in pneumococcal meningitis?",
+"Deafness and death.",
+2
+],
+[
+"Treatment",
+"When is CT needed before LP?",
+"GCS 12 or below, focal signs, new seizures, papilloedema, immunosuppression.",
+2
+],
+[
+"Treatment",
+"Name three contraindications to LP.",
+"Shock, DIC or low platelets, infection at the site.",
+2
+],
+[
+"Treatment",
+"How long is meningococcal meningitis treated?",
+"7 days.",
+2
+],
+[
+"Treatment",
+"How long is pneumococcal meningitis treated?",
+"14 days.",
+2
+],
+[
+"Treatment",
+"What prophylaxis is given to close contacts?",
+"Single-dose ciprofloxacin (or rifampicin).",
+1
+],
+[
+"Treatment",
+"What is the commonest sequel of meningitis?",
+"Deafness.",
+1
+],
+[
+"CSF",
+"What CSF picture is typical of bacterial meningitis?",
+"Turbid, neutrophils, high protein, low glucose.",
+1
+],
+[
+"CSF",
+"What CSF picture is typical of viral meningitis?",
+"Clear, lymphocytes, normal glucose.",
+1
+],
+[
+"CSF",
+"What CSF picture is typical of TB meningitis?",
+"Lymphocytes, very high protein, low glucose, fibrin web.",
+1
+],
+[
+"CSF",
+"Which tests show cryptococcal meningitis?",
+"India ink and cryptococcal antigen.",
+1
+],
+[
+"CSF",
+"What is the normal CSF glucose?",
+"About two-thirds of blood glucose.",
+2
+],
+[
+"CSF",
+"What is the normal CSF protein?",
+"15–45 mg/dL.",
+2
+],
+[
+"TB meningitis",
+"Which cranial nerve is commonly affected in TB meningitis?",
+"The sixth nerve.",
+2
+],
+[
+"TB meningitis",
+"How long is TB meningitis treated?",
+"12 months (2 HRZE, 10 HR).",
+1
+],
+[
+"TB meningitis",
+"Are steroids given in TB meningitis?",
+"Yes, to every patient.",
+1
+],
+[
+"TB meningitis",
+"What does imaging show in TB meningitis?",
+"Basal meningeal enhancement, hydrocephalus.",
+2
+],
+[
+"Encephalitis",
+"What is the commonest sporadic cause of encephalitis?",
+"Herpes simplex virus.",
+1
+],
+[
+"Encephalitis",
+"Which lobes does HSV encephalitis affect?",
+"The temporal lobes.",
+1
+],
+[
+"Encephalitis",
+"What is the treatment of HSV encephalitis?",
+"IV aciclovir 10 mg/kg 8-hourly for 14–21 days.",
+1
+],
+[
+"Encephalitis",
+"Which antibody causes autoimmune encephalitis?",
+"NMDA receptor antibody.",
+3
+],
+[
+"Encephalitis",
+"How does encephalitis differ from meningitis?",
+"Early confusion, behaviour change, seizures and focal signs.",
+2
+],
+[
+"Abscess",
+"What does a brain abscess look like on CT?",
+"A ring-enhancing lesion.",
+1
+],
+[
+"Abscess",
+"What is the treatment of a brain abscess?",
+"Aspiration plus ceftriaxone and metronidazole for 6–8 weeks.",
+2
+],
+[
+"Abscess",
+"What is the usual cause of ring lesions in HIV?",
+"Toxoplasmosis.",
+2
+]
+]

@@ -1,0 +1,92 @@
+[
+{
+"q": "Two weeks after diarrhoea a man has tingling feet and ascending leg weakness with absent reflexes. CSF protein high, cells 2/mm³. The diagnosis is:",
+"o": [
+"Polymyositis",
+"Transverse myelitis",
+"Botulism",
+"Guillain–Barré syndrome",
+"Myasthenia gravis"
+],
+"a": 3,
+"e": "Post-Campylobacter ascending areflexic weakness with albuminocytological dissociation.",
+"k": "albuminocytological dissociation",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with GBS cannot walk. The treatment is:",
+"o": [
+"Azathioprine",
+"Pyridostigmine",
+"Antibiotics",
+"IV immunoglobulin",
+"Prednisolone"
+],
+"a": 3,
+"e": "IVIG or plasma exchange within 2 weeks; steroids do not help.",
+"k": "IV immunoglobulin 0.4 g/kg daily",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which is the best bedside test to decide on ICU care in GBS?",
+"o": [
+"Oxygen saturation",
+"Blood gas",
+"Forced vital capacity",
+"Chest X-ray",
+"Peak flow"
+],
+"a": 2,
+"e": "FVC falls before saturation; intubate below 20 mL/kg.",
+"k": "FVC every 4–6 hours",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient on TB treatment develops burning feet. Which vitamin should have been given?",
+"o": [
+"Folic acid",
+"Thiamine",
+"Vitamin D",
+"Pyridoxine",
+"Vitamin B12"
+],
+"a": 3,
+"e": "Isoniazid neuropathy is prevented by pyridoxine.",
+"k": "prevented by pyridoxine",
+"s": "new",
+"d": 1
+},
+{
+"q": "Ophthalmoplegia, ataxia and areflexia after a viral illness with anti-GQ1b antibodies is:",
+"o": [
+"Myasthenia",
+"Botulism",
+"Wernicke's",
+"Brainstem stroke",
+"Miller Fisher syndrome"
+],
+"a": 4,
+"e": "A GBS variant.",
+"k": "Miller Fisher syndrome",
+"s": "new",
+"d": 2
+},
+{
+"q": "A man has hypopigmented anaesthetic skin patches and a thickened ulnar nerve. The diagnosis is:",
+"o": [
+"Vitiligo",
+"Diabetic neuropathy",
+"HIV neuropathy",
+"Vasculitis",
+"Leprosy"
+],
+"a": 4,
+"e": "Leprosy: thickened nerves and anaesthetic patches.",
+"k": "Leprosy",
+"s": "new",
+"d": 1
+}
+]

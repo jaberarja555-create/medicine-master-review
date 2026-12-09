@@ -1,0 +1,92 @@
+[
+{
+"q": "A 26-year-old woman has painful blurred vision in one eye with pain on eye movement and red desaturation. Two years ago she had leg numbness. The best test is:",
+"o": [
+"Temporal artery biopsy",
+"MRI brain and spine",
+"Lumbar puncture only",
+"EEG",
+"CT brain"
+],
+"a": 1,
+"e": "Suspected MS: MRI shows dissemination in space and time.",
+"k": "MRI",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which CSF finding supports MS?",
+"o": [
+"Oligoclonal bands not present in serum",
+"Low glucose",
+"High opening pressure",
+"Xanthochromia",
+"Neutrophils"
+],
+"a": 0,
+"e": "CSF-specific oligoclonal bands can replace dissemination in time.",
+"k": "CSF oligoclonal bands",
+"s": "new",
+"d": 1
+},
+{
+"q": "An MS patient has a disabling relapse with leg weakness. Urine dipstick is clear. Treatment:",
+"o": [
+"IVIG",
+"Interferon-β",
+"Plasma exchange first",
+"Baclofen alone",
+"Methylprednisolone 500 mg orally for 5 days"
+],
+"a": 4,
+"e": "Steroids shorten a disabling relapse; exclude infection first.",
+"k": "Methylprednisolone 500 mg orally",
+"s": "new",
+"d": 1
+},
+{
+"q": "Symptoms of an MS patient worsen in a hot bath and improve on cooling. This is:",
+"o": [
+"Lhermitte's sign",
+"Romberg's sign",
+"Todd's paresis",
+"A new relapse",
+"Uhthoff's phenomenon"
+],
+"a": 4,
+"e": "Heat slows conduction in demyelinated nerves.",
+"k": "Uhthoff's phenomenon",
+"s": "new",
+"d": 1
+},
+{
+"q": "Bilateral optic neuritis and a cord lesion over 4 segments with aquaporin-4 antibodies. Which drug should be avoided?",
+"o": [
+"Interferon-β",
+"Rituximab",
+"Eculizumab",
+"Methylprednisolone",
+"Plasma exchange"
+],
+"a": 0,
+"e": "Neuromyelitis optica is worsened by MS drugs such as interferon and natalizumab.",
+"k": "MS drugs (interferon, natalizumab) can worsen it",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient on natalizumab develops progressive cognitive and motor decline. Which infection is feared?",
+"o": [
+"CMV",
+"Toxoplasmosis",
+"Progressive multifocal leukoencephalopathy (JC virus)",
+"TB",
+"Cryptococcus"
+],
+"a": 2,
+"e": "Natalizumab risk is PML; JC virus antibodies are monitored.",
+"k": "progressive multifocal leukoencephalopathy",
+"s": "new",
+"d": 2
+}
+]

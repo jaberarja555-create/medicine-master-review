@@ -1,0 +1,107 @@
+[
+{
+"q": "A 65-year-old has a right hand rest tremor, slowness and cogwheel rigidity on the right. The best first drug when symptoms affect daily life is:",
+"o": [
+"Propranolol",
+"Levodopa with carbidopa",
+"Haloperidol",
+"Bromocriptine",
+"Benzhexol"
+],
+"a": 1,
+"e": "Levodopa with a decarboxylase inhibitor is first line when motor symptoms affect quality of life.",
+"k": "The most effective drug",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with schizophrenia on haloperidol has symmetrical slowness and rigidity with little tremor. The likely cause is:",
+"o": [
+"Parkinson's disease",
+"Drug-induced parkinsonism",
+"PSP",
+"MSA",
+"Wilson's disease"
+],
+"a": 1,
+"e": "Antipsychotics cause symmetrical parkinsonism that improves after stopping the drug.",
+"k": "Drug-induced",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with Parkinson's on ropinirole has started gambling heavily. The cause is:",
+"o": [
+"Depression",
+"Impulse control disorder from the dopamine agonist",
+"Frontal tumour",
+"Dementia",
+"Levodopa toxicity"
+],
+"a": 1,
+"e": "Dopamine agonists cause impulse control disorders.",
+"k": "Impulse control disorders",
+"s": "new",
+"d": 2
+},
+{
+"q": "A man with parkinsonism has falls backwards early and cannot look down. Diagnosis:",
+"o": [
+"Lewy body dementia",
+"Multiple system atrophy",
+"Vascular parkinsonism",
+"Progressive supranuclear palsy",
+"Essential tremor"
+],
+"a": 3,
+"e": "Vertical (downward) gaze palsy and early backward falls.",
+"k": "Progressive supranuclear palsy",
+"s": "new",
+"d": 2
+},
+{
+"q": "A Parkinson's patient is nil by mouth for surgery. What is the right plan?",
+"o": [
+"Give haloperidol",
+"Stop levodopa until eating",
+"Double the dose afterwards",
+"Give metoclopramide",
+"Give doses on time by NG tube or a rotigotine patch"
+],
+"a": 4,
+"e": "Sudden withdrawal risks parkinsonism-hyperpyrexia syndrome.",
+"k": "Never stop levodopa suddenly",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 40-year-old has a bilateral hand and head tremor present on holding a cup, better after alcohol; father had it. Treatment:",
+"o": [
+"Benzhexol",
+"Levodopa",
+"Propranolol",
+"Carbamazepine",
+"Haloperidol"
+],
+"a": 2,
+"e": "Essential tremor: postural, familial, improves with alcohol.",
+"k": "essential tremor",
+"s": "new",
+"d": 1
+},
+{
+"q": "A Parkinson's patient is vomiting. Which antiemetic should be used?",
+"o": [
+"Droperidol",
+"Metoclopramide",
+"Haloperidol",
+"Prochlorperazine",
+"Domperidone"
+],
+"a": 4,
+"e": "Domperidone does not cross into the brain; the others worsen parkinsonism.",
+"k": "use domperidone for nausea",
+"s": "new",
+"d": 1
+}
+]

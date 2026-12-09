@@ -1,0 +1,137 @@
+[
+{
+"q": "A 68-year-old has right arm and face weakness and expressive aphasia for 2 hours. CT shows no bleed; BP 170/95. The best treatment is:",
+"o": [
+"IV heparin",
+"Nimodipine",
+"Streptokinase",
+"IV alteplase",
+"Aspirin 300 mg"
+],
+"a": 3,
+"e": "Within 4.5 hours with no haemorrhage and BP below 185/110: thrombolysis.",
+"k": "Within 4.5 hours of onset",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man has sudden left-sided weakness. What is checked FIRST at the bedside?",
+"o": [
+"Blood glucose",
+"Carotid Doppler",
+"Echocardiogram",
+"Lipids",
+"ECG"
+],
+"a": 0,
+"e": "Hypoglycaemia mimics stroke.",
+"k": "Check glucose at once",
+"s": "new",
+"d": 1
+},
+{
+"q": "Vertigo, left facial numbness, left Horner's syndrome, hoarseness and right body pain loss. The artery is:",
+"o": [
+"Basilar",
+"Anterior spinal",
+"Right anterior cerebral",
+"Left posterior inferior cerebellar",
+"Left middle cerebral"
+],
+"a": 3,
+"e": "Lateral medullary (Wallenberg) syndrome: ipsilateral face and Horner's, contralateral body.",
+"k": "Lateral medullary (Wallenberg",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 45-year-old has a sudden severe occipital headache; CT at 10 hours is normal. The next step is:",
+"o": [
+"Triptan",
+"EEG",
+"Lumbar puncture at 12 hours for xanthochromia",
+"Discharge",
+"MRI in a week"
+],
+"a": 2,
+"e": "A normal CT after 6 hours does not exclude SAH.",
+"k": "lumbar puncture at 12 hours",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with confirmed SAH is admitted. Which drug is given to prevent delayed ischaemia?",
+"o": [
+"Dexamethasone",
+"Heparin",
+"Labetalol",
+"Nimodipine",
+"Mannitol"
+],
+"a": 3,
+"e": "Nimodipine 60 mg 4-hourly for 21 days.",
+"k": "Nimodipine 60 mg 4-hourly",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man with AF and a moderate ischaemic stroke 2 days ago asks about anticoagulation. The best plan is:",
+"o": [
+"No anticoagulant",
+"Start a DOAC at about 3–5 days",
+"Warfarin at once",
+"Aspirin only for life",
+"IV heparin now"
+],
+"a": 1,
+"e": "DOAC timing by severity: minor 48 h, moderate 3–5 days, severe 6–14 days.",
+"k": "moderate",
+"s": "new",
+"d": 2
+},
+{
+"q": "After a TIA a carotid Doppler shows 75% stenosis on the symptomatic side. The best management is:",
+"o": [
+"Repeat Doppler in a year",
+"Thrombolysis",
+"Warfarin",
+"Aspirin only",
+"Carotid endarterectomy within 2 weeks"
+],
+"a": 4,
+"e": "Symptomatic 50–99% stenosis: endarterectomy, ideally within 2 weeks.",
+"k": "Carotid endarterectomy",
+"s": "new",
+"d": 2
+},
+{
+"q": "Pure motor hemiparesis of face, arm and leg with no aphasia, neglect or field loss suggests:",
+"o": [
+"SAH",
+"MCA cortical stroke",
+"ACA stroke",
+"Brainstem stroke",
+"Lacunar infarct of the internal capsule"
+],
+"a": 4,
+"e": "Lacunar stroke: pure motor (internal capsule), no cortical signs.",
+"k": "Pure motor (internal capsule)",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient on warfarin has an intracerebral haemorrhage with INR 3.5. Reversal is with:",
+"o": [
+"Tranexamic acid",
+"Prothrombin complex concentrate and IV vitamin K",
+"FFP alone",
+"Idarucizumab",
+"Protamine"
+],
+"a": 1,
+"e": "PCC plus IV vitamin K reverses warfarin quickly.",
+"k": "prothrombin complex concentrate plus IV vitamin K",
+"s": "new",
+"d": 2
+}
+]

@@ -1,0 +1,122 @@
+[
+{
+"q": "A woman with breast cancer has back pain worse lying down, leg weakness and a sensory level at T10. The first investigation is:",
+"o": [
+"Urgent whole-spine MRI",
+"Bone scan",
+"Plain X-ray",
+"Nerve conduction studies",
+"CT chest"
+],
+"a": 0,
+"e": "Suspected malignant cord compression: urgent MRI and dexamethasone.",
+"k": "Urgent MRI of the whole spine",
+"s": "new",
+"d": 1
+},
+{
+"q": "Stab wound to the back: right leg weak with loss of vibration on the right, and loss of pain on the left leg. The syndrome is:",
+"o": [
+"Complete transection",
+"Brown-Séquard",
+"Anterior cord",
+"Cauda equina",
+"Central cord"
+],
+"a": 1,
+"e": "Hemisection: ipsilateral motor and dorsal column loss, contralateral spinothalamic loss.",
+"k": "Brown-Séquard (hemisection)",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man has painless burns on his hands, wasted hand muscles and loss of pain and temperature over the shoulders with preserved touch. The diagnosis is:",
+"o": [
+"Cervical spondylosis",
+"MND",
+"Peripheral neuropathy",
+"Leprosy",
+"Syringomyelia"
+],
+"a": 4,
+"e": "Dissociated cape-like sensory loss: a central cord cavity.",
+"k": "Syringomyelia",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 60-year-old has wasting and fasciculation of the hands, brisk reflexes and extensor plantars, normal sensation and eye movements. Diagnosis:",
+"o": [
+"Guillain–Barré",
+"Amyotrophic lateral sclerosis",
+"MS",
+"SCD",
+"Myasthenia gravis"
+],
+"a": 1,
+"e": "Mixed UMN and LMN signs without sensory loss.",
+"k": "Amyotrophic lateral sclerosis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A vegan has numb feet, loss of vibration, positive Romberg's, extensor plantars and absent ankle jerks. Treatment:",
+"o": [
+"Thiamine",
+"Folic acid alone",
+"Steroids",
+"Pyridoxine",
+"IM hydroxocobalamin"
+],
+"a": 4,
+"e": "Subacute combined degeneration: B12 early; folate alone can worsen it.",
+"k": "IM hydroxocobalamin",
+"s": "new",
+"d": 2
+},
+{
+"q": "A young man from a farming area has low back pain, leg weakness, saddle anaesthesia and urinary retention. MRI: swollen enhancing conus; eosinophilia. Treatment:",
+"o": [
+"Albendazole",
+"Praziquantel with prednisolone",
+"IVIG",
+"Surgery",
+"Anti-TB drugs"
+],
+"a": 1,
+"e": "Schistosomal myelopathy: praziquantel and steroids as early as possible.",
+"k": "Schistosomal myelopathy",
+"s": "new",
+"d": 2
+},
+{
+"q": "A sudden paraplegia after aortic surgery with loss of pain and temperature but preserved vibration suggests:",
+"o": [
+"Cauda equina",
+"Transverse myelitis",
+"Anterior spinal artery occlusion",
+"Syringomyelia",
+"Brown-Séquard"
+],
+"a": 2,
+"e": "Dorsal columns are supplied by the posterior spinal arteries.",
+"k": "Anterior spinal artery occlusion",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which predicts a good outcome after treatment of malignant cord compression?",
+"o": [
+"Pain at presentation",
+"Age under 50",
+"High-dose steroids",
+"Ability to walk at the time of treatment",
+"Breast primary"
+],
+"a": 3,
+"e": "Most who walk in, walk out.",
+"k": "ability to walk at the time of treatment",
+"s": "new",
+"d": 2
+}
+]

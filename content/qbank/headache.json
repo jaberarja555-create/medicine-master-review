@@ -1,0 +1,107 @@
+[
+{
+"q": "A 30-year-old woman has unilateral throbbing headaches with nausea and photophobia, twice a month. The acute treatment is:",
+"o": [
+"NSAID or triptan with an antiemetic",
+"Prednisolone",
+"Verapamil",
+"Carbamazepine",
+"Oxygen"
+],
+"a": 0,
+"e": "Migraine attack: simple analgesic or triptan plus metoclopramide.",
+"k": "Paracetamol or NSAID or aspirin, or a triptan",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 35-year-old male smoker wakes nightly with excruciating pain around the right eye, tearing and a blocked nose, for 3 weeks. Acute treatment:",
+"o": [
+"Paracetamol",
+"Ergotamine daily",
+"Amitriptyline",
+"Propranolol",
+"100% oxygen by non-rebreather mask"
+],
+"a": 4,
+"e": "Cluster headache: high-flow oxygen or subcutaneous sumatriptan.",
+"k": "100% oxygen 12–15 L/min",
+"s": "new",
+"d": 1
+},
+{
+"q": "An obese 25-year-old woman has headache, papilloedema and a sixth nerve palsy. MRI and MR venography are normal. The next test is:",
+"o": [
+"EEG",
+"Temporal artery biopsy",
+"Lumbar puncture with opening pressure",
+"Visual evoked potentials",
+"CT angiography"
+],
+"a": 2,
+"e": "IIH: raised opening pressure with normal CSF.",
+"k": "raised opening pressure",
+"s": "new",
+"d": 2
+},
+{
+"q": "A woman 2 weeks postpartum has headache, seizures and papilloedema. The likely diagnosis is:",
+"o": [
+"Migraine",
+"Tension headache",
+"IIH",
+"Cerebral venous sinus thrombosis",
+"Cluster headache"
+],
+"a": 3,
+"e": "Puerperium is a key risk factor; treat with LMWH.",
+"k": "Cerebral venous sinus thrombosis",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient takes paracetamol and codeine on 20 days a month for daily headaches. The best management is:",
+"o": [
+"Increase codeine",
+"Add a triptan",
+"Withdraw the analgesics",
+"CT brain",
+"Start steroids"
+],
+"a": 2,
+"e": "Medication-overuse headache: withdraw the overused drugs.",
+"k": "medication-overuse headache",
+"s": "new",
+"d": 2
+},
+{
+"q": "An elderly man has gait disturbance, urinary incontinence and memory loss with enlarged ventricles on CT. The diagnosis is:",
+"o": [
+"Parkinson's disease",
+"Alzheimer's disease",
+"Normal pressure hydrocephalus",
+"Subdural haematoma",
+"Vascular dementia"
+],
+"a": 2,
+"e": "NPH triad; a large-volume LP predicts shunt benefit.",
+"k": "Normal pressure hydrocephalus",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which drug is contraindicated in a migraine patient with angina?",
+"o": [
+"Sumatriptan",
+"Paracetamol",
+"Propranolol",
+"Metoclopramide",
+"Ibuprofen"
+],
+"a": 0,
+"e": "Triptans constrict coronary arteries.",
+"k": "Triptans are contraindicated",
+"s": "new",
+"d": 2
+}
+]

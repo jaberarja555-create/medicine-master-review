@@ -1,0 +1,122 @@
+[
+{
+"q": "A 9-year-old has brief staring spells many times a day; hyperventilation provokes one. EEG shows 3 Hz spike-and-wave. The drug of choice is:",
+"o": [
+"Carbamazepine",
+"Phenobarbital",
+"Ethosuximide",
+"Gabapentin",
+"Phenytoin"
+],
+"a": 2,
+"e": "Absence seizures: ethosuximide (or valproate); carbamazepine worsens them.",
+"k": "Ethosuximide",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 25-year-old woman with generalised tonic–clonic epilepsy wants children. The best drug is:",
+"o": [
+"Carbamazepine",
+"Sodium valproate",
+"Topiramate",
+"Phenytoin",
+"Lamotrigine"
+],
+"a": 4,
+"e": "Valproate is teratogenic; lamotrigine or levetiracetam are safest.",
+"k": "lamotrigine or levetiracetam in women of childbearing potential",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 16-year-old has jerks of the arms in the morning and spills his tea; one tonic–clonic seizure. Best drug for him:",
+"o": [
+"Gabapentin",
+"Phenytoin",
+"Ethosuximide",
+"Sodium valproate",
+"Carbamazepine"
+],
+"a": 3,
+"e": "Juvenile myoclonic epilepsy: valproate in males (levetiracetam alternative); avoid carbamazepine.",
+"k": "juvenile myoclonic epilepsy",
+"s": "new",
+"d": 2
+},
+{
+"q": "A man has been fitting for 7 minutes; IV access is in place. The first drug is:",
+"o": [
+"Phenytoin",
+"Levetiracetam",
+"Diazepam orally",
+"IV lorazepam 4 mg",
+"Propofol"
+],
+"a": 3,
+"e": "Benzodiazepine first at 5 minutes; repeat once, then a second-line drug.",
+"k": "IV lorazepam 4 mg",
+"s": "new",
+"d": 1
+},
+{
+"q": "Seizures continue after two doses of lorazepam. The next step is:",
+"o": [
+"Intubate at once",
+"Magnesium",
+"A third lorazepam dose",
+"IV levetiracetam, valproate or phenytoin",
+"Oral carbamazepine"
+],
+"a": 3,
+"e": "Established status at 20 minutes: second-line IV drug.",
+"k": "Second-line IV drug",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient on phenytoin has gum hypertrophy and macrocytic anaemia. The anaemia is due to:",
+"o": [
+"B12 deficiency",
+"Marrow aplasia",
+"Folate deficiency",
+"Iron deficiency",
+"Haemolysis"
+],
+"a": 2,
+"e": "Phenytoin impairs folate absorption.",
+"k": "not vitamin B12 deficiency",
+"s": "new",
+"d": 2
+},
+{
+"q": "A woman on carbamazepine becomes pregnant while taking the combined pill. Why?",
+"o": [
+"Hyponatraemia",
+"Drug rash",
+"Carbamazepine is teratogenic",
+"Folate deficiency",
+"Enzyme induction reduces the pill's effect"
+],
+"a": 4,
+"e": "Enzyme inducers reduce oral contraceptive levels; use a copper IUD or injection.",
+"k": "Enzyme inducers",
+"s": "new",
+"d": 2
+},
+{
+"q": "A man collapsed on standing in a hot church, was pale, had three brief jerks and recovered in seconds without confusion. The diagnosis is:",
+"o": [
+"Absence seizure",
+"Tonic–clonic seizure",
+"TIA",
+"Vasovagal syncope",
+"Psychogenic seizure"
+],
+"a": 3,
+"e": "A few brief jerks are common in syncope; rapid recovery without confusion.",
+"k": "Rapid recovery",
+"s": "new",
+"d": 2
+}
+]

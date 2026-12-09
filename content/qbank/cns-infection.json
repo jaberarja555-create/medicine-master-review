@@ -1,0 +1,122 @@
+[
+{
+"q": "A 20-year-old has fever, neck stiffness and a purpuric rash. The first action in hospital is:",
+"o": [
+"Wait for blood cultures",
+"IV ceftriaxone",
+"CT brain",
+"Lumbar puncture",
+"Oral amoxicillin"
+],
+"a": 1,
+"e": "Antibiotics at once; blood cultures must not delay them.",
+"k": "IV ceftriaxone 2 g every 12 hours",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 70-year-old has bacterial meningitis. The empirical regimen is:",
+"o": [
+"Ceftriaxone alone",
+"Penicillin alone",
+"Ciprofloxacin",
+"Vancomycin alone",
+"Ceftriaxone plus amoxicillin"
+],
+"a": 4,
+"e": "Over 60: add amoxicillin or ampicillin for Listeria.",
+"k": "Listeria cover",
+"s": "new",
+"d": 1
+},
+{
+"q": "CSF: turbid, 2500 cells/mm³ mostly neutrophils, protein 250 mg/dL, glucose ratio 0.2. The diagnosis is:",
+"o": [
+"Viral meningitis",
+"Bacterial meningitis",
+"Cryptococcal meningitis",
+"TB meningitis",
+"SAH"
+],
+"a": 1,
+"e": "Neutrophils, high protein, low glucose: bacterial.",
+"k": "Neutrophils, often over 1000",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with 4 weeks of headache, weight loss and a sixth nerve palsy has CSF lymphocytes 200, protein 300 mg/dL, low glucose. The diagnosis is:",
+"o": [
+"Viral meningitis",
+"Migraine",
+"Bacterial meningitis",
+"MS",
+"Tuberculous meningitis"
+],
+"a": 4,
+"e": "Subacute course, cranial nerve palsy, lymphocytes, very high protein, low glucose.",
+"k": "Tuberculous meningitis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man has fever, strange behaviour, smells burning rubber and has a seizure. MRI: temporal lobe changes. Treatment:",
+"o": [
+"Wait for PCR",
+"IV aciclovir",
+"IV ceftriaxone only",
+"Oral valaciclovir",
+"Steroids"
+],
+"a": 1,
+"e": "HSV encephalitis: IV aciclovir at once on suspicion.",
+"k": "IV aciclovir 10 mg/kg",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with suspected meningitis has GCS 10 and papilloedema. The correct order is:",
+"o": [
+"CT, then antibiotics",
+"Antibiotics, then CT, then LP if safe",
+"LP, then antibiotics",
+"LP, then CT",
+"Steroids only"
+],
+"a": 1,
+"e": "Never delay antibiotics; CT before LP when there are signs of raised pressure.",
+"k": "CT first only if there are signs of raised pressure",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which statement about dexamethasone in meningitis is correct?",
+"o": [
+"Not used in adults",
+"Given with or before the first antibiotic dose",
+"Given in meningococcal septic shock",
+"Given only in viral meningitis",
+"Given after 3 days of antibiotics"
+],
+"a": 1,
+"e": "Started with or just before the first antibiotic; it reduces deafness and death in pneumococcal disease.",
+"k": "started with or just before the first antibiotic dose",
+"s": "new",
+"d": 2
+},
+{
+"q": "An HIV patient with fever and a slowly worsening headache has CSF with few lymphocytes and a high opening pressure. Which test is best?",
+"o": [
+"Gram stain",
+"Oligoclonal bands",
+"HSV PCR",
+"Cryptococcal antigen",
+"Ziehl–Neelsen"
+],
+"a": 3,
+"e": "Cryptococcal meningitis: antigen and India ink; raised opening pressure.",
+"k": "cryptococcal antigen",
+"s": "new",
+"d": 2
+}
+]
