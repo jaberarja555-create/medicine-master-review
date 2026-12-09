@@ -109,14 +109,16 @@
      "title": "Pneumonia & Suppurative Lung Disease",
      "sub": "CAP · HAP · CURB-65 · bronchiectasis · abscess",
      "short": "Pneumonia",
-     "no": "2.2"
+     "no": "2.2",
+     "nb": true
     },
     {
      "id": "pleura",
      "title": "Pleural Disease",
      "sub": "Effusion · Light's criteria · pneumothorax",
      "short": "Pleura",
-     "no": "2.3"
+     "no": "2.3",
+     "nb": true
     },
     {
      "id": "pe",
