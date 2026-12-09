@@ -357,7 +357,8 @@
      "title": "Anaemia",
      "sub": "Iron deficiency · megaloblastic · haemolytic",
      "short": "Anaemia",
-     "no": "7.1"
+     "no": "7.1",
+     "nb": true
     },
     {
      "id": "sickle",
