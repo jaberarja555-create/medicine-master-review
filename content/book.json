@@ -477,7 +477,8 @@
      "title": "Vasculitis",
      "sub": "Large · medium · small vessel",
      "short": "Vasculitis",
-     "no": "9.4"
+     "no": "9.4",
+     "nb": true
     }
    ]
   },
