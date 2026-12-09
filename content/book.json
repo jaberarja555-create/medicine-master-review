@@ -301,7 +301,8 @@
      "title": "Stroke & TIA",
      "sub": "Types · thrombolysis · prevention",
      "short": "Stroke",
-     "no": "6.1"
+     "no": "6.1",
+     "nb": true
     },
     {
      "id": "epilepsy",
