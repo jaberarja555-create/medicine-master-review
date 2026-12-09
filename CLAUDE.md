@@ -41,8 +41,9 @@ Still Surgery's and to be replaced: front pages (tools/frontpages.py texts), cov
 
 ## Writing (owner's rules, as in Surgery)
 Formal textbook English, short complete sentences, every exam fact once per topic, numbers in the text, mg/dL first (mmol/L in brackets) for
-glucose, calcium, etc.; haemoglobin and albumin in g/dL; standard headings; callout labels: Exam point · Exam trap(s) · Clinical caution · Key point ·
-Best next step · Mnemonic · Distinguishing features · Local practice; callouts inside their section; tables instead of long inline lists;
+glucose, calcium, etc.; haemoglobin and albumin in g/dL; standard headings; callout labels: Key point(s) · Pitfall(s) · Clinical caution · Next step in management ·
+Mnemonic · Distinguishing features · Local guideline (owner, 9 Dec 2026: "I don't like words such as exam trap, exam point; the book professional
+in everything": no "exam", "MCQ" or "expected answer" in the text; Rapid Review boxes are "Clinical scenario(s)" and "Pitfall(s)"); callouts inside their section; tables instead of long inline lists;
 "Monitoring the response" wherever treatment is given; no cramped `.nbflow` with long text (use a Step | Treatment table).
 
 ## State
