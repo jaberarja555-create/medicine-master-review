@@ -469,7 +469,7 @@ def nb_split(body):
                 big = hd and len(rows) >= 3 and tab_h(tb, ncol) > 260   # Medicine (Dec 2026): tall tables of few long rows were unbreakable blocks that left big gaps
                 if hd and ((len(rows) >= 4 and ncol <= 3 and not re.search(r'<th>\s*</th>', hd.group(3))) or big):
                     op, cg, th = hd.group(1), hd.group(2) or '', hd.group(3)
-                    grp = [rows[:2]] + [[r] for r in rows[2:-2]] + [rows[-2:]] if len(rows) >= 4 else [[r] for r in rows]
+                    grp = [[r] for r in rows]   # Medicine (Dec 2026): any row boundary may be a page break (paginate.js charges for it)
                     for g_, rs in enumerate(grp):
                         if g_ == 0:
                             units.append((op + cg + th + ''.join(rs) + '</table>', k, True, False))
@@ -478,7 +478,7 @@ def nb_split(body):
                 elif tb.startswith('<ul class="nbl">') and len(re.findall(r'<li\b', tb)) >= 4 and len(text(tb)) > 300:
                     # owner, 15 Nov 2026 ("a lot of bad spaces" at 13 pt): a long bullet list may continue on the next page between its items
                     lis = top_li(tb[len('<ul class="nbl">'):tb.rindex('</ul>')])
-                    grp = [lis[:2]] + [[x] for x in lis[2:-2]] + [lis[-2:]] if len(lis) >= 4 else [lis]
+                    grp = [lis[:2]] + [[x] for x in lis[2:]] if len(lis) >= 4 else [lis]
                     for g_, ls in enumerate(grp):
                         units.append(('<ul class="nbl">' + ('' if g_ == 0 else '<!--lc-->') + ''.join(ls) + '</ul>', k, g_ == 0, False if g_ == 0 else 'l'))
                 else:

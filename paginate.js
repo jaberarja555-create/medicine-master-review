@@ -188,7 +188,7 @@ const MARGIN = 75, GAP = 10, CONT_TOP = 48, JOIN = 40;  // a box piece at the to
       const cont = U.some(u => u.rv) ? 0 : ch.cont;  // Rapid Review pages have no continued title
       const n = U.length, best = new Array(n + 1).fill(Infinity), prev = new Array(n + 1).fill(-1); best[0] = 0;
       for (let e = 1; e <= n; e++) for (let st = e - 1; st >= 0; st--) {
-        let h = (st === 0 ? 0 : cont) - (U[st].rv ? GAP : 0) + (U[st].cb ? CONT_TOP : 0) + (U[st].tc ? 38 : 0); for (let k = st; k < e; k++) h += U[k].h;
+        let h = (st === 0 ? 0 : cont) - (U[st].rv ? GAP : 0) + (U[st].cb ? CONT_TOP : 0) + (U[st].tc ? 52 : 0); for (let k = st; k < e; k++) h += U[k].h;
         if (h > cap && e - st > 1) break;
         if (h > cap) report.push(`${key} a box is taller than a page: ${A[U[st].rows[0][0]].t} «${(A[U[st].rows[0][0]].nm||"").slice(0,50)}» ${Math.round(h)}/${cap}`);
         const gp = Math.max(cap - h, 0), rest = NBT.has(key) ? Math.max(0, gp - 0.08 * h) : gp;   // new design: the page's own fill (spacing only since the 13 pt standard) absorbs a little of the gap; the rest looks empty
@@ -213,7 +213,7 @@ const MARGIN = 75, GAP = 10, CONT_TOP = 48, JOIN = 40;  // a box piece at the to
         }
       } else
       for (const [st, e] of cuts) {
-        let h = (st === 0 ? 0 : cont) - (U[st].rv ? GAP : 0) + (U[st].cb ? CONT_TOP : 0) + (U[st].tc ? 38 : 0); const rs = [];
+        let h = (st === 0 ? 0 : cont) - (U[st].rv ? GAP : 0) + (U[st].cb ? CONT_TOP : 0) + (U[st].tc ? 52 : 0); const rs = [];
         for (let k = st; k < e; k++) { h += U[k].h; rs.push(...U[k].rows); }
         P.push(rs); F.push(cap - h);
       }

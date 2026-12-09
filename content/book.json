@@ -101,7 +101,8 @@
      "title": "Asthma & COPD",
      "sub": "Diagnosis · stepwise treatment · exacerbations",
      "short": "Asthma & COPD",
-     "no": "2.1"
+     "no": "2.1",
+     "nb": true
     },
     {
      "id": "pneumonia",
