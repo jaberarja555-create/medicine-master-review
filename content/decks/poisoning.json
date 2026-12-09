@@ -1,0 +1,308 @@
+[
+[
+"Approach",
+"When is a poisoned patient intubated?",
+"GCS 8 or less or no gag reflex.",
+1
+],
+[
+"Approach",
+"What bedside test is done in every unconscious patient?",
+"Capillary blood glucose.",
+1
+],
+[
+"Approach",
+"Which drug levels are checked in every unknown overdose?",
+"Paracetamol and salicylate.",
+1
+],
+[
+"Approach",
+"When is activated charcoal given?",
+"50 g within 1 hour of a toxic dose, airway safe.",
+1
+],
+[
+"Approach",
+"Name four substances charcoal does not bind.",
+"Iron, lithium, alcohols, acids/alkalis, hydrocarbons.",
+2
+],
+[
+"Approach",
+"Why are vomiting and charcoal avoided after kerosene?",
+"Aspiration causes chemical pneumonitis.",
+1
+],
+[
+"Approach",
+"Which poisoning is treated with urinary alkalinisation?",
+"Salicylates.",
+2
+],
+[
+"Approach",
+"Name three poisons removed by haemodialysis.",
+"Methanol, ethylene glycol, lithium, salicylates.",
+2
+],
+[
+"Approach",
+"How long is the minimum observation after overdose?",
+"6 hours.",
+2
+],
+[
+"Toxidromes",
+"Which toxidrome is \"hot, dry, red, blind and mad\"?",
+"Anticholinergic.",
+1
+],
+[
+"Toxidromes",
+"Name three causes of pinpoint pupils.",
+"Organophosphates, carbamates, opioids.",
+1
+],
+[
+"Toxidromes",
+"Which toxidrome has dilated pupils with sweating?",
+"Sympathomimetic.",
+2
+],
+[
+"Toxidromes",
+"What causes serotonin syndrome?",
+"SSRIs with tramadol, MAO inhibitors or linezolid.",
+2
+],
+[
+"Toxidromes",
+"Which sign distinguishes serotonin syndrome?",
+"Clonus and hyperreflexia.",
+2
+],
+[
+"Organophosphates",
+"How do organophosphates act?",
+"They inhibit acetylcholinesterase.",
+1
+],
+[
+"Organophosphates",
+"What does DUMBELS stand for?",
+"Diarrhoea, Urination, Miosis, Bronchorrhoea, Emesis, Lacrimation, Salivation.",
+1
+],
+[
+"Organophosphates",
+"Name two nicotinic features.",
+"Fasciculations, weakness, respiratory paralysis.",
+2
+],
+[
+"Organophosphates",
+"When does the intermediate syndrome occur?",
+"24–96 hours after poisoning.",
+2
+],
+[
+"Organophosphates",
+"What does the intermediate syndrome affect?",
+"Neck flexors, proximal limbs, cranial nerves, respiratory muscles.",
+2
+],
+[
+"Organophosphates",
+"When does delayed neuropathy appear?",
+"2–3 weeks later.",
+2
+],
+[
+"Organophosphates",
+"What is the starting atropine dose?",
+"1.8–3 mg IV, doubled every 5 minutes.",
+1
+],
+[
+"Organophosphates",
+"What is the most important end-point of atropinisation?",
+"A clear chest.",
+1
+],
+[
+"Organophosphates",
+"Name the other end-points of atropinisation.",
+"HR over 80, systolic over 80, dry axillae.",
+2
+],
+[
+"Organophosphates",
+"What is the atropine infusion rate?",
+"10–20% of the loading dose per hour.",
+3
+],
+[
+"Organophosphates",
+"Name three signs of atropine toxicity.",
+"Confusion, fever, absent bowel sounds, HR over 120.",
+2
+],
+[
+"Organophosphates",
+"Which drugs are avoided in organophosphate poisoning?",
+"Suxamethonium, morphine, aminophylline.",
+2
+],
+[
+"Organophosphates",
+"Which oxime may reactivate the enzyme?",
+"Pralidoxime.",
+2
+],
+[
+"Hair dye",
+"What is the toxic agent in \"super black\" hair dye?",
+"Paraphenylenediamine (PPD).",
+1
+],
+[
+"Hair dye",
+"What is the early fatal danger of PPD?",
+"Airway obstruction from massive oedema.",
+1
+],
+[
+"Hair dye",
+"What muscle injury does PPD cause?",
+"Rhabdomyolysis.",
+1
+],
+[
+"Hair dye",
+"What colour is the urine in PPD poisoning?",
+"Dark (cola-coloured).",
+1
+],
+[
+"Hair dye",
+"Is there an antidote to PPD?",
+"No.",
+1
+],
+[
+"Hair dye",
+"What urine output target is used?",
+"200–300 mL/h with IV saline.",
+2
+],
+[
+"Paracetamol",
+"What is the toxic metabolite of paracetamol?",
+"NAPQI.",
+1
+],
+[
+"Paracetamol",
+"What dose is potentially toxic?",
+"Over 150 mg/kg (75 mg/kg if high risk).",
+2
+],
+[
+"Paracetamol",
+"When is the paracetamol level taken?",
+"At 4 hours or later.",
+1
+],
+[
+"Paracetamol",
+"What is the UK nomogram line?",
+"100 mg/L at 4 hours.",
+2
+],
+[
+"Paracetamol",
+"When is acetylcysteine given without waiting for a level?",
+"Over 8 hours, unknown timing or staggered overdose.",
+2
+],
+[
+"Paracetamol",
+"How protective is acetylcysteine within 8 hours?",
+"Nearly 100%.",
+1
+],
+[
+"Paracetamol",
+"How is an acetylcysteine reaction managed?",
+"Pause and give an antihistamine (not allergic).",
+2
+],
+[
+"Paracetamol",
+"Name the King's College criteria for transplant.",
+"pH below 7.3, or INR over 6.5 + creatinine over 3.4 mg/dL + grade 3–4 encephalopathy.",
+3
+],
+[
+"Antidotes",
+"What is the antidote for opioids?",
+"Naloxone.",
+1
+],
+[
+"Antidotes",
+"Why is naloxone given as an infusion for long-acting opioids?",
+"It wears off in 1 hour.",
+2
+],
+[
+"Antidotes",
+"Why is flumazenil avoided?",
+"Seizures in mixed overdose and dependence.",
+2
+],
+[
+"Antidotes",
+"What is given for TCA QRS widening?",
+"Sodium bicarbonate 8.4%.",
+1
+],
+[
+"Antidotes",
+"What acid–base picture occurs in salicylate poisoning?",
+"Respiratory alkalosis then raised anion gap metabolic acidosis.",
+2
+],
+[
+"Antidotes",
+"What is the antidote for methanol?",
+"Fomepizole or ethanol.",
+1
+],
+[
+"Antidotes",
+"Why is pulse oximetry misleading in CO poisoning?",
+"It reads falsely normal.",
+2
+],
+[
+"Antidotes",
+"What is the antidote for iron?",
+"Desferrioxamine.",
+1
+],
+[
+"Antidotes",
+"What is given for β-blocker overdose?",
+"Glucagon (with atropine, high-dose insulin).",
+2
+],
+[
+"Antidotes",
+"What is the antidote for digoxin?",
+"Digoxin-specific antibody fragments.",
+1
+]
+]

@@ -1,0 +1,107 @@
+[
+{
+"q": "A man with pneumonia has RR 28, confusion and BP 90/55. His qSOFA score is:",
+"o": [
+"2",
+"0",
+"1",
+"4",
+"3"
+],
+"a": 4,
+"e": "All three criteria are met.",
+"k": "respiratory rate 22/min or more",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman with urosepsis has BP 80/45 and lactate 5 mmol/L. After cultures, give antibiotics and:",
+"o": [
+"Albumin only",
+"30 mL/kg crystalloid in boluses with reassessment",
+"Noradrenaline only",
+"Blood transfusion",
+"Maintenance fluids"
+],
+"a": 1,
+"e": "SSC 2021 initial resuscitation.",
+"k": "30 mL/kg of balanced crystalloid",
+"s": "new",
+"d": 1
+},
+{
+"q": "After 30 mL/kg of fluid the MAP is still 58 mmHg. The next step is:",
+"o": [
+"Noradrenaline",
+"Adrenaline IM",
+"Dobutamine",
+"More fluid",
+"Hydrocortisone first"
+],
+"a": 0,
+"e": "Noradrenaline, which may start peripherally.",
+"k": "Noradrenaline if the mean arterial pressure stays below 65",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with septic shock needs noradrenaline 0.3 µg/kg/min for 5 hours. Add:",
+"o": [
+"Methylprednisolone 1 g",
+"Fludrocortisone alone",
+"Hydrocortisone 200 mg daily",
+"Nothing",
+"Dexamethasone 10 mg"
+],
+"a": 2,
+"e": "Steroids for high and sustained vasopressor need.",
+"k": "Hydrocortisone 200 mg daily",
+"s": "new",
+"d": 2
+},
+{
+"q": "A septic patient with cholangitis improves little after 24 hours of antibiotics. The key step is:",
+"o": [
+"Wait",
+"More fluid",
+"Add a second antibiotic",
+"Biliary drainage (source control)",
+"Steroids"
+],
+"a": 3,
+"e": "Drain obstructed systems within 6–12 hours.",
+"k": "Source control",
+"s": "new",
+"d": 2
+},
+{
+"q": "A febrile hypotensive patient in Gedaref has no clear source. Empirical treatment:",
+"o": [
+"No antibiotics until cultures return",
+"Ceftriaxone and metronidazole with an antimalarial until the film is negative",
+"Ciprofloxacin alone",
+"Vancomycin alone",
+"Antimalarial alone"
+],
+"a": 1,
+"e": "Severe malaria may present like sepsis.",
+"k": "add an antimalarial in endemic areas",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which defines septic shock (Sepsis-3)?",
+"o": [
+"Fever and tachycardia",
+"qSOFA 2",
+"SIRS and infection",
+"Positive blood culture",
+"Vasopressors to keep MAP 65 or more and lactate over 2 despite fluids"
+],
+"a": 4,
+"e": "Sepsis-3 definition.",
+"k": "Septic shock",
+"s": "new",
+"d": 2
+}
+]

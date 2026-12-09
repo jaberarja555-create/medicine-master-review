@@ -1,0 +1,77 @@
+[
+{
+"q": "A woman develops stridor, wheeze and hypotension minutes after IV ceftriaxone. The first drug is:",
+"o": [
+"Adrenaline 0.5 mg IM",
+"IV chlorphenamine",
+"Salbutamol nebuliser",
+"IV hydrocortisone",
+"Adrenaline 1 mg IV bolus"
+],
+"a": 0,
+"e": "IM adrenaline saves lives; others follow.",
+"k": "The first drug is IM adrenaline",
+"s": "new",
+"d": 1
+},
+{
+"q": "After two doses of IM adrenaline 5 minutes apart, the patient remains hypotensive. Next:",
+"o": [
+"IV hydrocortisone",
+"Third dose IM only",
+"IV adrenaline infusion with expert help and fluids",
+"Discharge",
+"Oral antihistamine"
+],
+"a": 2,
+"e": "Refractory anaphylaxis.",
+"k": "Refractory anaphylaxis",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient on atenolol has anaphylaxis resistant to adrenaline. Add:",
+"o": [
+"Insulin",
+"Glucagon",
+"Calcium",
+"Atropine",
+"Aminophylline"
+],
+"a": 1,
+"e": "Glucagon for patients on β-blockers.",
+"k": "glucagon for patients on β-blockers",
+"s": "new",
+"d": 2
+},
+{
+"q": "After recovery from anaphylaxis, which test supports the diagnosis?",
+"o": [
+"Histamine skin test",
+"Mast cell tryptase",
+"Eosinophil count",
+"Complement",
+"IgE total"
+],
+"a": 1,
+"e": "Tryptase as soon as possible, at 1–2 h and 24 h.",
+"k": "Mast cell tryptase",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient recovered from anaphylaxis after one dose of adrenaline. Minimum observation:",
+"o": [
+"6 hours",
+"1 hour",
+"30 minutes",
+"3 days",
+"None"
+],
+"a": 0,
+"e": "Biphasic reactions.",
+"k": "At least 6 hours",
+"s": "new",
+"d": 1
+}
+]

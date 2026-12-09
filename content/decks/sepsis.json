@@ -1,0 +1,194 @@
+[
+[
+"Definitions",
+"What is sepsis (Sepsis-3)?",
+"Life-threatening organ dysfunction from a dysregulated response to infection.",
+1
+],
+[
+"Definitions",
+"What SOFA change defines sepsis?",
+"An increase of 2 or more points.",
+2
+],
+[
+"Definitions",
+"What defines septic shock?",
+"Vasopressors for MAP 65 or more and lactate over 2 despite fluids.",
+1
+],
+[
+"Definitions",
+"What is the mortality of septic shock?",
+"Over 40%.",
+2
+],
+[
+"Definitions",
+"Name the three qSOFA criteria.",
+"RR 22 or more, altered mental state, systolic 100 or less.",
+1
+],
+[
+"Definitions",
+"What NEWS2 score needs urgent review?",
+"5 or more.",
+2
+],
+[
+"Definitions",
+"Is qSOFA used alone to rule out sepsis?",
+"No.",
+2
+],
+[
+"Definitions",
+"Why are SIRS criteria not used to define sepsis?",
+"They are too common.",
+2
+],
+[
+"Recognition",
+"What urine output shows oliguria?",
+"Under 0.5 mL/kg/h.",
+1
+],
+[
+"Recognition",
+"Which tropical diseases may mimic sepsis in Sudan?",
+"Severe malaria and typhoid.",
+2
+],
+[
+"Management",
+"When are antibiotics given in septic shock?",
+"Within 1 hour.",
+1
+],
+[
+"Management",
+"When are antibiotics given for possible sepsis without shock?",
+"Within 3 hours.",
+3
+],
+[
+"Management",
+"How many blood culture sets are taken?",
+"At least two.",
+1
+],
+[
+"Management",
+"When is lactate repeated?",
+"Within 2–4 hours if over 2 mmol/L.",
+2
+],
+[
+"Management",
+"What is the initial fluid volume for hypotension?",
+"30 mL/kg balanced crystalloid within 3 hours.",
+1
+],
+[
+"Management",
+"What lactate triggers the 30 mL/kg fluid?",
+"4 mmol/L or more.",
+2
+],
+[
+"Management",
+"What is the first vasopressor?",
+"Noradrenaline.",
+1
+],
+[
+"Management",
+"Can noradrenaline start through a peripheral cannula?",
+"Yes.",
+2
+],
+[
+"Management",
+"What is added after noradrenaline?",
+"Vasopressin, then adrenaline.",
+2
+],
+[
+"Management",
+"When is hydrocortisone given in septic shock?",
+"Noradrenaline 0.25 µg/kg/min or more for 4 hours.",
+3
+],
+[
+"Management",
+"What is the hydrocortisone dose?",
+"200 mg daily.",
+2
+],
+[
+"Management",
+"Within what time is source control done?",
+"6–12 hours.",
+2
+],
+[
+"Antibiotics",
+"What is the empirical antibiotic for abdominal sepsis?",
+"Piperacillin–tazobactam (or ceftriaxone with metronidazole).",
+1
+],
+[
+"Antibiotics",
+"What is added in malaria-endemic areas for unknown source?",
+"An antimalarial until the film is negative.",
+1
+],
+[
+"Antibiotics",
+"When is meropenem used?",
+"Hospital-acquired or likely ESBL infection.",
+2
+],
+[
+"Antibiotics",
+"When is vancomycin added?",
+"Suspected MRSA or line infection.",
+2
+],
+[
+"Monitoring",
+"What is the MAP target?",
+"65 mmHg or more.",
+1
+],
+[
+"Monitoring",
+"How fast should lactate fall?",
+"About 10–20% every 2 hours.",
+3
+],
+[
+"Monitoring",
+"Name three signs of fluid overload.",
+"Rising RR and oxygen need, crackles, raised JVP.",
+2
+],
+[
+"Monitoring",
+"When are antibiotics narrowed?",
+"At 48–72 hours to the cultured organism.",
+2
+],
+[
+"Monitoring",
+"How long are antibiotics given for most infections?",
+"5–7 days.",
+2
+],
+[
+"Monitoring",
+"Name three causes of failure to improve.",
+"Undrained source, resistant organism, fungal or line infection.",
+2
+]
+]

@@ -1,0 +1,77 @@
+[
+{
+"q": "A farmer bitten 3 hours ago has bleeding gums; his blood is still liquid after 20 minutes in a glass tube. Treatment:",
+"o": [
+"Vitamin K",
+"Tourniquet",
+"Polyvalent antivenom IV",
+"Observe",
+"Fresh frozen plasma alone"
+],
+"a": 2,
+"e": "Venom-induced consumption coagulopathy.",
+"k": "indication for antivenom",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man bitten by a snake has no swelling and a normal 20WBCT at presentation. The next step is:",
+"o": [
+"Repeat 20WBCT 6-hourly and observe",
+"Discharge",
+"Incise the bite",
+"Apply a tourniquet",
+"Give antivenom"
+],
+"a": 0,
+"e": "Coagulopathy may appear hours later; many bites are dry.",
+"k": "must be repeated",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient bitten by a cobra has ptosis and difficulty swallowing. Besides antivenom, give:",
+"o": [
+"Heparin",
+"Calcium",
+"Neostigmine with atropine",
+"Vitamin K",
+"Steroids"
+],
+"a": 2,
+"e": "Neurotoxic bites; ventilation if needed.",
+"k": "neostigmine with atropine",
+"s": "new",
+"d": 2
+},
+{
+"q": "A child stung by a scorpion has hypertension, sweating and pulmonary oedema. A specific drug is:",
+"o": [
+"Calcium gluconate",
+"Morphine",
+"Prazosin",
+"Propranolol",
+"Atropine"
+],
+"a": 2,
+"e": "Autonomic storm: scorpion antivenom and prazosin.",
+"k": "prazosin for hypertension",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which first-aid measure for snake bite is correct?",
+"o": [
+"Ice packs",
+"Incision and suction",
+"Immobilise the limb and transport quickly",
+"Tourniquet",
+"Herbal paste"
+],
+"a": 2,
+"e": "No tourniquet, incision or traditional remedies.",
+"k": "immobilise the limb",
+"s": "new",
+"d": 1
+}
+]

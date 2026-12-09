@@ -1,0 +1,137 @@
+[
+{
+"q": "A farmer has pinpoint pupils, profuse secretions, bradycardia and fasciculations after spraying pesticide. The first drug is:",
+"o": [
+"Atropine",
+"Diazepam",
+"Pralidoxime alone",
+"Naloxone",
+"Adrenaline"
+],
+"a": 0,
+"e": "Atropine, doubled every 5 minutes until atropinised.",
+"k": "1.8–3 mg IV",
+"s": "new",
+"d": 1
+},
+{
+"q": "In organophosphate poisoning, atropine is titrated mainly to:",
+"o": [
+"Normal cholinesterase",
+"A clear chest",
+"Dry mouth",
+"Heart rate over 140",
+"Dilated pupils"
+],
+"a": 1,
+"e": "Chasing large pupils causes atropine toxicity.",
+"k": "titrated to a clear chest",
+"s": "new",
+"d": 1
+},
+{
+"q": "Two days after recovering from organophosphate poisoning, a patient cannot lift his head and his breathing weakens. The diagnosis is:",
+"o": [
+"Guillain–Barré",
+"Myasthenia",
+"Atropine toxicity",
+"Intermediate syndrome",
+"Delayed neuropathy"
+],
+"a": 3,
+"e": "Occurs 24–96 hours after poisoning; needs ventilation.",
+"k": "Intermediate syndrome",
+"s": "new",
+"d": 2
+},
+{
+"q": "A young woman drank hair dye 4 hours ago; her face and tongue are swelling and she has stridor. The priority is:",
+"o": [
+"Haemodialysis",
+"Activated charcoal",
+"Secure the airway (intubation or tracheostomy)",
+"IV saline only",
+"Antidote"
+],
+"a": 2,
+"e": "Death comes from airway obstruction; no antidote.",
+"k": "early intubation",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man took 40 paracetamol tablets an unknown time ago. The correct step is:",
+"o": [
+"Wait for a 4-hour level",
+"Start acetylcysteine at once",
+"Give charcoal only",
+"Discharge",
+"Give naloxone"
+],
+"a": 1,
+"e": "Unknown timing is an indication to treat now.",
+"k": "if the timing is unknown",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient after an overdose has dilated pupils, dry skin, urinary retention and QRS 140 ms. The treatment for the QRS is:",
+"o": [
+"Amiodarone",
+"Calcium",
+"Sodium bicarbonate 8.4%",
+"Flumazenil",
+"Physostigmine"
+],
+"a": 2,
+"e": "Tricyclic poisoning.",
+"k": "Sodium bicarbonate 8.4% 50 mL",
+"s": "new",
+"d": 2
+},
+{
+"q": "A family is found drowsy in a closed room with a charcoal fire; oxygen saturation is 99%. Treatment:",
+"o": [
+"Charcoal",
+"Room air",
+"Bicarbonate",
+"100% oxygen by tight mask",
+"Naloxone"
+],
+"a": 3,
+"e": "Carbon monoxide: pulse oximetry is falsely normal.",
+"k": "pulse oximetry is falsely normal",
+"s": "new",
+"d": 2
+},
+{
+"q": "A child swallowed kerosene and is coughing. Management:",
+"o": [
+"Ipecac",
+"Gastric lavage",
+"Activated charcoal",
+"Induce vomiting",
+"Supportive care; no emesis, lavage or charcoal"
+],
+"a": 4,
+"e": "Aspiration causes chemical pneumonitis.",
+"k": "No emesis, lavage or charcoal",
+"s": "new",
+"d": 1
+},
+{
+"q": "After a paracetamol overdose, which finding meets the King's College criteria for transplant referral?",
+"o": [
+"Vomiting",
+"ALT 2000",
+"Arterial pH 7.2 after resuscitation",
+"INR 2",
+"Bilirubin 3 mg/dL"
+],
+"a": 2,
+"e": "pH below 7.3 after resuscitation.",
+"k": "arterial pH below 7.3",
+"s": "new",
+"d": 3
+}
+]

@@ -1,0 +1,77 @@
+[
+{
+"q": "A man with haematemesis has HR 125, BP 95/60, cold peripheries and flat neck veins. The type of shock is:",
+"o": [
+"Distributive",
+"Obstructive",
+"Neurogenic",
+"Hypovolaemic",
+"Cardiogenic"
+],
+"a": 3,
+"e": "Low filling pressure, high resistance.",
+"k": "Hypovolaemic",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient has hypotension, raised JVP, clear lungs and muffled heart sounds with pulsus paradoxus. Treatment:",
+"o": [
+"Fluids only",
+"Pericardiocentesis",
+"Thrombolysis",
+"Diuretic",
+"Noradrenaline"
+],
+"a": 1,
+"e": "Cardiac tamponade (obstructive shock).",
+"k": "pericardiocentesis for tamponade",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with an anterior MI has BP 80/50, crackles, cold peripheries and raised JVP. The inotrope is:",
+"o": [
+"Noradrenaline alone",
+"Large fluid boluses",
+"Dobutamine",
+"Adrenaline IM",
+"Hydrocortisone"
+],
+"a": 2,
+"e": "Cardiogenic shock with low output.",
+"k": "dobutamine (inotrope)",
+"s": "new",
+"d": 2
+},
+{
+"q": "A febrile patient has BP 110/70, HR 128, capillary refill 4 s and lactate 4 mmol/L. This shows:",
+"o": [
+"Dehydration only",
+"Cardiogenic shock",
+"No shock",
+"Anxiety",
+"Hypoperfusion despite a normal blood pressure"
+],
+"a": 4,
+"e": "Early shock may have a normal blood pressure.",
+"k": "Early shock may have a normal blood pressure",
+"s": "new",
+"d": 2
+},
+{
+"q": "Fluids in shock are given as:",
+"o": [
+"Colloid only",
+"2 L rapidly for all",
+"Maintenance only",
+"No fluids",
+"250–500 mL boluses with reassessment after each"
+],
+"a": 4,
+"e": "Small boluses or none in cardiogenic shock.",
+"k": "boluses of 250–500 mL",
+"s": "new",
+"d": 1
+}
+]
