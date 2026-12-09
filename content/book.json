@@ -501,7 +501,8 @@
      "title": "Shock, Sepsis & Anaphylaxis",
      "sub": "Recognition · resuscitation · monitoring",
      "short": "Shock",
-     "no": "10.2"
+     "no": "10.2",
+     "nb": true
     }
    ],
    "part": "Acute Medicine"
