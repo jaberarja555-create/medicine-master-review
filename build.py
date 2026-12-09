@@ -253,6 +253,67 @@ def cap1(h):
     return m.group(1) + m.group(2)[0].upper() + h[m.end(1) + 1:] if m else h
 
 
+_NBF = {}
+def _wordw(w, bold):
+    from PIL import ImageFont
+    k = 700 if bold else 400
+    if k not in _NBF:
+        _NBF[k] = ImageFont.truetype(str(Path(__file__).parent / 'content' / 'img' / 'fonts' / f'inter-{k}.woff'), 17)
+    return _NBF[k].getlength(w)
+
+
+def nb_colw(src, W=724):
+    """Medicine (owner, 9 Dec 2026: "Benzodiazepine s" broke over two lines): every column of a table is at least as wide as its longest
+    word (measured with the shipped Inter at 13 pt, bold where the word is bold); the room is taken from columns that have some to spare."""
+    def fix(m):
+        tb = m.group(0)
+        cg = re.search(r'<colgroup>(.*?)</colgroup>', tb, re.S)
+        if not cg:
+            return tb
+        cols = re.findall(r'<col(?:\s+style="width:([\d.]+)%")?\s*/?>', cg.group(1))
+        n = len(cols)
+        need = [0.0] * n
+        for r in re.findall(r'<tr[^>]*>(.*?)</tr>', tb, re.S):
+            cells = re.findall(r'<(t[hd])[^>]*>(.*?)</t[hd]>', r, re.S)
+            if len(cells) != n:
+                continue
+            for k, (tag, c) in enumerate(cells):
+                c = re.sub(r'<span class="dose">', '<b>', c)
+                for part, bold in [(x, True) for x in re.findall(r'<b>(.*?)</b>', c, re.S)] + [(re.sub(r'<b>.*?</b>', ' ', c, flags=re.S), tag == 'th' or k == 0)]:
+                    for w in re.split(r'[\s/–—-]+', text(part)):
+                        if len(w) > 7:
+                            need[k] = max(need[k], _wordw(w, bold or tag == 'th' or k == 0) + 26)
+        fixed = [float(x) if x else None for x in cols]
+        free = 100 - sum(x for x in fixed if x)
+        auto = [k for k in range(n) if fixed[k] is None]
+        pct = [fixed[k] if fixed[k] is not None else free / max(1, len(auto)) for k in range(n)]
+        req = [100 * x / W for x in need]
+        if all(pct[k] >= req[k] - .01 for k in range(n)):
+            return tb
+        # the set columns keep their width (wider if a word needs it); the others share the rest as equally as their words allow
+        set_ = [max(fixed[k], req[k]) for k in range(n) if fixed[k] is not None]
+        rest = 100 - sum(set_)
+        if auto and sum(req[k] for k in auto) <= rest:
+            lo, hi = 0.0, rest
+            for _ in range(40):
+                x = (lo + hi) / 2
+                if sum(max(req[k], x) for k in auto) > rest: hi = x
+                else: lo = x
+            new = [max(fixed[k], req[k]) if fixed[k] is not None else max(req[k], lo) for k in range(n)]
+            d = (100 - sum(new)) / len(auto)
+            new = [x + (d if fixed[k] is None else 0) for k, x in enumerate(new)]
+            return tb.replace(cg.group(0), '<colgroup>' + ''.join(f'<col style="width:{x:.1f}%">' for x in new) + '</colgroup>', 1)
+        new = [max(pct[k], req[k]) for k in range(n)]
+        over = sum(new) - 100
+        slack = [new[k] - req[k] if new[k] > req[k] else 0 for k in range(n)]
+        sl = sum(slack)
+        if sl <= over:
+            return tb
+        new = [new[k] - over * slack[k] / sl for k in range(n)]
+        return tb.replace(cg.group(0), '<colgroup>' + ''.join(f'<col style="width:{x:.1f}%">' for x in new) + '</colgroup>', 1)
+    return re.sub(r'<table class="nbtab[^"]*">.*?</table>', fix, src, flags=re.S)
+
+
 def nb_tidy(src):
     """owner, 15 Nov 2026 ("even the text inside the boxes is not organized well"): one point per line inside boxes.
     A callout written as a paragraph of 3+ sentences becomes a bullet list; a table cell holding 3+ points joined by
@@ -773,7 +834,7 @@ def rq_card(t, d, chno):
         if kind == 'sc':
             lab = 'Clinical scenario' + ('s' if len(items) > 1 else '')
             return f'<div class="rqc rqcs"><div class="rqch"><span class="nbi">🩺</span>{lab}</div><ul>{"".join(fact(x) for x in items)}</ul></div>'
-        lab = 'Pitfall' + ('s' if len(items) > 1 else '')
+        lab = 'Common mistake' + ('s' if len(items) > 1 else '')
         return f'<div class="rqc rqct"><div class="rqch"><span class="nbi">⚠️</span>{lab}</div><ul>{"".join(fact(x) for x in items)}</ul></div>'
 
     groups = []
@@ -1056,7 +1117,7 @@ def contents_pages(book, rr_page):
                  f'<div class="tcg">{cells}</div></div></div>')
         blocks.append((80 + 32 * (-(-len(w) // 3) - 1) + (26 if part else 0), html_))
     rr = (f'<div class="trr"><div class="tc" data-p="{rr_page}"><i>RR</i><span>Rapid review · a summary of every topic: '
-          f'key facts, numbers, clinical scenarios and pitfalls, chapter by chapter</span><em>{rr_page}</em></div></div>')
+          f'key facts, numbers, clinical scenarios and common mistakes, chapter by chapter</span><em>{rr_page}</em></div></div>')
     blocks.append((56, rr))
     total = sum(h for h, _ in blocks)  # share the chapters evenly over N_CONTENTS pages (each ≤ 960 px estimated)
     lim = max(total // N_CONTENTS, max(h for h, _ in blocks))
@@ -1334,7 +1395,7 @@ def build():
                 # the heading text in one box, so the gap of the flex heading falls only after the number (an abbreviation inside
                 # the title used to stand apart with spaces: "Surgical site infection ( SSI )")
                 src = re.sub(r'(<span class="nbn">\d+</span>)(.*?)</div>', r'\1<span class="nbht">\2</span></div>', src)
-                src = nb_tidy(src)
+                src = nb_colw(nb_tidy(src))
                 SVGFS = json.loads((CONTENT / 'svgfs.json').read_text()) if (CONTENT / 'svgfs.json').exists() else {}
                 kk = [0]
                 def _sv(mm, tid=t['id']):
@@ -1359,7 +1420,7 @@ def build():
                     src = re.sub(r'(<div class="nbx \w+ nbxw"><span>(?:(?!</span>).)*</span><div>(?:(?!</div>).)*</div></div>\s*)<div class="nbx (\w+)">', r'\1<div class="nbx \2 nbxw">', src, flags=re.S)
                 # each callout label carries a small sign of its kind (owner, 13 Nov 2026: the round discs looked bad; "write Mnemonic,
                 # not Memory aid, with a symbol such as 💡")
-                NBI = {'pitfall': '⚠️', 'pitfalls': '⚠️', 'key points': '🔑', 'next step in management': '👉', 'exam point': '🎯', 'exam trap': '⚠️', 'exam traps': '⚠️', 'clinical caution': '🚩', 'key point': '🔑',
+                NBI = {'common mistake': '⚠️', 'common mistakes': '⚠️', 'pitfall': '⚠️', 'pitfalls': '⚠️', 'key points': '🔑', 'next step in management': '👉', 'exam point': '🎯', 'exam trap': '⚠️', 'exam traps': '⚠️', 'clinical caution': '🚩', 'key point': '🔑',
                        'best next step': '👉', 'mnemonic': '💡', 'distinguishing features': '🔍', 'end-points of resuscitation': '✅', 'local practice': '🏥', 'local guideline': '🏥', 'sudanese practice': '🏥'}
                 src = re.sub(r'(<div class="nbx \w+(?: nbxw)?"><span>)(.*?)(</span>)',
                              lambda m: m.group(1) + f'<i class="nbi">{NBI.get(text(m.group(2)).strip().lower(), "📌")}</i>' + m.group(2) + m.group(3), src)

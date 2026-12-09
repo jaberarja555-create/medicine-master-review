@@ -88,12 +88,31 @@ const MARGIN = 75, GAP = 10, CONT_TOP = 48, JOIN = 40;  // a box piece at the to
         }
         units.push({ rows: [i], h: A[i].full });
       }
+      // Medicine (owner, 9 Dec 2026: "a new topic appears at the bottom of a page, or a topic ends on a new page"): every topic starts on a
+      // new page (a chapter band with its first card) and its pieces are shared evenly over the fewest pages it needs, so no topic opens
+      // at a page foot and no short tail of a topic is left on a page of its own; app.js fillRq opens up each page to its foot
+      const topics = [];
       for (const u of units) {
-        const gp = A[u.rows[0]].rqk ? 0 : GP;   // a card's next piece joins on with no gap
-        if (cur.length && h + gp + u.h > cap) { P.push(cur); F.push(cap - h); cur = []; h = 0; }
-        h += (cur.length ? gp : 0) + u.h; cur.push(...u.rows);
+        const a = A[u.rows[0]], starts = !a.rqk || a.k === 'title' || a.k === 'rvb';
+        if (starts || !topics.length) topics.push([]);
+        topics[topics.length - 1].push(u);
       }
-      if (cur.length) { P.push(cur); F.push(0); }
+      const pack = (us, capX) => {
+        const out = []; let c = [], hh = 0;
+        for (const u of us) {
+          const gp = A[u.rows[0]].rqk ? 0 : GP;
+          if (c.length && hh + gp + u.h > capX) { out.push([c, hh]); c = []; hh = 0; }
+          hh += (c.length ? gp : 0) + u.h; c.push(...u.rows);
+        }
+        if (c.length) out.push([c, hh]);
+        return out;
+      };
+      for (const us of topics) {
+        let best = pack(us, cap); const N = best.length;
+        if (N > 1) for (let capX = cap - 8; capX > cap * 0.45; capX -= 8) { const t = pack(us, capX); if (t.length > N) break; best = t; }
+        for (const [rows, hh] of best) { P.push(rows); F.push(cap - hh); }
+      }
+      if (F.length) F[F.length - 1] = 0;
       layout[key] = { n: A.length, pages: P.map(p => p.map(i => [i])), fills: F.map((f, k) => k === F.length - 1 ? 0 : Math.max(0, Math.round(f))) };
       continue;
     }

@@ -41,9 +41,9 @@ Still Surgery's and to be replaced: front pages (tools/frontpages.py texts), cov
 
 ## Writing (owner's rules, as in Surgery)
 Formal textbook English, short complete sentences, every exam fact once per topic, numbers in the text, mg/dL first (mmol/L in brackets) for
-glucose, calcium, etc.; haemoglobin and albumin in g/dL; standard headings; callout labels: Key point(s) · Pitfall(s) · Clinical caution · Next step in management ·
+glucose, calcium, etc.; haemoglobin and albumin in g/dL; standard headings; callout labels: Key point(s) · Common mistake(s) · Clinical caution · Next step in management ·
 Mnemonic · Distinguishing features · Local guideline (owner, 9 Dec 2026: "I don't like words such as exam trap, exam point; the book professional
-in everything": no "exam", "MCQ" or "expected answer" in the text; Rapid Review boxes are "Clinical scenario(s)" and "Pitfall(s)"); callouts inside their section; tables instead of long inline lists;
+in everything": no "exam", "MCQ" or "expected answer" in the text; Rapid Review boxes are "Clinical scenario(s)" and "Common mistake(s)"; owner, 9 Dec 2026: "pitfall is a difficult word for Sudanese students"); callouts inside their section; tables instead of long inline lists;
 "Monitoring the response" wherever treatment is given; no cramped `.nbflow` with long text (use a Step | Treatment table).
 
 ## State
@@ -103,3 +103,10 @@ in everything": no "exam", "MCQ" or "expected answer" in the text; Rapid Review 
   and gold "Master Review", a glowing chapter drawing over an ECG line, Part pill, chapter band, "In this chapter" with a line icon per topic
   (`ICO`, `TICO`, `CHICO` in build.py), navy series band. Tab, badges, pill, page numbers, ECG glow and accent waves take the chapter colour.
   Chapters with 5 topics or fewer also show the chapter intro.
+- **Textbook tables and Rapid Review pages (owner, 9 Dec 2026: "not like textbook design … bad empty space and disorganized text";
+  "a new topic appears down in the page or a topic ends on a new page"; "Benzodiazepine s" broke over two lines):** a table that followed
+  another table gets its own `<h4>` title (`tools/table_titles.py`, done); tables use fixed column widths and build.py `nb_colw` widens a
+  column to its longest word (Inter measured with PIL); in a 3+ column row all cells are listed one point per line when one is; a short
+  comparison table is never split; the last page of each topic has class `tend` and only it may end short (fillNb lets other pages open up
+  to --ft 7 and --fgap 40). Rapid Review (paginate.js): every topic starts on a new page and is shared evenly over its pages; fillRq opens
+  the lines and sections (CSS "Medicine Rapid Review" at the end of src/app.css).
