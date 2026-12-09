@@ -309,7 +309,8 @@
      "title": "Epilepsy & Status Epilepticus",
      "sub": "Seizure types · drugs · status",
      "short": "Epilepsy",
-     "no": "6.2"
+     "no": "6.2",
+     "nb": true
     },
     {
      "id": "cns-infection",
