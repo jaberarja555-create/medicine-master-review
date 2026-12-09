@@ -365,7 +365,8 @@
      "title": "Sickle Cell Disease & Thalassaemia",
      "sub": "Crises · hydroxyurea · transfusion",
      "short": "Sickle cell",
-     "no": "7.2"
+     "no": "7.2",
+     "nb": true
     },
     {
      "id": "bleeding",
