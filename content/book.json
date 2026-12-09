@@ -397,7 +397,8 @@
      "title": "Malaria",
      "sub": "Falciparum · severe malaria · artesunate",
      "short": "Malaria",
-     "no": "8.1"
+     "no": "8.1",
+     "nb": true
     },
     {
      "id": "tb",
