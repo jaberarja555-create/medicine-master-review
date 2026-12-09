@@ -426,10 +426,11 @@
     },
     {
      "id": "schisto",
-     "title": "Schistosomiasis & Helminths",
-     "sub": "S. mansoni · S. haematobium · worms",
+     "title": "Schistosomiasis, Dysentery & Intestinal Worms",
+     "sub": "S. mansoni · S. haematobium · amoebiasis · worms",
      "short": "Schisto",
-     "no": "8.5"
+     "no": "8.5",
+     "nb": true
     },
     {
      "id": "fevers",
