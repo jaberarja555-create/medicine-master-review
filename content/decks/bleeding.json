@@ -1,0 +1,194 @@
+[
+[
+"Pattern",
+"What bleeding pattern suggests a platelet disorder?",
+"Skin and mucosal bleeding: petechiae, purpura, epistaxis, heavy periods.",
+1
+],
+[
+"Pattern",
+"What bleeding pattern suggests a coagulation factor disorder?",
+"Deep bleeding into joints and muscles; delayed bleeding.",
+1
+],
+[
+"Tests",
+"What is the normal platelet count?",
+"150–400 × 10⁹/L.",
+1
+],
+[
+"Tests",
+"Below which count is spontaneous bleeding likely?",
+"20 × 10⁹/L.",
+2
+],
+[
+"Tests",
+"Which factors does the PT test?",
+"VII, X, V, II and fibrinogen (extrinsic and common).",
+2
+],
+[
+"Tests",
+"Which factors does the APTT test?",
+"XII, XI, IX, VIII (intrinsic and common).",
+2
+],
+[
+"Tests",
+"What does an APTT that corrects on mixing mean?",
+"A factor deficiency.",
+2
+],
+[
+"Tests",
+"Which heparin prolongs the APTT?",
+"Unfractionated heparin.",
+2
+],
+[
+"Thrombocytopenia",
+"What causes spurious thrombocytopenia?",
+"Platelet clumping in EDTA tubes.",
+2
+],
+[
+"ITP",
+"What is ITP?",
+"Autoimmune platelet destruction: isolated thrombocytopenia below 100.",
+1
+],
+[
+"ITP",
+"Name three secondary causes of ITP.",
+"HIV, hepatitis C, H. pylori, SLE, CLL.",
+2
+],
+[
+"ITP",
+"Is a bone marrow needed in typical ITP?",
+"No.",
+2
+],
+[
+"ITP",
+"When is ITP treated in adults?",
+"Platelets below 30 × 10⁹/L or bleeding.",
+1
+],
+[
+"ITP",
+"What is first-line treatment of ITP?",
+"Prednisolone 1 mg/kg or dexamethasone 40 mg for 4 days.",
+1
+],
+[
+"ITP",
+"What is given for severe bleeding in ITP?",
+"IVIG 1 g/kg with steroids, platelets, tranexamic acid.",
+2
+],
+[
+"ITP",
+"Name two thrombopoietin receptor agonists.",
+"Eltrombopag, romiplostim.",
+2
+],
+[
+"ITP",
+"When is splenectomy considered in ITP?",
+"Usually not before 12 months.",
+3
+],
+[
+"Haemophilia",
+"How is haemophilia inherited?",
+"X-linked recessive.",
+1
+],
+[
+"Haemophilia",
+"Which factor is deficient in haemophilia A?",
+"Factor VIII.",
+1
+],
+[
+"Haemophilia",
+"Which factor is deficient in haemophilia B?",
+"Factor IX.",
+1
+],
+[
+"Haemophilia",
+"What is the typical bleed in haemophilia?",
+"Haemarthrosis of knees and elbows.",
+1
+],
+[
+"Haemophilia",
+"Which drug is used for mild haemophilia A?",
+"Desmopressin.",
+2
+],
+[
+"Haemophilia",
+"What is emicizumab used for?",
+"Subcutaneous prophylaxis in haemophilia A.",
+3
+],
+[
+"Haemophilia",
+"Name three things to avoid in bleeding disorders.",
+"IM injections, NSAIDs, aspirin.",
+1
+],
+[
+"VWD",
+"What is the commonest inherited bleeding disorder?",
+"Von Willebrand disease.",
+1
+],
+[
+"VWD",
+"What bleeding does von Willebrand disease cause?",
+"Mucosal: epistaxis, gum bleeding, heavy periods.",
+1
+],
+[
+"DIC",
+"What is the commonest cause of DIC?",
+"Sepsis.",
+1
+],
+[
+"DIC",
+"What are the tests in DIC?",
+"Low platelets and fibrinogen, prolonged PT/APTT, high D-dimer.",
+1
+],
+[
+"DIC",
+"What is the key treatment of DIC?",
+"Treat the cause.",
+1
+],
+[
+"DIC",
+"When is cryoprecipitate given in DIC?",
+"Fibrinogen below 150 mg/dL (1.5 g/L) with bleeding.",
+2
+],
+[
+"DIC",
+"Which leukaemia causes DIC?",
+"Acute promyelocytic leukaemia.",
+2
+],
+[
+"Snake bite",
+"How is snake bite coagulopathy detected at the bedside?",
+"20-minute whole blood clotting test.",
+1
+]
+]

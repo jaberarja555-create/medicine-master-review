@@ -1,0 +1,92 @@
+[
+{
+"q": "A patient on warfarin has a large GI bleed with INR 4.5. Management is:",
+"o": [
+"Stop warfarin, IV vitamin K and prothrombin complex concentrate",
+"Protamine",
+"Oral vitamin K 1 mg",
+"Idarucizumab",
+"Withhold one dose"
+],
+"a": 0,
+"e": "Major bleeding at any INR: IV vitamin K plus PCC.",
+"k": "IV vitamin K 5–10 mg and prothrombin complex concentrate",
+"s": "new",
+"d": 1
+},
+{
+"q": "INR 9 on warfarin, no bleeding. Management:",
+"o": [
+"Stop warfarin and give oral vitamin K 1–5 mg",
+"Continue warfarin",
+"FFP",
+"Admit for transfusion",
+"PCC"
+],
+"a": 0,
+"e": "INR over 8 without bleeding: oral vitamin K, restart below 5.",
+"k": "oral vitamin K 1–5 mg",
+"s": "new",
+"d": 2
+},
+{
+"q": "Platelets fall from 250 to 90 on day 7 of heparin and a new DVT appears. The next step is:",
+"o": [
+"Start warfarin alone",
+"Increase heparin",
+"Give vitamin K",
+"Platelet transfusion",
+"Stop heparin and start argatroban or fondaparinux"
+],
+"a": 4,
+"e": "HIT causes thrombosis; stop all heparin and use a non-heparin anticoagulant.",
+"k": "Heparin-induced thrombocytopenia",
+"s": "new",
+"d": 2
+},
+{
+"q": "A woman with three miscarriages and a DVT has persistent lupus anticoagulant. Long-term anticoagulant:",
+"o": [
+"Aspirin alone",
+"Dabigatran",
+"Rivaroxaban",
+"Warfarin INR 2–3",
+"No treatment"
+],
+"a": 3,
+"e": "APS after thrombosis: lifelong warfarin; DOACs avoided.",
+"k": "lifelong warfarin (INR 2–3)",
+"s": "new",
+"d": 2
+},
+{
+"q": "A pregnant woman with a DVT needs anticoagulation. The drug is:",
+"o": [
+"Dabigatran",
+"Warfarin",
+"Apixaban",
+"LMWH",
+"Aspirin"
+],
+"a": 3,
+"e": "LMWH is safe in pregnancy; warfarin is teratogenic, DOACs not used.",
+"k": "safe in pregnancy",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with a mechanical mitral valve needs anticoagulation. The drug is:",
+"o": [
+"Warfarin",
+"Dabigatran",
+"Apixaban",
+"Rivaroxaban",
+"Aspirin alone"
+],
+"a": 0,
+"e": "DOACs are not for mechanical valves; warfarin INR 2.5–3.5.",
+"k": "not for mechanical valves",
+"s": "new",
+"d": 1
+}
+]

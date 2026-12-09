@@ -1,0 +1,107 @@
+[
+{
+"q": "A Sudanese boy develops dark urine and jaundice 2 days after eating fava beans. The film shows bite cells. Diagnosis:",
+"o": [
+"Malaria",
+"Sickle cell crisis",
+"Hereditary spherocytosis",
+"Autoimmune haemolysis",
+"G6PD deficiency"
+],
+"a": 4,
+"e": "Oxidant haemolysis after fava beans in X-linked G6PD deficiency.",
+"k": "G6PD deficiency",
+"s": "new",
+"d": 1
+},
+{
+"q": "Before giving primaquine for P. vivax, which test is required?",
+"o": [
+"Ferritin",
+"Haptoglobin",
+"Coombs test",
+"Sickling test",
+"G6PD level"
+],
+"a": 4,
+"e": "Primaquine causes haemolysis in G6PD deficiency.",
+"k": "test G6PD before primaquine",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman with SLE has anaemia, jaundice, spherocytes and a positive DAT (IgG). Treatment:",
+"o": [
+"Plasma exchange",
+"Folic acid only",
+"Splenectomy at once",
+"Keep warm",
+"Prednisolone"
+],
+"a": 4,
+"e": "Warm AIHA: steroids first.",
+"k": "Prednisolone 1 mg/kg",
+"s": "new",
+"d": 1
+},
+{
+"q": "After mycoplasma pneumonia a patient has blue fingers in the cold and haemolysis; DAT positive for C3. The best advice is:",
+"o": [
+"Plasma exchange",
+"Splenectomy",
+"Keep warm",
+"High-dose steroids",
+"Iron"
+],
+"a": 2,
+"e": "Cold agglutinin disease: keep warm; steroids do not work.",
+"k": "Keep warm",
+"s": "new",
+"d": 2
+},
+{
+"q": "Fever, confusion, kidney injury, low platelets and schistocytes. The urgent treatment is:",
+"o": [
+"Heparin",
+"Platelet transfusion",
+"Splenectomy",
+"Plasma exchange",
+"Antibiotics"
+],
+"a": 3,
+"e": "TTP: urgent plasma exchange; platelet transfusion may worsen it.",
+"k": "urgent plasma exchange",
+"s": "new",
+"d": 2
+},
+{
+"q": "A family with jaundice, splenomegaly and gallstones; film shows spherocytes, DAT negative. Diagnosis:",
+"o": [
+"Warm AIHA",
+"Thalassaemia",
+"G6PD deficiency",
+"Hereditary spherocytosis",
+"PNH"
+],
+"a": 3,
+"e": "Autosomal dominant membrane defect; DAT negative.",
+"k": "Hereditary spherocytosis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient has dark morning urine, a hepatic vein thrombosis and pancytopenia. The diagnostic test is:",
+"o": [
+"Flow cytometry for CD55 and CD59",
+"Electrophoresis",
+"Coombs test",
+"Marrow biopsy",
+"G6PD assay"
+],
+"a": 0,
+"e": "PNH: haemolysis, unusual thromboses and cytopenias.",
+"k": "Paroxysmal nocturnal haemoglobinuria",
+"s": "new",
+"d": 2
+}
+]

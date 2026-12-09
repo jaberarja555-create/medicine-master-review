@@ -1,0 +1,122 @@
+[
+{
+"q": "A 60-year-old man has Hb 9.5 g/dL, MCV 70 fL and ferritin 8 µg/L; no GI symptoms. The next step is:",
+"o": [
+"Upper and lower GI endoscopy",
+"Bone marrow biopsy",
+"Oral iron only",
+"Transfusion",
+"Haemoglobin electrophoresis"
+],
+"a": 0,
+"e": "Iron deficiency in a man needs GI investigation to exclude cancer.",
+"k": "needs upper and lower GI endoscopy",
+"s": "new",
+"d": 1
+},
+{
+"q": "Microcytic anaemia: ferritin 450 µg/L, low serum iron, low TIBC, CRP raised. The diagnosis is:",
+"o": [
+"Sideroblastic anaemia",
+"Thalassaemia trait",
+"B12 deficiency",
+"Iron deficiency",
+"Anaemia of chronic disease"
+],
+"a": 4,
+"e": "Iron trapped by hepcidin: ferritin normal or high, TIBC low.",
+"k": "Anaemia of chronic disease",
+"s": "new",
+"d": 2
+},
+{
+"q": "A woman with vitiligo and hypothyroidism has MCV 118 fL, hypersegmented neutrophils and numb feet. The best treatment is:",
+"o": [
+"Folic acid",
+"Transfusion",
+"Iron",
+"Oral B12 weekly",
+"IM hydroxocobalamin"
+],
+"a": 4,
+"e": "Pernicious anaemia with neuropathy: IM hydroxocobalamin.",
+"k": "IM hydroxocobalamin 1 mg",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with macrocytic anaemia of unknown cause is given folic acid alone. The risk is:",
+"o": [
+"Iron overload",
+"Worsening subacute combined degeneration",
+"Hyperkalaemia",
+"None",
+"Haemolysis"
+],
+"a": 1,
+"e": "Give B12 before or with folate.",
+"k": "give B12 before (or with) folic acid",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient on oral iron for 6 weeks has no rise in Hb. The commonest reason is:",
+"o": [
+"Thalassaemia",
+"Poor adherence",
+"Ongoing bleeding",
+"Wrong dose",
+"Coeliac disease"
+],
+"a": 1,
+"e": "Poor adherence is commonest; then bleeding, malabsorption and wrong diagnosis.",
+"k": "Poor adherence (the commonest)",
+"s": "new",
+"d": 2
+},
+{
+"q": "Pancytopenia with a hypocellular fatty marrow and no splenomegaly after chloramphenicol. Diagnosis:",
+"o": [
+"Acute leukaemia",
+"Aplastic anaemia",
+"Hypersplenism",
+"B12 deficiency",
+"Myelofibrosis"
+],
+"a": 1,
+"e": "Drug-induced marrow failure.",
+"k": "Aplastic anaemia",
+"s": "new",
+"d": 1
+},
+{
+"q": "Minutes into a blood transfusion the patient has fever, loin pain, hypotension and dark urine. The first action is:",
+"o": [
+"Stop the transfusion at once",
+"Give paracetamol and continue",
+"Give antihistamine and continue",
+"Give furosemide",
+"Slow the transfusion"
+],
+"a": 0,
+"e": "Suspected ABO-incompatible reaction: stop at once.",
+"k": "stop at once",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which patient should receive a red cell transfusion?",
+"o": [
+"Hb 10 g/dL before discharge",
+"Hb 7.5 g/dL, no symptoms",
+"Hb 6.5 g/dL, stable, after surgery",
+"Hb 8 g/dL from iron deficiency, well",
+"Hb 9 g/dL, B12 deficiency"
+],
+"a": 2,
+"e": "Restrictive threshold: Hb below 7 g/dL; treat deficiencies without transfusion.",
+"k": "Hb below 7 g/dL",
+"s": "new",
+"d": 2
+}
+]

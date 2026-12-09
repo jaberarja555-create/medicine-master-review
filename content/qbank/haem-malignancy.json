@@ -1,0 +1,137 @@
+[
+{
+"q": "A 4-year-old has pallor, bruising, bone pain and hepatosplenomegaly. Blasts on the film. Most likely:",
+"o": [
+"CML",
+"CLL",
+"ITP",
+"ALL",
+"AML"
+],
+"a": 3,
+"e": "ALL peaks at 2–5 years and causes bone pain.",
+"k": "Acute lymphoblastic leukaemia",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 45-year-old has massive splenomegaly and white count 180 × 10⁹/L with myelocytes and basophilia. The key test is:",
+"o": [
+"Serum electrophoresis",
+"JAK2",
+"Flow cytometry for CD5",
+"Marrow trephine",
+"BCR-ABL1 by PCR"
+],
+"a": 4,
+"e": "CML: Philadelphia chromosome and BCR-ABL1.",
+"k": "BCR-ABL1 fusion gene by PCR",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 70-year-old has lymphocytes 25 × 10⁹/L with smudge cells, no symptoms. Management:",
+"o": [
+"Intensive chemotherapy",
+"Stem cell transplant",
+"Splenectomy",
+"Imatinib",
+"Watch and wait"
+],
+"a": 4,
+"e": "Early CLL is observed.",
+"k": "Watch and wait",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man with acute leukaemia has bleeding gums, low fibrinogen and high D-dimer. Blasts contain many Auer rods. Start at once:",
+"o": [
+"Rituximab",
+"Platelets only",
+"All-trans retinoic acid",
+"Imatinib",
+"Hydroxyurea"
+],
+"a": 2,
+"e": "APL with DIC: ATRA (and arsenic) on suspicion.",
+"k": "all-trans retinoic acid",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 65-year-old has back pain, calcium 12 mg/dL, creatinine 2.4 mg/dL and Hb 9 g/dL. The best first test is:",
+"o": [
+"PSA",
+"Bone scan",
+"JAK2",
+"Serum protein electrophoresis and free light chains",
+"Bone marrow only"
+],
+"a": 3,
+"e": "CRAB features: myeloma screen.",
+"k": "serum protein electrophoresis",
+"s": "new",
+"d": 1
+},
+{
+"q": "Three days after starting chemotherapy for Burkitt lymphoma: potassium 6.8, phosphate high, calcium low, oliguria. Diagnosis:",
+"o": [
+"Hypercalcaemia",
+"Hyperviscosity",
+"Tumour lysis syndrome",
+"SIADH",
+"Sepsis"
+],
+"a": 2,
+"e": "Fast-growing tumour lysis: high K, phosphate and urate, low calcium, AKI.",
+"k": "Tumour lysis syndrome",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient on chemotherapy has fever 38.6 °C. Neutrophil count is pending. The next step is:",
+"o": [
+"Wait for the count",
+"Paracetamol and review",
+"Oral amoxicillin",
+"G-CSF only",
+"Cultures then IV piperacillin–tazobactam within 1 hour"
+],
+"a": 4,
+"e": "Neutropenic sepsis: do not wait for the count.",
+"k": "do not wait for the count",
+"s": "new",
+"d": 2
+},
+{
+"q": "A young man has painless cervical nodes, night sweats and itching. Biopsy shows Reed–Sternberg cells. Treatment:",
+"o": [
+"ATRA",
+"R-CHOP",
+"ABVD",
+"Imatinib",
+"Watch and wait"
+],
+"a": 2,
+"e": "Hodgkin lymphoma: ABVD with or without radiotherapy.",
+"k": "ABVD",
+"s": "new",
+"d": 2
+},
+{
+"q": "A smoker with COPD has Hb 19 g/dL and high erythropoietin. The diagnosis is:",
+"o": [
+"Polycythaemia vera",
+"Secondary polycythaemia",
+"Myelofibrosis",
+"Relative polycythaemia",
+"Essential thrombocythaemia"
+],
+"a": 1,
+"e": "Hypoxia raises erythropoietin; PV has low erythropoietin.",
+"k": "Secondary polycythaemia has a high erythropoietin",
+"s": "new",
+"d": 2
+}
+]

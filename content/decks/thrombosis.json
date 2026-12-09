@@ -1,0 +1,146 @@
+[
+[
+"Thrombophilia",
+"What is the commonest inherited thrombophilia?",
+"Factor V Leiden.",
+1
+],
+[
+"Thrombophilia",
+"What is the mechanism of factor V Leiden?",
+"Resistance to activated protein C.",
+2
+],
+[
+"Thrombophilia",
+"Name four acquired causes of thrombosis.",
+"Antiphospholipid syndrome, cancer, immobility, pregnancy, oestrogens.",
+1
+],
+[
+"APS",
+"What are the clinical features of antiphospholipid syndrome?",
+"Arterial or venous thrombosis and pregnancy loss.",
+1
+],
+[
+"APS",
+"Which antibodies define antiphospholipid syndrome?",
+"Lupus anticoagulant, anticardiolipin, anti-β2-glycoprotein I.",
+2
+],
+[
+"APS",
+"How far apart must antibody tests be positive?",
+"12 weeks.",
+2
+],
+[
+"APS",
+"What is the anticoagulant after thrombosis in APS?",
+"Lifelong warfarin (INR 2–3); DOACs avoided.",
+2
+],
+[
+"APS",
+"What is given in pregnancy with APS?",
+"Aspirin and LMWH.",
+2
+],
+[
+"Warfarin",
+"What causes warfarin skin necrosis?",
+"Early fall of protein C (protein C deficiency).",
+3
+],
+[
+"Warfarin",
+"What is the usual INR target?",
+"2–3.",
+1
+],
+[
+"Warfarin",
+"What INR target is used for mechanical mitral valves?",
+"2.5–3.5.",
+2
+],
+[
+"Warfarin",
+"How is warfarin reversed in major bleeding?",
+"IV vitamin K 5–10 mg plus prothrombin complex concentrate.",
+1
+],
+[
+"Warfarin",
+"What is done for INR over 8 without bleeding?",
+"Stop warfarin; oral vitamin K 1–5 mg.",
+2
+],
+[
+"Warfarin",
+"What is done for INR 5–8 without bleeding?",
+"Withhold 1–2 doses and reduce the dose.",
+2
+],
+[
+"Heparin",
+"How is unfractionated heparin monitored?",
+"APTT.",
+1
+],
+[
+"Heparin",
+"What reverses heparin?",
+"Protamine sulfate.",
+1
+],
+[
+"Heparin",
+"Which anticoagulant is safe in pregnancy?",
+"LMWH.",
+1
+],
+[
+"Heparin",
+"When is anti-Xa monitored on LMWH?",
+"Kidney failure, pregnancy, obesity.",
+2
+],
+[
+"HIT",
+"When does heparin-induced thrombocytopenia occur?",
+"5–10 days after starting heparin, with a fall over 50%.",
+2
+],
+[
+"HIT",
+"Does HIT cause bleeding or thrombosis?",
+"Thrombosis.",
+2
+],
+[
+"HIT",
+"How is HIT treated?",
+"Stop all heparin; argatroban, fondaparinux or a DOAC; no platelets.",
+2
+],
+[
+"DOACs",
+"In which conditions are DOACs not used?",
+"Mechanical valves, moderate–severe mitral stenosis, APS.",
+2
+],
+[
+"DOACs",
+"What reverses dabigatran?",
+"Idarucizumab.",
+2
+],
+[
+"DOACs",
+"What reverses factor Xa inhibitors?",
+"Andexanet alfa or PCC.",
+3
+]
+]

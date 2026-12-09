@@ -1,0 +1,107 @@
+[
+{
+"q": "A young man with HbSS has fever, chest pain, SpO2 89% and a new left lower lobe infiltrate. The diagnosis is:",
+"o": [
+"Splenic sequestration",
+"Pain crisis",
+"Pulmonary embolism only",
+"Heart failure",
+"Acute chest syndrome"
+],
+"a": 4,
+"e": "Acute chest syndrome: a leading cause of death; oxygen, antibiotics and transfusion.",
+"k": "Acute chest syndrome",
+"s": "new",
+"d": 1
+},
+{
+"q": "A child with HbSS has sudden pallor, Hb 3.5 g/dL and reticulocytes 0.2%. Spleen not enlarged. The likely cause is:",
+"o": [
+"Aplastic crisis from parvovirus B19",
+"Iron deficiency",
+"Splenic sequestration",
+"Hyperhaemolysis",
+"G6PD"
+],
+"a": 0,
+"e": "Very low reticulocytes = marrow arrest.",
+"k": "Aplastic crisis",
+"s": "new",
+"d": 2
+},
+{
+"q": "An adult with HbSS presents with a severe bone pain crisis. Within 30 minutes he should receive:",
+"o": [
+"Pethidine",
+"Oral paracetamol only",
+"Strong opioid with paracetamol and NSAID",
+"Exchange transfusion",
+"Oxygen for all"
+],
+"a": 2,
+"e": "Analgesia within 30 minutes; reassess every 30 minutes.",
+"k": "Within 30 minutes of arrival",
+"s": "new",
+"d": 1
+},
+{
+"q": "A child with sickle cell disease has a hemiparesis. Treatment is:",
+"o": [
+"Aspirin only",
+"Thrombolysis",
+"Hydroxyurea only",
+"Simple observation",
+"Exchange transfusion"
+],
+"a": 4,
+"e": "Stroke: exchange transfusion to HbS below 30%.",
+"k": "Exchange transfusion",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which drug reduces painful crises and acute chest syndrome by raising HbF?",
+"o": [
+"Folic acid",
+"Deferasirox",
+"Hydroxyurea",
+"Penicillin",
+"Morphine"
+],
+"a": 2,
+"e": "Hydroxyurea raises fetal haemoglobin.",
+"k": "raises HbF",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with HbSS has osteomyelitis. The organism to cover is:",
+"o": [
+"Salmonella",
+"Pseudomonas",
+"Mycobacterium",
+"Candida",
+"Streptococcus pyogenes"
+],
+"a": 0,
+"e": "Salmonella osteomyelitis is typical in sickle cell disease.",
+"k": "Salmonella osteomyelitis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man with sickle cell trait (HbAS) asks about his health. Which statement is correct?",
+"o": [
+"He may have painless haematuria",
+"He needs lifelong penicillin",
+"He needs hydroxyurea",
+"He has frequent pain crises",
+"He has severe anaemia"
+],
+"a": 0,
+"e": "Trait causes no anaemia or crises; papillary necrosis may cause haematuria.",
+"k": "painless haematuria",
+"s": "new",
+"d": 2
+}
+]

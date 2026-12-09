@@ -1,0 +1,107 @@
+[
+{
+"q": "A 25-year-old woman has petechiae and platelets 12 × 10⁹/L; Hb, white count, film and clotting normal. Treatment:",
+"o": [
+"Observation",
+"Prednisolone",
+"Plasma exchange",
+"Platelet transfusion only",
+"Splenectomy"
+],
+"a": 1,
+"e": "ITP with platelets below 30: steroids first line.",
+"k": "First line",
+"s": "new",
+"d": 1
+},
+{
+"q": "A boy has a swollen painful knee after minor trauma; APTT prolonged, PT and platelets normal. Diagnosis:",
+"o": [
+"DIC",
+"ITP",
+"Haemophilia",
+"Vitamin K deficiency",
+"Von Willebrand type 1"
+],
+"a": 2,
+"e": "Haemarthrosis with an isolated long APTT in a boy: haemophilia.",
+"k": "Haemophilia A or B",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman has heavy periods since menarche, frequent nosebleeds and bleeding after dental extraction. Platelets normal. Likely diagnosis:",
+"o": [
+"ITP",
+"Haemophilia A",
+"Liver disease",
+"Vitamin K deficiency",
+"Von Willebrand disease"
+],
+"a": 4,
+"e": "Mucosal bleeding with normal platelets: the commonest inherited bleeding disorder.",
+"k": "Von Willebrand disease",
+"s": "new",
+"d": 1
+},
+{
+"q": "A septic patient oozes from cannula sites; platelets 40, PT and APTT prolonged, fibrinogen low, D-dimer high. The key treatment is:",
+"o": [
+"Vitamin K only",
+"Plasma exchange",
+"Tranexamic acid alone",
+"Heparin infusion",
+"Treat the sepsis"
+],
+"a": 4,
+"e": "DIC: the key step is treating the cause; support with products if bleeding.",
+"k": "Treat the cause (the key step)",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which statement about ITP is correct?",
+"o": [
+"Platelets are large and the film abnormal",
+"Plasma exchange is first line",
+"IVIG is used for severe bleeding",
+"Bone marrow is needed in all",
+"Splenectomy is done at 1 month"
+],
+"a": 2,
+"e": "IVIG with steroids for severe bleeding; plasma exchange is for TTP.",
+"k": "IV immunoglobulin 1 g/kg",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient bitten by a snake has blood that does not clot in a glass tube after 20 minutes. Treatment:",
+"o": [
+"FFP alone",
+"Antivenom",
+"Vitamin K",
+"Platelets",
+"Heparin"
+],
+"a": 1,
+"e": "Venom coagulopathy: antivenom, not plasma alone.",
+"k": "treated with antivenom",
+"s": "new",
+"d": 2
+},
+{
+"q": "Isolated prolonged APTT that does not correct with normal plasma suggests:",
+"o": [
+"Haemophilia A",
+"Vitamin K deficiency",
+"An inhibitor such as lupus anticoagulant",
+"Liver disease",
+"ITP"
+],
+"a": 2,
+"e": "Failure to correct on mixing means an inhibitor.",
+"k": "does not correct = inhibitor",
+"s": "new",
+"d": 3
+}
+]

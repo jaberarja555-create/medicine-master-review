@@ -1,0 +1,134 @@
+[
+[
+"Recognition",
+"Name four laboratory markers of haemolysis.",
+"High unconjugated bilirubin, high LDH, low haptoglobin, high reticulocytes.",
+1
+],
+[
+"Recognition",
+"Name three signs of intravascular haemolysis.",
+"Haemoglobinuria, haemosiderinuria, haemoglobinaemia.",
+2
+],
+[
+"Recognition",
+"Where does extravascular haemolysis happen?",
+"In the spleen.",
+1
+],
+[
+"Recognition",
+"Which test shows autoimmune haemolysis?",
+"Direct antiglobulin (Coombs) test.",
+1
+],
+[
+"G6PD",
+"How is G6PD deficiency inherited?",
+"X-linked.",
+1
+],
+[
+"G6PD",
+"Name four triggers of G6PD haemolysis.",
+"Fava beans, infection, primaquine, dapsone, nitrofurantoin, sulfonamides.",
+1
+],
+[
+"G6PD",
+"Which cells are seen on the film in G6PD deficiency?",
+"Bite cells and Heinz bodies.",
+2
+],
+[
+"G6PD",
+"Why may G6PD level be normal during an attack?",
+"Young red cells have more enzyme; retest after 3 months.",
+3
+],
+[
+"Spherocytosis",
+"How is hereditary spherocytosis inherited?",
+"Autosomal dominant.",
+1
+],
+[
+"Spherocytosis",
+"Which virus causes aplastic crisis in spherocytosis?",
+"Parvovirus B19.",
+2
+],
+[
+"Spherocytosis",
+"What is the DAT in hereditary spherocytosis?",
+"Negative.",
+2
+],
+[
+"Autoimmune",
+"What antibody causes warm autoimmune haemolysis?",
+"IgG.",
+1
+],
+[
+"Autoimmune",
+"Name three causes of warm AIHA.",
+"SLE, CLL, lymphoma, methyldopa.",
+2
+],
+[
+"Autoimmune",
+"What is the treatment of warm AIHA?",
+"Prednisolone 1 mg/kg; rituximab; splenectomy.",
+2
+],
+[
+"Autoimmune",
+"Which infection causes cold agglutinin disease?",
+"Mycoplasma (also EBV).",
+1
+],
+[
+"Autoimmune",
+"Do steroids work in cold agglutinin disease?",
+"No; keep warm, rituximab.",
+2
+],
+[
+"MAHA",
+"What cells define microangiopathic haemolysis?",
+"Schistocytes (fragmented red cells).",
+1
+],
+[
+"MAHA",
+"Which enzyme is low in TTP?",
+"ADAMTS13.",
+2
+],
+[
+"MAHA",
+"What is the treatment of TTP?",
+"Urgent plasma exchange and steroids.",
+1
+],
+[
+"PNH",
+"What are the features of PNH?",
+"Haemolysis, unusual thromboses, pancytopenia.",
+2
+],
+[
+"PNH",
+"How is PNH diagnosed?",
+"Flow cytometry for CD55 and CD59 loss.",
+2
+],
+[
+"PNH",
+"What is the treatment of PNH?",
+"Eculizumab and anticoagulation.",
+3
+]
+]

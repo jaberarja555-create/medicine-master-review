@@ -1,0 +1,314 @@
+[
+[
+"Acute leukaemia",
+"What is the commonest childhood cancer?",
+"Acute lymphoblastic leukaemia.",
+1
+],
+[
+"Acute leukaemia",
+"What marrow blast percentage defines acute leukaemia (WHO)?",
+"20% or more.",
+1
+],
+[
+"Acute leukaemia",
+"Name three features of marrow failure.",
+"Anaemia, infections, bleeding.",
+1
+],
+[
+"Acute leukaemia",
+"Which inclusion is seen in AML blasts?",
+"Auer rods.",
+1
+],
+[
+"Acute leukaemia",
+"Which test distinguishes lymphoid from myeloid leukaemia?",
+"Immunophenotyping (flow cytometry).",
+2
+],
+[
+"Acute leukaemia",
+"What is a poor prognostic finding in ALL?",
+"Philadelphia chromosome t(9;22).",
+2
+],
+[
+"Acute leukaemia",
+"Which AML subtype causes gum hypertrophy?",
+"Monocytic AML.",
+2
+],
+[
+"Acute leukaemia",
+"Why is intrathecal methotrexate given in ALL?",
+"CNS prophylaxis.",
+2
+],
+[
+"Acute leukaemia",
+"What proportion of children with ALL are cured?",
+"About 90%.",
+2
+],
+[
+"APL",
+"What translocation defines acute promyelocytic leukaemia?",
+"t(15;17), PML-RARA.",
+2
+],
+[
+"APL",
+"What complication marks APL?",
+"DIC with bleeding.",
+1
+],
+[
+"APL",
+"What is the treatment of APL?",
+"All-trans retinoic acid and arsenic trioxide, started on suspicion.",
+2
+],
+[
+"CML",
+"What is the key genetic finding in CML?",
+"Philadelphia chromosome t(9;22), BCR-ABL1.",
+1
+],
+[
+"CML",
+"Name three blood features of CML.",
+"Very high white count, myelocytes, basophilia.",
+2
+],
+[
+"CML",
+"What is the treatment of CML?",
+"Tyrosine kinase inhibitors (imatinib).",
+1
+],
+[
+"CML",
+"What is blast crisis?",
+"Transformation of CML to acute leukaemia.",
+2
+],
+[
+"CML",
+"How is a leukaemoid reaction distinguished from CML?",
+"Toxic granulation, high LAP, no basophilia, no BCR-ABL1.",
+3
+],
+[
+"CLL",
+"What cells are seen on the film in CLL?",
+"Smudge cells.",
+1
+],
+[
+"CLL",
+"Which markers are positive in CLL?",
+"CD5 and CD23.",
+2
+],
+[
+"CLL",
+"Name two autoimmune complications of CLL.",
+"Autoimmune haemolysis and ITP.",
+2
+],
+[
+"CLL",
+"What is Richter's transformation?",
+"CLL transforming to high-grade lymphoma.",
+2
+],
+[
+"CLL",
+"How is early CLL managed?",
+"Watch and wait.",
+1
+],
+[
+"Lymphoma",
+"Which cell marks Hodgkin lymphoma?",
+"Reed–Sternberg cell.",
+1
+],
+[
+"Lymphoma",
+"What is the commonest Hodgkin subtype?",
+"Nodular sclerosis.",
+2
+],
+[
+"Lymphoma",
+"What are B symptoms?",
+"Fever, drenching night sweats, weight loss over 10% in 6 months.",
+1
+],
+[
+"Lymphoma",
+"Which unusual symptom occurs in Hodgkin lymphoma?",
+"Node pain after alcohol.",
+2
+],
+[
+"Lymphoma",
+"What is the treatment of Hodgkin lymphoma?",
+"ABVD with or without radiotherapy.",
+2
+],
+[
+"Lymphoma",
+"What is the commonest non-Hodgkin lymphoma?",
+"Diffuse large B-cell lymphoma.",
+1
+],
+[
+"Lymphoma",
+"What is R-CHOP?",
+"Rituximab, cyclophosphamide, doxorubicin, vincristine, prednisolone.",
+2
+],
+[
+"Lymphoma",
+"Why is an FNA not enough to diagnose lymphoma?",
+"Excision biopsy is needed to see the architecture.",
+2
+],
+[
+"Lymphoma",
+"What is stage III lymphoma?",
+"Nodes on both sides of the diaphragm.",
+1
+],
+[
+"Burkitt",
+"Which translocation is in Burkitt lymphoma?",
+"t(8;14), MYC.",
+2
+],
+[
+"Burkitt",
+"Where does endemic Burkitt lymphoma occur?",
+"Jaw and orbit in African children (EBV, malaria).",
+1
+],
+[
+"Myeloma",
+"What does CRAB stand for?",
+"Calcium raised, Renal failure, Anaemia, Bone lesions.",
+1
+],
+[
+"Myeloma",
+"What is seen on the blood film in myeloma?",
+"Rouleaux.",
+1
+],
+[
+"Myeloma",
+"What does serum protein electrophoresis show in myeloma?",
+"A monoclonal M band.",
+1
+],
+[
+"Myeloma",
+"What marrow plasma cell level is needed for myeloma?",
+"10% or more with a myeloma-defining event.",
+2
+],
+[
+"Myeloma",
+"Why are NSAIDs and contrast avoided in myeloma?",
+"They worsen kidney injury.",
+2
+],
+[
+"Myeloma",
+"What must be checked before bisphosphonates?",
+"Dental health (osteonecrosis of the jaw).",
+2
+],
+[
+"Myeloma",
+"What is MGUS?",
+"Paraprotein below 30 g/L, plasma cells below 10%, no CRAB.",
+2
+],
+[
+"Myeloma",
+"How often does MGUS progress to myeloma?",
+"About 1% a year.",
+2
+],
+[
+"MPN",
+"Which mutation is found in polycythaemia vera?",
+"JAK2 (over 95%).",
+1
+],
+[
+"MPN",
+"What symptom is typical of polycythaemia vera?",
+"Itching after a hot bath.",
+1
+],
+[
+"MPN",
+"What haematocrit is targeted by venesection?",
+"Below 45%.",
+2
+],
+[
+"MPN",
+"What is the erythropoietin in secondary polycythaemia?",
+"High.",
+2
+],
+[
+"MPN",
+"Name three features of myelofibrosis.",
+"Massive splenomegaly, teardrop cells, dry tap.",
+2
+],
+[
+"Emergencies",
+"What defines neutropenic sepsis?",
+"Fever over 38 °C with neutrophils 0.5 × 10⁹/L or less.",
+1
+],
+[
+"Emergencies",
+"What antibiotic is given in neutropenic sepsis?",
+"IV piperacillin–tazobactam within 1 hour.",
+1
+],
+[
+"Emergencies",
+"What are the biochemical features of tumour lysis syndrome?",
+"High potassium, phosphate, uric acid; low calcium.",
+1
+],
+[
+"Emergencies",
+"How is tumour lysis prevented?",
+"IV fluids and allopurinol (rasburicase for high risk).",
+2
+],
+[
+"Emergencies",
+"When is rasburicase contraindicated?",
+"G6PD deficiency.",
+3
+],
+[
+"Emergencies",
+"What is the treatment of hyperviscosity?",
+"Plasma exchange (or leucapheresis).",
+2
+]
+]

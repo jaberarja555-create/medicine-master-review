@@ -1,0 +1,77 @@
+[
+{
+"q": "A woman has Hb 11.2 g/dL, MCV 62 fL, red cell count 6.1 × 10¹²/L and normal ferritin. The next test is:",
+"o": [
+"B12 level",
+"Repeat ferritin",
+"Haemoglobin electrophoresis (HbA2)",
+"Iron trial",
+"Bone marrow"
+],
+"a": 2,
+"e": "Very low MCV for mild anaemia with high red cell count: thalassaemia trait; raised HbA2.",
+"k": "raised HbA2",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 9-month-old has severe anaemia, hepatosplenomegaly and failure to thrive. HbF very high, little HbA. Diagnosis:",
+"o": [
+"HbH disease",
+"Iron deficiency",
+"β-thalassaemia major",
+"Spherocytosis",
+"Sickle cell anaemia"
+],
+"a": 2,
+"e": "Presents as HbF falls from 6 months.",
+"k": "β-thalassaemia major",
+"s": "new",
+"d": 1
+},
+{
+"q": "A transfused thalassaemia patient has ferritin 2500 ng/mL. Which oral drug lowers it?",
+"o": [
+"Vitamin C alone",
+"Deferasirox",
+"Hydroxyurea",
+"Deferoxamine",
+"Folic acid"
+],
+"a": 1,
+"e": "Oral chelators: deferasirox (once daily) or deferiprone.",
+"k": "deferasirox (oral, once daily)",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient on deferiprone develops fever and sore throat. Check urgently:",
+"o": [
+"Ferritin",
+"Creatinine",
+"Hearing",
+"Liver tests",
+"Neutrophil count"
+],
+"a": 4,
+"e": "Deferiprone causes agranulocytosis.",
+"k": "deferiprone: weekly neutrophil count",
+"s": "new",
+"d": 2
+},
+{
+"q": "A young man with thalassaemia major dies suddenly. The most likely cause is:",
+"o": [
+"Liver failure",
+"Stroke",
+"Diabetes",
+"Infection",
+"Cardiac iron overload with arrhythmia"
+],
+"a": 4,
+"e": "Iron cardiomyopathy is the commonest cause of death.",
+"k": "the commonest cause of death",
+"s": "new",
+"d": 2
+}
+]
