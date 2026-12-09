@@ -1796,7 +1796,10 @@ def build():
     assets = ['./', 'index.html', 'manifest.json'] + sorted('img/' + str(f.relative_to(OUT / 'img')) for f in (OUT / 'img').rglob('*')
                                                         if f.is_file() and f.suffix.lower() in ('.jpg', '.jpeg', '.png', '.webp', '.svg', '.woff', '.woff2', '.gif'))
     sw = (OUT / 'sw.js').read_text()
-    sw = re.sub(r"var C='[^']*',ASSETS=\[.*?\];", lambda m: "var C='mrr-" + ver + "',ASSETS=" + json.dumps(assets) + ";", sw, count=1, flags=re.S)
+    # hash of every picture: the worker copies a saved picture from an older copy only when it is unchanged (9 Dec 2026, old logo kept on phones)
+    hs = {a: hashlib.sha1((OUT / a).read_bytes()).hexdigest()[:10] for a in assets if a.startswith('img/')}
+    ver = hashlib.sha1(((OUT / 'index.html').read_text() + json.dumps(hs, sort_keys=True)).encode()).hexdigest()[:10]   # a changed picture = a new copy too
+    sw = re.sub(r"var C='[^']*',ASSETS=\[.*?\],H=\{.*?\};", lambda m: "var C='mrr-" + ver + "',ASSETS=" + json.dumps(assets) + ",H=" + json.dumps(hs) + ";", sw, count=1, flags=re.S)
     (OUT / 'sw.js').write_text(sw)
     # Authors' review copy for the claude.ai Artifact preview: a full HTML document with the whole book open (meta review = true).
     art, nrev = re.subn(r'"review":\s*false', '"review": true', page, count=1)
