@@ -35,7 +35,7 @@ var PALS=[['med','الافتراضي','#8E1B3A'],['navy','كحلي','#3E64A8'],[
 function isDark(){return MODE==='night'||(MODE==='auto'&&MQ.matches)}
 function applyLook(){var d=isDark();root.setAttribute('data-pal',PAL);root.setAttribute('data-theme',d?'dark':'light');st('theme',d?'dark':'light');
   SMODE=d?'night':'day';try{setNight()}catch(e){}
-  $('v2th').innerHTML=I(d?'moon':'sun');var m=document.querySelector('meta[name=theme-color]');if(m)m.content=getComputedStyle(root).getPropertyValue('--bg').trim()||'#EFF6FB'}
+  $('v2th').innerHTML=I(d?'moon':'sun');var m=document.querySelector('meta[name=theme-color]');if(m)m.content=getComputedStyle(root).getPropertyValue('--bg').trim()||'#FBF3F4'}
 if(MQ.addEventListener)MQ.addEventListener('change',function(){if(MODE==='auto')applyLook()});
 $('v2th').onclick=function(){MODE=isDark()?'day':'night';sp('mode',MODE);applyLook();if(CURV==='v2settings')R.v2settings()};
 
