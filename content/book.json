@@ -469,7 +469,8 @@
      "title": "Spondyloarthropathies & Crystal Arthritis",
      "sub": "Ankylosing spondylitis · gout · pseudogout",
      "short": "SpA & gout",
-     "no": "9.3"
+     "no": "9.3",
+     "nb": true
     },
     {
      "id": "vasculitis",
