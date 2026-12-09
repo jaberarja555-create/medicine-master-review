@@ -1,0 +1,45 @@
+{
+ "lead": "Chronic kidney disease is <b>abnormal kidney structure or function for more than 3 months</b>; its leading causes are diabetes and hypertension, and most patients die of cardiovascular disease before reaching dialysis.",
+ "f": [
+  [
+   "Definition and staging (KDIGO)",
+   "eGFR <b>under 60 mL/min/1.73 m²</b> or markers of damage (albuminuria, abnormal sediment or imaging) for over 3 months · G1 90 or more · G2 60–89 · G3a 45–59 · G3b 30–44 · G4 15–29 · <b>G5 under 15</b> (kidney failure) · Albuminuria: A1 under 30 · A2 30–300 · A3 over 300 mg/g"
+  ],
+  [
+   "Causes and screening",
+   "<b>Diabetes</b> (commonest), <b>hypertension</b>, glomerulonephritis, polycystic kidney disease, obstruction, chronic pyelonephritis, schistosomiasis, HIV · Screen diabetics and hypertensives yearly with eGFR and urine albumin–creatinine ratio"
+  ],
+  [
+   "Clinical features",
+   "Often silent until late; fatigue, nocturia, itching, anorexia, vomiting, oedema, breathlessness · Late: uraemic frost, pericarditis, encephalopathy, flapping tremor, peripheral neuropathy",
+   {
+    "tr": [
+     "Enlarged kidneys in CKD: polycystic disease, diabetes, amyloidosis, HIV, myeloma, obstruction; others give small kidneys"
+    ]
+   }
+  ],
+  [
+   "Slowing progression and cardiovascular risk",
+   "BP target systolic <b>under 120–130 mmHg</b> · <b>ACE inhibitor or ARB</b> for albuminuria (accept a creatinine rise up to 30%) · <b>SGLT2 inhibitor</b> (dapagliflozin, empagliflozin) for eGFR 20 or more · Statin, stop smoking, avoid nephrotoxins"
+  ],
+  [
+   "Complications and their treatment",
+   "<b>Anaemia</b> (low erythropoietin): correct iron first (ferritin over 100–200), then <b>ESA</b> (erythropoietin) to Hb 10–11.5 g/dL · <b>Mineral bone disease</b>: low calcium, high phosphate, high PTH; phosphate binders, low-phosphate diet, <b>alfacalcidol</b> or calcitriol · <b>Metabolic acidosis</b>: oral sodium bicarbonate if bicarbonate under 20–22 · Hyperkalaemia, fluid overload, hypertension",
+   {
+    "tr": [
+     "High calcium after years on dialysis = <b>tertiary hyperparathyroidism</b>: cinacalcet or parathyroidectomy",
+     "Adjust doses to eGFR; avoid NSAIDs; protect the fistula arm from cannulas"
+    ]
+   }
+  ],
+  [
+   "Kidney replacement therapy",
+   "Start for symptoms, fluid overload or uncontrollable potassium and acidosis, usually at eGFR 5–10 · Options: <b>haemodialysis</b> (arteriovenous fistula, created months before), <b>peritoneal dialysis</b> (peritonitis risk), <b>transplantation</b> (best survival)",
+   {
+    "tr": [
+     "Locally haemodialysis is often twice a week, needing stricter fluid, salt and potassium control"
+    ]
+   }
+  ]
+ ]
+}

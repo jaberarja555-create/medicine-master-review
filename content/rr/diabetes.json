@@ -1,0 +1,74 @@
+{
+ "lead": "Diabetes mellitus is <b>chronic hyperglycaemia from lack of insulin, resistance to insulin, or both</b>; its damage to small and large blood vessels makes it a leading cause of blindness, kidney failure, amputation and heart disease.",
+ "f": [
+  [
+   "Classification",
+   "<b>Type 1</b>: autoimmune destruction of β-cells; young, thin, ketosis; antibodies (GAD, IA-2) · <b>Type 2</b> (about 90%): insulin resistance with failing β-cells; obesity, family history · Others: <b>gestational</b>, MODY (autosomal dominant), pancreatic disease (chronic pancreatitis), drugs (steroids, thiazides), endocrine (Cushing's, acromegaly)"
+  ],
+  [
+   "Clinical features",
+   "<b>Polyuria, polydipsia</b>, weight loss, fatigue, blurred vision, recurrent infections (candida, boils, urinary) · Type 2 is often found by screening or with complications"
+  ],
+  [
+   "Diagnosis (ADA 2025, WHO)",
+   "Fasting glucose <b>126 mg/dL (7.0 mmol/L) or more</b> · 2-hour glucose after 75 g OGTT <b>200 mg/dL (11.1 mmol/L) or more</b> · <b>HbA1c 6.5% (48 mmol/mol) or more</b> · Random glucose 200 mg/dL or more <b>with symptoms</b> (one value is enough) · Without symptoms a second abnormal test is needed · Prediabetes: fasting 100–125 mg/dL, HbA1c 5.7–6.4%",
+   {
+    "tr": [
+     "HbA1c is falsely low with short red cell survival (haemolysis, sickle cell, transfusion, pregnancy) and falsely high in iron deficiency"
+    ]
+   }
+  ],
+  [
+   "Targets of treatment",
+   "HbA1c usually <b>under 7%</b> (less strict in the elderly and those with hypoglycaemia) · Fasting glucose 80–130 mg/dL; BP under 130/80 mmHg; LDL under 70 mg/dL (55 with cardiovascular disease)"
+  ],
+  [
+   "Lifestyle and glucose-lowering drugs",
+   "Diet, weight loss, 150 minutes of exercise a week, stop smoking · <b>Metformin</b>: first line; no hypoglycaemia; GI upset, B12 deficiency, lactic acidosis; stop if eGFR under 30 · <b>Sulfonylureas</b> (gliclazide): hypoglycaemia, weight gain · <b>SGLT2 inhibitors</b> (empagliflozin, dapagliflozin): protect heart and kidney; genital thrush, euglycaemic ketoacidosis · <b>GLP-1 agonists</b> (semaglutide, liraglutide): weight loss, cardiovascular benefit; nausea, pancreatitis · DPP-4 inhibitors (sitagliptin): weight neutral · Pioglitazone: fluid retention, heart failure, fractures"
+  ],
+  [
+   "Treatment plan for type 2 diabetes (ADA 2025)",
+   "Metformin and lifestyle for most · <b>Heart failure, chronic kidney disease or atherosclerotic disease</b>: add an <b>SGLT2 inhibitor or GLP-1 agonist</b> regardless of HbA1c · Very high glucose (HbA1c over 10%, glucose 300 mg/dL or more) or symptoms: insulin",
+   {
+    "tr": [
+     "\"Second tablet at HbA1c over 6.5%, insulin over 7.5%\" is an older local rule",
+     "Local sequence where new drugs are costly: metformin, sulfonylurea (gliclazide), premixed insulin"
+    ]
+   }
+  ],
+  [
+   "Insulin",
+   "Rapid-acting (aspart, lispro) and soluble (regular) with meals; intermediate (isophane, NPH); long-acting (glargine, degludec) · Regimens: <b>basal–bolus</b> (type 1), premixed 70/30 twice daily, basal insulin added to tablets in type 2 · Starting total dose about 0.5 units/kg/day · Morning hyperglycaemia: <b>Somogyi effect</b> (rebound after night hypoglycaemia) versus <b>dawn phenomenon</b>: check glucose at 3 am",
+   {
+    "tr": [
+     "Sick-day rules: never stop insulin, check glucose and ketones every 2–4 hours, keep fluids and carbohydrate, stop metformin, SGLT2 inhibitors and ACE inhibitors while dehydrated"
+    ]
+   }
+  ],
+  [
+   "Monitoring",
+   "HbA1c every 3 months until stable, then 6-monthly · Yearly: <b>eye screening</b>, urine albumin–creatinine ratio and eGFR, foot examination, lipids"
+  ],
+  [
+   "Diabetic retinopathy",
+   "Background: microaneurysms, dot-blot haemorrhages, hard exudates · Pre-proliferative: cotton-wool spots, venous beading · <b>Proliferative</b>: new vessels → <b>panretinal laser photocoagulation</b> or anti-VEGF · Maculopathy (commonest cause of visual loss in type 2): anti-VEGF injections"
+  ],
+  [
+   "Diabetic kidney disease",
+   "Earliest sign: <b>albuminuria</b> (albumin–creatinine ratio 30 mg/g or more) · Kimmelstiel–Wilson nodules · Treatment: <b>ACE inhibitor or ARB</b>, <b>SGLT2 inhibitor</b>, finerenone, BP and glucose control"
+  ],
+  [
+   "Diabetic neuropathy",
+   "Commonest: <b>symmetrical distal sensory neuropathy</b> (glove and stocking); also mononeuropathy (third nerve, pupil spared), amyotrophy, autonomic neuropathy · Painful neuropathy: <b>duloxetine, amitriptyline, pregabalin or gabapentin</b>",
+   {
+    "tr": [
+     "Multivitamins are not a treatment for neuropathic pain"
+    ]
+   }
+  ],
+  [
+   "Macrovascular disease and the diabetic foot",
+   "Statin for all diabetics over 40; aspirin only for established cardiovascular disease · Diabetic foot: neuropathy (commonest cause of ulcers), ischaemia and infection; yearly foot checks, education, footwear"
+  ]
+ ]
+}

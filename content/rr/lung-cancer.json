@@ -1,0 +1,48 @@
+{
+ "lead": "Lung cancer is the <b>commonest cause of cancer death</b> worldwide; it is divided into non-small cell (about 85%) and small cell (about 15%) carcinoma, and most cases are caused by smoking.",
+ "f": [
+  [
+   "Risk factors",
+   "<b>Smoking</b> (about 85%), passive smoking, asbestos, radon, occupational carcinogens, pulmonary fibrosis"
+  ],
+  [
+   "Histological types",
+   "<b>Adenocarcinoma</b>: commonest type, commonest in non-smokers and women; peripheral; EGFR, ALK mutations · <b>Squamous cell</b>: central, <b>cavitates</b>, <b>hypercalcaemia</b> (PTHrP) · <b>Small cell</b>: central, fast-growing, early spread, <b>SIADH</b> and <b>ectopic ACTH</b>, Lambert–Eaton syndrome"
+  ],
+  [
+   "Clinical features",
+   "Cough, haemoptysis, breathlessness, weight loss, chest pain, recurrent pneumonia · Local spread: hoarseness (left recurrent laryngeal nerve), <b>Pancoast tumour</b> (Horner's syndrome, wasting of hand muscles, shoulder pain), effusion, phrenic palsy · <b>Superior vena cava obstruction</b>: swollen face and arms, non-pulsatile neck veins; dexamethasone and stent, then treatment",
+   {
+    "sc": [
+     "Smoker with ptosis, miosis and wasting of the small hand muscles → <b>Pancoast tumour</b>"
+    ]
+   }
+  ],
+  [
+   "Paraneoplastic syndromes",
+   "Hypercalcaemia (squamous), SIADH and ectopic ACTH (small cell) · Clubbing and <b>hypertrophic pulmonary osteoarthropathy</b> (non-small cell) · Lambert–Eaton syndrome, cerebellar degeneration, dermatomyositis"
+  ],
+  [
+   "Investigations",
+   "Chest X-ray, then <b>contrast CT</b> of chest and upper abdomen · Tissue: bronchoscopy, CT-guided or EBUS biopsy; PET-CT for staging; molecular markers · Fitness: spirometry with transfer factor; predicted post-operative values",
+   {
+    "tr": [
+     "The old FEV1 cut-offs (1.5 L lobectomy, 2 L pneumonectomy) are replaced by predicted post-operative FEV1 and DLCO"
+    ]
+   }
+  ],
+  [
+   "Treatment",
+   "Non-small cell, early stage: <b>surgical resection</b> (lobectomy) or stereotactic radiotherapy; adjuvant chemotherapy or targeted therapy · Advanced: <b>targeted drugs</b> (osimertinib for EGFR, alectinib for ALK), <b>immunotherapy</b> (pembrolizumab), platinum chemotherapy · Small cell: usually metastatic at diagnosis: <b>chemotherapy</b> (platinum + etoposide) with immunotherapy; radiotherapy for limited disease; rarely surgery",
+   {
+    "tr": [
+     "Locally advanced disease is treated with platinum-based chemotherapy and palliative radiotherapy where targeted drugs are unavailable"
+    ]
+   }
+  ],
+  [
+   "Solitary pulmonary nodule and screening",
+   "Benign features: calcification, stable for 2 years, small size · Low-dose CT screening reduces deaths in high-risk smokers · <b>Stopping smoking</b> is the best prevention: the risk approaches that of a non-smoker after 15–20 years"
+  ]
+ ]
+}

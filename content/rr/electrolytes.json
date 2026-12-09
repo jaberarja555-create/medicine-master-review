@@ -1,0 +1,55 @@
+{
+ "lead": "Electrolyte and acid–base disorders are common in every ward; <b>sodium</b> disorders are disorders of water balance, <b>potassium</b> disorders threaten the heart, and the <b>blood gas</b> shows the acid–base state.",
+ "f": [
+  [
+   "Normal values",
+   "Sodium 135–145 · potassium 3.5–5.0 · chloride 98–106 · bicarbonate 22–26 mmol/L · Anion gap = sodium − (chloride + bicarbonate), normal <b>8–12</b>"
+  ],
+  [
+   "Hyponatraemia: causes",
+   "Assess volume status first · <b>Hypovolaemic</b>: vomiting, diarrhoea, diuretics (thiazides), Addison's disease, salt-wasting · <b>Euvolaemic</b>: <b>SIADH</b>, hypothyroidism, glucocorticoid deficiency, primary polydipsia · <b>Hypervolaemic</b>: heart failure, cirrhosis, nephrotic syndrome, kidney failure · Pseudohyponatraemia: hyperglycaemia, high lipids or proteins",
+   {
+    "tr": [
+     "0.9% saline in SIADH can lower the sodium further"
+    ]
+   }
+  ],
+  [
+   "Hyponatraemia: treatment",
+   "Severe symptoms (seizures, coma): <b>150 mL of 3% saline over 20 minutes</b>, repeat up to 2–3 times, aiming for a rise of 5 mmol/L · Hypovolaemic: 0.9% saline · SIADH: <b>fluid restriction</b> · Hypervolaemic: fluid restriction and diuretic · Limit: <b>no more than 8–10 mmol/L in 24 hours</b>; check sodium every 4–6 hours",
+   {
+    "tr": [
+     "Fast correction causes <b>osmotic demyelination</b> (dysarthria, dysphagia, quadriparesis, locked-in) 2–6 days later"
+    ]
+   }
+  ],
+  [
+   "Hypernatraemia",
+   "Causes: water loss without access to water (elderly, unconscious), diabetes insipidus, osmotic diuresis · Treatment: oral water or <b>5% glucose</b>; lower by no more than <b>10 mmol/L in 24 hours</b> in chronic hypernatraemia (cerebral oedema)"
+  ],
+  [
+   "Hypokalaemia and hyperkalaemia",
+   "Hypokalaemia causes: diuretics, vomiting, diarrhoea, Conn's syndrome, insulin, salbutamol; features: weakness, ileus, arrhythmias, <b>U waves</b>, flat T · Replacement: oral; IV no faster than <b>10 mmol/hour</b> on a ward (maximum 40 mmol per litre) · Hyperkalaemia causes: kidney failure, ACE inhibitors, spironolactone, Addison's, rhabdomyolysis, haemolysed sample; treatment as in AKI (see 5.1)",
+   {
+    "tr": [
+     "Hypokalaemia that does not correct: check and correct <b>magnesium</b>",
+     "Never give potassium as an IV push"
+    ]
+   }
+  ],
+  [
+   "Reading an arterial blood gas",
+   "Step 1 pH (acidaemia or alkalaemia) · Step 2 PaCO2 (respiratory) and bicarbonate (metabolic) · Step 3 compensation · Step 4 anion gap in metabolic acidosis · Expected PaCO2 in metabolic acidosis (Winter's formula) = 1.5 × bicarbonate + 8 (± 2) mmHg"
+  ],
+  [
+   "Causes of acid–base disorders",
+   "<b>High anion gap acidosis</b>: lactate, <b>ketoacidosis</b>, kidney failure, toxins (methanol, ethylene glycol, salicylate) · <b>Normal anion gap acidosis</b>: <b>diarrhoea</b>, renal tubular acidosis, acetazolamide, saline excess · Metabolic alkalosis: <b>vomiting</b>, diuretics, Conn's syndrome · Respiratory acidosis: hypoventilation · Respiratory alkalosis: anxiety, PE, early salicylate, pregnancy",
+   {
+    "tr": [
+     "Salicylate: early respiratory alkalosis then high anion gap acidosis",
+     "RTA type 1 and 2: low potassium; type 4: high potassium (diabetic kidney disease)"
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "lead": "Malaria is a <b>protozoal infection by Plasmodium species</b> transmitted by the female Anopheles mosquito; <b>P. falciparum</b>, the main species locally, causes severe malaria and death.",
+ "f": [
+  [
+   "Species and life cycle",
+   "<b>P. falciparum</b>: severe disease, no dormant liver stage · <b>P. vivax and P. ovale</b>: <b>hypnozoites</b> cause relapses · <b>P. malariae</b>: quartan fever, nephrotic syndrome · P. knowlesi · Incubation about 7–30 days",
+   {
+    "tr": [
+     "Relapse (vivax, ovale) comes from liver hypnozoites; recrudescence (falciparum) comes from surviving blood parasites"
+    ]
+   }
+  ],
+  [
+   "Clinical features",
+   "Fever with rigors, headache, myalgia, vomiting; splenomegaly, anaemia, jaundice; any fever in an endemic area or after travel is malaria until proven otherwise"
+  ],
+  [
+   "Diagnosis",
+   "<b>Thick film</b> to detect, <b>thin film</b> for species and parasite count; three negative films over 48–72 hours to exclude · <b>Rapid diagnostic test</b> (HRP2 for falciparum); stays positive for weeks after cure, and HRP2-deleted parasites give false negatives"
+  ],
+  [
+   "Severe malaria (WHO criteria)",
+   "<b>Impaired consciousness</b> (GCS under 11), prostration, <b>repeated convulsions</b>, <b>acidosis</b>, <b>hypoglycaemia</b> (glucose under 40 mg/dL, 2.2 mmol/L) · Severe anaemia (Hb under 7 g/dL in adults), <b>kidney injury</b> (creatinine over 3 mg/dL), jaundice with parasitaemia, pulmonary oedema, bleeding, <b>shock</b> (systolic under 80 mmHg) · <b>Hyperparasitaemia over 10%</b>",
+   {
+    "tr": [
+     "Older cut-offs (parasitaemia 5%, systolic under 70 mmHg) are outdated"
+    ]
+   }
+  ],
+  [
+   "Special clinical forms",
+   "<b>Cerebral malaria</b>: coma not explained by another cause; exclude hypoglycaemia and meningitis · <b>Blackwater fever</b>: massive haemolysis with dark urine and kidney failure · Algid malaria: shock with Gram-negative septicaemia · Bilious remittent fever: jaundice, vomiting, hepatomegaly"
+  ],
+  [
+   "Chronic complications",
+   "<b>Hyper-reactive malarial splenomegaly</b>: massive spleen, high IgM, malaria antibodies, negative films; long-term antimalarial prophylaxis · Quartan malarial nephropathy (P. malariae): nephrotic syndrome not responding to treatment · Burkitt lymphoma (with EBV)"
+  ],
+  [
+   "Treatment of uncomplicated malaria (WHO 2024)",
+   "<b>Artemether–lumefantrine</b> (Coartem): <b>4 tablets</b> at 0, 8, 24, 36, 48 and 60 hours, with fatty food · Pregnancy: <b>artemether–lumefantrine in all trimesters</b> · Vivax and ovale: ACT then <b>primaquine 0.25–0.5 mg/kg daily for 14 days</b> after a <b>G6PD test</b> (not in pregnancy)",
+   {
+    "tr": [
+     "Quinine for the first trimester is outdated: AL is used throughout pregnancy"
+    ]
+   }
+  ],
+  [
+   "Treatment of severe malaria",
+   "<b>IV or IM artesunate 2.4 mg/kg</b> at 0, 12 and 24 hours, then daily until oral treatment is possible (minimum 24 hours), then a full ACT course · Quinine if artesunate is unavailable: <b>20 mg/kg loading</b> then <b>10 mg/kg 8-hourly</b> in 5% glucose (hypoglycaemia, cinchonism) · Supportive: <b>check glucose</b> 4-hourly, treat seizures, careful fluids, transfuse for severe anaemia, antibiotics if septic",
+   {
+    "tr": [
+     "Quinine remains common locally where artesunate is short"
+    ]
+   }
+  ],
+  [
+   "Monitoring the response",
+   "Fever settles within 48–72 hours; parasite count falls by 75% at 48 hours; films negative by day 3 · Failure: rising parasitaemia, persistent fever after 72 hours: check adherence, drug quality, change the drug · Watch for <b>delayed haemolysis</b> 1–3 weeks after artesunate"
+  ],
+  [
+   "Side effects of antimalarial drugs",
+   "Quinine: <b>hypoglycaemia</b>, cinchonism (tinnitus, deafness, vertigo), QT prolongation · Primaquine: <b>haemolysis in G6PD deficiency</b> · Mefloquine: neuropsychiatric effects · Chloroquine: retinopathy, itching"
+  ],
+  [
+   "Prevention",
+   "Insecticide-treated nets, indoor spraying, repellents · Pregnancy: <b>IPTp with sulfadoxine–pyrimethamine</b> from 13 weeks · Travellers: atovaquone–proguanil, doxycycline or mefloquine"
+  ]
+ ]
+}

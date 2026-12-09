@@ -1,0 +1,61 @@
+{
+ "lead": "Pleural disease includes <b>pleural effusion</b> (fluid in the pleural space), <b>empyema</b> and <b>pneumothorax</b> (air in the pleural space).",
+ "f": [
+  [
+   "Chest signs of the common lung lesions",
+   "<b>Effusion</b>: stony dullness, absent breath sounds and vocal resonance, trachea pushed away (large) · <b>Pneumothorax</b>: hyper-resonance, absent breath sounds, trachea pushed away (tension) · <b>Collapse</b>: dullness, trachea pulled towards"
+  ],
+  [
+   "Causes of pleural effusion",
+   "Transudate: <b>heart failure</b> (commonest), cirrhosis, nephrotic syndrome, hypoalbuminaemia, hypothyroidism, peritoneal dialysis · Exudate: <b>parapneumonic</b>, <b>tuberculosis</b>, <b>malignancy</b> (lung, breast, lymphoma, mesothelioma), pulmonary embolism, rheumatoid arthritis, SLE, pancreatitis"
+  ],
+  [
+   "Investigations",
+   "Chest X-ray (blunting needs about 200 mL on a PA film), <b>ultrasound</b>, then diagnostic aspiration · Fluid: protein, LDH, glucose, pH, cell count, Gram stain and culture, AFB, <b>cytology</b>, adenosine deaminase"
+  ],
+  [
+   "Transudate or exudate: Light's criteria",
+   "Exudate if any one: fluid/serum protein <b>over 0.5</b>; fluid/serum LDH <b>over 0.6</b>; fluid LDH over two-thirds of the upper limit of serum LDH · Simpler: protein over 3 g/dL exudate, under 2.5 g/dL transudate; use Light's criteria between them",
+   {
+    "tr": [
+     "Heart failure on diuretics may look like an exudate: a serum–pleural albumin gradient over 1.2 g/dL confirms a transudate"
+    ]
+   }
+  ],
+  [
+   "Pleural fluid findings",
+   "<b>Low glucose</b>: empyema, rheumatoid arthritis, TB, malignancy · <b>pH under 7.2</b>: empyema, drain it · <b>Lymphocytes</b> with high <b>adenosine deaminase</b> (over 40 U/L): tuberculosis · <b>Raised amylase</b>: pancreatitis, oesophageal rupture · Milky: chylothorax (triglycerides over 110 mg/dL)"
+  ],
+  [
+   "Management of pleural effusion",
+   "Treat the cause; therapeutic aspiration (no more than <b>1.5 L at a time</b> to avoid re-expansion oedema) · Empyema or complicated parapneumonic effusion: <b>chest drain</b> and antibiotics; intrapleural tPA with DNase if drainage fails · Recurrent malignant effusion: talc pleurodesis or an indwelling pleural catheter · Undiagnosed exudate: CT, pleural biopsy or <b>thoracoscopy</b>",
+   {
+    "tr": [
+     "Locally a lymphocytic exudate with a high ADA is often treated as tuberculous pleurisy after negative cytology"
+    ]
+   }
+  ],
+  [
+   "Mesothelioma",
+   "<b>Asbestos</b> exposure 20–40 years earlier · Chest pain, breathlessness, pleural thickening, bloody effusion; diagnosis by thoracoscopic biopsy; poor prognosis"
+  ],
+  [
+   "Pneumothorax: types and diagnosis",
+   "<b>Primary</b>: tall thin young male smokers (apical blebs) · <b>Secondary</b>: underlying lung disease (COPD, TB, cystic fibrosis), age over 50 or smoker · Diagnosis: chest X-ray (visible rim); size measured at the hilum (2 cm)",
+   {
+    "tr": [
+     "Tension pneumothorax is a clinical diagnosis: decompress at once, do not wait for an X-ray"
+    ]
+   }
+  ],
+  [
+   "Management (BTS 2023)",
+   "Tension: needle decompression in the <b>4th or 5th intercostal space, mid-axillary line</b>, then chest drain · Primary with few symptoms: <b>conservative</b> (even if large) with follow-up; symptomatic: needle aspiration or ambulatory device, drain if it fails · Secondary: chest drain (aspiration only for a small one), admit · Avoid flying until resolved; <b>never dive</b> unless surgery done; surgery for recurrence or persistent air leak (over 5 days)",
+   {
+    "sc": [
+     "Tall young smoker with sudden pleuritic pain, hyper-resonance and absent breath sounds on one side → <b>primary pneumothorax</b>"
+    ]
+   }
+  ]
+ ]
+}

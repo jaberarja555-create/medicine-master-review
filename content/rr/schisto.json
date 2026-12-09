@@ -1,0 +1,43 @@
+{
+ "lead": "Schistosomiasis (bilharzia) is a <b>trematode infection</b> acquired by skin contact with fresh water containing cercariae from snails; S. mansoni affects the gut and liver and S. haematobium the urinary tract. Dysentery and intestinal parasites are covered in the same topic.",
+ "f": [
+  [
+   "Life cycle and pathogenesis",
+   "Cercariae penetrate the skin; adult worms live in <b>mesenteric veins (S. mansoni)</b> or <b>vesical plexus (S. haematobium)</b> · Disease comes from <b>eggs trapped in tissues</b> causing granulomas and fibrosis"
+  ],
+  [
+   "Clinical stages",
+   "Swimmer's itch at the site of entry · <b>Katayama fever</b> (acute, 2–8 weeks): fever, urticaria, cough, eosinophilia · Chronic S. mansoni: bloody diarrhoea, <b>periportal (Symmers') fibrosis</b> with portal hypertension, huge spleen, varices; liver function preserved · Chronic S. haematobium: <b>terminal haematuria</b>, bladder calcification, obstructive uropathy, <b>squamous cell carcinoma of the bladder</b> · Others: cor pulmonale, transverse myelitis, female genital schistosomiasis"
+  ],
+  [
+   "Investigations",
+   "Eggs in <b>stool</b> (lateral spine, S. mansoni) or <b>terminal urine</b> at midday (terminal spine, S. haematobium); rectal snip · Eosinophilia; serology; ultrasound (periportal fibrosis)"
+  ],
+  [
+   "Treatment and monitoring",
+   "<b>Praziquantel 40 mg/kg</b> single dose (or divided), repeated after 6–8 weeks in Katayama fever (it kills adults, not young worms) · Steroids with praziquantel for Katayama fever and neuroschistosomiasis · Check for eggs 3 months after treatment; portal hypertension managed as in cirrhosis",
+   {
+    "tr": [
+     "Oxamniquine and metrifonate are outdated"
+    ]
+   }
+  ],
+  [
+   "Amoebic and bacillary dysentery",
+   "<b>Amoebic</b> (Entamoeba histolytica): gradual, bloody mucoid stools, little fever, flask-shaped ulcers; <b>metronidazole 750 mg 8-hourly</b> for 5–10 days, then a <b>luminal agent</b> (diloxanide or paromomycin) · <b>Bacillary</b> (Shigella): sudden, fever, frequent small bloody stools; <b>ciprofloxacin 500 mg twice daily for 3 days</b> (or azithromycin) · Oral rehydration for all; no antimotility drugs in dysentery"
+  ],
+  [
+   "Amoebic liver abscess",
+   "Fever, <b>right upper quadrant pain</b>, tender liver, right basal signs; may follow dysentery months earlier · Ultrasound (right lobe), amoebic serology; \"anchovy sauce\" pus · <b>Metronidazole</b> then a luminal agent; aspirate if large (over 5–10 cm), left lobe, or no response in 72 hours"
+  ],
+  [
+   "Common intestinal parasites",
+   "<b>Giardia</b>: greasy diarrhoea, bloating, malabsorption; metronidazole or tinidazole · <b>Ascaris</b>: intestinal obstruction, biliary colic; albendazole · <b>Hookworm</b>: iron deficiency anaemia; albendazole · <b>Strongyloides</b>: larva currens, hyperinfection with steroids; ivermectin · Tapeworms (Taenia): praziquantel; neurocysticercosis",
+   {
+    "tr": [
+     "Eosinophilia points to helminths (schistosomiasis, Strongyloides, hookworm), not protozoa"
+    ]
+   }
+  ]
+ ]
+}

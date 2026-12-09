@@ -1,0 +1,54 @@
+{
+ "lead": "A seizure is a <b>transient event from abnormal, excessive synchronous neuronal activity</b>; epilepsy is a tendency to recurrent unprovoked seizures (two seizures more than 24 hours apart, or one with a high recurrence risk).",
+ "f": [
+  [
+   "Causes of seizures",
+   "Provoked: <b>hypoglycaemia</b>, hyponatraemia, hypocalcaemia, alcohol withdrawal, drugs, fever in children, <b>CNS infection</b> (cerebral malaria, meningitis), head injury, eclampsia · Structural: stroke, tumour, scars; genetic; unknown"
+  ],
+  [
+   "Classification of seizures (ILAE 2017)",
+   "<b>Focal</b> (aware or impaired awareness) and focal to bilateral tonic–clonic · <b>Generalised</b>: tonic–clonic, <b>absence</b> (children, 3 Hz spike-and-wave, hyperventilation provokes), myoclonic (juvenile myoclonic epilepsy, mornings), atonic"
+  ],
+  [
+   "Differential diagnosis",
+   "<b>Syncope</b>: provoked by standing or pain, pallor, brief jerks, rapid recovery, no confusion · Seizure clues: <b>tongue bitten on the side</b>, post-ictal confusion, cyanosis, incontinence, head turning · Non-epileptic attacks: eyes closed, pelvic thrusting, long duration"
+  ],
+  [
+   "Investigations",
+   "Glucose, electrolytes, calcium, ECG (long QT), blood film for malaria · <b>EEG</b> supports the type; <b>MRI</b> for focal seizures or new epilepsy in adults; lumbar puncture if infection is suspected"
+  ],
+  [
+   "Starting treatment and choice of drug",
+   "Treatment usually after a <b>second seizure</b> (or one with abnormal EEG, structural lesion or night seizure) · Generalised tonic–clonic: <b>sodium valproate</b> (men), <b>lamotrigine or levetiracetam</b> (women of child-bearing age) · Focal: <b>lamotrigine or levetiracetam</b>; carbamazepine · Absence: <b>ethosuximide</b> or valproate · Myoclonic: valproate, levetiracetam",
+   {
+    "tr": [
+     "Valproate must not be used in girls and women who could become pregnant unless no alternative (neural tube defects about 10%)",
+     "Carbamazepine and phenytoin worsen absence and myoclonic seizures"
+    ]
+   }
+  ],
+  [
+   "Side effects and interactions",
+   "<b>Phenytoin</b>: gum hypertrophy, hirsutism, ataxia, nystagmus, <b>folate deficiency</b> (megaloblastic anaemia), osteomalacia; zero-order kinetics · <b>Carbamazepine</b>: hyponatraemia (SIADH), rash (Stevens–Johnson in HLA-B*1502), enzyme induction · <b>Valproate</b>: weight gain, tremor, hair loss, liver failure, pancreatitis, teratogenic · <b>Lamotrigine</b>: rash; slow titration · Enzyme inducers reduce the effect of the <b>contraceptive pill</b> and warfarin",
+   {
+    "tr": [
+     "Phenytoin causes folate deficiency, not B12 deficiency"
+    ]
+   }
+  ],
+  [
+   "Advice and long-term care",
+   "<b>No driving</b> until seizure-free for the legal period (UK 6–12 months) · Avoid swimming alone, heights; shower not bath · Pregnancy: folic acid 5 mg before conception; continue the safest drug"
+  ],
+  [
+   "Status epilepticus",
+   "A seizure lasting <b>5 minutes or more</b>, or repeated seizures without recovery · ABC, oxygen, <b>glucose</b> (thiamine first in alcoholics) · First line (5 minutes): <b>IV lorazepam 4 mg</b> (or diazepam 10 mg IV, rectal diazepam or buccal midazolam), repeat once after 5–10 minutes · Second line (20 minutes): <b>levetiracetam 60 mg/kg</b>, valproate 40 mg/kg or phenytoin 20 mg/kg · Refractory (40–60 minutes): ICU, thiopental or propofol anaesthesia",
+   {
+    "tr": [
+     "The 30-minute definition is outdated: treat at 5 minutes; no more than two benzodiazepine doses",
+     "Locally IV phenytoin or phenobarbital 15–20 mg/kg is the usual second line"
+    ]
+   }
+  ]
+ ]
+}

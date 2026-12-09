@@ -1,0 +1,62 @@
+{
+ "lead": "Thyroid disease is common: <b>hyperthyroidism</b> (mostly Graves' disease and toxic nodular goitre) and <b>hypothyroidism</b> (mostly Hashimoto's thyroiditis) are diagnosed and followed with the TSH and free T4.",
+ "f": [
+  [
+   "Thyroid function tests",
+   "Primary hyperthyroidism: <b>low TSH</b>, high free T4/T3 · Primary hypothyroidism: <b>high TSH</b>, low free T4 · Subclinical: abnormal TSH with normal free T4 · Secondary (pituitary): low or normal TSH with low free T4 · Sick euthyroid: low T3, normal or low TSH in acute illness: do not treat"
+  ],
+  [
+   "Causes of hyperthyroidism",
+   "<b>Graves' disease</b> (commonest): TSH-receptor antibodies; diffuse goitre, eye disease, pretibial myxoedema, acropachy · <b>Toxic multinodular goitre</b> (elderly), toxic adenoma · Thyroiditis (subacute, postpartum), amiodarone, excess thyroxine"
+  ],
+  [
+   "Clinical features of hyperthyroidism",
+   "Weight loss with good appetite, heat intolerance, sweating, palpitations, <b>tremor</b>, diarrhoea, anxiety, oligomenorrhoea · Signs: tachycardia or <b>AF</b>, warm moist skin, lid lag, goitre (bruit in Graves'), proximal myopathy",
+   {
+    "tr": [
+     "Elderly patients may have <b>apathetic thyrotoxicosis</b>: weight loss, AF and heart failure only; every new AF needs a TSH"
+    ]
+   }
+  ],
+  [
+   "Treatment of hyperthyroidism",
+   "<b>β-blocker</b> (propranolol) for symptoms · <b>Carbimazole</b> 20–40 mg daily, titrate (or block-and-replace) for <b>12–18 months</b>; about 50% relapse · <b>Propylthiouracil</b> in the <b>first trimester</b> of pregnancy and thyroid storm · Definitive: <b>radioiodine</b> (contraindicated in pregnancy and active eye disease) or <b>total thyroidectomy</b>",
+   {
+    "tr": [
+     "<b>Agranulocytosis</b> with antithyroid drugs: stop the drug and check a blood count at once for sore throat or fever",
+     "Locally radioiodine is scarce: long carbimazole courses, then surgery after relapse"
+    ]
+   }
+  ],
+  [
+   "Thyroid eye disease and thyroid storm",
+   "Eye disease: proptosis, lid retraction, chemosis, diplopia; worse with <b>smoking</b>; IV methylprednisolone for active moderate–severe disease · <b>Thyroid storm</b>: fever, tachycardia, agitation, heart failure after surgery, infection or radioiodine · Treatment: <b>propranolol</b>, <b>propylthiouracil</b>, then <b>Lugol's iodine</b> 1 hour later, hydrocortisone, cooling and fluids"
+  ],
+  [
+   "Hypothyroidism: causes and features",
+   "Causes: <b>Hashimoto's thyroiditis</b> (TPO antibodies), iodine deficiency (endemic goitre), after radioiodine or surgery, drugs (amiodarone, lithium), congenital · Tiredness, weight gain, cold intolerance, constipation, menorrhagia, depression, dry skin, hoarseness · Signs: bradycardia, <b>slow-relaxing reflexes</b>, dry hair, carpal tunnel syndrome, non-pitting oedema; raised cholesterol and CK, hyponatraemia, anaemia"
+  ],
+  [
+   "Treatment of hypothyroidism",
+   "<b>Levothyroxine</b> 1.6 µg/kg/day; start <b>25 µg</b> in the elderly or ischaemic heart disease · Check TSH <b>6–8 weeks</b> after each dose change; target TSH in the normal range · Pregnancy: increase the dose by about 30% as soon as pregnancy is confirmed"
+  ],
+  [
+   "Myxoedema coma",
+   "Hypothermia, coma, bradycardia, hypoventilation, hyponatraemia, hypoglycaemia; precipitated by infection, cold, sedatives · <b>IV hydrocortisone first</b>, then IV levothyroxine (or T3), passive rewarming, ventilation",
+   {
+    "tr": [
+     "Give hydrocortisone before thyroxine: thyroxine can precipitate an adrenal crisis"
+    ]
+   }
+  ],
+  [
+   "Thyroiditis and other states",
+   "<b>Subacute (de Quervain's)</b>: painful tender goitre after a viral infection, high ESR, <b>low uptake</b>; NSAIDs or prednisolone · Postpartum thyroiditis: painless, hyper then hypo phase · Subclinical hypothyroidism: treat if TSH 10 or more (twice) or in pregnancy",
+   {
+    "tr": [
+     "Antithyroid drugs are useless in thyroiditis: stored hormone is leaking out"
+    ]
+   }
+  ]
+ ]
+}

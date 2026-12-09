@@ -1,0 +1,34 @@
+{
+ "lead": "The respiratory examination gathers the <b>trachea, chest movement, percussion note, breath sounds and vocal resonance</b> into one pattern that names the lung or pleural lesion, always comparing the two sides.",
+ "f": [
+  [
+   "General inspection and hands",
+   "Respiratory rate (12–20/min), accessory muscles, cyanosis, sputum pot, inhalers and oxygen · Hands: clubbing, tar staining, wasting of small hand muscles (Pancoast), <b>flapping tremor</b> (CO2 retention) · Face and neck: Horner's syndrome, SVC obstruction, raised JVP (cor pulmonale), lymph nodes",
+   {
+    "tr": [
+     "Clubbing is not caused by uncomplicated COPD, asthma or TB"
+    ]
+   }
+  ],
+  [
+   "Inspection of the chest",
+   "Barrel chest (hyperinflation), kyphoscoliosis, scars (thoracotomy, drains), reduced movement on one side (the side of the lesion)"
+  ],
+  [
+   "Palpation and percussion",
+   "<b>Trachea</b> central or deviated; expansion (normally 5 cm or more); tactile fremitus · Percussion: <b>stony dull</b> (effusion), dull (consolidation, collapse, fibrosis), <b>hyper-resonant</b> (pneumothorax, emphysema)"
+  ],
+  [
+   "Auscultation",
+   "<b>Bronchial breathing</b>: consolidation, collapse with a patent bronchus, above an effusion, dense fibrosis · <b>Fine end-inspiratory crackles</b>: fibrosis, pulmonary oedema · <b>Coarse crackles</b>: bronchiectasis, pneumonia · Wheeze: asthma, COPD; fixed monophonic wheeze: a narrowed bronchus · Stridor: upper airway obstruction (emergency) · Vocal resonance increased (with <b>whispering pectoriloquy</b>) over consolidation, reduced over effusion and pneumothorax"
+  ],
+  [
+   "Patterns of physical signs",
+   "<b>Consolidation</b>: trachea central, dull, bronchial breathing, increased vocal resonance · <b>Pleural effusion</b>: trachea pushed away (large), stony dull, absent breath sounds and vocal resonance · <b>Pneumothorax</b>: hyper-resonant, absent breath sounds, trachea pushed away in tension · <b>Collapse</b> (blocked bronchus): trachea <b>pulled towards</b>, dull, reduced breath sounds · <b>Fibrosis</b>: trachea pulled towards (upper lobe), fine crackles · <b>COPD</b>: hyperinflation, hyper-resonant, reduced breath sounds, wheeze"
+  ],
+  [
+   "Completing the examination",
+   "Examine the back sitting forward; sacral and ankle oedema, JVP, calves · Mention saturation, peak flow, sputum, temperature chart and the chest X-ray"
+  ]
+ ]
+}

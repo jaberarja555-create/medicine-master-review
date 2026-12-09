@@ -1,0 +1,52 @@
+{
+ "lead": "HIV is a <b>retrovirus that destroys CD4 T-lymphocytes</b>; without treatment it progresses to AIDS with opportunistic infections. Antiretroviral therapy for life restores immunity and prevents transmission.",
+ "f": [
+  [
+   "Virology and transmission",
+   "HIV-1 (worldwide) and HIV-2 (West Africa) · Transmission: sex, blood and needles, <b>mother to child</b> (pregnancy, delivery, breastfeeding)",
+   {
+    "tr": [
+     "Local prevalence is low, so testing is targeted at those at risk, pregnant women and patients with TB or suggestive illnesses"
+    ]
+   }
+  ],
+  [
+   "Natural history and WHO clinical stages",
+   "Acute seroconversion: fever, rash, sore throat, lymph nodes 2–4 weeks after infection · Long asymptomatic period; CD4 falls about 50–100 cells/µL a year · Stage 1: asymptomatic · 2: mild (weight loss under 10%, herpes zoster) · 3: advanced (oral candida, pulmonary TB, weight loss over 10%) · <b>4: AIDS</b> (PCP, oesophageal candida, cryptococcal meningitis, Kaposi's sarcoma, HIV wasting)"
+  ],
+  [
+   "Diagnosis and baseline tests",
+   "<b>Three reactive rapid tests</b> in sequence (WHO); viral load (PCR) for infants under 18 months · Baseline: CD4, TB screen, CrAg if CD4 under 200, hepatitis B, creatinine",
+   {
+    "tr": [
+     "A negative test in the <b>window period</b> (first weeks) does not exclude infection: repeat"
+    ]
+   }
+  ],
+  [
+   "Opportunistic infections by CD4 count",
+   "Under 500: TB, herpes zoster, candida · <b>Under 200</b>: <b>Pneumocystis</b>, toxoplasmosis · <b>Under 100</b>: <b>cryptococcal meningitis</b> · <b>Under 50</b>: <b>CMV retinitis</b>, MAC"
+  ],
+  [
+   "Main opportunistic infections",
+   "<b>PCP</b>: dry cough, breathlessness, <b>desaturation on exercise</b>, bilateral interstitial shadows; <b>high-dose co-trimoxazole for 21 days</b>, prednisolone if PaO2 under 70 mmHg · <b>Cryptococcal meningitis</b>: headache, high CSF pressure; <b>single dose liposomal amphotericin</b> with flucytosine and fluconazole (WHO 2022); repeated LPs for pressure · <b>Toxoplasmosis</b>: ring-enhancing lesions; pyrimethamine–sulfadiazine or co-trimoxazole · Oesophageal candida: fluconazole"
+  ],
+  [
+   "Antiretroviral therapy (WHO 2021)",
+   "Start ART for <b>everyone</b>, the same day if possible · First line: <b>TLD</b> (tenofovir, lamivudine, dolutegravir) · Side effects: tenofovir (kidney, bone), dolutegravir (weight gain, insomnia), efavirenz (dreams, dizziness), abacavir (hypersensitivity: HLA-B*5701)",
+   {
+    "tr": [
+     "Delay ART <b>4–6 weeks</b> in cryptococcal meningitis and 4–8 weeks in TB meningitis (IRIS)"
+    ]
+   }
+  ],
+  [
+   "Monitoring the response",
+   "<b>Viral load at 6 and 12 months</b>, then yearly; target suppression under 50 (undetectable = untransmittable) · Failure: viral load <b>1000 copies/mL or more twice</b>, 3 months apart, after adherence support: switch regimen"
+  ],
+  [
+   "Prophylaxis and prevention",
+   "<b>Co-trimoxazole</b> prophylaxis (CD4 350 or less, or stage 3–4) · TB preventive therapy · <b>PMTCT</b>: ART for all pregnant women, infant prophylaxis · <b>PEP</b> within <b>72 hours</b> of exposure for <b>28 days</b>; PrEP for high-risk people"
+  ]
+ ]
+}

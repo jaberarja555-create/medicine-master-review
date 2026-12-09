@@ -1,0 +1,34 @@
+{
+ "lead": "The cardiovascular examination moves from the <b>general and peripheral signs</b> (hands, pulse, BP, face, JVP) to the <b>precordium</b> (inspection, palpation, auscultation), then the lung bases, liver and ankles.",
+ "f": [
+  [
+   "Preparation and peripheral signs",
+   "Wash hands, introduce, consent, patient at <b>45°</b>, chest exposed · Hands: <b>clubbing</b> (endocarditis, cyanotic heart disease), splinter haemorrhages, Osler's nodes, Janeway lesions, tar staining, xanthomata · Face: malar flush (mitral stenosis), central cyanosis, xanthelasma, corneal arcus"
+  ],
+  [
+   "Pulse and blood pressure",
+   "Rate, rhythm, character, volume, radio-radial and radio-femoral delay · <b>Slow-rising</b>: aortic stenosis · <b>Collapsing</b>: aortic regurgitation · <b>Bisferiens</b>: mixed aortic disease, HCM · <b>Pulsus alternans</b>: severe LV failure · <b>Pulsus paradoxus</b>: tamponade, severe asthma"
+  ],
+  [
+   "Jugular venous pressure",
+   "Patient at 45°, head turned left; vertical height above the sternal angle (normal under 3–4 cm) · <b>Raised</b>: right heart failure, fluid overload, tamponade, constrictive pericarditis, SVC obstruction (non-pulsatile) · Giant <b>V waves</b>: tricuspid regurgitation · <b>Cannon waves</b>: complete heart block · Absent a wave: AF · <b>Kussmaul's sign</b>: constrictive pericarditis"
+  ],
+  [
+   "Precordium and auscultation",
+   "Apex: displaced (volume overload: MR, AR, dilated ventricle), <b>heaving</b> (pressure overload: AS, hypertension), <b>tapping</b> (mitral stenosis) · Parasternal heave: right ventricular hypertrophy; thrills · Listen in all four areas with the diaphragm and the bell (apex with the patient on the <b>left side</b> for mitral stenosis; left sternal edge sitting forward in expiration for aortic regurgitation) · Third sound: heart failure, MR · Fourth sound: stiff ventricle (hypertension, AS)"
+  ],
+  [
+   "Murmurs",
+   "Ejection systolic: <b>aortic stenosis</b> (radiates to carotids), pulmonary stenosis, flow murmur, HCM · Pansystolic: <b>mitral regurgitation</b> (to axilla), tricuspid regurgitation, VSD · Early diastolic: <b>aortic regurgitation</b>, pulmonary regurgitation (Graham Steell) · Mid-diastolic: <b>mitral stenosis</b>, Austin Flint · Levine grades 1–6 (grade 4 and above have a thrill); describe timing, site, radiation, grade, pitch and manoeuvres"
+  ],
+  [
+   "Signs of severity and the full diagnosis",
+   "Severity: symptoms, pulse character, apex position, heart failure, pulmonary hypertension (loud P2), AF · Full diagnosis: <b>lesion, cause, complications, functional class</b>",
+   {
+    "sc": [
+     "\"Rheumatic mitral stenosis, severe, in atrial fibrillation with pulmonary hypertension, NYHA class III\" → a complete cardiovascular diagnosis"
+    ]
+   }
+  ]
+ ]
+}

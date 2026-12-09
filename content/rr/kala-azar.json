@@ -1,0 +1,43 @@
+{
+ "lead": "Visceral leishmaniasis (kala-azar) is a <b>systemic infection by Leishmania donovani</b>, spread by sandflies; it is endemic in eastern Sudan and causes fever, massive splenomegaly and pancytopenia.",
+ "f": [
+  [
+   "Parasite and transmission",
+   "<b>Leishmania donovani</b>; vector: <b>Phlebotomus</b> sandfly (acacia and balanites woodland) · Amastigotes (Leishman–Donovan bodies) in macrophages of spleen, liver and marrow"
+  ],
+  [
+   "Clinical features",
+   "Prolonged <b>fever</b> (often double daily spike), weight loss, <b>massive splenomegaly</b>, hepatomegaly, lymph nodes (common in Sudan) · Darkening of the skin, bleeding (epistaxis), <b>pancytopenia</b>, high globulins, low albumin"
+  ],
+  [
+   "Investigations",
+   "<b>rK39 rapid test</b> or <b>DAT</b> (direct agglutination) with a compatible illness · <b>Splenic aspirate</b> (most sensitive, bleeding risk), marrow or lymph node aspirate for parasites · Test of cure in relapse: tissue aspirate (serology stays positive)"
+  ],
+  [
+   "Treatment (WHO 2022, East Africa)",
+   "First line: <b>sodium stibogluconate 20 mg antimony/kg daily</b> with <b>paromomycin 15 mg/kg daily</b> for <b>17 days</b> · WHO 2022: <b>paromomycin with miltefosine</b> for 14 days (miltefosine contraindicated in pregnancy) · <b>Liposomal amphotericin B</b>: pregnancy, HIV, severe disease, age over 50, relapse · Supportive: nutrition, transfusion, treat infections",
+   {
+    "tr": [
+     "SSG alone for 28–30 days is the older local regimen",
+     "SSG: ECG monitoring (QT prolongation, arrhythmia), pancreatitis, hepatitis; paromomycin: deafness and kidney toxicity"
+    ]
+   }
+  ],
+  [
+   "Monitoring the response",
+   "Fever settles in <b>5–7 days</b>; spleen shrinks, Hb and weight rise · Initial cure at the end of treatment; <b>definitive cure at 6 months</b> without relapse"
+  ],
+  [
+   "Post-kala-azar dermal leishmaniasis (PKDL)",
+   "Rash (macules, papules, nodules) starting on the face, during or months after treatment; common in Sudan · Most heal by themselves; treat severe or persistent PKDL"
+  ],
+  [
+   "Other forms of leishmaniasis",
+   "<b>Cutaneous</b> (L. major): painless ulcer with raised edge on exposed skin, heals with a scar; intralesional SSG, cryotherapy · Mucocutaneous (L. braziliensis, South America)"
+  ],
+  [
+   "Prevention",
+   "Insecticide-treated nets, spraying, early diagnosis and treatment of cases"
+  ]
+ ]
+}

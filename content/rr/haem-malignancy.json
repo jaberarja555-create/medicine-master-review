@@ -1,0 +1,54 @@
+{
+ "lead": "Haematological malignancies are <b>leukaemias</b> (marrow), <b>lymphomas</b> (lymph nodes), <b>myeloma</b> (plasma cells) and the <b>myeloproliferative neoplasms</b>.",
+ "f": [
+  [
+   "Acute leukaemia",
+   "<b>ALL (acute lymphoblastic leukaemia)</b>: commonest cancer of childhood; good prognosis in children · <b>AML (acute myeloid leukaemia)</b>: adults; Auer rods · Features of marrow failure: anaemia, <b>infection</b>, <b>bleeding</b>; bone pain, lymphadenopathy, hepatosplenomegaly, gum hypertrophy (AML M4–M5) · Diagnosis: <b>blasts over 20%</b> in blood or marrow; immunophenotyping, cytogenetics · Treatment: intensive chemotherapy, stem cell transplant",
+   {
+    "tr": [
+     "<b>Acute promyelocytic leukaemia</b> t(15;17): DIC and bleeding; <b>all-trans retinoic acid</b> with arsenic started on suspicion"
+    ]
+   }
+  ],
+  [
+   "Chronic leukaemia",
+   "<b>CML</b>: <b>Philadelphia chromosome</b> t(9;22) BCR-ABL; very high white count with all stages of myeloid cells, <b>massive splenomegaly</b>, low leukocyte alkaline phosphatase; <b>imatinib</b> · <b>CLL</b>: elderly; lymphocytosis with <b>smudge cells</b>; often watch and wait; autoimmune haemolysis, hypogammaglobulinaemia, Richter transformation",
+   {
+    "tr": [
+     "Leukaemoid reaction: white count usually under 50, toxic granulation, high LAP score, no Philadelphia chromosome"
+    ]
+   }
+  ],
+  [
+   "Lymphoma",
+   "<b>Hodgkin</b>: young adults and over 60; painless cervical nodes, pain with alcohol, <b>Reed–Sternberg cells</b>; best prognosis (ABVD chemotherapy) · <b>Non-Hodgkin</b>: older; diffuse large B-cell commonest (R-CHOP); extranodal disease · <b>B symptoms</b>: fever, drenching night sweats, weight loss over 10% in 6 months · Staging: PET-CT (Ann Arbor/Lugano); diagnosis by <b>excision node biopsy</b>",
+   {
+    "tr": [
+     "<b>Burkitt lymphoma</b> t(8;14): jaw and orbit in African children (EBV, malaria); fastest-growing tumour; tumour lysis"
+    ]
+   }
+  ],
+  [
+   "Multiple myeloma",
+   "Older adults; <b>CRAB</b>: hyper<b>C</b>alcaemia, <b>R</b>enal failure, <b>A</b>naemia, <b>B</b>one lesions (lytic, pathological fractures, back pain) · High ESR, rouleaux, <b>paraprotein</b> on serum electrophoresis, Bence Jones protein in urine, raised serum free light chains; marrow plasma cells 10% or more · Skull X-ray: <b>pepper-pot</b> lesions (bone scan is often normal) · Treatment: bortezomib, lenalidomide and dexamethasone, autologous transplant, bisphosphonates"
+  ],
+  [
+   "Myeloproliferative neoplasms",
+   "<b>Polycythaemia vera</b>: high Hb and haematocrit, itching after a bath, splenomegaly, <b>JAK2</b> mutation; venesection to haematocrit under 45%, aspirin, hydroxyurea · <b>Essential thrombocythaemia</b>: platelets over 450, thrombosis and bleeding · <b>Myelofibrosis</b>: massive spleen, <b>teardrop cells</b>, leukoerythroblastic film, dry tap",
+   {
+    "tr": [
+     "Secondary polycythaemia has a high erythropoietin: hypoxia (COPD, altitude, sleep apnoea, smoking) or tumours (kidney, liver)"
+    ]
+   }
+  ],
+  [
+   "Haematological emergencies",
+   "<b>Neutropenic sepsis</b>: fever with neutrophils under 0.5 × 10⁹/L: <b>piperacillin–tazobactam within 1 hour</b> · <b>Tumour lysis syndrome</b>: high potassium, phosphate and urate, low calcium, AKI; prevent with fluids, allopurinol or rasburicase · Hyperviscosity (myeloma, Waldenström's): plasmapheresis · Spinal cord compression (myeloma): dexamethasone and radiotherapy",
+   {
+    "tr": [
+     "Locally patients are referred to national cancer centres; imatinib often comes through support programmes"
+    ]
+   }
+  ]
+ ]
+}

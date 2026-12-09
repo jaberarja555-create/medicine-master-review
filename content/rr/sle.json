@@ -1,0 +1,48 @@
+{
+ "lead": "Systemic lupus erythematosus is a <b>multisystem autoimmune disease</b> with antinuclear antibodies, mostly in young women, that relapses and remits; the other connective tissue diseases share some of its features.",
+ "f": [
+  [
+   "Clinical features of SLE",
+   "Women 9:1, child-bearing age; fatigue, fever, weight loss · <b>Malar (butterfly) rash</b> sparing the nasolabial folds, photosensitivity, discoid rash, oral ulcers, alopecia · Non-erosive arthritis (Jaccoud's), serositis, <b>nephritis</b>, seizures and psychosis, cytopenias (haemolytic anaemia, low platelets, lymphopenia) · Libman–Sacks endocarditis, Raynaud's, antiphospholipid syndrome"
+  ],
+  [
+   "Investigations",
+   "<b>ANA</b>: sensitive (positive in about 98%) · <b>anti-dsDNA</b>: specific, follows activity and nephritis · <b>anti-Smith</b>: most specific · <b>Low C3 and C4</b> in active disease; high ESR with <b>normal CRP</b> · Anti-Ro: neonatal lupus and congenital heart block · Anti-histone: drug-induced lupus · <b>EULAR/ACR 2019 criteria</b>: positive ANA (1:80) as entry, then weighted criteria (10 points or more)",
+   {
+    "tr": [
+     "The older \"4 of 11 criteria\" is outdated",
+     "A raised CRP in SLE suggests infection or serositis"
+    ]
+   }
+  ],
+  [
+   "Treatment of SLE (EULAR 2023)",
+   "<b>Hydroxychloroquine for every patient</b> (reduces flares and deaths) · Steroids at the lowest dose, aiming for <b>prednisolone 5 mg or less</b> · Immunosuppressants: methotrexate, azathioprine, mycophenolate; belimumab, anifrolumab · Sun protection, vaccines, cardiovascular risk control"
+  ],
+  [
+   "Lupus nephritis",
+   "Screen urine at every visit: proteinuria, red cell casts; <b>kidney biopsy</b> for classes · Class III and IV (proliferative) and V (membranous) need treatment · Induction: <b>mycophenolate</b> or <b>low-dose IV cyclophosphamide (Euro-Lupus)</b> with steroids; add belimumab or a calcineurin inhibitor; ACE inhibitor · Maintenance: mycophenolate or azathioprine",
+   {
+    "tr": [
+     "High-dose cyclophosphamide (NIH regimen) is no longer first choice"
+    ]
+   }
+  ],
+  [
+   "Monitoring the response",
+   "Symptoms, urine protein, creatinine, anti-dsDNA and complement every 3–6 months · Rising dsDNA with falling complement suggests a flare"
+  ],
+  [
+   "Drug-induced lupus and lupus in pregnancy",
+   "Drug-induced: <b>hydralazine, procainamide, isoniazid</b>, minocycline, anti-TNF; anti-histone antibodies, no kidney or CNS disease; resolves on stopping · Pregnancy: plan in remission; continue hydroxychloroquine; aspirin to lower pre-eclampsia risk; anti-Ro mothers: fetal heart block monitoring"
+  ],
+  [
+   "Other connective tissue diseases",
+   "<b>Limited systemic sclerosis (CREST)</b>: calcinosis, Raynaud's, oesophageal dysmotility, sclerodactyly, telangiectasia; <b>anti-centromere</b>; pulmonary hypertension · <b>Diffuse systemic sclerosis</b>: <b>anti-Scl-70</b>; lung fibrosis, <b>scleroderma renal crisis</b> (ACE inhibitor) · <b>Sjögren's syndrome</b>: dry eyes and mouth, <b>anti-Ro and anti-La</b>; lymphoma risk · <b>Polymyositis and dermatomyositis</b>: proximal weakness, raised CK, anti-Jo-1; dermatomyositis with malignancy · Mixed connective tissue disease: <b>anti-U1 RNP</b>"
+  ],
+  [
+   "Raynaud's phenomenon",
+   "White, blue, then red fingers with cold or stress · Primary (young women, no ulcers) or secondary (systemic sclerosis, SLE, vibration tools, β-blockers) · Keep warm, stop smoking, <b>nifedipine</b>; iloprost for ulcers"
+  ]
+ ]
+}

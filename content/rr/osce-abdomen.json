@@ -1,0 +1,44 @@
+{
+ "lead": "The medical abdominal examination looks for <b>chronic liver disease, portal hypertension, enlarged organs and ascites</b>; the hands, face and chest often give the diagnosis before the abdomen is touched.",
+ "f": [
+  [
+   "Preparation and general inspection",
+   "Patient flat with one pillow; expose from nipples to groins · Hands: clubbing, leukonychia, palmar erythema, Dupuytren's contracture, <b>flapping tremor</b> · Face: jaundice, pallor, Kayser–Fleischer rings, xanthelasma, parotid swelling · Chest: spider naevi, gynaecomastia, Virchow's node",
+   {
+    "tr": [
+     "<b>Schistosomal periportal fibrosis</b>: huge spleen, left-lobe liver, varices but no stigmata of chronic liver disease"
+    ]
+   }
+  ],
+  [
+   "Inspection of the abdomen",
+   "Distension (fat, fluid, flatus, faeces, fetus), everted umbilicus, scars · Dilated veins: flow <b>away from the umbilicus</b> = portal hypertension; flow <b>upwards</b> = IVC obstruction"
+  ],
+  [
+   "Palpation and the liver",
+   "Start in the <b>right iliac fossa</b> and move up with each breath · Describe size (cm below costal margin, span), edge, surface, consistency, tenderness, pulsation, bruit · Tender smooth liver: right heart failure, hepatitis, abscess · Hard irregular: metastases, HCC · <b>Pulsatile</b>: tricuspid regurgitation · Left lobe enlargement: schistosomiasis, HCC",
+   {
+    "tr": [
+     "A liver below the costal margin may be pushed down by hyperinflation: percuss the upper border"
+    ]
+   }
+  ],
+  [
+   "The spleen and the kidneys",
+   "Spleen: from the right iliac fossa towards the left costal margin; notch, cannot get above it, dull, not ballotable · Kidney: ballotable, can get above it, resonant (bowel in front) · <b>Massive splenomegaly</b> (over 8 cm): hyper-reactive malarial splenomegaly, kala-azar, CML, myelofibrosis, schistosomal portal hypertension · Both kidneys enlarged: adult polycystic kidney disease"
+  ],
+  [
+   "Percussion and ascites",
+   "<b>Shifting dullness</b>: most reliable sign of moderate ascites · <b>Fluid thrill</b>: large tense ascites only · <b>SAAG 1.1 g/dL or more</b>: portal hypertension (cirrhosis, heart failure, Budd–Chiari); under 1.1: TB peritonitis, malignancy, nephrotic syndrome · Diagnostic tap: neutrophils 250/mm³ or more = spontaneous bacterial peritonitis",
+   {
+    "tr": [
+     "Ultrasound detects about 100 mL; absent signs do not exclude ascites"
+    ]
+   }
+  ],
+  [
+   "Auscultation and completing the examination",
+   "Bowel sounds; <b>bruit over the liver</b> (HCC, alcoholic hepatitis); venous hum (portal hypertension); friction rub (splenic infarct) · Hernial orifices, genitalia, rectal examination, legs, urine dipstick"
+  ]
+ ]
+}

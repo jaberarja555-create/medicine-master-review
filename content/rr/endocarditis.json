@@ -1,0 +1,77 @@
+{
+ "lead": "Infective endocarditis is <b>infection of the endocardium, usually a heart valve</b>, with vegetations of platelets, fibrin and organisms; it causes fever, a changing murmur and emboli.",
+ "f": [
+  [
+   "Acute and subacute endocarditis",
+   "<b>Acute</b>: virulent organisms (<b>Staphylococcus aureus</b>) on normal valves; days; valve destruction · <b>Subacute</b>: less virulent organisms (viridans streptococci) on damaged valves; weeks to months"
+  ],
+  [
+   "Risk factors",
+   "Rheumatic and other valve disease, <b>prosthetic valves</b>, previous endocarditis, congenital heart disease, <b>IV drug use</b>, indwelling lines, haemodialysis, poor dental hygiene"
+  ],
+  [
+   "Organisms",
+   "<b>S. aureus</b>: commonest overall, acute, IV drug users (tricuspid valve) · <b>Viridans streptococci</b>: subacute, after dental procedures · Coagulase-negative staphylococci: <b>early prosthetic valve</b> endocarditis (within 1 year) · Enterococci: after urinary or bowel procedures",
+   {
+    "sc": [
+     "Blood cultures grow <b>Streptococcus bovis (gallolyticus)</b> → <b>colonoscopy</b> for colorectal cancer"
+    ],
+    "tr": [
+     "Early prosthetic endocarditis is within <b>1 year</b> of surgery, not within 2 months"
+    ]
+   }
+  ],
+  [
+   "Clinical features",
+   "Fever with a <b>new or changing murmur</b> is endocarditis until proven otherwise · Vascular signs: <b>splinter haemorrhages</b>, <b>Janeway lesions</b> (painless, palms and soles), emboli to brain, kidney, spleen · Immune signs: <b>Osler's nodes</b> (painful, finger pulps), <b>Roth spots</b>, glomerulonephritis (microscopic haematuria), clubbing, splenomegaly",
+   {
+    "tr": [
+     "Osler = \"Ouch\" (painful); Janeway lesions are painless"
+    ]
+   }
+  ],
+  [
+   "Investigations",
+   "<b>Three sets of blood cultures</b> from separate sites before antibiotics · <b>Echocardiography</b>: transthoracic first; <b>transoesophageal</b> for prosthetic valves, abscess or a negative transthoracic study with high suspicion · Raised ESR and CRP, normocytic anaemia, microscopic haematuria"
+  ],
+  [
+   "Duke criteria",
+   "Major: <b>typical organisms in two separate blood cultures</b>; <b>evidence of endocardial involvement</b> on echo (vegetation, abscess, new regurgitation) · Minor: predisposition, fever 38 °C or more, vascular phenomena, immunological phenomena, blood cultures not meeting the major criterion · Definite: <b>2 major</b>, or <b>1 major and 3 minor</b>, or <b>5 minor</b>",
+   {
+    "tr": [
+     "Several immunological signs together count as one minor criterion"
+    ]
+   }
+  ],
+  [
+   "Culture-negative endocarditis",
+   "Commonest cause: <b>antibiotics given before cultures</b> · Others: HACEK organisms, <b>Coxiella</b> (Q fever), <b>Bartonella</b>, Brucella, fungi"
+  ],
+  [
+   "Antibiotic treatment",
+   "Native valve, empirical: <b>amoxicillin (or benzylpenicillin) with gentamicin</b>, or vancomycin with gentamicin for penicillin allergy or suspected MRSA · Staphylococci: flucloxacillin; MRSA: vancomycin; prosthetic valve staphylococci: add rifampicin · Duration: <b>4 weeks</b> for native valves, <b>6 weeks</b> for prosthetic valves",
+   {
+    "tr": [
+     "Local regimens start benzylpenicillin with gentamicin and change by culture"
+    ]
+   }
+  ],
+  [
+   "Monitoring the response",
+   "Fever settles within <b>5–7 days</b>; CRP falls; repeat blood cultures become negative · Persistent fever: abscess, resistant organism, drug fever or emboli: repeat echo and cultures"
+  ],
+  [
+   "Indications for surgery",
+   "<b>Heart failure</b> from valve destruction (commonest indication) · Uncontrolled infection: <b>abscess</b>, persistent positive cultures, fungal or resistant organisms · Prevention of emboli: large vegetation (over 10 mm) with embolism"
+  ],
+  [
+   "Prevention",
+   "Antibiotic prophylaxis only for <b>high-risk patients</b> (prosthetic valve, previous endocarditis, some congenital disease) before dental procedures that manipulate the gums (ESC) · Not given for gastroscopy, colonoscopy or urinary procedures; good dental hygiene for all",
+   {
+    "tr": [
+     "Amoxicillin before dental extraction is still commonly given locally to patients with rheumatic valve disease"
+    ]
+   }
+  ]
+ ]
+}

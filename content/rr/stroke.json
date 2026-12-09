@@ -1,0 +1,53 @@
+{
+ "lead": "Stroke is a <b>sudden focal neurological deficit of vascular origin lasting more than 24 hours</b> (or with infarction on imaging); about 85% are ischaemic and 15% haemorrhagic. A TIA resolves within 24 hours without infarction.",
+ "f": [
+  [
+   "Types and causes",
+   "Ischaemic: <b>large-artery atherosclerosis</b> (carotid), <b>cardioembolic</b> (AF, rheumatic mitral stenosis, after MI), small-vessel lacunar (hypertension, diabetes) · Young patients: dissection, rheumatic heart disease, sickle cell disease, antiphospholipid syndrome, HIV, vasculitis · Haemorrhagic: hypertensive intracerebral haemorrhage, subarachnoid haemorrhage (aneurysm)"
+  ],
+  [
+   "Clinical features by artery",
+   "<b>Middle cerebral</b>: contralateral face and arm weakness more than leg, sensory loss, <b>aphasia</b> (dominant) or neglect, homonymous hemianopia · <b>Anterior cerebral</b>: contralateral <b>leg</b> weakness, incontinence · <b>Posterior cerebral</b>: homonymous hemianopia with macular sparing · <b>Lateral medullary (PICA)</b>: ipsilateral facial pain and temperature loss, Horner's, ataxia, IX–X palsy; contralateral body pain and temperature loss · <b>Lacunar</b>: pure motor, pure sensory or ataxic hemiparesis; no cortical signs · Bamford (Oxford) classification: TACS, PACS, LACS, POCS"
+  ],
+  [
+   "Emergency assessment",
+   "FAST or ROSIER in the field; <b>capillary glucose</b> (hypoglycaemia mimics stroke) · <b>Non-contrast CT</b> at once to exclude haemorrhage; CT angiography for thrombectomy candidates",
+   {
+    "tr": [
+     "Only imaging separates ischaemia from haemorrhage: no antithrombotic before the scan"
+    ]
+   }
+  ],
+  [
+   "Treatment of acute ischaemic stroke",
+   "<b>Thrombolysis</b> (alteplase or tenecteplase) within <b>4.5 hours</b> of onset; BP must be under <b>185/110 mmHg</b> before and under 180/105 for 24 hours after · <b>Mechanical thrombectomy</b> for large-vessel occlusion within 6 hours (up to 24 hours with favourable imaging) · <b>Aspirin 300 mg</b> for 2 weeks (24 hours after thrombolysis), then long-term antiplatelet · Swallow screen before food, glucose 108–180 mg/dL (6–10 mmol/L), oxygen only if under 94%, early mobilisation, stroke unit care",
+   {
+    "tr": [
+     "Streptokinase and heparin have no role in acute ischaemic stroke",
+     "Locally without thrombolysis: CT, aspirin 300 mg, swallow test, BP and glucose control, physiotherapy"
+    ]
+   }
+  ],
+  [
+   "Secondary prevention and TIA",
+   "<b>Clopidogrel 75 mg</b> long term (or aspirin with dipyridamole); short dual antiplatelet therapy for 21 days after minor stroke or high-risk TIA · High-intensity statin; BP control after the acute phase · AF: <b>DOAC</b> started according to severity (about 1–2 days for minor, 6–7 days for severe stroke) · Symptomatic carotid stenosis <b>50–99%</b>: <b>endarterectomy within 2 weeks</b> · TIA: aspirin at once and specialist assessment within 24 hours",
+   {
+    "tr": [
+     "\"Warfarin 2 weeks after stroke with AF\" is outdated: a DOAC is preferred, timed by severity"
+    ]
+   }
+  ],
+  [
+   "Intracerebral haemorrhage",
+   "Hypertension (basal ganglia, thalamus, pons, cerebellum), amyloid angiopathy (lobar, elderly), anticoagulants, AVMs · Lower systolic BP to <b>about 140 mmHg</b> within 1 hour (not below 130) · <b>Reverse anticoagulation</b>: prothrombin complex concentrate and vitamin K for warfarin; idarucizumab for dabigatran · Neurosurgery for cerebellar haematoma over 3 cm or hydrocephalus"
+  ],
+  [
+   "Subarachnoid haemorrhage",
+   "Sudden <b>\"thunderclap\" worst-ever headache</b>, vomiting, neck stiffness, reduced consciousness; berry aneurysm (polycystic kidney disease) · <b>CT within 6 hours</b> is nearly always positive; if CT is normal after 6 hours: <b>lumbar puncture at 12 hours</b> for xanthochromia; CT angiography · <b>Nimodipine 60 mg 4-hourly for 21 days</b> (prevents vasospasm), coiling or clipping, avoid hypotension; complications: rebleeding, vasospasm, hydrocephalus, hyponatraemia"
+  ],
+  [
+   "Complications of stroke",
+   "Aspiration pneumonia, VTE (intermittent pneumatic compression), pressure sores, contractures, depression, falls, seizures, urinary incontinence"
+  ]
+ ]
+}

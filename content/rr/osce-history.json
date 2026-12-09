@@ -1,0 +1,26 @@
+{
+ "lead": "The medical history is taken in a <b>fixed order</b>, and the long case is presented as a short story that ends with a <b>diagnosis in four parts</b>: the disease, its cause, its complications and the functional state.",
+ "f": [
+  [
+   "History order",
+   "Personal data → <b>presenting complaint</b> with duration → history of presenting illness → systemic review → past medical and surgical history → drugs and allergies → family history → social history (smoking, alcohol, occupation, travel, residence)"
+  ],
+  [
+   "History of the presenting illness",
+   "Analyse pain with <b>SOCRATES</b>: site, onset, character, radiation, associated symptoms, timing, exacerbating and relieving factors, severity · Ask about risk factors, previous episodes, investigations and treatment, and the effect on daily life"
+  ],
+  [
+   "Symptoms of each system",
+   "Cardiovascular: chest pain, breathlessness, orthopnoea, PND, palpitations, syncope, oedema · Respiratory: cough, sputum, haemoptysis, wheeze, chest pain · GI: dysphagia, vomiting, haematemesis, melaena, jaundice, abdominal pain, bowel change · Neurological: headache, fits, weakness, numbness, speech, vision, sphincters"
+  ],
+  [
+   "Presenting a long case",
+   "Name, age, occupation, residence, presenting complaint and duration · Positive findings first, then relevant negatives · Summary in one or two sentences, then the diagnosis and differential, then a plan",
+   {
+    "sc": [
+     "\"A 45-year-old farmer from an irrigated area presents with haematemesis…\" → finish with <b>disease, cause, complications and functional state</b>"
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "lead": "Poisoning is a common medical emergency; locally the important poisons are <b>organophosphates</b>, <b>hair dye (paraphenylenediamine)</b>, <b>paracetamol</b>, snake bite and scorpion stings. Treatment is resuscitation first, then decontamination and specific antidotes.",
+ "f": [
+  [
+   "General approach to the poisoned patient",
+   "<b>ABC</b>, glucose, GCS; history of what, how much and when; examine for a toxidrome · <b>Activated charcoal 50 g</b> within <b>1 hour</b> if the airway is safe (not for iron, lithium, alcohols, acids, alkalis, hydrocarbons) · Paracetamol and salicylate levels in every overdose; ECG (QRS and QT); psychiatric assessment after recovery"
+  ],
+  [
+   "Toxidromes",
+   "<b>Cholinergic</b> (organophosphates): pinpoint pupils, secretions, bradycardia, fasciculation · <b>Anticholinergic</b> (antihistamines, tricyclics): hot, dry, flushed, dilated pupils, urinary retention, delirium · <b>Opioid</b>: pinpoint pupils, slow breathing, coma; <b>naloxone</b> · <b>Sympathomimetic</b> (amphetamines): agitation, sweating, dilated pupils, tachycardia"
+  ],
+  [
+   "Organophosphate poisoning",
+   "Inhibits acetylcholinesterase: muscarinic (DUMBELS: diarrhoea, urination, miosis, bronchorrhoea and bradycardia, emesis, lacrimation, salivation), nicotinic (fasciculation, weakness, paralysis), CNS · Decontaminate (remove clothes, wash skin) with gloves · <b>Atropine 1.8–3 mg IV</b>, <b>doubling every 5 minutes</b> until atropinised, then an infusion of 10–20% of the total dose per hour · Pralidoxime (oxime) early, especially with nicotinic features · Intermediate syndrome (1–4 days): proximal and respiratory weakness; watch the neck flexion and breathing",
+   {
+    "tr": [
+     "End-points of atropinisation: <b>clear chest</b>, heart rate over 80/min, systolic BP over 80 mmHg, dry axillae, pupils no longer pinpoint; tachycardia is not a reason to stop",
+     "Pupil size is not a target"
+    ]
+   }
+  ],
+  [
+   "Hair dye (paraphenylenediamine) poisoning",
+   "Rapid <b>swelling of the face, tongue and neck</b> (airway obstruction), chocolate-brown urine from <b>rhabdomyolysis</b>, acute kidney injury, myocarditis · Secure the airway early (<b>tracheostomy</b> may be needed), steroids and antihistamines for oedema, IV fluids, dialysis for AKI",
+   {
+    "tr": [
+     "Sodium bicarbonate to alkalinise the urine is used locally; there is no specific antidote"
+    ]
+   }
+  ],
+  [
+   "Paracetamol poisoning",
+   "Toxic metabolite NAPQI; liver failure at 3–4 days; early symptoms are few · Level at <b>4 hours or later</b> plotted on the nomogram (treatment line 100 mg/L at 4 hours) · <b>N-acetylcysteine</b> (21-hour regimen) if above the line, staggered overdose, unknown time, or more than 150 mg/kg; most effective within <b>8 hours</b> · <b>King's College criteria</b> for transplant: pH under 7.3 after fluids, or INR over 6.5 with creatinine over 3.4 mg/dL and grade 3–4 encephalopathy",
+   {
+    "tr": [
+     "NAC reactions (rash, wheeze) are not allergic: stop, give antihistamine, restart slower"
+    ]
+   }
+  ],
+  [
+   "Other common poisons and antidotes",
+   "Opioids: <b>naloxone</b> · Benzodiazepines: flumazenil (rarely; seizure risk) · Warfarin: vitamin K · Heparin: protamine · β-blockers: glucagon · Digoxin: digoxin-specific antibody · Iron: desferrioxamine · Methanol and ethylene glycol: <b>fomepizole</b> or ethanol, dialysis · Tricyclics: <b>sodium bicarbonate</b> for wide QRS · Salicylates: urine alkalinisation, dialysis · Carbon monoxide: <b>100% oxygen</b>, saturation readings are falsely normal"
+  ],
+  [
+   "Snake bite",
+   "Local swelling, <b>bleeding</b> (gums, wounds: viper), neurotoxicity (ptosis, paralysis: cobra, mamba) · <b>20-minute whole blood clotting test (20WBCT)</b>: blood still liquid at 20 minutes = coagulopathy · Immobilise the limb; no tourniquet, cutting or sucking · <b>Antivenom</b> for systemic envenoming (coagulopathy, neurotoxicity, shock, AKI) or rapidly spreading swelling; adrenaline ready; repeat 20WBCT every 6 hours",
+   {
+    "tr": [
+     "Antivenom is not given for a bite without signs of envenoming"
+    ]
+   }
+  ],
+  [
+   "Scorpion sting",
+   "Severe local pain; autonomic storm in children: sweating, vomiting, hypertension, pulmonary oedema, myocarditis · Local anaesthetic for pain; <b>prazosin</b> for autonomic storm; antivenom where available"
+  ]
+ ]
+}

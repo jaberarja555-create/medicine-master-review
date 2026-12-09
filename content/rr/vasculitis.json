@@ -1,0 +1,48 @@
+{
+ "lead": "Vasculitis is <b>inflammation of blood vessel walls</b>, classified by the size of vessel involved (Chapel Hill); it causes ischaemia, bleeding and organ damage.",
+ "f": [
+  [
+   "Classification",
+   "<b>Large vessel</b>: giant cell arteritis, Takayasu arteritis · <b>Medium vessel</b>: polyarteritis nodosa, Kawasaki disease · <b>Small vessel</b>: ANCA-associated (granulomatosis with polyangiitis, microscopic polyangiitis, eosinophilic granulomatosis), immune complex (IgA vasculitis, cryoglobulinaemia, anti-GBM) · Variable vessel: Behçet's disease"
+  ],
+  [
+   "Giant cell arteritis and polymyalgia rheumatica",
+   "GCA: over 50, new temporal headache, scalp tenderness, <b>jaw claudication</b>, visual loss; ESR and CRP high; temporal artery ultrasound or biopsy · Treatment: <b>prednisolone 40–60 mg at once</b> (IV methylprednisolone if visual loss) before the biopsy; tocilizumab to spare steroids · <b>Polymyalgia rheumatica</b>: over 50, shoulder and hip girdle pain and stiffness, high ESR; <b>prednisolone 15 mg</b> with dramatic response",
+   {
+    "sc": [
+     "Woman of 70 with new headache, jaw pain on chewing and blurred vision → <b>start high-dose steroids now</b>, then biopsy"
+    ]
+   }
+  ],
+  [
+   "Takayasu arteritis and polyarteritis nodosa",
+   "<b>Takayasu</b>: young Asian women; <b>absent pulses</b>, arm claudication, unequal BP, bruits; steroids · <b>PAN</b>: medium arteries, <b>hepatitis B</b>, ANCA negative; mononeuritis multiplex, livedo, testicular pain, hypertension, microaneurysms on angiography; spares lungs · Kawasaki disease (children): fever 5 days, conjunctivitis, red lips, rash, swollen hands, nodes; IVIG and aspirin (coronary aneurysms)"
+  ],
+  [
+   "ANCA-associated vasculitis",
+   "<b>Granulomatosis with polyangiitis</b>: upper airway (sinusitis, saddle nose), lungs (nodules, cavities), kidney; <b>c-ANCA (PR3)</b> · <b>Microscopic polyangiitis</b>: kidney and lung, no granulomas; <b>p-ANCA (MPO)</b> · <b>Eosinophilic granulomatosis (Churg–Strauss)</b>: late asthma, eosinophilia, neuropathy; p-ANCA · Induction (EULAR 2022): <b>steroids with rituximab</b> (or cyclophosphamide); <b>reduced-dose steroids</b> (PEXIVAS); plasma exchange for selected severe kidney disease · Maintenance: <b>rituximab</b> (or azathioprine) for 2–4 years",
+   {
+    "tr": [
+     "<b>Pulmonary–renal syndrome</b>: ANCA vasculitis or anti-GBM disease; treat urgently"
+    ]
+   }
+  ],
+  [
+   "Monitoring the response",
+   "Symptoms, ESR and CRP, urine and creatinine; ANCA titres alone do not guide treatment · Prophylaxis: co-trimoxazole (PCP), bone protection with steroids"
+  ],
+  [
+   "Behçet's disease",
+   "Recurrent <b>oral and genital ulcers</b>, uveitis, erythema nodosum, <b>pathergy test</b>, thrombosis; HLA-B51; Middle East and Mediterranean · Treatment: colchicine (mucocutaneous), azathioprine, anti-TNF",
+   {
+    "tr": [
+     "<b>Pulmonary artery aneurysms</b> in Behçet's: anticoagulation can cause fatal haemoptysis"
+    ]
+   }
+  ],
+  [
+   "Cryoglobulinaemic vasculitis",
+   "<b>Hepatitis C</b>; purpura, arthralgia, neuropathy, glomerulonephritis, <b>low C4</b>; treat hepatitis C, rituximab"
+  ]
+ ]
+}

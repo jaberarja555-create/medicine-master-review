@@ -1,0 +1,49 @@
+{
+ "lead": "Anaemia is a <b>haemoglobin below the normal for age and sex</b> (under 13 g/dL in men, under 12 g/dL in women, under 11 g/dL in pregnancy); it is classified by red cell size (MCV) to find the cause.",
+ "f": [
+  [
+   "Clinical features and approach",
+   "Fatigue, breathlessness, palpitations, angina; pallor, tachycardia, flow murmur, heart failure · <b>Microcytic</b> (MCV under 80 fL): iron deficiency, thalassaemia, anaemia of chronic disease, sideroblastic · <b>Normocytic</b>: blood loss, chronic disease, kidney failure, haemolysis, marrow failure · <b>Macrocytic</b> (over 100 fL): B12 or folate deficiency, alcohol, liver disease, hypothyroidism, reticulocytosis, drugs (methotrexate, hydroxyurea)"
+  ],
+  [
+   "Iron deficiency anaemia",
+   "Causes: <b>blood loss</b> (menstrual, GI: ulcers, cancer, <b>hookworm</b>, schistosomiasis), poor diet, pregnancy, malabsorption (coeliac) · Signs: koilonychia, angular stomatitis, glossitis, pica · Tests: low MCV, <b>low ferritin</b> (most useful; under 30 µg/L), high TIBC, pencil cells · Treatment: <b>oral ferrous sulphate 200 mg once daily</b> (or on alternate days); continue <b>3 months after Hb is normal</b> to refill stores · Response: reticulocytes rise in 7–10 days; Hb rises about 1–2 g/dL every 2–3 weeks; IV iron for intolerance or malabsorption",
+   {
+    "tr": [
+     "A man or post-menopausal woman with unexplained iron deficiency needs <b>upper and lower GI endoscopy</b>"
+    ]
+   }
+  ],
+  [
+   "Megaloblastic anaemia",
+   "<b>B12 deficiency</b>: pernicious anaemia (intrinsic factor antibodies), gastrectomy, terminal ileal disease, metformin, vegans; neurological signs (subacute combined degeneration) · <b>Folate deficiency</b>: poor diet, pregnancy, alcohol, haemolysis, phenytoin, methotrexate · Film: macrocytes, <b>hypersegmented neutrophils</b>; raised LDH and bilirubin · B12 treatment: <b>IM hydroxocobalamin 1 mg</b> three times a week for 2 weeks (on alternate days until neurology improves), then every 3 months for life; folate: folic acid 5 mg daily for 4 months",
+   {
+    "tr": [
+     "Give B12 before or with folic acid: folic acid alone can worsen the neuropathy",
+     "Response: reticulocytosis in 5–7 days; watch for hypokalaemia in severe anaemia"
+    ]
+   }
+  ],
+  [
+   "Haemolytic anaemia: recognition",
+   "Anaemia with <b>raised reticulocytes</b>, unconjugated bilirubin and LDH, <b>low haptoglobin</b>; spherocytes or fragments on the film · <b>Direct Coombs (antiglobulin) test</b> separates immune from non-immune causes"
+  ],
+  [
+   "Causes of haemolytic anaemia",
+   "Inherited: <b>sickle cell disease</b>, thalassaemia, <b>G6PD deficiency</b> (after primaquine, dapsone, sulfonamides, fava beans; bite and Heinz bodies), hereditary spherocytosis · Acquired immune: warm (SLE, CLL, methyldopa; steroids) or cold (Mycoplasma, EBV); transfusion reactions · Acquired non-immune: <b>malaria</b>, microangiopathic (TTP, HUS, DIC), prosthetic valves, PNH"
+  ],
+  [
+   "Aplastic anaemia and pancytopenia",
+   "Pancytopenia causes: aplastic anaemia, marrow infiltration (leukaemia, myelofibrosis), B12 deficiency, <b>hypersplenism</b> (kala-azar, portal hypertension), drugs, HIV · Aplastic anaemia: hypocellular marrow; drugs (chloramphenicol, carbamazepine), viruses; ciclosporin with antithymocyte globulin, or transplant"
+  ],
+  [
+   "Red cell transfusion",
+   "Transfuse when <b>Hb under 7 g/dL</b> (under 8 g/dL with heart disease); one unit raises Hb by about 1 g/dL · Reactions: <b>acute haemolytic</b> (ABO incompatibility: fever, pain, hypotension; stop at once), febrile non-haemolytic, allergic, TRALI, TACO (fluid overload), infection",
+   {
+    "tr": [
+     "Most serious reactions come from identification errors: bedside check, observations before, at 15 minutes and after"
+    ]
+   }
+  ]
+ ]
+}

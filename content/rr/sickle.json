@@ -1,0 +1,44 @@
+{
+ "lead": "Sickle cell disease is an <b>autosomal recessive haemoglobinopathy</b> (HbS from a valine-for-glutamate substitution) in which red cells sickle when deoxygenated, causing haemolysis and vessel occlusion; thalassaemias are inherited defects in globin chain production.",
+ "f": [
+  [
+   "Genetics and diagnosis",
+   "HbSS (sickle cell anaemia), HbSC, HbS/β-thalassaemia; trait (HbAS) protects against falciparum malaria and is mostly harmless · Diagnosis: <b>haemoglobin electrophoresis</b> or HPLC; film: sickle cells, target cells, Howell–Jolly bodies"
+  ],
+  [
+   "Acute complications",
+   "<b>Vaso-occlusive (painful) crisis</b>: commonest; bones, chest, abdomen; precipitated by infection, cold, dehydration · <b>Acute chest syndrome</b>: chest pain, fever, new infiltrate, hypoxia; leading cause of death · <b>Splenic sequestration</b> (children): rapid fall in Hb with enlarging spleen · <b>Aplastic crisis</b>: <b>parvovirus B19</b>; very low reticulocytes · Stroke (children), priapism, infection (<b>pneumococcus</b>, Salmonella osteomyelitis)"
+  ],
+  [
+   "Management of acute crises",
+   "<b>Analgesia within 30 minutes</b> (opioids), IV or oral fluids, oxygen if saturation under 95%, antibiotics if infected, VTE prophylaxis · Acute chest syndrome: oxygen, antibiotics (ceftriaxone with a macrolide), incentive spirometry, <b>exchange transfusion</b> when severe · Sequestration and aplastic crisis: <b>top-up transfusion</b>; stroke: exchange transfusion"
+  ],
+  [
+   "Chronic complications and long-term care",
+   "Avascular necrosis of the hip, leg ulcers, gallstones, retinopathy, nephropathy, pulmonary hypertension · <b>Hydroxyurea</b> (raises HbF; fewer crises and chest syndrome), <b>folic acid</b>, <b>penicillin prophylaxis</b> and vaccines (pneumococcal, meningococcal, Hib), malaria prevention, transcranial Doppler screening in children",
+   {
+    "tr": [
+     "Adults with HbSS have no palpable spleen (autosplenectomy); a large spleen suggests HbSC, HbS/β-thal, malaria or kala-azar"
+    ]
+   }
+  ],
+  [
+   "Types of thalassaemia",
+   "<b>β-thalassaemia major</b>: severe anaemia from 6 months, hepatosplenomegaly, <b>frontal bossing</b> (\"hair-on-end\" skull X-ray), growth failure; HbF high · β-thalassaemia trait: mild microcytic anaemia, <b>raised HbA2</b> · α-thalassaemia: HbH disease (3 genes lost); hydrops fetalis (4 genes lost)",
+   {
+    "tr": [
+     "Thalassaemia trait: very low MCV for a mild anaemia, high red cell count, normal ferritin (Mentzer index under 13)"
+    ]
+   }
+  ],
+  [
+   "Treatment of transfusion-dependent thalassaemia",
+   "Regular transfusion to keep Hb 9.5–10.5 g/dL, <b>iron chelation</b> (when ferritin is over 1000 µg/L), folic acid, splenectomy for hypersplenism, stem cell transplant · Iron overload: heart failure, diabetes, hypogonadism, liver cirrhosis",
+   {
+    "tr": [
+     "Deferasirox and deferiprone are oral; <b>deferoxamine is given by injection</b>"
+    ]
+   }
+  ]
+ ]
+}

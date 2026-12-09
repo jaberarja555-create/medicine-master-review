@@ -1,0 +1,37 @@
+{
+ "lead": "Neuromuscular disease is <b>disease of the peripheral nerves, neuromuscular junction or muscle</b>; the pattern of weakness, reflexes and sensory loss shows the site.",
+ "f": [
+  [
+   "Locating lower motor neuron weakness",
+   "<b>Nerve</b>: distal weakness, sensory loss, reduced reflexes · <b>Neuromuscular junction</b>: <b>fatigable</b> weakness, eyes and bulbar muscles, normal reflexes and sensation · <b>Muscle</b>: <b>proximal</b> weakness, normal sensation, reflexes kept until late"
+  ],
+  [
+   "Peripheral neuropathy",
+   "Causes: <b>diabetes</b> (commonest), alcohol, <b>B12 deficiency</b>, drugs (<b>isoniazid</b> without pyridoxine, vincristine, metronidazole), HIV, <b>leprosy</b>, uraemia, hypothyroidism, Guillain–Barré · Glove-and-stocking sensory loss, absent ankle jerks · Mononeuritis multiplex: diabetes, vasculitis (PAN), leprosy, HIV"
+  ],
+  [
+   "Guillain–Barré syndrome",
+   "Post-infectious (<b>Campylobacter jejuni</b>, CMV, Zika) acute demyelinating polyneuropathy · <b>Ascending</b> symmetrical weakness, <b>areflexia</b>, mild sensory symptoms, facial palsy, autonomic instability · CSF: <b>high protein with normal cells</b> (albuminocytological dissociation); nerve conduction studies · Monitor <b>FVC</b> every 4–6 hours; <b>ICU and ventilation</b> if FVC under 20 mL/kg or falling quickly · Treatment: <b>IV immunoglobulin</b> 0.4 g/kg/day for 5 days or plasma exchange; LMWH",
+   {
+    "tr": [
+     "Steroids are not used in Guillain–Barré syndrome (used in CIDP, over 8 weeks)",
+     "Peak flow and saturation are poor guides: use FVC"
+    ]
+   }
+  ],
+  [
+   "Myasthenia gravis",
+   "Antibodies to <b>acetylcholine receptors</b> (or MuSK); young women and older men; <b>thymoma</b> in about 15% · Fatigable ptosis, diplopia, bulbar and proximal weakness; reflexes normal · Tests: AChR antibodies, single-fibre EMG (jitter), ice-pack test, CT chest for thymoma · Treatment: <b>pyridostigmine</b>, prednisolone, azathioprine; <b>thymectomy</b> for thymoma and generalised AChR-positive disease · Myasthenic crisis: IVIG or plasma exchange, ICU; avoid aminoglycosides, magnesium, β-blockers, quinine",
+   {
+    "tr": [
+     "Thymectomy is not for every patient",
+     "<b>Lambert–Eaton</b>: proximal leg weakness that improves briefly with exercise, absent reflexes, small cell lung cancer"
+    ]
+   }
+  ],
+  [
+   "Myopathies",
+   "Causes: polymyositis and dermatomyositis, <b>steroids</b>, thyroid disease, <b>osteomalacia</b>, Cushing's, statins, alcohol, muscular dystrophies · Raised CK (inflammatory), EMG, biopsy; <b>dermatomyositis</b>: heliotrope rash, Gottron's papules, malignancy screen"
+  ]
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "lead": "Valvular heart disease is <b>narrowing (stenosis) or leaking (regurgitation) of a heart valve</b>; locally the commonest cause is <b>rheumatic heart disease</b>, which follows rheumatic fever after a group A streptococcal throat infection.",
+ "f": [
+  [
+   "Revised Jones criteria",
+   "Evidence of preceding streptococcal infection (raised ASO titre, positive throat culture) plus <b>2 major</b>, or <b>1 major and 2 minor</b> criteria · Major: <b>carditis</b> (including subclinical on echo), <b>arthritis</b>, <b>chorea</b>, <b>erythema marginatum</b>, <b>subcutaneous nodules</b> · Minor: fever, arthralgia, raised ESR or CRP, prolonged PR interval",
+   {
+    "tr": [
+     "Arthralgia is not counted as minor when arthritis is major; a long PR is not minor when carditis is major",
+     "Chorea alone is enough for the diagnosis, even with a normal ASO titre"
+    ]
+   }
+  ],
+  [
+   "Clinical features of rheumatic fever",
+   "Fever 2–4 weeks after a sore throat · <b>Migratory polyarthritis</b> of large joints, responding dramatically to aspirin · Carditis: new murmur (mitral regurgitation; Carey Coombs mid-diastolic murmur), pericarditis, heart failure"
+  ],
+  [
+   "Management of acute rheumatic fever",
+   "Eradicate streptococci: <b>benzathine penicillin</b> 1.2 million units IM once (or oral penicillin for 10 days) · Arthritis: <b>aspirin</b> or naproxen; carditis with heart failure: prednisolone, diuretics · Chorea: haloperidol or valproate",
+   {
+    "tr": [
+     "Bed rest until the ESR settles is local practice for active carditis"
+    ]
+   }
+  ],
+  [
+   "Secondary prophylaxis",
+   "<b>Benzathine penicillin 1.2 million units IM every 4 weeks</b> · Without carditis: 5 years or until 21 years old, whichever is longer · Carditis without residual valve disease: 10 years or until 21 · <b>Residual valve disease</b>: 10 years or until 40 years old, sometimes for life"
+  ],
+  [
+   "Principles of the examination",
+   "Commonest valve abnormality overall: <b>mitral valve prolapse</b> · Commonest rheumatic lesion in adults: <b>mitral stenosis</b>; in children with carditis: <b>mitral regurgitation</b> · Inspiration increases right-sided murmurs; expiration increases left-sided murmurs"
+  ],
+  [
+   "Named murmurs and dynamic manoeuvres",
+   "<b>Graham Steell</b>: early diastolic murmur of pulmonary regurgitation in pulmonary hypertension · <b>Austin Flint</b>: mid-diastolic murmur at the apex in severe aortic regurgitation · <b>Valsalva and standing</b> make the murmurs of HCM and mitral valve prolapse louder; squatting makes them softer"
+  ],
+  [
+   "Mitral stenosis",
+   "Symptoms: breathlessness, <b>haemoptysis</b>, palpitations from <b>AF</b>, embolic stroke, hoarseness (Ortner syndrome) · Signs: <b>malar flush</b>, tapping apex, <b>loud first sound</b>, <b>opening snap</b>, <b>low-pitched rumbling mid-diastolic murmur</b> with presystolic accentuation (lost in AF) · Severe: valve area under <b>1.5 cm²</b>; a shorter gap between second sound and opening snap means more severe · Echo is the key test; X-ray shows a large left atrium (double right heart border, splayed carina)",
+   {
+    "sc": [
+     "Young woman from a rural area with breathlessness in pregnancy, AF and a rumbling apical diastolic murmur → <b>rheumatic mitral stenosis</b>"
+    ]
+   }
+  ],
+  [
+   "Treatment of mitral stenosis",
+   "β-blocker or digoxin for rate, diuretics, <b>warfarin</b> for AF or previous embolism · <b>Percutaneous balloon valvotomy</b> for a pliable, non-calcified valve without significant regurgitation or left atrial thrombus · Otherwise surgical valve replacement",
+   {
+    "tr": [
+     "DOACs are not used in AF with moderate or severe mitral stenosis or with a mechanical valve: <b>warfarin</b> is required"
+    ]
+   }
+  ],
+  [
+   "Mitral regurgitation and prolapse",
+   "Signs of mitral regurgitation: displaced apex, soft first sound, <b>pansystolic murmur radiating to the axilla</b>, third sound · Acute mitral regurgitation: papillary muscle rupture after MI, endocarditis · Mitral valve prolapse: <b>mid-systolic click</b> followed by a late systolic murmur"
+  ],
+  [
+   "Aortic stenosis",
+   "Causes: <b>degenerative calcification</b> (elderly), bicuspid valve (younger), rheumatic · Triad: <b>angina, syncope, breathlessness on exertion</b> · Signs: <b>slow-rising pulse</b>, narrow pulse pressure, heaving apex, <b>ejection systolic murmur radiating to the carotids</b>, soft second sound · Severe: mean gradient <b>40 mmHg or more</b>, valve area under 1 cm², peak velocity 4 m/s or more · Treatment: <b>valve replacement (surgical or TAVI)</b> for symptoms or a failing ventricle",
+   {
+    "tr": [
+     "Survival after symptoms: about 5 years after angina, 3 after syncope, 2 after heart failure",
+     "Avoid nitrates and strong vasodilators in severe aortic stenosis",
+     "Surgery is not given for \"a gradient over 50 mmHg\" alone in a patient without symptoms"
+    ]
+   }
+  ],
+  [
+   "Aortic regurgitation",
+   "Causes: rheumatic, bicuspid valve, endocarditis, aortic root dilatation (Marfan, syphilis, ankylosing spondylitis), dissection · Signs: <b>collapsing (water-hammer) pulse</b>, wide pulse pressure, <b>early diastolic murmur</b> at the left sternal edge heard sitting forward in expiration · Eponymous signs: Corrigan (neck pulsation), de Musset (head nodding), Quincke (nail-bed pulsation), Duroziez (femoral murmur), Traube (pistol shot) · Surgery for symptoms, ejection fraction 50% or less, or end-systolic diameter over 50 mm"
+  ],
+  [
+   "Right-sided valve disease and prosthetic valves",
+   "Tricuspid regurgitation: giant V waves, <b>pulsatile liver</b>, pansystolic murmur louder on inspiration; causes: pulmonary hypertension, IV drug use endocarditis · Mechanical valves: lifelong <b>warfarin</b> (target INR 2.5–3.5 by valve type); bioprosthetic valves: no lifelong anticoagulation but last 10–15 years"
+  ]
+ ]
+}

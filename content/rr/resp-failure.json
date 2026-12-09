@@ -1,0 +1,43 @@
+{
+ "lead": "Respiratory failure is <b>failure of gas exchange</b>: type 1 is a low PaO2 (under 8 kPa, 60 mmHg) with a normal or low PaCO2; type 2 adds a raised PaCO2 (over 6 kPa, 45 mmHg).",
+ "f": [
+  [
+   "Types and causes",
+   "<b>Type 1</b> (V/Q mismatch): pneumonia, pulmonary oedema, PE, asthma, ARDS, fibrosis · <b>Type 2</b> (hypoventilation): COPD, severe asthma, opioids, neuromuscular disease (Guillain–Barré, myasthenia), chest-wall deformity, obesity"
+  ],
+  [
+   "Interpreting the arterial blood gas",
+   "Normal: pH 7.35–7.45, PaO2 over 10 kPa, PaCO2 4.7–6.0 kPa, bicarbonate 22–26 mmol/L · Acute type 2: <b>low pH</b> with raised PaCO2 and normal bicarbonate; chronic: normal pH with <b>raised bicarbonate</b> · <b>A–a gradient</b>: normal in pure hypoventilation, raised in lung disease"
+  ],
+  [
+   "Oxygen therapy (BTS 2017)",
+   "Target saturation <b>94–98%</b> for most patients; <b>88–92%</b> for those at risk of hypercapnia (COPD, obesity, neuromuscular disease) · Venturi mask (24–28%) for controlled oxygen; reservoir mask 15 L/min in critical illness",
+   {
+    "tr": [
+     "Hypoxia kills faster than hypercapnia: never withhold oxygen; give controlled oxygen and recheck the gas"
+    ]
+   }
+  ],
+  [
+   "Non-invasive ventilation",
+   "Indications: COPD exacerbation with <b>pH 7.25–7.35</b> and PaCO2 over 6.5 kPa despite treatment, neuromuscular and chest-wall disease, obesity hypoventilation · Contraindications: undrained pneumothorax, facial injury, vomiting, inability to protect the airway, coma · Recheck the gas after <b>1–2 hours</b>: improving pH and PaCO2 means success; worsening means intubation"
+  ],
+  [
+   "Indications for intubation",
+   "Falling GCS (8 or less), exhaustion, failure of NIV, pH under 7.25 with rising PaCO2, refractory hypoxia, airway protection, cardiac arrest"
+  ],
+  [
+   "Acute respiratory distress syndrome",
+   "Within 1 week of a known insult (sepsis, pneumonia, aspiration, trauma, pancreatitis, transfusion) · Bilateral opacities not explained by heart failure; PaO2/FiO2 300 mmHg or less on PEEP 5 or more (severe 100 or less) · Treatment: treat the cause, <b>low tidal volume ventilation (6 mL/kg)</b>, plateau pressure under 30 cmH2O, PEEP, <b>prone positioning</b> in severe ARDS, conservative fluids",
+   {
+    "tr": [
+     "Cardiogenic oedema has cardiomegaly, raised JVP and BNP and responds quickly to diuretics"
+    ]
+   }
+  ],
+  [
+   "Obstructive sleep apnoea",
+   "Obesity, snoring, witnessed apnoeas, daytime sleepiness (Epworth score) · Diagnosis: sleep study; treatment: weight loss, <b>CPAP</b>, no driving while sleepy"
+  ]
+ ]
+}

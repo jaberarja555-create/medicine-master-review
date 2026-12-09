@@ -1,0 +1,63 @@
+{
+ "lead": "Acute kidney injury is a <b>rapid fall in kidney function over hours to days</b>, shown by a rising creatinine or falling urine output; it is common, often preventable, and doubles the risk of death in hospital.",
+ "f": [
+  [
+   "Definition and staging (KDIGO)",
+   "Creatinine rise <b>0.3 mg/dL or more within 48 hours</b>, or to <b>1.5 times baseline</b> within 7 days, or urine output <b>under 0.5 mL/kg/hour for 6 hours</b> · Stage 1: 1.5–1.9 times · Stage 2: 2–2.9 times · Stage 3: 3 times, creatinine 4 mg/dL or more, or dialysis"
+  ],
+  [
+   "Causes",
+   "<b>Pre-renal</b> (commonest): dehydration (diarrhoea, vomiting), sepsis, bleeding, heart failure, cirrhosis, ACE inhibitors and NSAIDs · <b>Renal</b>: <b>acute tubular necrosis</b> (prolonged pre-renal, sepsis, toxins: aminoglycosides, contrast, rhabdomyolysis), glomerulonephritis, interstitial nephritis (drugs), malaria, snake bite · <b>Post-renal</b>: obstruction (prostate, stones, pelvic tumours, schistosomiasis of the bladder)",
+   {
+    "tr": [
+     "Hair dye (paraphenylenediamine) poisoning: airway oedema, rhabdomyolysis and acute tubular necrosis (see 10.1)"
+    ]
+   }
+  ],
+  [
+   "Pre-renal failure versus acute tubular necrosis",
+   "Pre-renal: urine sodium <b>under 20 mmol/L</b>, fractional sodium excretion <b>under 1%</b>, urine osmolality over 500, bland sediment; responds to fluid · ATN: urine sodium <b>over 40 mmol/L</b>, fractional excretion over 2%, <b>muddy brown granular casts</b>"
+  ],
+  [
+   "Assessment",
+   "Volume status, drug chart, bladder scan and <b>urinary catheter</b>, urine dipstick (blood and protein suggest glomerular disease) · Bloods: creatinine, urea, <b>potassium</b>, bicarbonate, blood count, CK; <b>ultrasound within 24 hours</b> if obstruction is possible",
+   {
+    "tr": [
+     "Small kidneys (under 9 cm), anaemia and high PTH point to chronic, not acute, disease"
+    ]
+   }
+  ],
+  [
+   "Management",
+   "Treat the cause; <b>fluid resuscitation</b> if dry; stop nephrotoxins (<b>NSAIDs, ACE inhibitors, ARBs, diuretics, metformin, aminoglycosides</b>) · Relieve obstruction; daily weights, fluid balance chart, daily creatinine and potassium · First sign of recovery: <b>rising urine output</b>, then falling creatinine; watch for polyuric phase (low potassium and sodium)",
+   {
+    "tr": [
+     "Furosemide does not treat AKI (only fluid overload); renal-dose dopamine is of no benefit"
+    ]
+   }
+  ],
+  [
+   "Hyperkalaemia",
+   "ECG: <b>tall tented T waves</b>, flat P, wide QRS, sine wave, VF · Potassium 6.5 mmol/L or more, or ECG changes: <b>IV calcium gluconate 10% 30 mL</b> (protects the heart, repeat if ECG unchanged) · Shift: <b>10 units soluble insulin in 25 g glucose</b>, nebulised salbutamol 10–20 mg; bicarbonate only in severe acidosis · Remove: stop causes, potassium binders, <b>dialysis</b>; recheck potassium at 1, 2, 4 and 6 hours",
+   {
+    "tr": [
+     "Calcium gluconate does not lower potassium"
+    ]
+   }
+  ],
+  [
+   "Indications for urgent dialysis",
+   "Refractory <b>hyperkalaemia</b>, severe <b>acidosis</b> (pH under 7.15), <b>fluid overload</b> with pulmonary oedema, <b>uraemic complications</b> (pericarditis, encephalopathy), dialysable <b>toxins</b> (lithium, methanol, salicylates)",
+   {
+    "tr": [
+     "Mnemonic <b>AEIOU</b>: acidosis, electrolytes, intoxication, overload, uraemia",
+     "Locally intermittent haemodialysis or peritoneal dialysis is used for AKI"
+    ]
+   }
+  ],
+  [
+   "Special causes of AKI",
+   "<b>Rhabdomyolysis</b>: crush, seizures, hair dye; CK over 5 times normal, dark urine positive for blood with no red cells; aggressive IV fluids · <b>Contrast nephropathy</b>: prevent with IV saline; stop metformin · Malaria (falciparum), leptospirosis, snake bite, haemolytic uraemic syndrome"
+  ]
+ ]
+}

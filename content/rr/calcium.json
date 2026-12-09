@@ -1,0 +1,44 @@
+{
+ "lead": "Calcium disorders are <b>hypercalcaemia</b> (mostly primary hyperparathyroidism and malignancy) and <b>hypocalcaemia</b> (mostly vitamin D deficiency, hypoparathyroidism and kidney disease); metabolic bone disease includes osteoporosis and osteomalacia.",
+ "f": [
+  [
+   "Normal calcium and its correction",
+   "Normal total calcium <b>8.5–10.5 mg/dL (2.1–2.6 mmol/L)</b> · Corrected calcium = measured calcium + <b>0.8 × (4 − albumin in g/dL)</b> in mg/dL",
+   {
+    "tr": [
+     "Alkalosis (hyperventilation) lowers ionised calcium and causes tetany with a normal total calcium"
+    ]
+   }
+  ],
+  [
+   "Hypercalcaemia and hypocalcaemia compared",
+   "Hypercalcaemia causes: <b>primary hyperparathyroidism</b> (outpatients) and <b>malignancy</b> (inpatients: PTHrP, bone metastases, myeloma), sarcoidosis, vitamin D excess, thiazides, immobility · Hypercalcaemia features: \"<b>bones, stones, groans and psychic moans</b>\", polyuria, thirst, constipation, short QT · Hypocalcaemia causes: vitamin D deficiency, <b>after thyroid or parathyroid surgery</b>, chronic kidney disease, hypomagnesaemia, pancreatitis · Hypocalcaemia features: perioral paraesthesia, <b>tetany</b>, <b>Chvostek's</b> and <b>Trousseau's signs</b>, seizures, long QT · Treatment of severe hypocalcaemia: <b>IV calcium gluconate 10%</b> 10–20 mL over 10 minutes, then an infusion; correct magnesium"
+  ],
+  [
+   "Investigation of hypercalcaemia",
+   "<b>PTH</b> first: raised or inappropriately normal → primary hyperparathyroidism; suppressed → malignancy or another cause · Then: phosphate, ALP, kidney function, vitamin D, myeloma screen, chest X-ray"
+  ],
+  [
+   "Emergency treatment of hypercalcaemia",
+   "Severe: calcium over <b>14 mg/dL (3.5 mmol/L)</b> or symptoms · <b>IV 0.9% saline</b> 3–4 L in 24 hours, then <b>IV bisphosphonate</b> (zoledronic acid 4 mg or pamidronate) once rehydrated · Others: calcitonin (fast, short), steroids (sarcoidosis, lymphoma, vitamin D excess), denosumab, dialysis · Monitor: calcium falls within 2–4 days of a bisphosphonate",
+   {
+    "tr": [
+     "Routine furosemide is no longer advised: it worsens dehydration"
+    ]
+   }
+  ],
+  [
+   "Hyperparathyroidism",
+   "<b>Primary</b>: adenoma (80%); high calcium, high or normal PTH, low phosphate; surgery for symptoms, calcium over 1 mg/dL above normal, kidney stones, osteoporosis, age under 50 · <b>Secondary</b>: low calcium (CKD, vitamin D deficiency) with high PTH · <b>Tertiary</b>: autonomous PTH after long secondary disease: high calcium"
+  ],
+  [
+   "Metabolic bone disease",
+   "<b>Osteoporosis</b>: T-score <b>−2.5 or less</b> on DEXA; normal calcium, phosphate, ALP; treat with alendronate, calcium and vitamin D · <b>Osteomalacia</b>: bone pain, proximal weakness, <b>Looser's zones</b>; low calcium and phosphate, <b>high ALP</b>; vitamin D replacement · <b>Paget's disease</b>: isolated high ALP, bone pain, deformity, deafness; bisphosphonates",
+   {
+    "tr": [
+     "Vitamin D deficiency is common locally in covered women, those indoors and the elderly despite sunshine"
+    ]
+   }
+  ]
+ ]
+}

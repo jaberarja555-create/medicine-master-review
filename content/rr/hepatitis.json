@@ -1,0 +1,53 @@
+{
+ "lead": "Jaundice is <b>yellow discolouration from a bilirubin above about 3 mg/dL</b> (50 µmol/L); it is pre-hepatic, hepatic or post-hepatic. Viral hepatitis (A–E) is a major cause of liver disease locally, and hepatitis B is the main cause of cirrhosis and liver cancer.",
+ "f": [
+  [
+   "Types of jaundice",
+   "<b>Pre-hepatic</b> (haemolysis, Gilbert's): unconjugated bilirubin, no bilirubin in urine, raised urobilinogen · <b>Hepatic</b>: hepatitis, cirrhosis, drugs; raised ALT and AST · <b>Post-hepatic</b> (obstructive): pale stools, dark urine, itching; raised ALP and GGT; dilated ducts on ultrasound",
+   {
+    "tr": [
+     "<b>Gilbert's syndrome</b>: mild unconjugated hyperbilirubinaemia with fasting or illness, normal enzymes: reassure"
+    ]
+   }
+  ],
+  [
+   "Investigation of jaundice",
+   "Liver tests, blood count and film (haemolysis), INR, albumin, <b>ultrasound</b> (dilated ducts mean obstruction) · Then viral serology, autoantibodies, MRCP, ERCP, CT or biopsy as indicated · Drugs: paracetamol, isoniazid, rifampicin, co-amoxiclav, valproate, methotrexate"
+  ],
+  [
+   "Hepatitis viruses compared",
+   "<b>A and E</b>: faeco-oral, acute only, no chronic infection (except E in the immunosuppressed) · <b>B</b>: blood, sex, mother to child; DNA virus; chronic in 90% of infected newborns and under 5% of adults · <b>C</b>: blood (transfusion, injections); chronic in about 75%; no vaccine · <b>D</b>: needs hepatitis B (co-infection or superinfection)",
+   {
+    "tr": [
+     "<b>Hepatitis E in pregnancy</b> (third trimester) causes fulminant liver failure with mortality up to 20–25%"
+    ]
+   }
+  ],
+  [
+   "Hepatitis B serology",
+   "<b>HBsAg</b>: current infection (chronic if over 6 months) · <b>Anti-HBs</b>: immunity (vaccine alone gives only this) · <b>Anti-HBc IgM</b>: acute infection (also in the window period) · Anti-HBc IgG: past or chronic infection · <b>HBeAg</b>: high replication and infectivity · HBV DNA: viral load",
+   {
+    "sc": [
+     "HBsAg negative, anti-HBs negative, anti-HBc IgM positive → <b>acute hepatitis B in the window period</b>"
+    ]
+   }
+  ],
+  [
+   "Chronic hepatitis B",
+   "Treat when there is cirrhosis, raised ALT with HBV DNA over 2000 IU/mL, significant fibrosis, family history of HCC, or before immunosuppression · <b>Tenofovir</b> or entecavir (long-term); peginterferon for selected patients · Surveillance for <b>HCC</b>: ultrasound with or without AFP every 6 months in cirrhosis and high-risk carriers",
+   {
+    "tr": [
+     "Prevention of mother-to-child transmission: test every pregnant woman; vaccine birth dose within 24 hours, immunoglobulin if mother is HBsAg positive; tenofovir from 28 weeks if viral load is high"
+    ]
+   }
+  ],
+  [
+   "Hepatitis C",
+   "Mostly silent; diagnosis by anti-HCV then <b>HCV RNA</b> · Treatment: <b>direct-acting antivirals</b> (sofosbuvir with velpatasvir or daclatasvir) for 12 weeks; cure over 95% · Extrahepatic: <b>cryoglobulinaemia</b>, membranoproliferative glomerulonephritis, porphyria cutanea tarda, lichen planus"
+  ],
+  [
+   "Acute liver failure",
+   "Encephalopathy with coagulopathy (<b>INR 1.5 or more</b>) within 26 weeks in a patient with no previous liver disease · Causes: <b>paracetamol</b>, viral hepatitis (A, B, E), drugs, Wilson's disease, autoimmune hepatitis, pregnancy (fatty liver) · Treatment: ICU, N-acetylcysteine (all causes), treat cerebral oedema, avoid sedatives, <b>King's College criteria</b> for transplant"
+  ]
+ ]
+}

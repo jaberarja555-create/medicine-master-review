@@ -1,0 +1,49 @@
+{
+ "lead": "Interstitial lung disease is a group of disorders with <b>inflammation and fibrosis of the lung interstitium</b>, causing restrictive lung function, breathlessness and low gas transfer; sarcoidosis is a multisystem granulomatous disease.",
+ "f": [
+  [
+   "Causes of interstitial lung disease",
+   "Idiopathic pulmonary fibrosis, connective tissue disease (rheumatoid, scleroderma), occupational dusts, hypersensitivity pneumonitis, drugs, sarcoidosis · Restrictive spirometry (FEV1/FVC normal or high), <b>low transfer factor</b>",
+   {
+    "tr": [
+     "Upper-zone fibrosis = <b>CHARTS</b>: coal, hypersensitivity pneumonitis, ankylosing spondylitis, radiation, TB, silicosis and sarcoidosis; lower zone: IPF, asbestosis, connective tissue disease, drugs"
+    ]
+   }
+  ],
+  [
+   "Idiopathic pulmonary fibrosis",
+   "Men over 60; progressive breathlessness, dry cough, <b>clubbing</b>, <b>fine \"Velcro\" end-inspiratory crackles</b> at the bases · HRCT: <b>usual interstitial pneumonia</b> pattern (basal, subpleural <b>honeycombing</b>, traction bronchiectasis) · Treatment: <b>antifibrotics (pirfenidone, nintedanib)</b>, oxygen, rehabilitation, lung transplant; median survival 3–5 years",
+   {
+    "tr": [
+     "Steroids are not a treatment for IPF (they increased deaths); they are used in hypersensitivity pneumonitis, sarcoidosis and connective tissue disease"
+    ]
+   }
+  ],
+  [
+   "Occupational lung disease and hypersensitivity pneumonitis",
+   "<b>Silicosis</b>: mining, quarrying, sandblasting; upper-zone nodules, <b>eggshell calcification</b> of hilar nodes, increased TB risk · <b>Asbestosis</b>: lower-zone fibrosis, pleural plaques, mesothelioma and lung cancer risk · Hypersensitivity pneumonitis: <b>farmer's lung</b> (mouldy hay), bird fancier's lung; fever and crackles hours after exposure; avoid the antigen, steroids",
+   {
+    "tr": [
+     "Occupational asthma improves on holidays; pneumoconioses need years of exposure"
+    ]
+   }
+  ],
+  [
+   "Drug-induced lung disease",
+   "<b>Amiodarone</b>, <b>methotrexate</b>, <b>bleomycin</b>, nitrofurantoin, busulfan, cyclophosphamide"
+  ],
+  [
+   "Sarcoidosis: features and investigations",
+   "Young adults; <b>non-caseating granulomas</b> · <b>Bilateral hilar lymphadenopathy</b>, erythema nodosum, uveitis, lupus pernio, parotid swelling, facial palsy, arrhythmias · <b>Löfgren syndrome</b>: fever, erythema nodosum, bilateral hilar nodes, arthralgia; good prognosis · Raised ACE and <b>calcium</b> (granulomas make vitamin D); biopsy confirms",
+   {
+    "tr": [
+     "Bilateral hilar nodes in a TB area: TB must always be excluded first"
+    ]
+   }
+  ],
+  [
+   "Treatment of sarcoidosis",
+   "Many resolve without treatment (stage I) · <b>Steroids</b> (prednisolone 20–40 mg) for progressive lung disease, hypercalcaemia, eye, heart or nervous system involvement · Steroid-sparing: methotrexate"
+  ]
+ ]
+}

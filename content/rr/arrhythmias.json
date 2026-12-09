@@ -1,0 +1,79 @@
+{
+ "lead": "Arrhythmias are <b>disorders of the rate or rhythm of the heart</b>; management is decided first by whether the patient has <b>adverse features</b>, then by whether the QRS is narrow or broad and regular or irregular.",
+ "f": [
+  [
+   "Reading the rhythm strip and adverse features",
+   "Rate, regularity, P waves, PR interval, QRS width (narrow under 120 ms) · Adverse features: <b>shock</b>, <b>syncope</b>, <b>myocardial ischaemia</b>, <b>heart failure</b> (and extreme rate) · Tachycardia with adverse features: <b>synchronised DC cardioversion</b> (up to 3 shocks), then amiodarone",
+   {
+    "tr": [
+     "Synchronised shocks are timed to the R wave; unsynchronised shocks (defibrillation) are only for VF and pulseless VT"
+    ]
+   }
+  ],
+  [
+   "Atrial fibrillation: causes and types",
+   "Causes: <b>hypertension</b>, ischaemic and <b>rheumatic heart disease</b>, heart failure, <b>thyrotoxicosis</b>, alcohol, infection, pulmonary embolism · Paroxysmal (stops within 7 days), persistent (over 7 days), permanent · Irregularly irregular pulse, no P waves, pulse deficit",
+   {
+    "sc": [
+     "Young patient with new AF, weight loss and tremor → <b>thyrotoxicosis</b>: check TSH"
+    ]
+   }
+  ],
+  [
+   "Stroke prevention in AF",
+   "<b>CHA₂DS₂-VASc</b>: heart failure, hypertension, age 75+ (2), diabetes, stroke or TIA (2), vascular disease, age 65–74, female sex · Anticoagulate men with a score of <b>2 or more</b> (women 3 or more); consider it with 1 (2 in women) · <b>DOACs</b> are preferred, except in moderate or severe mitral stenosis or mechanical valves (<b>warfarin</b>, INR 2–3) · Bleeding risk by HAS-BLED: correct the risks, do not withhold anticoagulation",
+   {
+    "tr": [
+     "Aspirin does not prevent stroke in AF: the choice is an anticoagulant or nothing",
+     "Warfarin is the usual anticoagulant locally because DOACs are expensive"
+    ]
+   }
+  ],
+  [
+   "Rate and rhythm control",
+   "Rate control first for most: <b>β-blocker</b> or rate-limiting calcium-channel blocker (diltiazem, verapamil); <b>digoxin</b> in sedentary patients or heart failure · Rhythm control: AF under <b>48 hours</b> (or anticoagulated for 3 weeks, or no clot on TOE): electrical or chemical cardioversion (<b>flecainide</b> without structural disease, <b>amiodarone</b> with it) · Anticoagulate for 4 weeks after cardioversion; catheter ablation for symptomatic paroxysmal AF",
+   {
+    "tr": [
+     "Flecainide is contraindicated in structural heart disease and after MI",
+     "AF in WPW (broad irregular QRS): no AV-node blockers; give procainamide or DC cardioversion"
+    ]
+   }
+  ],
+  [
+   "Supraventricular tachycardia",
+   "Regular narrow-complex tachycardia at 150–250/min (AV nodal re-entry, or AV re-entry in WPW) · Steps: <b>vagal manoeuvres</b> (modified Valsalva), then <b>adenosine 6 mg</b> rapid IV, then 12 mg, then 18 mg; then verapamil or β-blocker; DC shock if unstable · WPW on resting ECG: short PR, <b>delta wave</b>, broad QRS; cure by <b>catheter ablation</b>",
+   {
+    "tr": [
+     "Adenosine is avoided in severe asthma (use verapamil)",
+     "Regular narrow tachycardia at exactly 150/min may be <b>atrial flutter with 2:1 block</b>"
+    ]
+   }
+  ],
+  [
+   "Ventricular tachycardia and torsades",
+   "Broad-complex regular tachycardia is <b>VT until proven otherwise</b>, especially after MI · Pulseless: defibrillate · With adverse features: synchronised shock · Stable: <b>amiodarone 300 mg IV</b> over 10–60 minutes · <b>Torsades de pointes</b>: polymorphic VT with long QT; treat with <b>IV magnesium sulphate 2 g</b>, correct potassium, stop QT-prolonging drugs · Long QT causes: hypokalaemia, hypomagnesaemia, hypocalcaemia, macrolides, antipsychotics, quinine, amiodarone, congenital"
+  ],
+  [
+   "Amiodarone",
+   "Side effects: <b>hypo- or hyperthyroidism</b>, <b>pulmonary fibrosis</b>, liver toxicity, photosensitivity, slate-grey skin, corneal deposits, peripheral neuropathy · Monitoring: thyroid and liver tests every 6 months, chest X-ray · Interactions: raises warfarin and digoxin levels"
+  ],
+  [
+   "Bradycardia and heart block",
+   "First degree: PR over 200 ms · Mobitz I (Wenckebach): PR lengthens until a beat drops · <b>Mobitz II</b>: sudden dropped beats · <b>Complete block</b>: P and QRS independent · Adverse features or risk of asystole (Mobitz II, complete block, pause over 3 s): <b>atropine 500 µg</b> IV (up to 3 mg), then isoprenaline or adrenaline, transcutaneous pacing · <b>Permanent pacemaker</b> for Mobitz II, complete heart block and symptomatic sick sinus syndrome",
+   {
+    "sc": [
+     "Elderly man with syncope, pulse 35/min and cannon waves in the JVP → <b>complete heart block</b>: pacing"
+    ]
+   }
+  ],
+  [
+   "Cardiac arrest rhythms",
+   "Shockable: <b>VF and pulseless VT</b>: shock, CPR 2 minutes; adrenaline 1 mg and amiodarone 300 mg after the third shock · Non-shockable: <b>asystole and PEA</b>: adrenaline 1 mg as soon as possible, then every 3–5 minutes · Reversible causes: <b>4 Hs</b> (hypoxia, hypovolaemia, hypo- or hyperkalaemia, hypothermia) and <b>4 Ts</b> (thrombosis, tension pneumothorax, tamponade, toxins)",
+   {
+    "tr": [
+     "Pacemakers treat slow rhythms; an ICD treats ventricular arrhythmias with a shock"
+    ]
+   }
+  ]
+ ]
+}

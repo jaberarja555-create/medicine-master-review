@@ -1,0 +1,53 @@
+{
+ "lead": "Pulmonary embolism is <b>obstruction of the pulmonary arteries by thrombus</b>, usually from a deep vein thrombosis of the legs; pulmonary hypertension is a raised mean pulmonary artery pressure.",
+ "f": [
+  [
+   "Risk factors (Virchow's triad)",
+   "Stasis: immobility, surgery, long journeys · Hypercoagulability: <b>malignancy</b>, pregnancy, oestrogens, thrombophilia, nephrotic syndrome · Vessel injury: trauma, surgery · Previous VTE is a strong risk factor"
+  ],
+  [
+   "Clinical features",
+   "Sudden breathlessness (commonest), <b>pleuritic chest pain</b>, haemoptysis, syncope; tachycardia, tachypnoea, signs of DVT · Massive PE: shock, raised JVP, right ventricular heave",
+   {
+    "tr": [
+     "Breathlessness with a clear chest and a near-normal X-ray but low saturation suggests PE"
+    ]
+   }
+  ],
+  [
+   "Initial investigations",
+   "ECG: <b>sinus tachycardia</b> (commonest), right heart strain, right bundle branch block, S1Q3T3 (uncommon) · Chest X-ray: often normal (wedge infarct, Westermark sign); ABG: <b>low PaO2 and low PaCO2</b>"
+  ],
+  [
+   "Diagnostic pathway (ESC 2019, NICE)",
+   "Clinical probability: <b>Wells score</b> (PE likely over 4) · PE unlikely: <b>D-dimer</b>; negative excludes PE; positive → CTPA · PE likely: <b>CT pulmonary angiography</b> directly (start anticoagulation while waiting) · V/Q scan when CTPA is contraindicated (kidney failure, contrast allergy, pregnancy with a normal X-ray)",
+   {
+    "tr": [
+     "A D-dimer is not requested when the probability is high: a negative result cannot exclude PE"
+    ]
+   }
+  ],
+  [
+   "Risk stratification and management",
+   "<b>High-risk (massive)</b>: shock or systolic BP under 90 mmHg → <b>thrombolysis</b> (alteplase), or surgical or catheter embolectomy · Intermediate risk (right ventricular strain on echo or CT, raised troponin): anticoagulate and monitor; rescue thrombolysis if the patient deteriorates · Low risk (sPESI 0): early discharge with a DOAC"
+  ],
+  [
+   "Anticoagulation",
+   "<b>DOAC</b> (apixaban or rivaroxaban) preferred; or LMWH followed by warfarin (INR 2–3, overlap for at least 5 days until INR is 2 or more for 24 hours) · Duration: <b>3 months</b> for a provoked event; <b>indefinite</b> for unprovoked or recurrent, if bleeding risk allows · Cancer: DOAC or LMWH; pregnancy: <b>LMWH</b> (warfarin and DOACs are contraindicated)",
+   {
+    "tr": [
+     "Prevention for every admission: assess VTE risk and give enoxaparin 40 mg daily or mechanical prophylaxis"
+    ]
+   }
+  ],
+  [
+   "Pulmonary hypertension",
+   "Mean pulmonary artery pressure <b>over 20 mmHg</b> at rest on right heart catheterisation (ESC/ERS 2022) · Groups: 1 pulmonary arterial (idiopathic, connective tissue disease, HIV, <b>schistosomiasis</b>), 2 left heart disease (commonest), 3 lung disease and hypoxia, 4 chronic thromboembolic, 5 others · Signs: loud P2, right ventricular heave, raised JVP, tricuspid regurgitation, oedema; echo for screening · Treatment: treat the cause; group 1 by specialists (endothelin antagonists, sildenafil, prostacyclins); oxygen; chronic thromboembolic: anticoagulation and endarterectomy",
+   {
+    "tr": [
+     "The old threshold (over 25 mmHg) is outdated"
+    ]
+   }
+  ]
+ ]
+}

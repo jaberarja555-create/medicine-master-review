@@ -1,0 +1,75 @@
+{
+ "lead": "Pneumonia is <b>infection of the lung parenchyma</b> with consolidation; it is classified by where it was acquired, because this predicts the organism and the antibiotic.",
+ "f": [
+  [
+   "Classification and organisms",
+   "Community-acquired: <b>Streptococcus pneumoniae</b> (commonest), H. influenzae, atypical organisms (Mycoplasma, Legionella, Chlamydophila), viruses · Hospital-acquired (48 hours after admission): Gram-negative bacilli, <b>Pseudomonas</b>, S. aureus (MRSA) · Aspiration: anaerobes, right lower lobe"
+  ],
+  [
+   "Clinical features",
+   "Fever, cough, purulent sputum, pleuritic chest pain, breathlessness · Signs of consolidation: dullness, <b>bronchial breathing</b>, increased vocal resonance, crackles",
+   {
+    "tr": [
+     "Collapse with a patent bronchus also gives bronchial breathing but pulls the trachea towards the lesion"
+    ]
+   }
+  ],
+  [
+   "Special features of the organisms",
+   "Pneumococcus: rusty sputum, herpes labialis, lobar consolidation · <b>Mycoplasma</b>: young adults, dry cough, few signs, <b>cold agglutinins</b> (haemolysis), erythema multiforme · <b>Legionella</b>: air-conditioning, <b>hyponatraemia</b>, confusion, diarrhoea, abnormal liver tests; urinary antigen · <b>Klebsiella</b>: alcoholics and diabetics, upper lobe, \"red-currant jelly\" sputum, cavitation · S. aureus: after influenza, cavities, empyema · Pneumocystis: HIV, CD4 under 200, low saturation on exercise"
+  ],
+  [
+   "Investigations",
+   "Chest X-ray, blood count, CRP, urea and electrolytes, oxygen saturation or blood gas · Moderate or severe: blood and sputum cultures, pneumococcal and Legionella urinary antigens",
+   {
+    "tr": [
+     "In a TB area every non-resolving pneumonia, cavity or upper-lobe shadow needs sputum for TB before another antibiotic"
+    ]
+   }
+  ],
+  [
+   "Severity assessment: CURB-65",
+   "<b>C</b>onfusion · <b>U</b>rea over 42 mg/dL (7 mmol/L) · <b>R</b>espiratory rate 30/min or more · <b>B</b>P systolic under 90 or diastolic 60 or less · age <b>65</b> or more · 0–1: treat at home · 2: admit to hospital · <b>3–5: severe</b>, consider ICU (4–5)",
+   {
+    "tr": [
+     "CRB-65 (without urea) is used in the community"
+    ]
+   }
+  ],
+  [
+   "Treatment of community-acquired pneumonia",
+   "Low severity: <b>amoxicillin 500 mg 8-hourly for 5 days</b> (doxycycline or clarithromycin if allergic) · Moderate: amoxicillin with clarithromycin · High severity: <b>co-amoxiclav IV with clarithromycin</b> · Monitoring: temperature, respiratory rate and CRP improve within 48–72 hours; repeat chest X-ray at 6 weeks in smokers and those over 50",
+   {
+    "tr": [
+     "IV ceftriaxone with a macrolide is the usual local choice for moderate or severe pneumonia"
+    ]
+   }
+  ],
+  [
+   "Hospital-acquired and aspiration pneumonia",
+   "Early hospital-acquired: co-amoxiclav; late or high risk: <b>piperacillin–tazobactam</b> or a carbapenem, add vancomycin for MRSA · Aspiration: stroke, alcohol, seizures, dysphagia; co-amoxiclav or ceftriaxone with metronidazole"
+  ],
+  [
+   "Complications of pneumonia",
+   "Parapneumonic effusion and <b>empyema</b> (pH under 7.2: drain) · Lung abscess, sepsis, respiratory failure, acute kidney injury, hyponatraemia"
+  ],
+  [
+   "Lung abscess",
+   "Causes: aspiration (anaerobes), S. aureus, Klebsiella, obstruction by a tumour · Swinging fever, foul sputum, clubbing; cavity with an <b>air–fluid level</b> · Treatment: prolonged antibiotics (4–6 weeks), postural drainage",
+   {
+    "tr": [
+     "A cavity in a smoker over 50 is squamous carcinoma until proven otherwise; in a TB area also TB"
+    ]
+   }
+  ],
+  [
+   "Bronchiectasis",
+   "Permanent dilatation of bronchi: post-infective (TB, measles, whooping cough), cystic fibrosis, immune deficiency, ABPA, Kartagener syndrome · Large volumes of purulent sputum, haemoptysis, <b>clubbing</b>, coarse crackles; <b>high-resolution CT</b> (signet-ring sign) · Airway clearance, antibiotics for exacerbations (Pseudomonas: ciprofloxacin), long-term macrolide for frequent exacerbations",
+   {
+    "sc": [
+     "Young patient with bronchiectasis, Pseudomonas, steatorrhoea and infertility → <b>cystic fibrosis</b>: sweat chloride 60 mmol/L or more"
+    ]
+   }
+  ]
+ ]
+}

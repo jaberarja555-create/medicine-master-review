@@ -1,0 +1,53 @@
+{
+ "lead": "Spinal cord disease causes <b>paraparesis or quadriparesis with a sensory level and bladder disturbance</b>; cord compression is an emergency because the outcome depends on the power at the time of treatment.",
+ "f": [
+  [
+   "Upper versus lower motor neuron lesions",
+   "UMN: weakness, spasticity, brisk reflexes, clonus, <b>extensor plantar</b>, little wasting · LMN: wasting, <b>fasciculation</b>, flaccidity, absent reflexes, flexor plantar"
+  ],
+  [
+   "Localising a cord lesion",
+   "<b>Sensory level</b> on the trunk; LMN signs at the level, UMN signs below · Cord ends at <b>L1 vertebra</b>: below it lesions affect the cauda equina (LMN signs, saddle anaesthesia) · <b>Brown-Séquard</b> (hemisection): ipsilateral weakness and loss of vibration and position, contralateral loss of pain and temperature · <b>Anterior spinal artery</b>: weakness and loss of pain and temperature with preserved vibration and position",
+   {
+    "tr": [
+     "Conus lesion: mixed UMN and LMN signs, early sphincter loss · Cauda equina: LMN only, dermatomal loss, later sphincter loss"
+    ]
+   }
+  ],
+  [
+   "Causes of paraparesis",
+   "Compression: <b>Pott's disease (TB spine)</b>, metastases (prostate, breast, lung, kidney, thyroid), myeloma, disc, abscess · Non-compressive: transverse myelitis, <b>schistosomal myelopathy</b>, B12 deficiency, HIV, HTLV-1, MND, MS, neuromyelitis optica",
+   {
+    "tr": [
+     "Brisk knees, absent ankle jerks and extensor plantars: subacute combined degeneration, MND, Friedreich's ataxia, tabes dorsalis or conus lesion"
+    ]
+   }
+  ],
+  [
+   "Spinal cord compression",
+   "Back pain, then weakness, sensory level and <b>urinary retention</b> · <b>MRI of the whole spine</b> within 24 hours (sooner with deficit) · Malignant compression: <b>dexamethasone 16 mg</b> daily with PPI, then <b>radiotherapy or surgery</b> · Pott's disease: anti-TB treatment; surgery for instability or worsening deficit",
+   {
+    "sc": [
+     "Back pain with gibbus, weight loss and spastic paraparesis → <b>Pott's disease of the spine</b>"
+    ]
+   }
+  ],
+  [
+   "Transverse myelitis and schistosomal myelopathy",
+   "Transverse myelitis: rapid paraparesis with a sensory level after infection; MRI, high-dose steroids · <b>Schistosomal myelopathy</b> (S. mansoni, S. haematobium): conus and cauda equina lesion in a young person from an endemic area; <b>praziquantel with steroids</b>"
+  ],
+  [
+   "Subacute combined degeneration and other myelopathies",
+   "<b>B12 deficiency</b>: dorsal columns and corticospinal tracts (positive Romberg's, absent ankle jerks, extensor plantars), peripheral neuropathy, dementia · Treatment: <b>IM hydroxocobalamin</b>; never give folic acid alone (worsens the neuropathy) · Syringomyelia: cape-like loss of pain and temperature, wasted hands"
+  ],
+  [
+   "Motor neuron disease",
+   "Mixed <b>UMN and LMN</b> signs, fasciculation, <b>no sensory loss</b>, no eye or sphincter involvement · Types: ALS (commonest), progressive bulbar palsy, progressive muscular atrophy, primary lateral sclerosis · <b>Riluzole</b> (modest survival benefit), NIV, gastrostomy, palliative care",
+   {
+    "tr": [
+     "Bulbar palsy: wasted fasciculating tongue; pseudobulbar palsy: small spastic tongue, brisk jaw jerk, emotional lability"
+    ]
+   }
+  ]
+ ]
+}

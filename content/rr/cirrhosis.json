@@ -1,0 +1,52 @@
+{
+ "lead": "Cirrhosis is <b>irreversible fibrosis with regenerative nodules</b> that distorts the liver architecture; it causes liver failure, portal hypertension and hepatocellular carcinoma.",
+ "f": [
+  [
+   "Causes of chronic liver disease",
+   "<b>Hepatitis B and C</b>, alcohol, <b>metabolic dysfunction-associated fatty liver (MASLD)</b>, autoimmune hepatitis, primary biliary cholangitis, primary sclerosing cholangitis · Metabolic: <b>Wilson's disease</b> (young, Kayser–Fleischer rings, low caeruloplasmin), haemochromatosis (high ferritin and transferrin saturation), α1-antitrypsin deficiency · Budd–Chiari syndrome, drugs (methotrexate)",
+   {
+    "tr": [
+     "<b>Schistosomal periportal fibrosis</b>: portal hypertension, huge spleen and variceal bleeding with preserved liver function; it is not true cirrhosis"
+    ]
+   }
+  ],
+  [
+   "Clinical features",
+   "Compensated: may be silent · Stigmata: jaundice, palmar erythema, spider naevi, gynaecomastia, testicular atrophy, leukonychia, clubbing, Dupuytren's contracture · Decompensation: <b>ascites, variceal bleeding, encephalopathy, jaundice</b>"
+  ],
+  [
+   "Investigations and severity",
+   "Low albumin, prolonged INR, low platelets (hypersplenism), raised bilirubin · Ultrasound: small nodular liver, splenomegaly, ascites; elastography (FibroScan) · Severity: <b>Child–Pugh</b> (bilirubin, albumin, INR, ascites, encephalopathy: A, B, C) and <b>MELD</b> (transplant listing)"
+  ],
+  [
+   "Ascites",
+   "<b>Diagnostic tap</b> in every new ascites and every admission: albumin, protein, cell count, culture · <b>SAAG 1.1 g/dL or more</b>: portal hypertension · Treatment: <b>salt restriction</b> (2 g sodium a day), <b>spironolactone</b> 100 mg (up to 400 mg), add furosemide 40 mg (up to 160 mg); target weight loss 0.5 kg/day (1 kg with oedema) · Tense or refractory ascites: <b>large-volume paracentesis</b> with <b>albumin 8 g per litre</b> removed (over 5 L); TIPS",
+   {
+    "tr": [
+     "Fluid restriction is only for sodium under 125 mmol/L"
+    ]
+   }
+  ],
+  [
+   "Spontaneous bacterial peritonitis and hepatorenal syndrome",
+   "SBP: ascitic <b>neutrophils 250/mm³ or more</b>; E. coli, Klebsiella; fever, pain, encephalopathy or none · Treatment: <b>IV ceftriaxone (or cefotaxime)</b> with <b>albumin 1.5 g/kg on day 1 and 1 g/kg on day 3</b>; prophylaxis afterwards with ciprofloxacin or co-trimoxazole · <b>Hepatorenal syndrome</b>: kidney injury in advanced cirrhosis without another cause, no response to albumin for 2 days; <b>terlipressin with albumin</b>; transplant"
+  ],
+  [
+   "Hepatic encephalopathy",
+   "Grades 1–4 from mild confusion to coma; <b>flapping tremor</b>, fetor hepaticus · Precipitants: <b>GI bleeding</b>, <b>infection</b>, constipation, hypokalaemia, diuretics, sedatives, dehydration, alcohol · Treatment: find and treat the precipitant; <b>lactulose</b> to 2–3 soft stools a day; <b>rifaximin</b> to prevent recurrence; do not restrict protein"
+  ],
+  [
+   "Varices and portal hypertension",
+   "Screen with endoscopy at diagnosis (unless liver stiffness under 20 kPa and platelets over 150) · Primary prevention of bleeding: <b>non-selective β-blocker (carvedilol)</b> or band ligation · Acute bleed: terlipressin, antibiotics, band ligation within 12 hours · Secondary prevention: β-blocker plus repeated band ligation"
+  ],
+  [
+   "Other complications and general care",
+   "<b>Hepatocellular carcinoma</b>: ultrasound with or without AFP every 6 months · Avoid alcohol, NSAIDs, sedatives; vaccinate against hepatitis A and B; nutrition; transplant referral",
+   {
+    "tr": [
+     "Sudden worsening of a cirrhotic patient has a precipitant: infection (tap the ascites), bleeding, alcohol, drugs, portal vein thrombosis or HCC"
+    ]
+   }
+  ]
+ ]
+}

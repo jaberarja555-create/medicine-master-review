@@ -1,0 +1,40 @@
+{
+ "lead": "The neurological examination asks <b>where the lesion is</b> (brain, brainstem, cord, root, nerve, junction or muscle) from the pattern of signs, and <b>what it is</b> from the history.",
+ "f": [
+  [
+   "Higher functions and speech",
+   "GCS (8 or less = coma), orientation, handedness · <b>Dysarthria</b>: articulation (cerebellar, bulbar, pseudobulbar, parkinsonian) · <b>Expressive (Broca's) aphasia</b>: non-fluent, understanding kept · <b>Receptive (Wernicke's)</b>: fluent but meaningless, poor understanding"
+  ],
+  [
+   "Cranial nerves",
+   "II: acuity, fields (<b>bitemporal hemianopia</b> = chiasm; homonymous = tract or radiation), pupils, fundi · III palsy: ptosis, eye down and out; <b>dilated pupil = compression</b> (aneurysm); pupil spared = diabetes · VI palsy: false localising sign of raised ICP · VII: UMN palsy <b>spares the forehead</b>; LMN (Bell's) involves it · Jaw (V) and tongue (XII) deviate <b>towards</b> the lesion; uvula (X) is pulled <b>away</b>"
+  ],
+  [
+   "Motor examination of the limbs",
+   "Inspection, pronator drift, tone, power (MRC 0–5), reflexes, plantars, coordination · UMN: spasticity, brisk reflexes, clonus, extensor plantar · LMN: wasting, fasciculation, flaccidity, absent reflexes · Spasticity (pyramidal, clasp-knife) versus rigidity (extrapyramidal, lead-pipe or cogwheel) · Root values: ankle S1–2, knee L3–4, biceps C5–6, triceps C7–8",
+   {
+    "tr": [
+     "Early after stroke or cord injury the limb is flaccid with absent reflexes (shock phase)",
+     "MND: mixed UMN and LMN signs with no sensory loss"
+    ]
+   }
+  ],
+  [
+   "Sensory examination",
+   "Spinothalamic (pain, temperature) crosses at the cord level; dorsal columns (vibration, position) cross in the medulla · Glove and stocking: neuropathy · Sensory level: cord · Dissociated loss: syringomyelia · Landmarks: C6 thumb, C7 middle finger, C8 little finger, T4 nipple, T10 umbilicus, L5 big toe, S1 lateral foot"
+  ],
+  [
+   "Cerebellar signs and gait",
+   "<b>DANISH</b>: dysdiadochokinesia, ataxia, nystagmus, intention tremor, slurred speech, hypotonia; same side as the lesion · Gaits: hemiplegic (circumduction), parkinsonian (shuffling, festination), cerebellar (broad-based), sensory ataxic (stamping), high-stepping (foot drop), waddling (proximal myopathy)",
+   {
+    "tr": [
+     "<b>Romberg's test</b> is positive in sensory ataxia (dorsal columns, neuropathy), not in cerebellar disease"
+    ]
+   }
+  ],
+  [
+   "Localising the lesion",
+   "Hemiplegia with UMN facial palsy on the same side: <b>opposite hemisphere</b> · <b>Crossed signs</b>: brainstem · Paraplegia with a sensory level and bladder loss: <b>spinal cord</b> · Ascending flaccid weakness, absent reflexes: <b>Guillain–Barré</b> · Fatigable ptosis and diplopia: <b>myasthenia</b> · Proximal weakness with normal sensation: <b>myopathy</b>"
+  ]
+ ]
+}

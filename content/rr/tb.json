@@ -1,0 +1,56 @@
+{
+ "lead": "Tuberculosis is a <b>chronic granulomatous infection by Mycobacterium tuberculosis</b>, spread by droplets; it is common locally, especially with HIV, and every patient needs a full supervised course.",
+ "f": [
+  [
+   "Pathogenesis",
+   "Primary infection: <b>Ghon focus</b> with hilar nodes (<b>Ghon complex</b>); most heal, some stay latent · Post-primary (reactivation): <b>upper-lobe cavities</b>; caseating granulomas · <b>Miliary TB</b>: blood spread, millet-seed shadows, choroidal tubercles; cryptic miliary TB in the elderly"
+  ],
+  [
+   "Clinical features",
+   "Cough over 2 weeks, haemoptysis, <b>fever, night sweats, weight loss</b> · Extrapulmonary: lymph nodes (commonest), pleura, spine (Pott's), meninges, abdomen, pericardium, kidney"
+  ],
+  [
+   "Investigations",
+   "<b>Xpert MTB/RIF Ultra</b> first (also detects rifampicin resistance); sputum smear for AFB; <b>culture</b> (gold standard, sensitivity testing) · Chest X-ray; urine <b>LF-LAM</b> in HIV; <b>adenosine deaminase over 40 U/L</b> in pleural, pericardial or peritoneal fluid · Latent TB: tuberculin skin test or interferon-γ release assay"
+  ],
+  [
+   "Classification of patients",
+   "New or previously treated; drug-susceptible, rifampicin-resistant, <b>MDR</b> (rifampicin and isoniazid) · <b>Pre-XDR</b>: MDR plus fluoroquinolone resistance · <b>XDR</b>: pre-XDR plus bedaquiline or linezolid resistance (WHO 2021)",
+   {
+    "tr": [
+     "The old XDR definition (injectable drugs) and the old categories 1–4 are outdated"
+    ]
+   }
+  ],
+  [
+   "Treatment of drug-susceptible TB (WHO 2022)",
+   "<b>2HRZE / 4HR</b>: isoniazid, rifampicin, pyrazinamide and ethambutol for 2 months, then isoniazid and rifampicin for 4 months · Selected adolescents and adults: 4-month <b>HPZM</b> (rifapentine, moxifloxacin) · <b>TB meningitis and bone TB: 12 months</b> (2HRZE/10HR) · MDR or rifampicin-resistant: <b>BPaLM</b> for 6 months (bedaquiline, pretomanid, linezolid, moxifloxacin) · Give <b>pyridoxine</b> with isoniazid",
+   {
+    "tr": [
+     "Category 2 with streptomycin is no longer used"
+    ]
+   }
+  ],
+  [
+   "Side effects of first-line drugs",
+   "<b>Isoniazid</b>: peripheral neuropathy (pyridoxine), hepatitis · <b>Rifampicin</b>: orange urine and tears, hepatitis, <b>enzyme induction</b> (contraceptive pill, warfarin, ART) · <b>Pyrazinamide</b>: hepatitis, gout · <b>Ethambutol</b>: <b>optic neuritis</b> (colour vision first) · Drug-induced hepatitis (ALT over 3 times normal with symptoms or 5 times without): stop all, reintroduce one by one",
+   {
+    "tr": [
+     "Rifampicin with dolutegravir: give dolutegravir 50 mg twice daily"
+    ]
+   }
+  ],
+  [
+   "Monitoring the response",
+   "Sputum smear at the end of <b>month 2</b>, month 5 and the end of treatment · Positive at month 5 or later = <b>treatment failure</b>: test for resistance · Weight gain and fewer symptoms show improvement; directly observed therapy"
+  ],
+  [
+   "Special situations",
+   "HIV: start <b>ART within 2 weeks</b> of TB treatment (<b>4–8 weeks in TB meningitis</b>) · <b>Steroids</b> for TB meningitis and pericarditis · <b>IRIS</b>: paradoxical worsening after starting ART; continue both, prednisolone if severe · Pregnancy: standard regimen (no streptomycin)"
+  ],
+  [
+   "Prevention",
+   "BCG at birth · <b>TB preventive treatment</b> for HIV-positive people and household contacts: isoniazid 6 months or <b>3HP</b> (weekly rifapentine and isoniazid for 3 months)"
+  ]
+ ]
+}

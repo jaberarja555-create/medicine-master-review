@@ -1,0 +1,49 @@
+{
+ "lead": "Pituitary disease causes <b>hormone excess</b> (prolactinoma, acromegaly, Cushing's disease), <b>hormone deficiency</b> (hypopituitarism, diabetes insipidus) and <b>pressure effects</b>; SIADH is the main disorder of ADH excess.",
+ "f": [
+  [
+   "Pituitary tumours",
+   "Almost all are benign adenomas; <b>prolactinoma</b> is the commonest functioning tumour · Pressure: headache, <b>bitemporal hemianopia</b> (optic chiasm), cranial nerve palsies, hypopituitarism · Investigation: <b>MRI pituitary</b>, visual fields, full pituitary hormone profile"
+  ],
+  [
+   "Hyperprolactinaemia and prolactinoma",
+   "Causes: prolactinoma, <b>drugs</b> (antipsychotics, metoclopramide, domperidone), pregnancy, hypothyroidism, stalk compression, kidney failure · Women: <b>galactorrhoea</b>, amenorrhoea, infertility; men: low libido, erectile dysfunction, visual loss (larger tumours) · Treatment: <b>dopamine agonist (cabergoline)</b>, then bromocriptine",
+   {
+    "tr": [
+     "A prolactinoma is treated medically first, even with a field defect; surgery is first for other functioning tumours"
+    ]
+   }
+  ],
+  [
+   "Acromegaly",
+   "Excess GH from a pituitary adenoma: enlarged hands and feet, coarse face, <b>prognathism</b>, macroglossia, sweating, carpal tunnel syndrome · Complications: <b>diabetes</b>, hypertension, cardiomyopathy, sleep apnoea, colon polyps · Diagnosis: raised <b>IGF-1</b>, then <b>OGTT</b> fails to suppress GH; MRI · Treatment: <b>trans-sphenoidal surgery</b>; somatostatin analogues (octreotide), pegvisomant, radiotherapy"
+  ],
+  [
+   "Hypopituitarism",
+   "Causes: tumour, surgery or radiotherapy, <b>Sheehan's syndrome</b> (postpartum haemorrhage), apoplexy, trauma, infiltration · Order of loss: GH, LH/FSH, TSH, ACTH, prolactin · Sheehan's: failure of lactation and amenorrhoea after a postpartum haemorrhage · Replace <b>hydrocortisone before thyroxine</b>; sex hormones; GH in selected patients",
+   {
+    "tr": [
+     "<b>Pituitary apoplexy</b>: sudden headache, visual loss, ophthalmoplegia (mimics subarachnoid haemorrhage): IV hydrocortisone at once"
+    ]
+   }
+  ],
+  [
+   "Syndrome of inappropriate ADH secretion (SIADH)",
+   "Causes: <b>small cell lung cancer</b>, CNS disease (meningitis, haemorrhage), lung infection (pneumonia, TB), <b>drugs</b> (carbamazepine, SSRIs, chlorpropamide, cyclophosphamide), surgery · Diagnosis: hyponatraemia with <b>low serum osmolality</b>, inappropriately concentrated urine (over 100 mOsm/kg), urine sodium over 30 mmol/L, <b>euvolaemia</b>, normal thyroid and adrenal function · Treatment: <b>fluid restriction</b> (800–1000 mL/day); treat the cause; demeclocycline or tolvaptan; hypertonic saline for severe symptoms",
+   {
+    "tr": [
+     "Correct chronic hyponatraemia by no more than <b>8–10 mmol/L in 24 hours</b>: faster correction causes osmotic demyelination"
+    ]
+   }
+  ],
+  [
+   "Diabetes insipidus",
+   "Cranial: head injury, surgery, tumour, idiopathic · Nephrogenic: <b>lithium</b>, hypercalcaemia, hypokalaemia, inherited · Polyuria (over 3 L/day) of dilute urine with <b>high-normal sodium</b> and plasma osmolality · <b>Water deprivation test</b>: urine fails to concentrate; responds to <b>desmopressin</b> in cranial DI, not in nephrogenic DI · Treatment: cranial DI desmopressin; nephrogenic DI thiazides, stop lithium",
+   {
+    "tr": [
+     "Primary polydipsia: low-normal sodium and urine that concentrates during water deprivation"
+    ]
+   }
+  ]
+ ]
+}

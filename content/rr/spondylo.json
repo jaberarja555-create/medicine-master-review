@@ -1,0 +1,46 @@
+{
+ "lead": "The seronegative spondyloarthritides (ankylosing spondylitis, psoriatic, reactive and enteropathic arthritis) share <b>HLA-B27</b>, spinal and sacroiliac inflammation and negative rheumatoid factor; gout and pseudogout are crystal arthritides.",
+ "f": [
+  [
+   "Common features of spondyloarthritis",
+   "<b>Inflammatory back pain</b> (young, morning stiffness, better with exercise), sacroiliitis, <b>enthesitis</b> (Achilles), dactylitis, asymmetrical large-joint arthritis · <b>Anterior uveitis</b>, psoriasis, IBD; HLA-B27; rheumatoid factor negative · <b>Reactive arthritis</b>: after urethritis (Chlamydia) or dysentery (Shigella, Salmonella); arthritis, conjunctivitis, urethritis · <b>Psoriatic arthritis</b>: DIP joints, nail pitting, arthritis mutilans"
+  ],
+  [
+   "Ankylosing spondylitis",
+   "Young men; reduced lumbar flexion (<b>Schober's test</b>), reduced chest expansion, question-mark posture · MRI sacroiliitis (early); X-ray: <b>bamboo spine</b>, syndesmophytes · Complications: aortic regurgitation, apical fibrosis, osteoporosis, spinal fracture · Treatment: <b>exercise and physiotherapy</b>, <b>NSAIDs</b>; then <b>anti-TNF or IL-17 inhibitors</b> (methotrexate does not help axial disease)"
+  ],
+  [
+   "Gout: causes and clinical features",
+   "Urate over-production (cell turnover, chemotherapy, psoriasis) or under-excretion (<b>kidney disease</b>, <b>thiazides</b>, low-dose aspirin, alcohol) · Acute: sudden severe pain in the <b>first MTP joint</b> (podagra), red and swollen, at night · Chronic: <b>tophi</b> (ears, elbows), urate kidney stones"
+  ],
+  [
+   "Diagnosis of gout",
+   "Joint aspiration: <b>needle-shaped, negatively birefringent</b> crystals · Serum urate may be <b>normal during an attack</b>; check 2–4 weeks later · X-ray: punched-out erosions with overhanging edges"
+  ],
+  [
+   "Treatment of gout (ACR 2020, EULAR 2016)",
+   "Acute: <b>colchicine 1 mg then 0.5 mg</b> an hour later (low dose), or an <b>NSAID</b>, or <b>prednisolone 30–35 mg for 5 days</b>; rest, ice · Urate-lowering for recurrent attacks (2 or more a year), tophi, kidney stones or CKD: <b>allopurinol</b> starting <b>100 mg</b> (lower in CKD), increase every 2–4 weeks; febuxostat · Allopurinol may be <b>started during an attack</b> with anti-inflammatory cover · Prophylaxis with colchicine for <b>3–6 months</b> when starting",
+   {
+    "tr": [
+     "Waiting 2 weeks after an attack is no longer required",
+     "Allopurinol with azathioprine: toxicity (reduce azathioprine)",
+     "Test HLA-B*5801 in high-risk groups (severe allopurinol reaction)",
+     "Do not stop allopurinol during an attack"
+    ]
+   }
+  ],
+  [
+   "Monitoring the response in gout",
+   "Target urate <b>under 6 mg/dL</b> (360 µmol/L); <b>under 5 mg/dL</b> with tophi · Check urate every 2–4 weeks while titrating, then every 6–12 months"
+  ],
+  [
+   "Pseudogout (calcium pyrophosphate deposition)",
+   "Elderly; <b>knee or wrist</b>; triggers: surgery, illness · <b>Rhomboid, positively birefringent</b> crystals; <b>chondrocalcinosis</b> on X-ray · Associations: hyperparathyroidism, haemochromatosis, hypomagnesaemia, hypothyroidism · Treatment: aspiration, joint steroid, NSAID or colchicine",
+   {
+    "tr": [
+     "Gout: needles, negative birefringence, first MTP · Pseudogout: rhomboids, positive birefringence, knee"
+    ]
+   }
+  ]
+ ]
+}
