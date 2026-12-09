@@ -261,14 +261,16 @@
      "title": "Acute Kidney Injury",
      "sub": "Causes · assessment · dialysis indications",
      "short": "AKI",
-     "no": "5.1"
+     "no": "5.1",
+     "nb": true
     },
     {
      "id": "ckd",
      "title": "Chronic Kidney Disease",
      "sub": "Stages · complications · treatment",
      "short": "CKD",
-     "no": "5.2"
+     "no": "5.2",
+     "nb": true
     },
     {
      "id": "glomerular",
