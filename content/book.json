@@ -413,7 +413,8 @@
      "title": "HIV Infection",
      "sub": "Staging · opportunistic infections · ART",
      "short": "HIV",
-     "no": "8.3"
+     "no": "8.3",
+     "nb": true
     },
     {
      "id": "kala-azar",
