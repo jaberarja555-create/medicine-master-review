@@ -125,14 +125,16 @@
      "title": "Pulmonary Embolism & Pulmonary Hypertension",
      "sub": "Wells · CTPA · anticoagulation",
      "short": "PE",
-     "no": "2.4"
+     "no": "2.4",
+     "nb": true
     },
     {
      "id": "ild",
      "title": "Interstitial Lung Disease & Sarcoidosis",
      "sub": "IPF · occupational · sarcoidosis",
      "short": "ILD",
-     "no": "2.5"
+     "no": "2.5",
+     "nb": true
     },
     {
      "id": "lung-cancer",
