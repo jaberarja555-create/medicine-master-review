@@ -550,7 +550,8 @@
      "title": "Neurological Examination",
      "sub": "Cranial nerves · limbs · gait",
      "short": "Neuro exam",
-     "no": "11.5"
+     "no": "11.5",
+     "nb": true
     }
    ],
    "part": "Clinical Skills"
