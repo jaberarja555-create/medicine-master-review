@@ -1,0 +1,107 @@
+[
+{
+"q": "A man has fever, right upper quadrant pain referred to the shoulder and intercostal tenderness; ultrasound shows a single right-lobe lesion. Treatment:",
+"o": [
+"Steroids",
+"Metronidazole, then a luminal drug",
+"Surgical drainage",
+"Albendazole",
+"Ciprofloxacin"
+],
+"a": 1,
+"e": "Amoebic liver abscess responds within 72 hours to metronidazole.",
+"k": "Amoebic liver abscess",
+"s": "new",
+"d": 1
+},
+{
+"q": "A toxic child has high fever, tenesmus and small bloody stools full of pus cells. The likely organism is:",
+"o": [
+"Giardia",
+"Rotavirus",
+"Shigella",
+"Vibrio cholerae",
+"Entamoeba histolytica"
+],
+"a": 2,
+"e": "Bacillary dysentery is acute and toxic with neutrophilia.",
+"k": "Bacillary dysentery (Shigella)",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with bloody diarrhoea is about to start steroids for suspected ulcerative colitis. First exclude:",
+"o": [
+"Hookworm",
+"Giardiasis",
+"Coeliac disease",
+"Amoebic colitis",
+"Lactose intolerance"
+],
+"a": 3,
+"e": "Steroids can make amoebic colitis fulminant.",
+"k": "Exclude amoebic colitis before giving steroids",
+"s": "new",
+"d": 1
+},
+{
+"q": "An amoebic liver abscess in the left lobe is a concern because it may rupture into the:",
+"o": [
+"Pleura",
+"Pericardium",
+"Peritoneum only",
+"Kidney",
+"Bowel"
+],
+"a": 1,
+"e": "Left-lobe abscesses are aspirated because of pericardial rupture.",
+"k": "left-lobe abscess",
+"s": "new",
+"d": 2
+},
+{
+"q": "A man from an endemic area will start high-dose steroids. Which parasite should be screened for and treated first?",
+"o": [
+"Strongyloides",
+"Taenia saginata",
+"Ascaris",
+"Giardia",
+"Enterobius"
+],
+"a": 0,
+"e": "Steroids cause Strongyloides hyperinfection with Gram-negative sepsis.",
+"k": "screen and treat before high-dose steroids",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient has iron deficiency anaemia, low albumin and eosinophilia; he walks barefoot. Treatment:",
+"o": [
+"Praziquantel",
+"Ivermectin",
+"Blood transfusion only",
+"Albendazole 400 mg single dose with iron",
+"Metronidazole"
+],
+"a": 3,
+"e": "Hookworm sucks blood.",
+"k": "Hookworm (Ancylostoma, Necator)",
+"s": "new",
+"d": 1
+},
+{
+"q": "Eosinophilia in a traveller is LEAST likely to be caused by:",
+"o": [
+"Schistosomiasis",
+"Hydatid disease",
+"Giardiasis",
+"Hookworm",
+"Strongyloidiasis"
+],
+"a": 2,
+"e": "Protozoa do not cause eosinophilia.",
+"k": "Protozoa such as amoebae and giardia do not cause eosinophilia",
+"s": "new",
+"d": 2
+}
+]

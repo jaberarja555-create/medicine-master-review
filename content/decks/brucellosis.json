@@ -1,0 +1,194 @@
+[
+[
+"Cause",
+"What type of organism is Brucella?",
+"A small Gram-negative intracellular coccobacillus.",
+1
+],
+[
+"Cause",
+"Which Brucella species is the most virulent?",
+"B. melitensis (goats, sheep, camels).",
+1
+],
+[
+"Cause",
+"Which species comes from cattle?",
+"B. abortus.",
+1
+],
+[
+"Cause",
+"Name two routes of infection.",
+"Raw milk and cheese; contact with animals and placentas.",
+1
+],
+[
+"Cause",
+"Which workers are at risk?",
+"Herders, butchers, veterinary and laboratory workers.",
+1
+],
+[
+"Features",
+"What is the incubation period?",
+"2–4 weeks.",
+2
+],
+[
+"Features",
+"What is the fever pattern of brucellosis?",
+"Undulant (rises and falls over days).",
+1
+],
+[
+"Features",
+"What sweats are typical?",
+"Drenching sweats with a typical odour.",
+2
+],
+[
+"Features",
+"What is the commonest complication?",
+"Bone and joint disease (sacroiliitis, spondylitis).",
+1
+],
+[
+"Features",
+"Which spinal region is typically affected?",
+"Lumbar spine.",
+2
+],
+[
+"Features",
+"What is the main cause of death?",
+"Endocarditis (aortic valve).",
+1
+],
+[
+"Features",
+"Name three features of neurobrucellosis.",
+"Meningitis, cranial nerve palsies, depression.",
+2
+],
+[
+"Features",
+"Which genital complication occurs in men?",
+"Orchitis and epididymitis.",
+1
+],
+[
+"Features",
+"What defines chronic brucellosis?",
+"Symptoms for over a year.",
+2
+],
+[
+"Diagnosis",
+"What is the sensitivity of blood culture?",
+"About 50–70%.",
+2
+],
+[
+"Diagnosis",
+"Why is the laboratory warned?",
+"Risk of laboratory infection; longer incubation.",
+2
+],
+[
+"Diagnosis",
+"What is the sensitivity of bone marrow culture?",
+"About 90%.",
+2
+],
+[
+"Diagnosis",
+"What is the screening serology test?",
+"Rose Bengal test.",
+1
+],
+[
+"Diagnosis",
+"What agglutination titre supports active infection?",
+"1:160 or more, or a fourfold rise.",
+1
+],
+[
+"Diagnosis",
+"What does the 2-mercaptoethanol test detect?",
+"IgG (active or chronic infection).",
+3
+],
+[
+"Diagnosis",
+"Why may agglutination be falsely negative?",
+"Blocking antibodies (prozone).",
+3
+],
+[
+"Diagnosis",
+"What does the white cell count show?",
+"Normal or low with relative lymphocytosis.",
+2
+],
+[
+"Treatment",
+"What is the most effective regimen for uncomplicated brucellosis?",
+"Doxycycline 6 weeks plus streptomycin 2–3 weeks (or gentamicin 7 days).",
+1
+],
+[
+"Treatment",
+"What is the oral alternative?",
+"Doxycycline plus rifampicin for 6 weeks.",
+1
+],
+[
+"Treatment",
+"How long is spondylitis treated?",
+"At least 12 weeks.",
+2
+],
+[
+"Treatment",
+"What is added for neurobrucellosis?",
+"Ceftriaxone (with doxycycline and rifampicin).",
+2
+],
+[
+"Treatment",
+"How is brucella endocarditis treated?",
+"Three drugs for months, usually with valve replacement.",
+2
+],
+[
+"Treatment",
+"What is the treatment in pregnancy?",
+"Rifampicin for 6 weeks (± co-trimoxazole in mid-pregnancy).",
+2
+],
+[
+"Treatment",
+"What is the treatment in children under 8?",
+"Rifampicin with co-trimoxazole.",
+2
+],
+[
+"Treatment",
+"What is the relapse rate?",
+"About 5–10%, mostly within 6 months.",
+2
+],
+[
+"Treatment",
+"Why is single-drug or short treatment wrong?",
+"Relapse and resistance follow.",
+1
+],
+[
+"Prevention",
+"How is brucellosis prevented?",
+"Boiling or pasteurising milk, animal vaccination, gloves.",
+1
+]
+]

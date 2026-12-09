@@ -1,0 +1,92 @@
+[
+{
+"q": "A man from the Gezira has haematemesis, a firm left lobe of the liver, splenomegaly and normal liver function. Ultrasound shows periportal fibrosis. The diagnosis is:",
+"o": [
+"Alcoholic cirrhosis",
+"Budd–Chiari syndrome",
+"Hepatitis B cirrhosis",
+"Hepatosplenic schistosomiasis",
+"Hepatocellular carcinoma"
+],
+"a": 3,
+"e": "Presinusoidal portal hypertension with preserved liver function.",
+"k": "Hepatosplenic schistosomiasis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A boy has terminal haematuria after swimming in a canal. The best test is:",
+"o": [
+"Serology only",
+"Kidney biopsy",
+"Midday urine microscopy for eggs",
+"Cystoscopy",
+"Stool microscopy"
+],
+"a": 2,
+"e": "S. haematobium eggs in a filtered midday urine sample.",
+"k": "filtered midday urine",
+"s": "new",
+"d": 1
+},
+{
+"q": "The drug of choice for all species of schistosomiasis is:",
+"o": [
+"Praziquantel",
+"Metronidazole",
+"Albendazole",
+"Ivermectin",
+"Mebendazole"
+],
+"a": 0,
+"e": "Praziquantel 40 mg/kg single dose.",
+"k": "Praziquantel 40 mg/kg",
+"s": "new",
+"d": 1
+},
+{
+"q": "A visitor has fever, urticaria, wheeze and eosinophilia 5 weeks after swimming in Lake Victoria; stool is negative. Management:",
+"o": [
+"Praziquantel alone once",
+"Antibiotics",
+"Prednisolone with praziquantel, repeated after 6–8 weeks",
+"Albendazole",
+"No treatment"
+],
+"a": 2,
+"e": "Katayama fever: praziquantel does not kill immature worms.",
+"k": "repeated after 6–8 weeks",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with schistosomiasis has recurrent fever despite antibiotics. The likely explanation is:",
+"o": [
+"Tuberculosis",
+"Drug-resistant malaria",
+"Lymphoma",
+"Chronic Salmonella bacteraemia sustained by the worms",
+"Katayama fever"
+],
+"a": 3,
+"e": "Fever returns until the worms are treated.",
+"k": "chronic Salmonella bacteraemia",
+"s": "new",
+"d": 3
+},
+{
+"q": "A man with schistosomal portal hypertension has a raised bilirubin and low albumin. This suggests:",
+"o": [
+"Katayama fever",
+"Another cause such as hepatitis B or C",
+"Praziquantel toxicity",
+"Typical schistosomiasis",
+"Pulmonary hypertension"
+],
+"a": 1,
+"e": "Liver cells are spared in pure schistosomiasis.",
+"k": "suggest another cause",
+"s": "new",
+"d": 2
+}
+]

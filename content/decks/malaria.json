@@ -1,0 +1,290 @@
+[
+[
+"Species",
+"Which mosquito transmits malaria?",
+"The female Anopheles mosquito.",
+1
+],
+[
+"Species",
+"Which species causes almost all severe malaria?",
+"P. falciparum.",
+1
+],
+[
+"Species",
+"Why is falciparum parasitaemia heavy?",
+"It infects red cells of all ages.",
+2
+],
+[
+"Species",
+"Which species have dormant liver hypnozoites?",
+"P. vivax and P. ovale.",
+1
+],
+[
+"Species",
+"What is the fever pattern of P. malariae?",
+"Quartan (72 hours).",
+1
+],
+[
+"Species",
+"Which species causes nephrotic syndrome?",
+"P. malariae.",
+2
+],
+[
+"Species",
+"Which red cell type resists vivax?",
+"Duffy-negative red cells.",
+2
+],
+[
+"Terms",
+"What is a malaria relapse?",
+"Return of parasites from liver hypnozoites (vivax, ovale).",
+1
+],
+[
+"Terms",
+"What is recrudescence?",
+"Return of blood-stage parasites that were not cleared.",
+2
+],
+[
+"Terms",
+"Why does transfusion malaria not relapse?",
+"There is no liver stage.",
+2
+],
+[
+"Terms",
+"Name three inherited conditions that protect against malaria.",
+"Sickle cell trait, thalassaemia trait, G6PD deficiency.",
+1
+],
+[
+"Features",
+"What is the incubation period of falciparum malaria?",
+"About 10–14 days.",
+2
+],
+[
+"Features",
+"Which blood count finding is very common in malaria?",
+"Thrombocytopenia.",
+1
+],
+[
+"Features",
+"What does leucocytosis suggest in malaria?",
+"Bacterial co-infection or severe disease (poor sign).",
+2
+],
+[
+"Diagnosis",
+"Which film is most sensitive for detecting parasites?",
+"The thick film.",
+1
+],
+[
+"Diagnosis",
+"What does the thin film show?",
+"The species and parasite percentage.",
+1
+],
+[
+"Diagnosis",
+"Which gametocytes are banana-shaped?",
+"P. falciparum.",
+1
+],
+[
+"Diagnosis",
+"Why can HRP2 RDTs not judge treatment?",
+"They stay positive for weeks after cure.",
+2
+],
+[
+"Diagnosis",
+"What causes false-negative HRP2 RDTs in the Horn of Africa?",
+"Parasites lacking the HRP2 gene.",
+3
+],
+[
+"Diagnosis",
+"How often is a negative film repeated?",
+"Every 12–24 hours, three times.",
+1
+],
+[
+"Severe",
+"What GCS defines impaired consciousness in severe malaria?",
+"Below 11.",
+2
+],
+[
+"Severe",
+"What glucose defines hypoglycaemia in malaria?",
+"Below 40 mg/dL (2.2 mmol/L).",
+2
+],
+[
+"Severe",
+"What parasitaemia defines hyperparasitaemia?",
+"Over 10% of red cells.",
+1
+],
+[
+"Severe",
+"What systolic BP defines shock in severe malaria?",
+"Below 80 mmHg.",
+2
+],
+[
+"Severe",
+"What creatinine defines renal impairment in malaria?",
+"Over 3 mg/dL (265 µmol/L).",
+2
+],
+[
+"Severe",
+"Name three causes of hypoglycaemia in malaria.",
+"Impaired gluconeogenesis, glucose use by parasites, quinine-induced insulin release.",
+2
+],
+[
+"Severe",
+"Is neck stiffness a feature of cerebral malaria?",
+"No.",
+2
+],
+[
+"Severe",
+"What is blackwater fever?",
+"Massive intravascular haemolysis with dark urine and AKI.",
+1
+],
+[
+"Severe",
+"What is algid malaria?",
+"Sudden shock, usually from Gram-negative septicaemia.",
+2
+],
+[
+"Chronic",
+"What are the features of hyper-reactive malarial splenomegaly?",
+"Massive spleen, very high IgM, usually negative film.",
+2
+],
+[
+"Chronic",
+"How is hyper-reactive malarial splenomegaly treated?",
+"Long-term antimalarial prophylaxis.",
+2
+],
+[
+"Uncomplicated",
+"What is the first-line treatment of uncomplicated falciparum malaria?",
+"Artemether–lumefantrine for 3 days (6 doses).",
+1
+],
+[
+"Uncomplicated",
+"Why is artemether–lumefantrine taken with fatty food?",
+"Lumefantrine needs fat for absorption.",
+2
+],
+[
+"Uncomplicated",
+"Why is artemisinin never given alone?",
+"To prevent resistance.",
+1
+],
+[
+"Uncomplicated",
+"What is the primaquine course for vivax?",
+"0.25–0.5 mg/kg daily for 14 days after a G6PD test.",
+2
+],
+[
+"Uncomplicated",
+"Which ACT is used in the first trimester (WHO 2022)?",
+"Artemether–lumefantrine.",
+2
+],
+[
+"Uncomplicated",
+"How is a vomiting patient with malaria treated?",
+"As severe malaria (parenteral artesunate).",
+1
+],
+[
+"Severe treatment",
+"What is the drug of choice for severe malaria?",
+"IV or IM artesunate 2.4 mg/kg at 0, 12, 24 hours, then daily.",
+1
+],
+[
+"Severe treatment",
+"How much does artesunate reduce deaths in adults?",
+"By about a third compared with quinine.",
+2
+],
+[
+"Severe treatment",
+"What is the quinine loading dose?",
+"20 mg/kg over 4 hours in 5% dextrose.",
+2
+],
+[
+"Severe treatment",
+"When is the quinine loading dose omitted?",
+"If quinine or mefloquine was taken in the previous 12–24 hours.",
+3
+],
+[
+"Severe treatment",
+"Name four drugs not to give in cerebral malaria.",
+"Steroids, mannitol, heparin, adrenaline.",
+2
+],
+[
+"Severe treatment",
+"When is haemoglobin checked after artesunate?",
+"At about 7, 14 and 28 days (delayed haemolysis).",
+3
+],
+[
+"Monitoring",
+"When should the film become negative in severe malaria?",
+"By day 3.",
+2
+],
+[
+"Monitoring",
+"Do persisting gametocytes mean treatment failure?",
+"No.",
+2
+],
+[
+"Side effects",
+"What is cinchonism?",
+"Tinnitus, deafness, blurred vision, nausea from quinine.",
+1
+],
+[
+"Side effects",
+"What are the neuropsychiatric risks of mefloquine?",
+"Vivid dreams, depression, psychosis, seizures.",
+2
+],
+[
+"Side effects",
+"Which antimalarial causes itching in Africans?",
+"Chloroquine.",
+2
+]
+]

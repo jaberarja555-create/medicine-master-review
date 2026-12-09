@@ -1,0 +1,188 @@
+[
+[
+"Dengue",
+"Which mosquito spreads dengue?",
+"The day-biting Aedes aegypti.",
+1
+],
+[
+"Dengue",
+"Where does Aedes breed?",
+"Water containers around houses.",
+1
+],
+[
+"Dengue",
+"What raises the risk of severe dengue?",
+"Infection with a second serotype.",
+2
+],
+[
+"Dengue",
+"Why is dengue called \"breakbone fever\"?",
+"Severe muscle and joint pains.",
+1
+],
+[
+"Dengue",
+"What pain behind the eyes is typical?",
+"Retro-orbital pain.",
+1
+],
+[
+"Dengue",
+"When does the critical phase occur?",
+"Days 3–7, as the fever falls.",
+1
+],
+[
+"Dengue",
+"What happens in the critical phase?",
+"Plasma leakage: rising haematocrit, effusions, shock.",
+1
+],
+[
+"Dengue",
+"How long does plasma leakage last?",
+"24–48 hours.",
+2
+],
+[
+"Dengue",
+"What is the risk in the recovery phase?",
+"Fluid overload.",
+2
+],
+[
+"Dengue",
+"Name four warning signs of dengue.",
+"Abdominal pain, persistent vomiting, fluid accumulation, mucosal bleeding, lethargy.",
+1
+],
+[
+"Dengue",
+"Which laboratory warning sign is typical?",
+"Rising haematocrit with a rapid fall in platelets.",
+2
+],
+[
+"Dengue",
+"What ALT or AST defines severe organ involvement?",
+"1000 U/L or more.",
+3
+],
+[
+"Dengue",
+"Which test is used in the first 5 days?",
+"NS1 antigen or PCR.",
+1
+],
+[
+"Dengue",
+"When does dengue IgM become useful?",
+"After day 5.",
+2
+],
+[
+"Dengue",
+"What fluid rate is used for warning signs?",
+"Crystalloid 5–7 mL/kg/h for 1–2 hours, then reduced.",
+2
+],
+[
+"Dengue",
+"What bolus is used in dengue shock?",
+"10–20 mL/kg crystalloid.",
+2
+],
+[
+"Dengue",
+"What does a falling haematocrit with unstable vital signs suggest?",
+"Bleeding.",
+2
+],
+[
+"Dengue",
+"Which drugs are avoided in dengue?",
+"Aspirin, NSAIDs and IM injections.",
+1
+],
+[
+"Dengue",
+"Are platelets given for a low count without bleeding?",
+"No.",
+2
+],
+[
+"Dengue",
+"What urine output is the target?",
+"At least 0.5 mL/kg/h.",
+2
+],
+[
+"Yellow fever",
+"Which mosquito spreads yellow fever?",
+"Aedes.",
+1
+],
+[
+"Yellow fever",
+"What is \"black vomit\"?",
+"Haematemesis in severe yellow fever.",
+2
+],
+[
+"Yellow fever",
+"What happens after the short remission in severe yellow fever?",
+"Jaundice, bleeding and kidney failure.",
+2
+],
+[
+"Yellow fever",
+"How long does one dose of yellow fever vaccine protect?",
+"Lifelong.",
+1
+],
+[
+"Other",
+"What is the main feature of chikungunya?",
+"Severe polyarthritis lasting months.",
+1
+],
+[
+"Other",
+"Which haemorrhagic fever is spread by ticks?",
+"Crimean–Congo haemorrhagic fever.",
+1
+],
+[
+"Other",
+"Which haemorrhagic fever is treated with ribavirin?",
+"Lassa fever.",
+2
+],
+[
+"Other",
+"What are the first actions in a suspected viral haemorrhagic fever?",
+"Isolate, full protective equipment, notify public health, trace contacts.",
+1
+],
+[
+"Other",
+"What organism causes louse-borne relapsing fever?",
+"Borrelia recurrentis.",
+2
+],
+[
+"Other",
+"How is relapsing fever diagnosed?",
+"Spirochaetes on the blood film.",
+1
+],
+[
+"Other",
+"Which reaction follows treatment of relapsing fever?",
+"Jarisch–Herxheimer reaction.",
+2
+]
+]

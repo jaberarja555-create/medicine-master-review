@@ -1,0 +1,92 @@
+[
+{
+"q": "A camel herder has 5 weeks of fever that rises and falls, drenching sweats, low back pain and splenomegaly. The likely diagnosis is:",
+"o": [
+"Malaria",
+"Kala-azar",
+"Typhoid",
+"Tuberculosis",
+"Brucellosis"
+],
+"a": 4,
+"e": "Undulant fever with sweats and spinal pain after animal contact.",
+"k": "Brucellosis (undulant",
+"s": "new",
+"d": 1
+},
+{
+"q": "The treatment of uncomplicated brucellosis in an adult is:",
+"o": [
+"Ciprofloxacin alone",
+"Doxycycline for 2 weeks",
+"Rifampicin alone for 6 weeks",
+"Doxycycline 6 weeks plus streptomycin or gentamicin",
+"Ceftriaxone for 10 days"
+],
+"a": 3,
+"e": "Combination for at least 6 weeks.",
+"k": "Uncomplicated (adults)",
+"s": "new",
+"d": 1
+},
+{
+"q": "A pregnant woman has brucellosis. Treatment:",
+"o": [
+"Doxycycline alone",
+"Rifampicin for 6 weeks",
+"Gentamicin alone",
+"No treatment until delivery",
+"Doxycycline and streptomycin"
+],
+"a": 1,
+"e": "Tetracyclines and aminoglycosides are avoided.",
+"k": "Rifampicin for 6 weeks",
+"s": "new",
+"d": 2
+},
+{
+"q": "The main cause of death in brucellosis is:",
+"o": [
+"Spondylitis",
+"Endocarditis",
+"Neurobrucellosis",
+"Hepatitis",
+"Orchitis"
+],
+"a": 1,
+"e": "Aortic valve endocarditis.",
+"k": "the main cause of death",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with brucellosis has lumbar spondylitis with a paravertebral abscess. Treatment lasts at least:",
+"o": [
+"6 weeks",
+"1 year",
+"12 weeks",
+"5 days",
+"2 weeks"
+],
+"a": 2,
+"e": "Spondylitis needs at least 12 weeks.",
+"k": "at least 12 weeks",
+"s": "new",
+"d": 2
+},
+{
+"q": "Brucella agglutination is negative but suspicion is high. A reason may be:",
+"o": [
+"Prozone (blocking antibodies)",
+"Leucopenia",
+"Malaria",
+"Vaccination",
+"Too much IgM"
+],
+"a": 0,
+"e": "Use ELISA or Coombs antibody test.",
+"k": "blocking antibodies, prozone",
+"s": "new",
+"d": 3
+}
+]

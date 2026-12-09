@@ -1,0 +1,206 @@
+[
+[
+"Cause",
+"What organism causes typhoid fever?",
+"Salmonella Typhi.",
+1
+],
+[
+"Cause",
+"What is the reservoir of S. Typhi?",
+"Humans only.",
+1
+],
+[
+"Cause",
+"Why does reduced gastric acid raise the risk?",
+"Acid normally kills the ingested bacteria.",
+2
+],
+[
+"Cause",
+"What is the incubation period of typhoid?",
+"10–14 days.",
+1
+],
+[
+"Cause",
+"Which part of the bowel ulcerates in typhoid?",
+"Peyer's patches of the terminal ileum.",
+1
+],
+[
+"Cause",
+"Where do chronic carriers harbour the bacteria?",
+"The gallbladder.",
+1
+],
+[
+"Features",
+"What fever pattern appears in week 1?",
+"Gradually rising (step-ladder) fever.",
+1
+],
+[
+"Features",
+"What is relative bradycardia?",
+"A pulse slower than expected for the fever.",
+1
+],
+[
+"Features",
+"Where do rose spots appear?",
+"Upper abdomen and lower chest.",
+1
+],
+[
+"Features",
+"Is constipation or diarrhoea more common early?",
+"Constipation; \"pea-soup\" diarrhoea may follow.",
+2
+],
+[
+"Features",
+"In which week do bleeding and perforation occur?",
+"Week 3.",
+1
+],
+[
+"Features",
+"What is the \"typhoid state\"?",
+"Toxic delirium in week 3.",
+2
+],
+[
+"Complications",
+"What are the signs of typhoid perforation?",
+"Sudden pain, fall in temperature and BP, tachycardia, peritonitis.",
+1
+],
+[
+"Complications",
+"Which bone infection is linked with sickle cell disease?",
+"Salmonella osteomyelitis.",
+1
+],
+[
+"Complications",
+"How often does typhoid relapse?",
+"About 10%, 1–3 weeks after treatment.",
+2
+],
+[
+"Complications",
+"What defines a chronic carrier?",
+"Excretion for over 1 year.",
+2
+],
+[
+"Complications",
+"Name the main causes of death in typhoid.",
+"Toxaemia, perforation and bleeding, myocarditis.",
+2
+],
+[
+"Diagnosis",
+"What is the standard diagnostic test?",
+"Blood culture in the first week.",
+1
+],
+[
+"Diagnosis",
+"What is the sensitivity of blood culture in week 1?",
+"About 60–80%.",
+2
+],
+[
+"Diagnosis",
+"What is the most sensitive test?",
+"Bone marrow culture (about 90%).",
+1
+],
+[
+"Diagnosis",
+"When do stool and urine cultures become positive?",
+"From the second or third week.",
+2
+],
+[
+"Diagnosis",
+"What is the typical white cell count?",
+"Normal or low, with absent eosinophils.",
+2
+],
+[
+"Diagnosis",
+"What Widal result is meaningful?",
+"A fourfold rising titre in paired samples.",
+1
+],
+[
+"Diagnosis",
+"Name three causes of a false-positive Widal test.",
+"Vaccination, past infection, malaria and other fevers.",
+2
+],
+[
+"Treatment",
+"What is the oral treatment of uncomplicated typhoid?",
+"Azithromycin 1 g day 1, then 500 mg daily for 7 days.",
+1
+],
+[
+"Treatment",
+"When is ciprofloxacin used?",
+"Only if the isolate is sensitive.",
+2
+],
+[
+"Treatment",
+"What is given for severe or complicated typhoid?",
+"Ceftriaxone 2 g IV daily for 10–14 days.",
+1
+],
+[
+"Treatment",
+"Which antibiotic is used for extensively drug-resistant strains?",
+"Meropenem.",
+2
+],
+[
+"Treatment",
+"When is dexamethasone given in typhoid?",
+"Severe typhoid with delirium or shock.",
+2
+],
+[
+"Treatment",
+"Why is chloramphenicol not recommended?",
+"Aplastic anaemia and more relapses and carriers.",
+2
+],
+[
+"Treatment",
+"How is the chronic carrier treated?",
+"Ciprofloxacin 750 mg twice daily for 4 weeks; cholecystectomy if gallstones and failure.",
+3
+],
+[
+"Treatment",
+"Which typhoid vaccine does WHO prefer?",
+"Typhoid conjugate vaccine (one dose from 6 months).",
+2
+],
+[
+"Monitoring",
+"How long can fever take to settle on effective treatment?",
+"4–7 days.",
+2
+],
+[
+"Monitoring",
+"What is checked daily during treatment?",
+"The abdomen for perforation.",
+1
+]
+]

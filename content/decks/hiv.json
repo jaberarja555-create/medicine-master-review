@@ -1,0 +1,248 @@
+[
+[
+"Virology",
+"Which cells does HIV infect?",
+"CD4 T lymphocytes.",
+1
+],
+[
+"Virology",
+"Which HIV type is resistant to efavirenz and nevirapine?",
+"HIV-2.",
+2
+],
+[
+"Virology",
+"Which protein binds CD4?",
+"gp120.",
+2
+],
+[
+"Virology",
+"What is the commonest route of HIV transmission?",
+"Sexual.",
+1
+],
+[
+"Virology",
+"What is the risk of HIV after a needlestick?",
+"About 0.3%.",
+2
+],
+[
+"Stages",
+"When does seroconversion illness occur?",
+"2–6 weeks after exposure.",
+1
+],
+[
+"Stages",
+"Name three features of seroconversion illness.",
+"Fever, sore throat, rash, lymphadenopathy, mouth ulcers.",
+1
+],
+[
+"Stages",
+"Name four stage 4 (AIDS-defining) conditions.",
+"PCP, oesophageal candidiasis, cryptococcal meningitis, toxoplasmosis, Kaposi.",
+1
+],
+[
+"Stages",
+"What defines advanced HIV disease?",
+"CD4 below 200 or clinical stage 3–4.",
+2
+],
+[
+"Diagnosis",
+"How many reactive rapid tests make a diagnosis (WHO)?",
+"Three consecutive reactive tests.",
+2
+],
+[
+"Diagnosis",
+"How is HIV diagnosed in infants under 18 months?",
+"Nucleic acid test (PCR).",
+1
+],
+[
+"Diagnosis",
+"What does a 4th-generation test detect?",
+"p24 antigen and antibody.",
+2
+],
+[
+"Diagnosis",
+"What measures treatment success?",
+"Viral load.",
+1
+],
+[
+"OIs",
+"What is the commonest opportunistic infection in Africa?",
+"Tuberculosis.",
+1
+],
+[
+"OIs",
+"Below which CD4 does PCP occur?",
+"Below 200.",
+1
+],
+[
+"OIs",
+"Below which CD4 do cryptococcus and toxoplasmosis occur?",
+"Below 100.",
+2
+],
+[
+"OIs",
+"Below which CD4 does CMV retinitis occur?",
+"Below 50.",
+2
+],
+[
+"OIs",
+"What is the sign of PCP on exercise?",
+"Oxygen saturation falls.",
+2
+],
+[
+"OIs",
+"What is the treatment of PCP?",
+"High-dose co-trimoxazole for 21 days; steroids if PaO₂ below 70 mmHg.",
+1
+],
+[
+"OIs",
+"What is the WHO 2022 treatment for cryptococcal meningitis?",
+"Single-dose liposomal amphotericin with flucytosine and fluconazole.",
+3
+],
+[
+"OIs",
+"Why are repeated LPs done in cryptococcal meningitis?",
+"To lower raised intracranial pressure.",
+2
+],
+[
+"OIs",
+"What does toxoplasmosis look like on CT?",
+"Multiple ring-enhancing lesions.",
+1
+],
+[
+"OIs",
+"What is the treatment of cerebral toxoplasmosis?",
+"Sulfadiazine, pyrimethamine and folinic acid.",
+2
+],
+[
+"OIs",
+"What is the fundus appearance of CMV retinitis?",
+"\"Pizza-pie\" haemorrhages and exudates.",
+2
+],
+[
+"OIs",
+"Which virus causes Kaposi sarcoma?",
+"HHV-8.",
+1
+],
+[
+"ART",
+"When is ART started?",
+"For everyone, ideally the same day or within 7 days.",
+1
+],
+[
+"ART",
+"What is TLD?",
+"Tenofovir + lamivudine + dolutegravir.",
+1
+],
+[
+"ART",
+"Which drug causes Fanconi syndrome?",
+"Tenofovir disoproxil.",
+2
+],
+[
+"ART",
+"Which ARV causes vivid dreams?",
+"Efavirenz.",
+1
+],
+[
+"ART",
+"Which ARV causes anaemia?",
+"Zidovudine.",
+1
+],
+[
+"ART",
+"What must be tested before abacavir?",
+"HLA-B*5701.",
+2
+],
+[
+"ART",
+"When is ART delayed in cryptococcal meningitis?",
+"4–6 weeks.",
+2
+],
+[
+"Monitoring",
+"When is viral load checked?",
+"At 6 and 12 months, then yearly.",
+1
+],
+[
+"Monitoring",
+"What viral load is undetectable?",
+"Below 50 copies/mL.",
+1
+],
+[
+"Monitoring",
+"What defines treatment failure?",
+"Viral load 1000 or more twice, 3 months apart, after adherence support.",
+2
+],
+[
+"Monitoring",
+"What is IRIS?",
+"Worsening of an infection 2–8 weeks after ART as immunity recovers.",
+2
+],
+[
+"Prophylaxis",
+"Who gets co-trimoxazole prophylaxis?",
+"CD4 350 or below or stage 3–4.",
+1
+],
+[
+"Prophylaxis",
+"How is a positive cryptococcal antigen without meningitis treated?",
+"Pre-emptive fluconazole.",
+2
+],
+[
+"Prophylaxis",
+"How much does PMTCT reduce transmission?",
+"From about 30% to under 2%.",
+2
+],
+[
+"Prophylaxis",
+"When should PEP be started?",
+"Within 72 hours (ideally 2), for 28 days.",
+1
+],
+[
+"Prophylaxis",
+"What is first aid after a needlestick?",
+"Wash with soap and water, let it bleed; do not squeeze or scrub.",
+2
+]
+]

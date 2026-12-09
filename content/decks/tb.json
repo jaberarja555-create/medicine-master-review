@@ -1,0 +1,266 @@
+[
+[
+"Pathogenesis",
+"What is the organism of tuberculosis?",
+"Mycobacterium tuberculosis, an acid-fast bacillus.",
+1
+],
+[
+"Pathogenesis",
+"What proportion of infected people develop TB disease?",
+"About 5–10%.",
+1
+],
+[
+"Pathogenesis",
+"Name four risk factors for TB disease.",
+"HIV, diabetes, malnutrition, silicosis, steroids, anti-TNF.",
+1
+],
+[
+"Pathogenesis",
+"What is the Ghon complex?",
+"Subpleural Ghon focus plus enlarged hilar nodes.",
+1
+],
+[
+"Pathogenesis",
+"Why does post-primary TB favour the upper lobes?",
+"Oxygen tension is highest there.",
+2
+],
+[
+"Pathogenesis",
+"What does miliary TB look like on chest X-ray?",
+"Fine 1–2 mm nodules.",
+1
+],
+[
+"Pathogenesis",
+"What eye sign is seen in miliary TB?",
+"Choroid tubercles.",
+2
+],
+[
+"Pathogenesis",
+"What is cryptic miliary TB?",
+"Fever and weight loss in the elderly with a normal chest X-ray.",
+3
+],
+[
+"Features",
+"How long must a cough last to suspect TB?",
+"2 weeks or more.",
+1
+],
+[
+"Features",
+"What is the commonest site of extrapulmonary TB?",
+"Lymph nodes.",
+1
+],
+[
+"Features",
+"What does clubbing suggest in a TB patient?",
+"A complication (empyema, bronchiectasis) or another diagnosis.",
+2
+],
+[
+"Investigations",
+"What is the WHO-recommended initial TB test?",
+"Xpert MTB/RIF Ultra.",
+1
+],
+[
+"Investigations",
+"Which resistance does Xpert detect?",
+"Rifampicin resistance.",
+1
+],
+[
+"Investigations",
+"Which stain shows acid-fast bacilli?",
+"Ziehl–Neelsen (or auramine).",
+1
+],
+[
+"Investigations",
+"How long does solid culture take?",
+"6–8 weeks (Löwenstein–Jensen).",
+2
+],
+[
+"Investigations",
+"When is urine LF-LAM used?",
+"HIV with serious illness or CD4 below 200.",
+2
+],
+[
+"Investigations",
+"What ADA level suggests tuberculous pleurisy?",
+"Over 40 U/L.",
+2
+],
+[
+"Investigations",
+"Which test gives the highest yield in pleural TB?",
+"Pleural biopsy.",
+2
+],
+[
+"Investigations",
+"Do tuberculin and IGRA tests show active disease?",
+"No; they show infection.",
+1
+],
+[
+"Investigations",
+"Why is the tuberculin test falsely positive?",
+"BCG and other mycobacteria.",
+2
+],
+[
+"Classification",
+"What is MDR-TB?",
+"Resistance to at least isoniazid and rifampicin.",
+1
+],
+[
+"Classification",
+"What is pre-XDR TB?",
+"MDR plus fluoroquinolone resistance.",
+2
+],
+[
+"Classification",
+"What is loss to follow-up?",
+"Treatment interrupted for 2 months or more.",
+2
+],
+[
+"Treatment",
+"What is the standard regimen for new TB?",
+"2HRZE / 4HR (6 months).",
+1
+],
+[
+"Treatment",
+"Which drug is the most powerful early bactericidal?",
+"Isoniazid.",
+2
+],
+[
+"Treatment",
+"Which drugs are the sterilising drugs?",
+"Rifampicin and pyrazinamide.",
+2
+],
+[
+"Treatment",
+"What is the 4-month TB regimen?",
+"Rifapentine, isoniazid, pyrazinamide, moxifloxacin (age 12+).",
+3
+],
+[
+"Treatment",
+"How long is bone and joint TB treated?",
+"9–12 months.",
+2
+],
+[
+"Treatment",
+"What is BPaLM?",
+"Bedaquiline, pretomanid, linezolid, moxifloxacin for 6 months (MDR-TB).",
+2
+],
+[
+"Treatment",
+"What is the pyridoxine dose with isoniazid?",
+"10–25 mg daily.",
+2
+],
+[
+"Side effects",
+"Which TB drug colours urine orange?",
+"Rifampicin.",
+1
+],
+[
+"Side effects",
+"Which TB drug is the most hepatotoxic?",
+"Pyrazinamide.",
+1
+],
+[
+"Side effects",
+"Which TB drug causes optic neuritis?",
+"Ethambutol.",
+1
+],
+[
+"Side effects",
+"Which TB drug causes gout?",
+"Pyrazinamide.",
+1
+],
+[
+"Side effects",
+"Which TB drug is contraindicated in pregnancy?",
+"Streptomycin.",
+1
+],
+[
+"Side effects",
+"Which TB drug causes drug-induced lupus?",
+"Isoniazid.",
+2
+],
+[
+"Side effects",
+"Which drugs does rifampicin make less effective?",
+"Pill, warfarin, steroids, oral hypoglycaemics, ARVs.",
+2
+],
+[
+"Monitoring",
+"When is sputum checked during treatment?",
+"End of month 2, month 5 and end of treatment.",
+1
+],
+[
+"Monitoring",
+"What does a positive smear at 2 months call for?",
+"Rapid resistance test and culture.",
+2
+],
+[
+"Monitoring",
+"What defines treatment failure?",
+"Smear or culture positive at month 5 or later.",
+2
+],
+[
+"Hepatitis",
+"When are TB drugs stopped for hepatitis?",
+"ALT over 3× with symptoms/jaundice, or over 5× without.",
+2
+],
+[
+"Hepatitis",
+"In what order are drugs reintroduced after hepatitis?",
+"Rifampicin, then isoniazid a week later.",
+3
+],
+[
+"TB-HIV",
+"When is ART started in TB?",
+"Within 2 weeks of TB treatment (4–8 weeks in TB meningitis).",
+2
+],
+[
+"TB-HIV",
+"What dolutegravir dose is used with rifampicin?",
+"50 mg twice daily.",
+2
+]
+]

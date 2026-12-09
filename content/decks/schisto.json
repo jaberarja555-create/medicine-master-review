@@ -1,0 +1,194 @@
+[
+[
+"Biology",
+"Which species of schistosome damages the gut and liver?",
+"S. mansoni.",
+1
+],
+[
+"Biology",
+"Which species damages the bladder?",
+"S. haematobium.",
+1
+],
+[
+"Biology",
+"Where is the spine on the S. mansoni egg?",
+"Lateral.",
+1
+],
+[
+"Biology",
+"Where is the spine on the S. haematobium egg?",
+"Terminal.",
+1
+],
+[
+"Biology",
+"Which snail hosts S. mansoni?",
+"Biomphalaria.",
+2
+],
+[
+"Biology",
+"Which snail hosts S. haematobium?",
+"Bulinus.",
+2
+],
+[
+"Biology",
+"What is the infective stage that penetrates the skin?",
+"The cercaria.",
+1
+],
+[
+"Biology",
+"Why does worm load depend on repeated exposure?",
+"Worms do not multiply inside the body.",
+2
+],
+[
+"Biology",
+"What causes the disease in schistosomiasis?",
+"Granulomas and fibrosis around trapped eggs.",
+1
+],
+[
+"Stages",
+"What is swimmer's itch?",
+"Itchy papules at the site of cercarial penetration.",
+1
+],
+[
+"Stages",
+"What is Katayama fever?",
+"Acute schistosomiasis: fever, urticaria, cough, eosinophilia 2–8 weeks after exposure.",
+1
+],
+[
+"Stages",
+"How is Katayama fever diagnosed?",
+"Serology (eggs not yet found).",
+2
+],
+[
+"Stages",
+"What type of fibrosis occurs in the liver?",
+"Periportal (pipe-stem, Symmers') fibrosis.",
+1
+],
+[
+"Stages",
+"What type of portal hypertension occurs?",
+"Presinusoidal.",
+2
+],
+[
+"Stages",
+"Why are ascites and jaundice late in hepatosplenic schistosomiasis?",
+"Liver cells are spared.",
+2
+],
+[
+"Stages",
+"Which lobe of the liver is enlarged?",
+"The left lobe.",
+2
+],
+[
+"Stages",
+"How does schistosomal pulmonary hypertension arise?",
+"Eggs pass through portosystemic shunts to the lungs.",
+3
+],
+[
+"Stages",
+"What is the typical haematuria in haematobium?",
+"Terminal haematuria.",
+1
+],
+[
+"Stages",
+"Which bladder cancer follows S. haematobium?",
+"Squamous cell carcinoma.",
+1
+],
+[
+"Stages",
+"What spinal lesion does schistosomiasis cause?",
+"Transverse myelitis of the conus.",
+2
+],
+[
+"Key points",
+"What do abnormal liver tests suggest in schistosomal portal hypertension?",
+"Another cause: hepatitis B or C, ischaemia, malnutrition.",
+2
+],
+[
+"Key points",
+"What causes recurrent fever in schistosomiasis?",
+"Chronic Salmonella bacteraemia (salmonellae live on the worms).",
+3
+],
+[
+"Investigations",
+"When is urine collected for haematobium eggs?",
+"Midday (highest egg output).",
+2
+],
+[
+"Investigations",
+"What test is used when stools are negative?",
+"A rectal snip.",
+2
+],
+[
+"Investigations",
+"Which antigen tests show active worms?",
+"Circulating anodic and cathodic antigens (CAA, CCA).",
+3
+],
+[
+"Investigations",
+"What does ultrasound show in mansoni?",
+"Periportal fibrosis, splenomegaly, collaterals.",
+1
+],
+[
+"Treatment",
+"What is the dose of praziquantel?",
+"40 mg/kg as a single dose (or two doses in one day).",
+1
+],
+[
+"Treatment",
+"Why is praziquantel repeated in acute schistosomiasis?",
+"It does not kill immature worms.",
+2
+],
+[
+"Treatment",
+"What is added to praziquantel in Katayama fever?",
+"Prednisolone.",
+2
+],
+[
+"Treatment",
+"Why do these patients tolerate variceal bleeding better than cirrhotics?",
+"Liver function is preserved.",
+2
+],
+[
+"Treatment",
+"What is the test of cure?",
+"No viable eggs 3 months after treatment.",
+2
+],
+[
+"Treatment",
+"Does advanced periportal fibrosis regress with treatment?",
+"No; early fibrosis and polyps do.",
+2
+]
+]

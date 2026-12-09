@@ -1,0 +1,77 @@
+[
+{
+"q": "A stable man has had fever of 38.6 °C for 5 weeks; initial tests are normal. The best next step is:",
+"o": [
+"Repeat history and examination and stepwise tests before treatment",
+"Steroids",
+"Empirical anti-TB drugs",
+"Empirical ceftriaxone",
+"Discharge"
+],
+"a": 0,
+"e": "Blind treatment hides the diagnosis.",
+"k": "avoid blind antibiotics",
+"s": "new",
+"d": 1
+},
+{
+"q": "Pyrexia of unknown origin requires fever for more than:",
+"o": [
+"6 months",
+"3 weeks",
+"1 week",
+"3 months",
+"3 days"
+],
+"a": 1,
+"e": "Over 38.3 °C for more than 3 weeks.",
+"k": "more than 3 weeks",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with PUO has pancytopenia and splenomegaly; blood cultures are negative. The most useful single test is:",
+"o": [
+"Chest X-ray",
+"Urine culture",
+"Bone marrow aspirate and culture",
+"ANA",
+"Widal test"
+],
+"a": 2,
+"e": "Marrow shows leishmaniasis, TB, brucella, typhoid, lymphoma or leukaemia.",
+"k": "bone marrow aspirate and culture",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 72-year-old woman has PUO, headache, jaw pain on chewing and ESR 105 mm/h. The diagnostic test is:",
+"o": [
+"Lumbar puncture",
+"Blood culture",
+"Temporal artery biopsy",
+"Bone marrow",
+"rK39"
+],
+"a": 2,
+"e": "Giant cell arteritis in the elderly.",
+"k": "temporal artery biopsy",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which is the commonest cause group of PUO in Sudan?",
+"o": [
+"Drug fever",
+"Factitious fever",
+"Malignancy",
+"Connective tissue disease",
+"Infections"
+],
+"a": 4,
+"e": "TB, kala-azar, brucellosis and abscesses lead.",
+"k": "most cases are infections",
+"s": "new",
+"d": 1
+}
+]

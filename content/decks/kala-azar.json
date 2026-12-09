@@ -1,0 +1,224 @@
+[
+[
+"Parasite",
+"What organism causes visceral leishmaniasis in Sudan?",
+"Leishmania donovani.",
+1
+],
+[
+"Parasite",
+"What is the vector of kala-azar in Sudan?",
+"The sandfly Phlebotomus orientalis.",
+1
+],
+[
+"Parasite",
+"Which form of Leishmania lives inside human macrophages?",
+"The amastigote (Leishman–Donovan body).",
+1
+],
+[
+"Parasite",
+"Which form lives in the sandfly gut and in culture?",
+"The flagellated promastigote.",
+2
+],
+[
+"Parasite",
+"Where does the Sudanese sandfly breed?",
+"Cracked black-cotton soil and acacia woodland.",
+2
+],
+[
+"Parasite",
+"What is the main reservoir in East Africa?",
+"Humans (PKDL patients are an important source).",
+2
+],
+[
+"Parasite",
+"Which parts of Sudan are main foci?",
+"Gedaref, Sennar, Blue Nile and Kassala.",
+1
+],
+[
+"Features",
+"What is the usual incubation period of kala-azar?",
+"2–6 months.",
+2
+],
+[
+"Features",
+"What is the typical spleen in kala-azar?",
+"Progressive, massive, soft and non-tender.",
+1
+],
+[
+"Features",
+"Which lymph nodes are characteristic in Sudanese kala-azar?",
+"Epitrochlear nodes.",
+2
+],
+[
+"Features",
+"What does \"kala-azar\" mean?",
+"Black fever (darkening of the skin).",
+1
+],
+[
+"Features",
+"How does the patient often look despite fever?",
+"Surprisingly well, with a good appetite.",
+2
+],
+[
+"Features",
+"What is the commonest cause of death in kala-azar?",
+"Secondary bacterial infection.",
+1
+],
+[
+"Features",
+"Which test is offered to every patient with kala-azar?",
+"An HIV test.",
+1
+],
+[
+"Investigations",
+"What does the full blood count show?",
+"Pancytopenia.",
+1
+],
+[
+"Investigations",
+"What does a raised white cell count suggest in kala-azar?",
+"Secondary infection.",
+2
+],
+[
+"Investigations",
+"What is the typical ESR?",
+"Often over 100 mm/h.",
+1
+],
+[
+"Investigations",
+"What happens to the albumin–globulin ratio?",
+"It is reversed (high globulin, low albumin).",
+2
+],
+[
+"Investigations",
+"What is the standard field test?",
+"The rK39 rapid antibody test.",
+1
+],
+[
+"Investigations",
+"Why can rK39 not diagnose relapse?",
+"It stays positive for years after cure.",
+2
+],
+[
+"Investigations",
+"Which aspirate is the most sensitive?",
+"Splenic aspirate (over 95%).",
+1
+],
+[
+"Investigations",
+"What is the sensitivity of a bone marrow aspirate?",
+"About 70–80%.",
+2
+],
+[
+"Investigations",
+"What is the leishmanin test result during active kala-azar?",
+"Negative.",
+2
+],
+[
+"Investigations",
+"When does the leishmanin test turn positive?",
+"3–6 months after cure.",
+3
+],
+[
+"Treatment",
+"What is the first-line treatment of primary kala-azar in East Africa?",
+"SSG 20 mg/kg plus paromomycin 15 mg/kg for 17 days.",
+1
+],
+[
+"Treatment",
+"What newer combination avoids antimony (WHO 2022)?",
+"Paromomycin plus miltefosine for 14 days.",
+2
+],
+[
+"Treatment",
+"Name four indications for liposomal amphotericin B.",
+"Pregnancy, severe disease, age over 45–50, HIV, relapse.",
+2
+],
+[
+"Treatment",
+"What is the total dose of liposomal amphotericin B?",
+"About 30 mg/kg in divided doses.",
+3
+],
+[
+"Side effects",
+"What is the main danger of SSG?",
+"Cardiotoxicity (QT prolongation, arrhythmia, sudden death).",
+1
+],
+[
+"Side effects",
+"Name two other side effects of SSG.",
+"Pancreatitis, hepatitis, kidney injury.",
+2
+],
+[
+"Side effects",
+"Which is the only oral antileishmanial drug?",
+"Miltefosine.",
+1
+],
+[
+"Side effects",
+"Why must women use contraception with miltefosine?",
+"It is teratogenic (during and 5 months after).",
+2
+],
+[
+"Side effects",
+"What are the side effects of paromomycin?",
+"Ototoxicity and nephrotoxicity.",
+2
+],
+[
+"Side effects",
+"At what QTc is SSG stopped?",
+"Over 500 ms.",
+3
+],
+[
+"Monitoring",
+"When does fever settle with treatment?",
+"Within 5–7 days.",
+2
+],
+[
+"Monitoring",
+"When is definitive cure declared?",
+"No relapse 6 months after treatment.",
+2
+],
+[
+"Monitoring",
+"What should be sought in relapse?",
+"HIV and malnutrition.",
+2
+]
+]

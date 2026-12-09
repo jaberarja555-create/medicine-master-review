@@ -1,0 +1,137 @@
+[
+{
+"q": "A man has cough for 5 weeks, night sweats and weight loss. The first test (WHO) is:",
+"o": [
+"Bronchoscopy",
+"Xpert MTB/RIF Ultra on sputum",
+"Tuberculin test",
+"CT chest",
+"IGRA"
+],
+"a": 1,
+"e": "Rapid molecular test detects TB and rifampicin resistance within 2 hours.",
+"k": "Xpert MTB/RIF Ultra",
+"s": "new",
+"d": 1
+},
+{
+"q": "A new smear-positive TB patient is treated. The regimen is:",
+"o": [
+"2HRZES/1HRZE/5HRE",
+"Isoniazid alone",
+"9 months HR",
+"BPaLM",
+"2HRZE/4HR"
+],
+"a": 4,
+"e": "Standard 6-month regimen for new patients.",
+"k": "2HRZE / 4HR",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient on TB treatment reports blurred vision and red–green colour confusion. The drug is:",
+"o": [
+"Isoniazid",
+"Rifampicin",
+"Pyrazinamide",
+"Ethambutol",
+"Streptomycin"
+],
+"a": 3,
+"e": "Ethambutol optic neuritis.",
+"k": "Optic neuritis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman starts rifampicin and is on the combined pill. Advice:",
+"o": [
+"Double the pill",
+"Stop rifampicin",
+"No change",
+"Use a copper coil or injection",
+"Add a progestogen pill"
+],
+"a": 3,
+"e": "Rifampicin induces enzymes and reduces pill effectiveness.",
+"k": "copper coil or injection",
+"s": "new",
+"d": 2
+},
+{
+"q": "A TB patient develops jaundice at week 3; ALT 6 times normal. The correct action is:",
+"o": [
+"Add steroids",
+"Double isoniazid",
+"Continue all drugs",
+"Stop all hepatotoxic drugs",
+"Stop only ethambutol"
+],
+"a": 3,
+"e": "Stop hepatotoxic drugs, then reintroduce one at a time.",
+"k": "Drug-induced hepatitis",
+"s": "new",
+"d": 2
+},
+{
+"q": "A pleural effusion is a straw-coloured lymphocytic exudate with ADA 75 U/L; smear negative. The diagnosis is:",
+"o": [
+"Parapneumonic effusion",
+"Malignant effusion",
+"Empyema",
+"Heart failure",
+"Tuberculous pleurisy"
+],
+"a": 4,
+"e": "High ADA with lymphocytic exudate.",
+"k": "high adenosine deaminase",
+"s": "new",
+"d": 1
+},
+{
+"q": "A TB patient's sputum smear is still positive at the end of month 2. The next step is:",
+"o": [
+"Continue unchanged",
+"Stop treatment",
+"Xpert and culture for resistance",
+"Add streptomycin",
+"Start MDR treatment immediately"
+],
+"a": 2,
+"e": "A positive smear at 2 months needs a resistance test.",
+"k": "rapid resistance test (Xpert) and culture",
+"s": "new",
+"d": 2
+},
+{
+"q": "An HIV patient with newly diagnosed pulmonary TB (not meningitis). When should ART start?",
+"o": [
+"Before TB drugs",
+"Within 2 weeks of TB treatment",
+"Never",
+"After 6 months",
+"After TB treatment ends"
+],
+"a": 1,
+"e": "TB treatment first, then ART within 2 weeks.",
+"k": "within 2 weeks",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which TB patient category is resistant to isoniazid and rifampicin plus a fluoroquinolone?",
+"o": [
+"MDR-TB",
+"XDR-TB",
+"RR-TB",
+"Pre-XDR TB",
+"Mono-resistant TB"
+],
+"a": 3,
+"e": "WHO 2021: pre-XDR = MDR plus fluoroquinolone.",
+"k": "pre-XDR",
+"s": "new",
+"d": 3
+}
+]

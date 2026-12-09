@@ -1,0 +1,137 @@
+[
+{
+"q": "A man from Darfur has fever and a positive falciparum film; he is alert and eating. Treatment:",
+"o": [
+"Primaquine alone",
+"IV quinine",
+"Chloroquine",
+"IV artesunate",
+"Artemether–lumefantrine for 3 days"
+],
+"a": 4,
+"e": "Uncomplicated falciparum: oral ACT for 3 days.",
+"k": "Artemether–lumefantrine",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman with falciparum malaria has GCS 9 and glucose 90 mg/dL. The drug of choice is:",
+"o": [
+"Mefloquine",
+"IV artesunate",
+"Dexamethasone",
+"IV quinine",
+"Oral ACT"
+],
+"a": 1,
+"e": "Cerebral malaria = severe malaria: parenteral artesunate.",
+"k": "Artesunate (drug of choice)",
+"s": "new",
+"d": 1
+},
+{
+"q": "A comatose patient with malaria suddenly has a seizure. The first check is:",
+"o": [
+"Sodium",
+"Lumbar puncture",
+"Blood glucose",
+"Calcium",
+"CT brain"
+],
+"a": 2,
+"e": "Hypoglycaemia is common and easily missed in severe malaria.",
+"k": "check the glucose in every severe case",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient treated for vivax malaria returns with vivax 4 months later despite good adherence. The likely reason is:",
+"o": [
+"Recrudescence",
+"Wrong diagnosis",
+"Relapse from hypnozoites (no primaquine given)",
+"Reinfection only",
+"Drug-resistant falciparum"
+],
+"a": 2,
+"e": "Relapses come from liver hypnozoites; primaquine prevents them.",
+"k": "Relapse",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with severe malaria on IV quinine becomes sweaty and drowsy. The likely cause is:",
+"o": [
+"Hyponatraemia",
+"Cinchonism",
+"Stroke",
+"Cerebral malaria progression",
+"Quinine-induced hypoglycaemia"
+],
+"a": 4,
+"e": "Quinine stimulates insulin release; check glucose often.",
+"k": "quinine-induced insulin release",
+"s": "new",
+"d": 2
+},
+{
+"q": "Before giving primaquine 14 days for P. ovale, test:",
+"o": [
+"Creatinine",
+"Pregnancy only",
+"Hb electrophoresis",
+"G6PD",
+"Liver function"
+],
+"a": 3,
+"e": "Primaquine causes haemolysis in G6PD deficiency.",
+"k": "after a G6PD test",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which finding is NOT a WHO criterion for severe malaria?",
+"o": [
+"Temperature 40 °C",
+"Bicarbonate 12 mmol/L",
+"Glucose 35 mg/dL",
+"Systolic BP 75 mmHg",
+"Hyperparasitaemia over 10%"
+],
+"a": 0,
+"e": "High fever alone is not a severity criterion.",
+"k": "Severe malaria (WHO criteria)",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with severe malaria improves after 30 hours of IV artesunate and can swallow. The next step is:",
+"o": [
+"Oral quinine for 7 days",
+"Stop treatment",
+"Give primaquine alone",
+"Switch to a full 3-day oral ACT",
+"Continue IV for 7 days"
+],
+"a": 3,
+"e": "After at least 24 hours of artesunate, complete with a 3-day ACT.",
+"k": "then a full 3-day ACT",
+"s": "new",
+"d": 2
+},
+{
+"q": "A man with massive splenomegaly, very high IgM and a negative malaria film lives in an endemic village. Treatment:",
+"o": [
+"Long-term antimalarial prophylaxis",
+"Antimonials",
+"Imatinib",
+"Steroids",
+"Splenectomy"
+],
+"a": 0,
+"e": "Hyper-reactive malarial splenomegaly shrinks on prophylaxis.",
+"k": "Hyper-reactive malarial splenomegaly",
+"s": "new",
+"d": 3
+}
+]

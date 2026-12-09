@@ -1,0 +1,92 @@
+[
+{
+"q": "A farmer from Gedaref has 3 months of fever, massive soft splenomegaly, epitrochlear nodes and pancytopenia. The best first test is:",
+"o": [
+"CT abdomen",
+"rK39 rapid test",
+"Blood film for malaria",
+"Bone marrow biopsy",
+"Leishmanin skin test"
+],
+"a": 1,
+"e": "rK39 is the standard field test with compatible features.",
+"k": "rK39 rapid test",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which aspirate gives the highest yield of Leishman–Donovan bodies?",
+"o": [
+"Bone marrow",
+"Liver",
+"Peripheral blood",
+"Splenic",
+"Lymph node"
+],
+"a": 3,
+"e": "Splenic aspirate over 95%, needs adequate platelets and clotting.",
+"k": "splenic aspirate is the most sensitive",
+"s": "new",
+"d": 1
+},
+{
+"q": "A pregnant woman has confirmed kala-azar. Treatment:",
+"o": [
+"SSG plus paromomycin",
+"Miltefosine",
+"Liposomal amphotericin B",
+"Defer until delivery",
+"Paromomycin alone"
+],
+"a": 2,
+"e": "Miltefosine is teratogenic; antimony is avoided; liposomal amphotericin is used.",
+"k": "Liposomal amphotericin B",
+"s": "new",
+"d": 1
+},
+{
+"q": "During SSG treatment a patient's QTc rises to 520 ms. The correct action is:",
+"o": [
+"Stop SSG and change to liposomal amphotericin B",
+"Add amiodarone",
+"Halve the dose",
+"Continue",
+"Add miltefosine"
+],
+"a": 0,
+"e": "Stop for QTc over 500 ms, arrhythmia or pancreatitis.",
+"k": "stop for a QTc over 500 ms",
+"s": "new",
+"d": 2
+},
+{
+"q": "A treated kala-azar patient returns with fever 4 months later. rK39 is positive. The correct statement is:",
+"o": [
+"Leishmanin test proves relapse",
+"Treat as malaria",
+"No relapse is possible",
+"rK39 stays positive for years; aspirate to confirm",
+"rK39 proves relapse"
+],
+"a": 3,
+"e": "Relapse needs parasitological diagnosis.",
+"k": "cannot diagnose relapse",
+"s": "new",
+"d": 2
+},
+{
+"q": "The leishmanin skin test during active visceral leishmaniasis is:",
+"o": [
+"Strongly positive",
+"Positive only with HIV",
+"Not affected",
+"Positive in children",
+"Negative"
+],
+"a": 4,
+"e": "Cell-mediated immunity is suppressed during active disease.",
+"k": "Negative during active kala-azar",
+"s": "new",
+"d": 2
+}
+]

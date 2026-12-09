@@ -1,0 +1,92 @@
+[
+{
+"q": "A patient with dengue becomes afebrile on day 5 but has abdominal pain, cold hands and a rising haematocrit. The likely problem is:",
+"o": [
+"Drug reaction",
+"Bacterial sepsis",
+"Malaria",
+"Recovery",
+"Plasma leakage of the critical phase"
+],
+"a": 4,
+"e": "The danger period is when the fever falls.",
+"k": "The danger period is when the fever falls",
+"s": "new",
+"d": 1
+},
+{
+"q": "A dengue patient has platelets 25 000/µL and no bleeding. Management:",
+"o": [
+"Observe; no prophylactic platelets",
+"Aspirin",
+"Steroids",
+"IV immunoglobulin",
+"Platelet transfusion"
+],
+"a": 0,
+"e": "Prophylactic platelets are not given without bleeding.",
+"k": "Prophylactic platelet transfusion is not given",
+"s": "new",
+"d": 1
+},
+{
+"q": "For fever and myalgia in suspected dengue, the analgesic of choice is:",
+"o": [
+"Naproxen",
+"Aspirin",
+"Diclofenac IM",
+"Ibuprofen",
+"Paracetamol"
+],
+"a": 4,
+"e": "NSAIDs, aspirin and IM injections increase bleeding.",
+"k": "avoid aspirin, NSAIDs",
+"s": "new",
+"d": 1
+},
+{
+"q": "The best test for dengue on day 2 of fever is:",
+"o": [
+"NS1 antigen",
+"IgG",
+"Tourniquet test alone",
+"IgM",
+"Blood culture"
+],
+"a": 0,
+"e": "NS1 or PCR in the first 5 days.",
+"k": "NS1 antigen or PCR",
+"s": "new",
+"d": 2
+},
+{
+"q": "A herder has fever and bleeding gums after slaughtering a sick animal in an outbreak area. The first action is:",
+"o": [
+"Platelet transfusion",
+"Steroids",
+"Isolate with full protective equipment and notify public health",
+"Lumbar puncture",
+"Discharge with antibiotics"
+],
+"a": 2,
+"e": "Suspected viral haemorrhagic fever.",
+"k": "Viral haemorrhagic fevers",
+"s": "new",
+"d": 2
+},
+{
+"q": "A man in a crowded camp has fever every 10 days with jaundice; the blood film shows spirochaetes. After the first dose of doxycycline watch for:",
+"o": [
+"Seizures",
+"Jarisch–Herxheimer reaction",
+"Anaphylaxis",
+"Hypoglycaemia",
+"QT prolongation"
+],
+"a": 1,
+"e": "Louse-borne relapsing fever.",
+"k": "Jarisch–Herxheimer",
+"s": "new",
+"d": 3
+}
+]

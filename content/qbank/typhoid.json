@@ -1,0 +1,107 @@
+[
+{
+"q": "A man has 6 days of step-ladder fever, headache and constipation; pulse 84 at 39.5 °C. The best test is:",
+"o": [
+"Urine culture",
+"Stool culture",
+"Abdominal X-ray",
+"Blood culture",
+"Widal test"
+],
+"a": 3,
+"e": "Blood culture is positive in the first week.",
+"k": "Blood culture",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with typhoid in week 3 suddenly has abdominal pain, tachycardia and a fall in temperature. The diagnosis is:",
+"o": [
+"Cholecystitis",
+"Relapse",
+"Myocarditis",
+"Ileal perforation",
+"Drug reaction"
+],
+"a": 3,
+"e": "Perforation of a Peyer's patch; urgent laparotomy.",
+"k": "Haemorrhage and perforation of the terminal ileum",
+"s": "new",
+"d": 1
+},
+{
+"q": "A febrile patient has a single Widal titre of 1:160 and a negative malaria film. The correct conclusion is:",
+"o": [
+"Typhoid confirmed",
+"Not diagnostic; send blood culture",
+"Typhoid excluded",
+"Carrier state",
+"Start chloramphenicol"
+],
+"a": 1,
+"e": "A single Widal test does not diagnose typhoid.",
+"k": "A single positive Widal test does not diagnose typhoid",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with uncomplicated typhoid can take tablets; fluoroquinolone resistance is common locally. Treatment:",
+"o": [
+"Metronidazole",
+"Amoxicillin",
+"Chloramphenicol",
+"Ciprofloxacin",
+"Azithromycin for 7 days"
+],
+"a": 4,
+"e": "Azithromycin 1 g then 500 mg daily.",
+"k": "Azithromycin 1 g on day 1",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with typhoid is delirious and hypotensive. In addition to ceftriaxone, give:",
+"o": [
+"Mannitol",
+"Haloperidol",
+"Nothing more",
+"Hydrocortisone 100 mg",
+"Dexamethasone 3 mg/kg then 1 mg/kg 6-hourly for 48 hours"
+],
+"a": 4,
+"e": "Dexamethasone lowers mortality in severe typhoid.",
+"k": "Dexamethasone 3 mg/kg",
+"s": "new",
+"d": 3
+},
+{
+"q": "The most sensitive test for typhoid, even after a few days of antibiotics, is:",
+"o": [
+"Widal test",
+"Urine culture",
+"Blood culture",
+"Stool culture",
+"Bone marrow culture"
+],
+"a": 4,
+"e": "Bone marrow culture is about 90% sensitive.",
+"k": "Bone marrow culture",
+"s": "new",
+"d": 2
+},
+{
+"q": "A food handler has positive stool cultures 14 months after typhoid. He has gallstones. Management:",
+"o": [
+"Prolonged ciprofloxacin (if sensitive); cholecystectomy if it fails; no food handling until negative",
+"Chloramphenicol",
+"Typhoid vaccine",
+"No action",
+"Single dose azithromycin"
+],
+"a": 0,
+"e": "Chronic carrier: 4 weeks of ciprofloxacin.",
+"k": "Chronic carrier",
+"s": "new",
+"d": 3
+}
+]

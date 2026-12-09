@@ -1,0 +1,137 @@
+[
+{
+"q": "An HIV patient with CD4 80 has 3 weeks of headache and fever; CSF opening pressure is very high. The best test is:",
+"o": [
+"CSF cryptococcal antigen",
+"Toxoplasma serology",
+"HSV PCR",
+"Ziehl–Neelsen",
+"Gram stain"
+],
+"a": 0,
+"e": "Cryptococcal meningitis: antigen or India ink.",
+"k": "Cryptococcal meningitis",
+"s": "new",
+"d": 1
+},
+{
+"q": "An HIV patient has a dry cough, breathlessness and desaturation on walking; CXR shows perihilar shadows. Treatment:",
+"o": [
+"Amoxicillin",
+"Ganciclovir",
+"Fluconazole",
+"High-dose co-trimoxazole",
+"Anti-TB drugs"
+],
+"a": 3,
+"e": "PCP: high-dose co-trimoxazole for 21 days; steroids if hypoxic.",
+"k": "High-dose co-trimoxazole",
+"s": "new",
+"d": 1
+},
+{
+"q": "An HIV patient (CD4 40) has fever, focal seizures and multiple ring-enhancing lesions. Treatment:",
+"o": [
+"Amphotericin",
+"Radiotherapy",
+"Dexamethasone alone",
+"Aciclovir",
+"Sulfadiazine, pyrimethamine and folinic acid"
+],
+"a": 4,
+"e": "Cerebral toxoplasmosis; response within 2 weeks supports the diagnosis.",
+"k": "Cerebral toxoplasmosis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A newly diagnosed adult with HIV, CD4 450 and no symptoms. When should ART start?",
+"o": [
+"Now, ideally within 7 days",
+"When CD4 falls below 350",
+"After 6 months",
+"When symptoms appear",
+"Only in pregnancy"
+],
+"a": 0,
+"e": "Everyone starts ART whatever the CD4.",
+"k": "Everyone with HIV starts ART",
+"s": "new",
+"d": 1
+},
+{
+"q": "Three weeks after starting ART, a patient on TB treatment has new fever and enlarging nodes. The likely cause is:",
+"o": [
+"MDR-TB",
+"Lymphoma",
+"Drug allergy",
+"IRIS",
+"Treatment failure"
+],
+"a": 3,
+"e": "Immune reconstitution: continue ART and treat; steroids if severe.",
+"k": "IRIS",
+"s": "new",
+"d": 2
+},
+{
+"q": "A nurse has a needlestick from a patient of unknown HIV status. The best action is:",
+"o": [
+"Start PEP (TLD for 28 days) as soon as possible",
+"Test in 3 months only",
+"Give hepatitis B immunoglobulin only",
+"Squeeze and scrub the wound",
+"Wait for the source result"
+],
+"a": 0,
+"e": "Start PEP within 72 hours, ideally within 2 hours, without waiting.",
+"k": "start PEP within 72 hours",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient on TLD has viral load 3500 then 4200 copies/mL, 3 months apart, after adherence support. Next step:",
+"o": [
+"Switch to second-line ART",
+"Repeat in a year",
+"Add efavirenz",
+"Continue TLD",
+"Stop ART"
+],
+"a": 0,
+"e": "Two viral loads of 1000 or more after adherence support = failure.",
+"k": "switch to a second-line regimen",
+"s": "new",
+"d": 2
+},
+{
+"q": "An HIV patient with cryptococcal meningitis has started antifungal treatment. When should ART start?",
+"o": [
+"After 2 years",
+"Within 48 hours",
+"Never",
+"After 4–6 weeks",
+"At once"
+],
+"a": 3,
+"e": "Early ART increases deaths from IRIS in cryptococcal meningitis.",
+"k": "delay ART for 4–6 weeks",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which antiretroviral needs an HLA-B*5701 test first?",
+"o": [
+"Tenofovir",
+"Lamivudine",
+"Efavirenz",
+"Dolutegravir",
+"Abacavir"
+],
+"a": 4,
+"e": "Abacavir hypersensitivity in HLA-B*5701 carriers.",
+"k": "Abacavir",
+"s": "new",
+"d": 2
+}
+]
