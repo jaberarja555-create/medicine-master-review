@@ -141,14 +141,16 @@
      "title": "Lung Cancer",
      "sub": "Types · paraneoplastic syndromes · staging",
      "short": "Lung cancer",
-     "no": "2.6"
+     "no": "2.6",
+     "nb": true
     },
     {
      "id": "resp-failure",
      "title": "Respiratory Failure & Oxygen Therapy",
      "sub": "Type 1 and 2 · ABG · NIV",
      "short": "Resp failure",
-     "no": "2.7"
+     "no": "2.7",
+     "nb": true
     }
    ]
   },
