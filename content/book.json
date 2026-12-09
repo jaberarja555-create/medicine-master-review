@@ -493,7 +493,8 @@
      "title": "Poisoning & Envenomation",
      "sub": "Organophosphate · paracetamol · snake bite",
      "short": "Poisoning",
-     "no": "10.1"
+     "no": "10.1",
+     "nb": true
     },
     {
      "id": "shock-sepsis",
