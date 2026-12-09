@@ -67,7 +67,13 @@ in everything": no "exam", "MCQ" or "expected answer" in the text; Rapid Review 
   Hosted by SMRA: `tools/to_smra.sh <obstetrics checkout on ccr-38b3f943-ba1ode>` copies docs/ into ishrah/bk/medicine (served at
   https://studentmasterreview.com/books/medicine/); then release SMRA (bump SHELL in ishrah/sw.js, tools/ishrah/stamp.py, push both ccr branches).
   Old platform (obstetrics main platform/js/catalogue.js) opens that address. Admin shows Medicine.
-- Still to do: flashcards and question bank (the app shows 0), chapter covers, the owner's reviewers.
+- Still to do: chapter covers, the owner's reviewers.
+- **Flashcards and question bank (owner, 9 Dec 2026: "make the q bank and flashcards"):** every topic has cards and single-best-answer
+  questions, written by `tools/qc/ch1.py … ch11.py` with `tools/qc/w.py put(id, cards, questions)`: card = (section, question, answer, level 1–3);
+  question = (stem, 5 options, correct index, explanation, k, level), `k` = a short exact phrase of the topic text (the build links the
+  explanation to that place; w.py warns when it is not found). Options are shuffled per stem (fixed seed) so answers spread over A–E; lists
+  of numbers stay in order. Re-run a chapter script after changing its topics. Original wording only (never copied from the MRCP books).
+  Totals: 2,880 cards (1,353 easy, 1,377 medium, 150 hard) and 663 questions.
 - **Denser pages (owner, 9 Dec 2026: "a lot of empty spaces, a whole page just has angina risk factors, over 600 pages, distortion from the
   beginning"):** 13 pt text kept; tighter base spacing (CSS block "Medicine density" before fp:start); fillNb stretches only up to --ft 4 and
   --fgap 16 px; short lists (4+ items) run in two columns (`ul.nbl.c2`, and `span.nbcg` inside two-column tables; never in 3+ column tables);

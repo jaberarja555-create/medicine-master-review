@@ -62,13 +62,13 @@
 {
 "q": "Pulsus paradoxus is defined as a fall in systolic BP during inspiration of more than:",
 "o": [
-"30 mmHg",
-"40 mmHg",
-"10 mmHg",
 "5 mmHg",
-"20 mmHg"
+"10 mmHg",
+"20 mmHg",
+"30 mmHg",
+"40 mmHg"
 ],
-"a": 2,
+"a": 1,
 "e": "More than 10 mmHg; seen in tamponade (and severe asthma).",
 "k": "more than 10 mmHg",
 "s": "new",

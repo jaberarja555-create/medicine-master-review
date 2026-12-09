@@ -1,0 +1,308 @@
+[
+[
+"Preparation",
+"What does WIPPPE stand for?",
+"Wash, Introduce, Permission, Position 45°, Privacy, Expose.",
+1
+],
+[
+"Preparation",
+"At what angle is the patient positioned?",
+"45°.",
+1
+],
+[
+"Preparation",
+"When is BP measured in both arms?",
+"Coarctation, dissection or Takayasu possible.",
+2
+],
+[
+"Peripheral signs",
+"Name three cardiac causes of clubbing.",
+"Infective endocarditis, cyanotic congenital heart disease, atrial myxoma.",
+1
+],
+[
+"Peripheral signs",
+"What are Osler's nodes?",
+"Tender nodules in the finger pulps (endocarditis).",
+1
+],
+[
+"Peripheral signs",
+"What are Janeway lesions?",
+"Painless lesions on the palms (endocarditis).",
+1
+],
+[
+"Peripheral signs",
+"What is Quincke's sign?",
+"Capillary pulsation in the nails (aortic regurgitation).",
+2
+],
+[
+"Peripheral signs",
+"What are Roth's spots?",
+"Retinal haemorrhages in endocarditis.",
+2
+],
+[
+"Peripheral signs",
+"What does malar flush suggest?",
+"Mitral stenosis.",
+1
+],
+[
+"Pulse",
+"How long is an irregular pulse counted?",
+"A full minute.",
+1
+],
+[
+"Pulse",
+"What is a pulse deficit?",
+"Apex rate higher than radial rate (AF).",
+2
+],
+[
+"Pulse",
+"What does radio-femoral delay suggest?",
+"Coarctation of the aorta.",
+1
+],
+[
+"Pulse",
+"Name three causes of a collapsing pulse.",
+"Aortic regurgitation, PDA, high-output states.",
+1
+],
+[
+"Pulse",
+"Which pulse is slow-rising?",
+"Aortic stenosis.",
+1
+],
+[
+"Pulse",
+"What causes a bisferiens pulse?",
+"Mixed AS and AR; HCM.",
+2
+],
+[
+"Pulse",
+"What is pulsus paradoxus?",
+"Systolic fall over 10 mmHg on inspiration.",
+1
+],
+[
+"Pulse",
+"Name two causes of pulsus paradoxus.",
+"Tamponade, severe asthma, constrictive pericarditis.",
+1
+],
+[
+"Pulse",
+"What does pulsus alternans indicate?",
+"Severe left ventricular failure.",
+2
+],
+[
+"JVP",
+"What JVP height is raised?",
+"Over 3 cm above the sternal angle.",
+1
+],
+[
+"JVP",
+"Name three ways to tell the JVP from the carotid.",
+"Double waveform, not palpable, obliterated by pressure, rises with hepatojugular reflux.",
+2
+],
+[
+"JVP",
+"What does a raised non-pulsatile JVP suggest?",
+"Superior vena cava obstruction.",
+2
+],
+[
+"JVP",
+"What causes large v waves?",
+"Tricuspid regurgitation.",
+1
+],
+[
+"JVP",
+"What causes cannon a waves?",
+"Complete heart block, VT.",
+2
+],
+[
+"JVP",
+"Why are a waves absent in AF?",
+"No atrial contraction.",
+2
+],
+[
+"JVP",
+"What is Kussmaul's sign?",
+"JVP rises on inspiration (constriction, tamponade, RV infarction).",
+2
+],
+[
+"Precordium",
+"Where is the normal apex beat?",
+"5th left intercostal space, midclavicular line.",
+1
+],
+[
+"Precordium",
+"What does a heaving apex indicate?",
+"Pressure overload (AS, hypertension).",
+2
+],
+[
+"Precordium",
+"What does a thrusting apex indicate?",
+"Volume overload (MR, AR).",
+2
+],
+[
+"Precordium",
+"What is a tapping apex?",
+"Palpable S1 in mitral stenosis.",
+2
+],
+[
+"Precordium",
+"What does a left parasternal heave indicate?",
+"Right ventricular hypertrophy.",
+1
+],
+[
+"Precordium",
+"What does a left lateral thoracotomy scar suggest?",
+"Mitral valvotomy or coarctation repair.",
+2
+],
+[
+"Auscultation",
+"How is mitral stenosis best heard?",
+"Bell at the apex, left lateral, expiration.",
+1
+],
+[
+"Auscultation",
+"How is aortic regurgitation best heard?",
+"Left sternal edge, sitting forward, held expiration.",
+1
+],
+[
+"Auscultation",
+"Which murmurs are louder in inspiration?",
+"Right-sided murmurs.",
+1
+],
+[
+"Sounds",
+"Name two causes of a loud S1.",
+"Mitral stenosis, short PR, tachycardia.",
+2
+],
+[
+"Sounds",
+"What causes wide fixed splitting of S2?",
+"Atrial septal defect.",
+1
+],
+[
+"Sounds",
+"Name two causes of reversed splitting.",
+"LBBB, severe aortic stenosis.",
+2
+],
+[
+"Sounds",
+"When is S3 normal?",
+"Under 40 years and in pregnancy.",
+2
+],
+[
+"Sounds",
+"Why is S4 absent in AF?",
+"No atrial contraction.",
+2
+],
+[
+"Sounds",
+"What does an opening snap close to S2 mean?",
+"More severe mitral stenosis.",
+2
+],
+[
+"Sounds",
+"What causes a mid-systolic click?",
+"Mitral valve prolapse.",
+1
+],
+[
+"Murmurs",
+"Where does the MR murmur radiate?",
+"To the axilla.",
+1
+],
+[
+"Murmurs",
+"Where does the AS murmur radiate?",
+"To the carotids.",
+1
+],
+[
+"Murmurs",
+"What is the Graham Steell murmur?",
+"Pulmonary regurgitation in pulmonary hypertension.",
+2
+],
+[
+"Murmurs",
+"What is the Austin Flint murmur?",
+"Mid-diastolic apical murmur in severe AR.",
+2
+],
+[
+"Murmurs",
+"What is the Carey Coombs murmur?",
+"Mid-diastolic murmur of acute rheumatic carditis.",
+2
+],
+[
+"Murmurs",
+"What causes a continuous machinery murmur?",
+"PDA, AV fistula.",
+1
+],
+[
+"Murmurs",
+"What murmur grade has a thrill?",
+"Grade 4 of 6.",
+1
+],
+[
+"Murmurs",
+"Does murmur loudness show severity?",
+"No.",
+2
+],
+[
+"Severity",
+"Name three signs of severe aortic stenosis.",
+"Slow-rising pulse, narrow pulse pressure, soft A2, late-peaking murmur.",
+2
+],
+[
+"Severity",
+"Name three signs of severe mitral stenosis.",
+"Opening snap close to S2, long murmur, pulmonary hypertension signs.",
+3
+]
+]

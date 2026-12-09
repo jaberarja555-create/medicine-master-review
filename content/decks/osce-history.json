@@ -1,0 +1,116 @@
+[
+[
+"Order",
+"What is the order of the medical history?",
+"Personal data, complaint, HPC, systemic review, past, drug, family, social, summary.",
+1
+],
+[
+"Order",
+"Why is residence asked in Sudan?",
+"Malaria, kala-azar and schistosomiasis areas.",
+1
+],
+[
+"Order",
+"Which occupations matter in the history?",
+"Farmer (pesticides, brucellosis), miner (silicosis).",
+2
+],
+[
+"Order",
+"What is included in the history of presenting complaint?",
+"Analysis, associated symptoms, risk factors, differentials, complications, treatment received.",
+1
+],
+[
+"Order",
+"Name four items in the general systemic review.",
+"Fever, weight loss, appetite, night sweats.",
+1
+],
+[
+"Order",
+"What is asked in the drug history?",
+"Every drug with dose, adherence, herbal remedies, allergy.",
+1
+],
+[
+"Order",
+"Why is consanguinity asked?",
+"Inherited disease.",
+2
+],
+[
+"Order",
+"Which local tobacco products are asked about?",
+"Toombak and shisha.",
+2
+],
+[
+"Order",
+"How is smoking quantified?",
+"Pack-years.",
+1
+],
+[
+"Order",
+"What does the summary contain?",
+"Age, sex, residence, complaint, key positives and negatives, diagnosis and differentials.",
+1
+],
+[
+"Pain",
+"What does SOCRATES stand for?",
+"Site, Onset, Character, Radiation, Associations, Time course, Exacerbating/relieving, Severity.",
+1
+],
+[
+"Symptoms",
+"How is breathlessness graded?",
+"NYHA class or MRC grade.",
+1
+],
+[
+"Symptoms",
+"What is orthopnoea?",
+"Breathlessness lying flat (count the pillows).",
+1
+],
+[
+"Symptoms",
+"What is PND?",
+"Waking breathless at night.",
+1
+],
+[
+"Symptoms",
+"Why ask the patient to tap the rhythm of palpitations?",
+"To tell regular from irregular rhythm.",
+2
+],
+[
+"Symptoms",
+"Which syncope features suggest a seizure?",
+"Jerking, tongue biting, incontinence.",
+2
+],
+[
+"Symptoms",
+"Which history suggests rheumatic heart disease?",
+"Childhood joint pains or sore throats; monthly penicillin.",
+2
+],
+[
+"Symptoms",
+"Name three risk factors asked in jaundice.",
+"Blood transfusion, injections, herbal medicines.",
+2
+],
+[
+"Symptoms",
+"Which history matters in GI bleeding?",
+"NSAIDs, previous varices or schistosomiasis.",
+2
+]
+]

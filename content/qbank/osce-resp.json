@@ -1,0 +1,92 @@
+[
+{
+"q": "A patient has a dull right base, increased vocal resonance and bronchial breathing; the trachea is central. Diagnosis:",
+"o": [
+"Pleural effusion",
+"Collapse",
+"Pneumothorax",
+"COPD",
+"Consolidation"
+],
+"a": 4,
+"e": "Consolidation conducts sound.",
+"k": "Consolidation",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient has a stony dull left base with absent breath sounds and the trachea pushed to the right. Diagnosis:",
+"o": [
+"Collapse",
+"Pneumothorax",
+"Fibrosis",
+"Consolidation",
+"Large pleural effusion"
+],
+"a": 4,
+"e": "Effusion reduces fremitus and resonance.",
+"k": "Stony dull",
+"s": "new",
+"d": 1
+},
+{
+"q": "The trachea is pulled to the right, the right upper zone is dull with bronchial breathing and fine crackles. Diagnosis:",
+"o": [
+"Effusion",
+"COPD",
+"Consolidation",
+"Pneumothorax",
+"Right upper lobe fibrosis (old TB)"
+],
+"a": 4,
+"e": "Fibrosis pulls the trachea.",
+"k": "Pulled towards (upper lobe)",
+"s": "new",
+"d": 2
+},
+{
+"q": "A smoker has clubbing. Which of these is the least likely cause?",
+"o": [
+"Idiopathic pulmonary fibrosis",
+"Bronchiectasis",
+"Lung cancer",
+"Empyema",
+"Uncomplicated COPD"
+],
+"a": 4,
+"e": "Clubbing in COPD suggests a complication.",
+"k": "Uncomplicated COPD, asthma or TB",
+"s": "new",
+"d": 1
+},
+{
+"q": "A smoker has ptosis, a small pupil and wasting of the small muscles of the hand. The likely cause is:",
+"o": [
+"Cervical rib",
+"Myasthenia",
+"Pancoast tumour",
+"Syringomyelia",
+"Stroke"
+],
+"a": 2,
+"e": "Apical tumour involving the sympathetic chain and T1.",
+"k": "Pancoast tumour",
+"s": "new",
+"d": 2
+},
+{
+"q": "Fine end-inspiratory \"Velcro\" crackles at both bases with clubbing suggest:",
+"o": [
+"Pneumonia",
+"Bronchiectasis",
+"Pleural effusion",
+"Idiopathic pulmonary fibrosis",
+"Asthma"
+],
+"a": 3,
+"e": "Fine crackles of fibrosis.",
+"k": "Pulmonary fibrosis (\"Velcro\")",
+"s": "new",
+"d": 2
+}
+]

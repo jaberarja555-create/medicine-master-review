@@ -2,13 +2,13 @@
 {
 "q": "Pulmonary hypertension is defined (ESC/ERS 2022) as a mean pulmonary arterial pressure at rest of more than:",
 "o": [
-"40 mmHg",
-"30 mmHg",
+"15 mmHg",
 "20 mmHg",
 "25 mmHg",
-"15 mmHg"
+"30 mmHg",
+"40 mmHg"
 ],
-"a": 2,
+"a": 1,
 "e": "The threshold was lowered from 25 to 20 mmHg; confirmed by right heart catheterisation.",
 "k": "over 20 mmHg at rest",
 "s": "new",

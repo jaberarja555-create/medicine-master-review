@@ -92,13 +92,13 @@
 {
 "q": "The target oxygen saturation for an acutely ill patient with no risk of hypercapnia is:",
 "o": [
-"94–98%",
 "88–92%",
 "90–94%",
-"Over 85%",
-"100%"
+"94–98%",
+"100%",
+"Over 85%"
 ],
-"a": 0,
+"a": 2,
 "e": "BTS: 94–98% for most; 88–92% for those at risk of hypercapnia.",
 "k": "94–98% for most acutely ill patients",
 "s": "new",

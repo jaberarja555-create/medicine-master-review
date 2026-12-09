@@ -62,13 +62,13 @@
 {
 "q": "After a dose change of levothyroxine, TSH should be rechecked after:",
 "o": [
+"1 week",
+"2 weeks",
 "6–8 weeks",
 "6 months",
-"1 year",
-"1 week",
-"2 weeks"
+"1 year"
 ],
-"a": 0,
+"a": 2,
 "e": "Thyroxine has a half-life of 7 days; check TSH 6–8 weeks later.",
 "k": "TSH 6–8 weeks after",
 "s": "new",

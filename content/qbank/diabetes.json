@@ -47,13 +47,13 @@
 {
 "q": "Metformin should be stopped when eGFR falls below:",
 "o": [
-"45",
 "60",
+"45",
+"30",
 "15",
-"10",
-"30"
+"10"
 ],
-"a": 4,
+"a": 2,
 "e": "Reduce the dose at eGFR 30–45, stop below 30 (lactic acidosis).",
 "k": "stop if below 30",
 "s": "new",

@@ -1,0 +1,92 @@
+[
+{
+"q": "A man has a firm enlarged left lobe of the liver, a large spleen, varices and no stigmata of chronic liver disease. Most likely:",
+"o": [
+"Haemochromatosis",
+"Wilson's disease",
+"Alcoholic cirrhosis",
+"Budd–Chiari",
+"Schistosomal periportal fibrosis"
+],
+"a": 4,
+"e": "Liver function is preserved.",
+"k": "Schistosomal periportal fibrosis",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which feature distinguishes the spleen from an enlarged left kidney?",
+"o": [
+"It has a notch and you cannot get above it",
+"You can get above it",
+"Grows down the flank",
+"Resonant percussion",
+"It is ballotable"
+],
+"a": 0,
+"e": "Spleen: notch, no upper border, dull.",
+"k": "Present on the anterior border",
+"s": "new",
+"d": 1
+},
+{
+"q": "Dilated abdominal veins with flow away from the umbilicus indicate:",
+"o": [
+"Nephrotic syndrome",
+"Normal veins",
+"Portal hypertension",
+"IVC obstruction",
+"SVC obstruction"
+],
+"a": 2,
+"e": "Caput medusae.",
+"k": "caput medusae",
+"s": "new",
+"d": 1
+},
+{
+"q": "A hard, craggy liver in a patient who smokes and lost weight suggests:",
+"o": [
+"Amoebic abscess",
+"Metastases",
+"Right heart failure",
+"Fatty liver",
+"Hepatitis A"
+],
+"a": 1,
+"e": "Metastases are the commonest liver tumour.",
+"k": "the commonest liver tumour",
+"s": "new",
+"d": 1
+},
+{
+"q": "Copper-coloured corneal rings with tremor and liver disease in a young man suggest:",
+"o": [
+"PBC",
+"Haemochromatosis",
+"Alcohol",
+"Hepatitis B",
+"Wilson's disease"
+],
+"a": 4,
+"e": "Kayser–Fleischer rings.",
+"k": "Kayser–Fleischer rings",
+"s": "new",
+"d": 1
+},
+{
+"q": "A spleen crossing the umbilicus in a patient from eastern Sudan with fever and pancytopenia suggests first:",
+"o": [
+"Visceral leishmaniasis",
+"SLE",
+"Portal hypertension",
+"Typhoid",
+"Infectious mononucleosis"
+],
+"a": 0,
+"e": "Massive splenomegaly: HMS, kala-azar, CML.",
+"k": "visceral leishmaniasis",
+"s": "new",
+"d": 2
+}
+]

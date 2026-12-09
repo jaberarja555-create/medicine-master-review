@@ -2,13 +2,13 @@
 {
 "q": "A man with pneumonia has RR 28, confusion and BP 90/55. His qSOFA score is:",
 "o": [
-"2",
 "0",
 "1",
-"4",
-"3"
+"2",
+"3",
+"4"
 ],
-"a": 4,
+"a": 3,
 "e": "All three criteria are met.",
 "k": "respiratory rate 22/min or more",
 "s": "new",

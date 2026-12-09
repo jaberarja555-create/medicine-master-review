@@ -1,0 +1,77 @@
+[
+{
+"q": "In the medical history, the drug history should include:",
+"o": [
+"Only current drugs",
+"Only injections",
+"Only allergies",
+"Only prescribed drugs",
+"Every drug with dose and adherence, herbal remedies and allergy"
+],
+"a": 4,
+"e": "Herbal and traditional remedies are common causes of liver and kidney injury.",
+"k": "herbal and traditional remedies",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which mnemonic is used to analyse pain?",
+"o": [
+"DUMBELS",
+"LOSS",
+"SOCRATES",
+"CREST",
+"WIPPPE"
+],
+"a": 2,
+"e": "Site, onset, character, radiation, associations, time course, exacerbating and relieving factors, severity.",
+"k": "SOCRATES",
+"s": "new",
+"d": 1
+},
+{
+"q": "A farmer from the Gezira presents with haematemesis. Which history point is most useful?",
+"o": [
+"Handedness",
+"Previous schistosomiasis",
+"Number of children",
+"Allergy to penicillin",
+"Childhood measles"
+],
+"a": 1,
+"e": "Schistosomal periportal fibrosis causes variceal bleeding.",
+"k": "schistosomiasis",
+"s": "new",
+"d": 2
+},
+{
+"q": "Breathlessness that wakes the patient at night is called:",
+"o": [
+"Tachypnoea",
+"Orthopnoea",
+"Platypnoea",
+"Paroxysmal nocturnal dyspnoea",
+"Trepopnoea"
+],
+"a": 3,
+"e": "A sign of left heart failure.",
+"k": "PND",
+"s": "new",
+"d": 1
+},
+{
+"q": "The summary at the end of a history should contain:",
+"o": [
+"Only the treatment",
+"Only investigations",
+"The full history again",
+"Only the diagnosis",
+"Age, sex, residence, main complaint, key positives and negatives, diagnosis and differentials"
+],
+"a": 4,
+"e": "A clear summary with a diagnosis and differential diagnosis.",
+"k": "Summary",
+"s": "new",
+"d": 1
+}
+]

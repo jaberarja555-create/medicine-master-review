@@ -2,13 +2,13 @@
 {
 "q": "A 72-year-old man with pneumonia is confused, urea 9 mmol/L, RR 26/min, BP 110/70. His CURB-65 score is:",
 "o": [
-"3",
-"4",
 "1",
 "2",
+"3",
+"4",
 "5"
 ],
-"a": 0,
+"a": 2,
 "e": "Confusion 1, urea over 7 mmol/L 1, age 65 or more 1; respiratory rate and BP do not score: total 3 (high severity).",
 "k": "30/min or more",
 "s": "new",

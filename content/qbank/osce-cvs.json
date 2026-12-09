@@ -1,0 +1,137 @@
+[
+{
+"q": "A patient has a collapsing pulse and an early diastolic murmur at the left sternal edge. The lesion is:",
+"o": [
+"Pulmonary stenosis",
+"Aortic stenosis",
+"Mitral regurgitation",
+"Mitral stenosis",
+"Aortic regurgitation"
+],
+"a": 4,
+"e": "Heard sitting forward in held expiration.",
+"k": "Aortic regurgitation (left sternal edge",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman has malar flush, a tapping apex and a low rumbling mid-diastolic murmur at the apex. Diagnosis:",
+"o": [
+"Tricuspid regurgitation",
+"VSD",
+"Mitral stenosis",
+"HCM",
+"Aortic regurgitation"
+],
+"a": 2,
+"e": "Best heard with the bell in the left lateral position.",
+"k": "Mitral stenosis (apex, left lateral position",
+"s": "new",
+"d": 1
+},
+{
+"q": "A pansystolic murmur at the apex radiating to the axilla is:",
+"o": [
+"Tricuspid regurgitation",
+"VSD",
+"Mitral regurgitation",
+"Mitral stenosis",
+"Aortic stenosis"
+],
+"a": 2,
+"e": "MR radiates to the axilla.",
+"k": "radiating to the axilla",
+"s": "new",
+"d": 1
+},
+{
+"q": "Wide fixed splitting of the second heart sound suggests:",
+"o": [
+"VSD",
+"LBBB",
+"Aortic stenosis",
+"PDA",
+"ASD"
+],
+"a": 4,
+"e": "Atrial septal defect.",
+"k": "Wide fixed splitting of S2",
+"s": "new",
+"d": 1
+},
+{
+"q": "Large systolic v waves in the neck and a pulsatile liver indicate:",
+"o": [
+"Complete heart block",
+"Mitral stenosis",
+"SVC obstruction",
+"Tricuspid regurgitation",
+"Constrictive pericarditis"
+],
+"a": 3,
+"e": "TR gives large v waves.",
+"k": "Large v waves",
+"s": "new",
+"d": 2
+},
+{
+"q": "A murmur that is loud with a palpable thrill is grade:",
+"o": [
+"2/6",
+"3/6",
+"4/6",
+"5/6",
+"6/6"
+],
+"a": 2,
+"e": "Levine scale.",
+"k": "Loud with a thrill",
+"s": "new",
+"d": 1
+},
+{
+"q": "Cannon a waves with an irregular pattern suggest:",
+"o": [
+"Complete heart block",
+"Tricuspid regurgitation",
+"Pericardial effusion",
+"Sinus tachycardia",
+"Atrial fibrillation"
+],
+"a": 0,
+"e": "AV dissociation.",
+"k": "Cannon a waves",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which sign indicates severe aortic stenosis?",
+"o": [
+"Loud A2",
+"Early peaking murmur",
+"Soft or absent A2 with a slow-rising pulse",
+"Collapsing pulse",
+"Wide pulse pressure"
+],
+"a": 2,
+"e": "Calcified valve and low output.",
+"k": "Soft or absent A2",
+"s": "new",
+"d": 2
+},
+{
+"q": "The JVP rises on inspiration in a patient with ascites and a small heart. This is:",
+"o": [
+"Hepatojugular reflux",
+"Kussmaul's sign",
+"Cannon wave",
+"Friedreich's sign",
+"Pulsus paradoxus"
+],
+"a": 1,
+"e": "Constrictive pericarditis.",
+"k": "Kussmaul's sign",
+"s": "new",
+"d": 3
+}
+]

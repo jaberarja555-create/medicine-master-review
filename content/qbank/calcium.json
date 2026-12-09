@@ -33,12 +33,12 @@
 "q": "Calcium 7.6 mg/dL, albumin 2.0 g/dL. The corrected calcium is:",
 "o": [
 "7.6 mg/dL",
-"6.0 mg/dL",
 "8.4 mg/dL",
+"9.2 mg/dL",
 "10.0 mg/dL",
-"9.2 mg/dL"
+"6.0 mg/dL"
 ],
-"a": 4,
+"a": 2,
 "e": "7.6 + 0.8 × (4.0 − 2.0) = 9.2 mg/dL: normal.",
 "k": "Corrected calcium (mg/dL) = measured calcium",
 "s": "new",

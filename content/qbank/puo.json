@@ -17,13 +17,13 @@
 {
 "q": "Pyrexia of unknown origin requires fever for more than:",
 "o": [
-"6 months",
-"3 weeks",
+"3 days",
 "1 week",
+"3 weeks",
 "3 months",
-"3 days"
+"6 months"
 ],
-"a": 1,
+"a": 2,
 "e": "Over 38.3 °C for more than 3 weeks.",
 "k": "more than 3 weeks",
 "s": "new",

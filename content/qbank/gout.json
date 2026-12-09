@@ -77,13 +77,13 @@
 {
 "q": "What is the serum urate target for a patient with tophaceous gout?",
 "o": [
-"Below 5 mg/dL",
-"Below 6 mg/dL",
-"Below 3 mg/dL",
+"Below 8 mg/dL",
 "Below 7 mg/dL",
-"Below 8 mg/dL"
+"Below 6 mg/dL",
+"Below 5 mg/dL",
+"Below 3 mg/dL"
 ],
-"a": 0,
+"a": 3,
 "e": "Below 5 mg/dL (0.30 mmol/L) with tophi.",
 "k": "below 5 mg/dL",
 "s": "new",

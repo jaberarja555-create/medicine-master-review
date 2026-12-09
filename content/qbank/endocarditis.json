@@ -62,11 +62,11 @@
 {
 "q": "By the modified Duke criteria, definite endocarditis is diagnosed with:",
 "o": [
-"3 minor",
 "1 major and 1 minor",
+"3 minor",
 "1 major and 3 minor",
-"1 major alone",
-"2 minor"
+"2 minor",
+"1 major alone"
 ],
 "a": 2,
 "e": "Definite: 2 major, 1 major and 3 minor, or 5 minor; possible: 1 major and 1 minor, or 3 minor.",

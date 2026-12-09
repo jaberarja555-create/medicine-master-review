@@ -1,0 +1,137 @@
+[
+{
+"q": "A diabetic man has ptosis, an eye that is down and out, and a normal pupil. Likely cause:",
+"o": [
+"PComm aneurysm",
+"Horner's syndrome",
+"Myasthenia",
+"Microvascular infarction of the third nerve",
+"Uncal herniation"
+],
+"a": 3,
+"e": "Pupil-sparing third nerve palsy is \"medical\".",
+"k": "Third nerve palsy sparing the pupil",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient cannot wrinkle the forehead or close the left eye, and the mouth droops on the left. The lesion is:",
+"o": [
+"Left lower motor neuron facial nerve",
+"Right facial nerve",
+"Right hemisphere stroke",
+"Brainstem only",
+"Left hemisphere stroke"
+],
+"a": 0,
+"e": "The forehead is involved in LMN palsy.",
+"k": "Lower motor neuron facial palsy",
+"s": "new",
+"d": 1
+},
+{
+"q": "Fluent but meaningless speech with poor understanding suggests a lesion in the:",
+"o": [
+"Arcuate fasciculus",
+"Inferior frontal lobe",
+"Brainstem",
+"Superior temporal lobe of the dominant hemisphere",
+"Cerebellum"
+],
+"a": 3,
+"e": "Wernicke's receptive aphasia.",
+"k": "Receptive aphasia (Wernicke",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which sign is the most characteristic of a lower motor neuron lesion?",
+"o": [
+"Fasciculation",
+"Clonus",
+"Extensor plantar",
+"Brisk reflexes",
+"Spasticity"
+],
+"a": 0,
+"e": "Fasciculation.",
+"k": "the most characteristic sign",
+"s": "new",
+"d": 1
+},
+{
+"q": "The tongue deviates to the right on protrusion. The lesion is in the:",
+"o": [
+"Left hypoglossal nerve",
+"Left facial nerve",
+"Right trigeminal",
+"Right vagus",
+"Right hypoglossal nerve"
+],
+"a": 4,
+"e": "The tongue deviates towards the weak side.",
+"k": "deviates towards the side of the lesion",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with a pituitary tumour has visual loss in both outer fields. The defect is:",
+"o": [
+"Quadrantanopia",
+"Monocular loss",
+"Homonymous hemianopia",
+"Central scotoma",
+"Bitemporal hemianopia"
+],
+"a": 4,
+"e": "Compression of the optic chiasm.",
+"k": "Bitemporal hemianopia",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man has wasting, fasciculation, brisk reflexes and extensor plantars with normal sensation. Diagnosis:",
+"o": [
+"Peripheral neuropathy",
+"Motor neuron disease",
+"Multiple sclerosis",
+"Myopathy",
+"Guillain–Barré"
+],
+"a": 1,
+"e": "Mixed UMN and LMN signs, no sensory loss.",
+"k": "Motor neuron disease gives mixed",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient can move the arm against gravity but not against any resistance. MRC grade:",
+"o": [
+"1",
+"2",
+"3",
+"4",
+"5"
+],
+"a": 2,
+"e": "Grade 3.",
+"k": "Movement against gravity but not against resistance",
+"s": "new",
+"d": 1
+},
+{
+"q": "Rinne negative on the left and Weber lateralising to the left indicate:",
+"o": [
+"Right conductive deafness",
+"Left sensorineural deafness",
+"Left conductive deafness",
+"Normal hearing",
+"Right sensorineural deafness"
+],
+"a": 2,
+"e": "Weber goes to the deaf ear in conductive loss.",
+"k": "Conductive deafness",
+"s": "new",
+"d": 3
+}
+]

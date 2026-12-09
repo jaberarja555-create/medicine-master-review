@@ -63,12 +63,12 @@
 "q": "A patient with metabolic acidosis has HCO₃ 12 mmol/L. By Winter's formula, the expected PaCO₂ is about:",
 "o": [
 "18 mmHg",
-"50 mmHg",
-"40 mmHg",
 "26 mmHg",
-"35 mmHg"
+"35 mmHg",
+"40 mmHg",
+"50 mmHg"
 ],
-"a": 3,
+"a": 1,
 "e": "1.5 × 12 + 8 = 26 (± 2) mmHg.",
 "k": "Winter's formula",
 "s": "new",

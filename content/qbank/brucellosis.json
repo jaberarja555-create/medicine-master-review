@@ -62,11 +62,11 @@
 {
 "q": "A patient with brucellosis has lumbar spondylitis with a paravertebral abscess. Treatment lasts at least:",
 "o": [
+"2 weeks",
 "6 weeks",
-"1 year",
 "12 weeks",
-"5 days",
-"2 weeks"
+"1 year",
+"5 days"
 ],
 "a": 2,
 "e": "Spondylitis needs at least 12 weeks.",

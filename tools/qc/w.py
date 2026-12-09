@@ -17,7 +17,8 @@ def put(tid, cards, qs):
         assert len(o) == 5 and len(set(o)) == 5 and 0 <= a < 5 and d in (1, 2, 3), stem
         if re.sub(r'\s+([,;:.)])', r'\1', norm(k)) not in txt: print(f'  {tid}: link text not in topic: {k!r}')
         rnd = random.Random(stem)            # options in a fixed shuffled order, so the answers are spread over A–E
-        idx = list(range(5)); rnd.shuffle(idx)
+        idx = list(range(5))
+        if not all(re.match(r'(Below |Over |Under )?[\d.]', x) for x in o): rnd.shuffle(idx)   # numbers stay in order
         o2 = [o[i] for i in idx]; a2 = idx.index(a)
         out.append({'q': stem, 'o': o2, 'a': a2, 'e': e, 'k': k, 's': 'new', 'd': d})
     os.makedirs(os.path.join(R, 'content', 'decks'), exist_ok=True); os.makedirs(os.path.join(R, 'content', 'qbank'), exist_ok=True)

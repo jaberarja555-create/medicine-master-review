@@ -32,13 +32,13 @@
 {
 "q": "A 70-year-old hypertensive woman with AF has no other risk factors. Her CHA₂DS₂-VASc score is:",
 "o": [
-"5",
-"4",
+"1",
 "2",
 "3",
-"1"
+"4",
+"5"
 ],
-"a": 1,
+"a": 3,
 "e": "Hypertension 1, age 70 (65–74) 1, female sex 1: total 3; without the sex point 2, so anticoagulate.",
 "k": "ex category: female",
 "s": "new",

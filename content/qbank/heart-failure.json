@@ -107,11 +107,11 @@
 {
 "q": "Before starting sacubitril–valsartan, a patient's ACE inhibitor must be stopped for at least:",
 "o": [
-"24 hours",
-"7 days",
+"6 hours",
 "12 hours",
+"24 hours",
 "36 hours",
-"6 hours"
+"7 days"
 ],
 "a": 3,
 "e": "Combining them raises the risk of angioedema; the ACE inhibitor is stopped 36 hours before.",
