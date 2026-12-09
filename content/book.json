@@ -534,7 +534,8 @@
      "title": "Respiratory Examination",
      "sub": "Inspection · percussion · auscultation",
      "short": "Resp exam",
-     "no": "11.3"
+     "no": "11.3",
+     "nb": true
     },
     {
      "id": "osce-abdomen",
