@@ -24,8 +24,8 @@ from playwright.sync_api import Page, expect, sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 NAV = ("home", "chapters", "qbank", "study", "more")
-KEEP = ("srr-hl", "srr-prog")
-TEST_SERVER = "https://srr-tests.invalid"
+KEEP = ("mrr-hl", "mrr-prog")
+TEST_SERVER = "https://mrr-tests.invalid"
 
 
 # Reuse the same computed-foreground/background measurement for study and shell UI.
@@ -83,18 +83,18 @@ def fixture(meta: dict) -> tuple[dict, dict, list[str]]:
     page_key = keys[number - 1]
     saved_key = keys[number]
     seed = {
-        "srr-chz": "1",
-        "srr-hmode": "day",
-        "srr-page": saved_key,
-        "srr-hl": json.dumps({page_key: [{
+        "mrr-chz": "1",
+        "mrr-hmode": "day",
+        "mrr-page": saved_key,
+        "mrr-hl": json.dumps({page_key: [{
             "s": 0, "e": 15, "c": "y", "t": "Saved study text",
             "n": "Preserve this study note", "u": 1700000000000,
         }]}),
-        "srr-prog": json.dumps({page_key: 2}),
-        "srr-upg": json.dumps({"u-regression-before-topic": {
+        "mrr-prog": json.dumps({page_key: 2}),
+        "mrr-upg": json.dumps({"u-regression-before-topic": {
             "a": keys[number - 2], "n": 1700000000000, "s": 1, "c": "b",
         }}),
-        "srr-qbset": json.dumps({"mode": "tutor", "pool": "all", "n": 1, "ch": {}}),
+        "mrr-qbset": json.dumps({"mode": "tutor", "pool": "all", "n": 1, "ch": {}}),
     }
     return seed, topic, keys
 
@@ -193,10 +193,10 @@ class App:
         payload = json.dumps(self.seed)
         # Seed once. Reloads must exercise actual persisted state, not re-seed it.
         self.context.add_init_script(f"""(() => {{
-          if (!localStorage.getItem('_srr_smoke_seeded')) {{
+          if (!localStorage.getItem('_mrr_smoke_seeded')) {{
             const values = {payload};
             for (const [key, value] of Object.entries(values)) localStorage.setItem(key, value);
-            localStorage.setItem('_srr_smoke_seeded', '1');
+            localStorage.setItem('_mrr_smoke_seeded', '1');
           }}
         }})()""")
         self.page: Page = self.context.new_page()
@@ -302,14 +302,14 @@ class App:
         expect(self.page.locator(f"#{destination}")).to_be_visible()
 
     def action(self, host: str, name: str):
-        self.page.locator(f'#{host} [data-srr-action="{name}"]').first.click()
+        self.page.locator(f'#{host} [data-mrr-action="{name}"]').first.click()
 
     def language(self, language: str):
         self.nav("more")
         self.action("more", "language")
         self.page.locator(f'[data-ui-lang="{language}"]').click()
         expect(self.page.locator("#app")).to_have_attribute("lang", language)
-        assert self.page.evaluate("localStorage.getItem('srr-lang')") == language
+        assert self.page.evaluate("localStorage.getItem('mrr-lang')") == language
         self.close_sheet()
 
     def study_mode(self, mode: str):
@@ -325,9 +325,9 @@ class App:
         card = self.page.locator(f'details[data-chapter="{topic["ch"]}"]')
         if card.get_attribute("open") is None:
             card.locator("summary").click()
-        self.page.locator(f'#chaptersWrap .srr-ch-topic[data-book-page="{topic["p"]}"]').first.click()
+        self.page.locator(f'#chaptersWrap .mrr-ch-topic[data-book-page="{topic["p"]}"]').first.click()
         expect(self.page.locator("#reader")).to_be_visible()
-        self.page.wait_for_function("key => localStorage.getItem('srr-page') === key", arg=self.keys[topic["p"] - 1])
+        self.page.wait_for_function("key => localStorage.getItem('mrr-page') === key", arg=self.keys[topic["p"] - 1])
         self.reader_chrome()
 
     def close(self):
@@ -337,9 +337,9 @@ class App:
 def assert_phone_home_layout(app: App):
     page = app.page
     boxes = page.evaluate("""() => Object.fromEntries(Object.entries({
-      hero: '.srr-home-hero', card: '#home .hm-card', cover: '#hmCover',
+      hero: '.mrr-home-hero', card: '#home .hm-card', cover: '#hmCover',
       miniature: '#coverMini', copy: '#home .hm-card .hm-ti',
-      footer: '#home .srr-book-footer', progress: '#home .srr-book-progress',
+      footer: '#home .mrr-book-footer', progress: '#home .mrr-book-progress',
       button: '#coverBtn'
     }).map(([name, selector]) => {
       const element = document.querySelector(selector);
@@ -359,13 +359,13 @@ def assert_phone_home_layout(app: App):
     assert footer["top"] >= max(copy["bottom"], cover["bottom"]) - 1, f"Textbook footer overlaps its cover or text: {boxes}"
     assert progress["bottom"] <= button["top"] + 1 and button["bottom"] <= card["bottom"] + 1, f"Textbook progress/action overlap or leave the card: {boxes}"
     assert min(progress["width"], button["width"]) >= card["width"] * .8, f"Phone textbook controls should use the card width: {boxes}"
-    utilities = page.locator("#home .srr-phone-utilities > button")
+    utilities = page.locator("#home .mrr-phone-utilities > button")
     expect(utilities).to_have_count(4)
-    assert utilities.evaluate_all("elements => elements.map(element => element.dataset.srrAction)") == ["progress", "sync", "subscription", "help"]
+    assert utilities.evaluate_all("elements => elements.map(element => element.dataset.mrrAction)") == ["progress", "sync", "subscription", "help"]
     compact = page.evaluate("""() => {
       const home = document.getElementById('home'), homeBox = home.getBoundingClientRect();
       const navigationTop = document.getElementById('tabs').getBoundingClientRect().top;
-      const buttons = [...home.querySelectorAll('.srr-primary-tools > button,.srr-secondary-tools > button,.srr-phone-utilities > button')];
+      const buttons = [...home.querySelectorAll('.mrr-primary-tools > button,.mrr-secondary-tools > button,.mrr-phone-utilities > button')];
       return {height:home.clientHeight, scroll:home.scrollHeight, top:homeBox.top,
         bottom:navigationTop, width:innerWidth,
         buttons:buttons.map(button=>({text:button.textContent.trim(),...button.getBoundingClientRect().toJSON()}))};
@@ -374,7 +374,7 @@ def assert_phone_home_layout(app: App):
     assert len(compact["buttons"]) == 12, f"Phone Home needs twelve study/access buttons: {compact}"
     assert -1 <= compact["bottom"] - max(button["bottom"] for button in compact["buttons"]) <= 20, f"Phone Home leaves unused space below its shortcuts: {compact}"
     assert all(button["height"] >= 44 and button["width"] >= 44 and button["top"] >= compact["top"] - 1 and button["bottom"] <= compact["bottom"] + 1 and button["left"] >= -1 and button["right"] <= compact["width"] + 1 for button in compact["buttons"]), f"Phone shortcuts are too small, clipped or covered by navigation: {compact}"
-    for selector in ("#homeNotesCard", "#home .srr-side-column", "#home .srr-home-explore", "#dailyBtn"):
+    for selector in ("#homeNotesCard", "#home .mrr-side-column", "#home .mrr-home-explore", "#dailyBtn"):
         expect(page.locator(selector)).to_be_hidden()
 
 
@@ -382,13 +382,13 @@ def navigation_and_layout(app: App):
     page = app.page
     actual = page.locator("#tabs > button").evaluate_all("els => els.map(el => el.dataset.go)")
     assert actual == list(NAV), f"Unexpected mobile navigation: {actual}"
-    assert page.locator("#home .srr-primary-tools button").count() == 4
-    assert page.locator("#home .srr-secondary-tools button").count() == 4
+    assert page.locator("#home .mrr-primary-tools button").count() == 4
+    assert page.locator("#home .mrr-secondary-tools button").count() == 4
     phone = page.viewport_size["width"] < 768
     for control in ("rrTool", "drTool", "osceTool", "hlTool", "contBtn"):
         expect(page.locator(f"#{control}")).to_be_visible()
-    expect(page.locator('.srr-hero-art image')).to_have_attribute("href", "img/cover4.jpg")
-    expect(page.locator('#home .srr-book-art')).to_have_count(0)
+    expect(page.locator('.mrr-hero-art image')).to_have_attribute("href", "img/cover4.jpg")
+    expect(page.locator('#home .mrr-book-art')).to_have_count(0)
     if phone:
         assert_phone_home_layout(app)
         if app.name == "phone":
@@ -408,9 +408,9 @@ def navigation_and_layout(app: App):
         expect(page.locator("#homeNotesCard")).to_be_visible()
         expect(page.locator("#dailyBtn")).to_be_visible()
         expect(page.locator("#recentLecturesCard")).to_be_visible()
-        expect(page.locator("#home .srr-phone-utilities")).to_be_hidden()
+        expect(page.locator("#home .mrr-phone-utilities")).to_be_hidden()
     expect(page.locator("#homeNotesList")).to_contain_text("Preserve this study note")
-    assert page.locator("#recentLecturesList .srr-recent-lecture").count() == 3
+    assert page.locator("#recentLecturesList .mrr-recent-lecture").count() == 3
     app.assert_no_overflow()
     app.shot("home")
     for destination in ("chapters", "study", "more", "qbank", "home"):
@@ -422,14 +422,14 @@ def navigation_and_layout(app: App):
     if phone:
         for action in ("progress", "sync", "subscription", "help"):
             app.nav("home")
-            page.locator(f'#home .srr-phone-utilities [data-srr-action="{action}"]').click()
+            page.locator(f'#home .mrr-phone-utilities [data-mrr-action="{action}"]').click()
             expect(page.locator("#progress" if action == "progress" else "#sheet")).to_be_visible()
             if action != "progress":
                 assert page.locator("#sheetBody").inner_text().strip(), f"Empty Home {action} panel"
                 if action == "sync":
                     expect(page.locator("#syncGo")).to_be_visible()
                 elif action == "help":
-                    expect(page.locator('#sheetBody [data-srr-action="welcome-preview"]')).to_be_visible()
+                    expect(page.locator('#sheetBody [data-mrr-action="welcome-preview"]')).to_be_visible()
                 app.close_sheet()
         app.nav("home")
     app.assert_saved()
@@ -441,24 +441,24 @@ def reader_and_personal_pages(app: App):
     # Resume must use the saved page key after a user page shifts reader indices.
     page.locator("#contBtn").click()
     expect(page.locator("#reader")).to_be_visible()
-    expected = app.seed["srr-page"]
-    page.wait_for_function("key => localStorage.getItem('srr-page') === key", arg=expected)
+    expected = app.seed["mrr-page"]
+    page.wait_for_function("key => localStorage.getItem('mrr-page') === key", arg=expected)
     app.reader_chrome()
     app.shot("reader")
     app.chapter_topic(app.topic)
     assert page.locator("#pages .upage").count() == 1
     # Inserting a note page through the actual toolbar must not shift book links.
     if not page.locator("#upBtn").is_visible():
-        page.locator('#readerNav [data-srr-action="reader-tools"]').click()
+        page.locator('#readerNav [data-mrr-action="reader-tools"]').click()
     page.locator("#upBtn").click()
     page.locator('#penFly [data-up="add"][data-ls="1"]').click()
     expect(page.locator("#pages .upage")).to_have_count(2)
-    personal_key = page.evaluate("localStorage.getItem('srr-page')")
+    personal_key = page.evaluate("localStorage.getItem('mrr-page')")
     assert personal_key.startswith("u"), f"New personal page was not selected: {personal_key}"
     app.nav("home")
     page.locator("#contBtn").click()
     expect(page.locator("#reader")).to_be_visible()
-    page.wait_for_function("key => localStorage.getItem('srr-page') === key", arg=personal_key)
+    page.wait_for_function("key => localStorage.getItem('mrr-page') === key", arg=personal_key)
     app.chapter_topic(app.topic)
     app.assert_saved()
 
@@ -472,7 +472,7 @@ def study_tools(app: App):
     page.locator("#fcCard").click()
     expect(page.locator("#fcCard")).to_have_class(re.compile(r"\bflip\b"))
     page.locator("#fcYes").click()
-    assert page.evaluate("Object.keys(JSON.parse(localStorage.getItem('srr-known') || '{}')).length") > 0
+    assert page.evaluate("Object.keys(JSON.parse(localStorage.getItem('mrr-known') || '{}')).length") > 0
     app.nav("study")
     page.locator('#study [data-go="lectures"]').first.click()
     expect(page.locator("#lectures")).to_be_visible()
@@ -487,13 +487,13 @@ def study_tools(app: App):
     expect(page.locator("#chapters")).to_be_visible()
     station_list = page.locator('details[data-chapter="18"]')
     expect(station_list).to_have_js_property("open", True)
-    station_list.locator('.srr-ch-topic:not(.srr-ch-cover)[data-book-page]').first.click()
+    station_list.locator('.mrr-ch-topic:not(.mrr-ch-cover)[data-book-page]').first.click()
     expect(page.locator("#reader")).to_be_visible()
     app.reader_chrome()
     app.nav("study")
     app.action("study", "notes")
     expect(page.locator("#sheet")).to_be_visible()
-    expect(page.locator("#sheetBody .srr-notes-panel")).to_be_visible()
+    expect(page.locator("#sheetBody .mrr-notes-panel")).to_be_visible()
     expect(page.locator("#sheetBody #syncBar, #sheetBody #syncGo")).to_have_count(0)
     for tab, expected_text in (("h", "Saved study text"), ("n", "Preserve this study note")):
         page.locator(f'#sheetBody [data-ht="{tab}"]').click()
@@ -524,18 +524,18 @@ def card_typography(app: App):
 def language_and_contact(app: App):
     page = app.page
     expect(page.locator("#app")).to_have_attribute("lang", "ar")
-    assert page.evaluate("localStorage.getItem('srr-lang')") == "ar", "Arabic must be the device default"
+    assert page.evaluate("localStorage.getItem('mrr-lang')") == "ar", "Arabic must be the device default"
     expect(page.locator("#contK")).to_contain_text(re.compile(r"[\u0600-\u06ff]"))
     app.nav("more")
     app.action("more", "about")
     expect(page.locator("#sheetBody")).to_contain_text("ارجا")
-    expect(page.locator(".srr-contact-phone")).to_contain_text("0116984258")
-    assert "عبدالجليل" not in page.locator(".srr-contact-actions").locator("..").inner_text()
+    expect(page.locator(".mrr-contact-phone")).to_contain_text("0116984258")
+    assert "عبدالجليل" not in page.locator(".mrr-contact-actions").locator("..").inner_text()
     app.close_sheet()
     app.language("en")
     app.action("more", "about")
     expect(page.locator("#sheetBody")).to_contain_text("Dr. Arja")
-    expect(page.locator(".srr-contact-phone")).to_contain_text("0116984258")
+    expect(page.locator(".mrr-contact-phone")).to_contain_text("0116984258")
     app.close_sheet()
     app.nav("study")
     page.locator('#study [data-go="cards"]').first.click()
@@ -562,13 +562,13 @@ def installation_guide(app: App):
     for platform in ("android", "ios", "desktop"):
         page.locator(f'[data-install-platform="{platform}"]').click()
         expect(page.locator(f'[data-install-platform="{platform}"]')).to_have_attribute("aria-selected", "true")
-        image = page.locator(".srr-install-figure img")
+        image = page.locator(".mrr-install-figure img")
         expect(image).to_have_attribute("src", f"img/install-{platform}.png")
         image.scroll_into_view_if_needed()
         expect(image).to_be_visible()
-        page.wait_for_function("() => {const image=document.querySelector('.srr-install-figure img');return image.complete && image.naturalWidth>0}")
+        page.wait_for_function("() => {const image=document.querySelector('.mrr-install-figure img');return image.complete && image.naturalWidth>0}")
         assert len(image.get_attribute("alt") or "") > 30, "Install illustration needs explanatory alt text"
-        assert page.locator(".srr-install-step").count() >= 4
+        assert page.locator(".mrr-install-step").count() >= 4
         assert len(page.locator("#installPlatformPanel").inner_text()) > 200
         app.assert_no_overflow()
         app.shot("install-" + platform)
@@ -585,10 +585,10 @@ def topic_video_coming_soon(app: App):
     app.nav("study")
     page.locator('#study [data-go="lectures"]').first.click()
     expected = len([topic for topic in app.meta["topics"] if topic.get("p")])
-    assert page.locator(".srr-video-card").count() == expected, "Each topic needs one lecture entry"
+    assert page.locator(".mrr-video-card").count() == expected, "Each topic needs one lecture entry"
     assert not page.locator("#lcWrap audio, #lcWrap video").count()
-    assert page.locator(".srr-video-open:disabled").count() == expected
-    target = page.locator(f'[data-video-topic="{app.topic["id"]}"] .srr-video-poster')
+    assert page.locator(".mrr-video-open:disabled").count() == expected
+    target = page.locator(f'[data-video-topic="{app.topic["id"]}"] .mrr-video-poster')
     target.click()
     expect(page.locator("#lectureVideoDialog")).to_be_visible()
     expect(page.locator("#lectureVideoTitle")).to_have_text(app.topic["title"])
@@ -610,10 +610,10 @@ def account_panels(app: App):
     expect(page.locator("#sheetT")).to_have_text("Sync")
     expect(page.locator("#syncGo")).to_be_visible()
     expect(page.locator("#syncGo")).to_be_disabled()
-    assert not page.locator("#sheetBody #srrDeviceCode, #sheetBody #relGo, #sheetBody #changeDeviceGo").count(), "Device controls leaked into Sync"
+    assert not page.locator("#sheetBody #mrrDeviceCode, #sheetBody #relGo, #sheetBody #changeDeviceGo").count(), "Device controls leaked into Sync"
     app.close_sheet()
     app.action("more", "subscription")
-    expect(page.locator("#srrDeviceCode")).to_be_visible()
+    expect(page.locator("#mrrDeviceCode")).to_be_visible()
     expect(page.locator("#changeDeviceGo")).to_be_visible()
     expect(page.locator("#changeDeviceGo")).to_be_disabled()
     expect(page.locator("#relGo")).to_be_visible()
@@ -644,7 +644,7 @@ def reader_tool_panels(app: App):
     page = app.page
     app.chapter_topic(app.topic)
     if not page.locator("#hlPen").is_visible():
-        page.locator('#readerNav [data-srr-action="reader-tools"]').click()
+        page.locator('#readerNav [data-mrr-action="reader-tools"]').click()
     for button in ("hlPen", "inkBtn", "upBtn"):
         page.locator("#" + button).click()
         expect(page.locator("#penFly")).to_be_visible()
@@ -667,14 +667,14 @@ def assert_shell_contrast(app: App, text_selector: str, icon_selector: str, labe
 
 def night_shell_contrast(app: App):
     page = app.page
-    assert page.locator("#app").evaluate("element => element.classList.contains('srr-night')")
+    assert page.locator("#app").evaluate("element => element.classList.contains('mrr-night')")
     original_language = page.locator("#app").get_attribute("lang")
     if original_language != "ar":
         app.language("ar")
     app.nav("more")
     assert_shell_contrast(app,
-        '#more .srr-page-head .srr-eyebrow, #more .srr-page-head p, #more .srr-setting-group>h3, #more .srr-setting-group>h4, #more .srr-setting-row b, #more .srr-setting-row small',
-        '#more .srr-setting-row>svg', "More")
+        '#more .mrr-page-head .mrr-eyebrow, #more .mrr-page-head p, #more .mrr-setting-group>h3, #more .mrr-setting-group>h4, #more .mrr-setting-row b, #more .mrr-setting-row small',
+        '#more .mrr-setting-row>svg', "More")
     app.shot("more-night")
     app.nav("home")
     assert_phone_home_layout(app)
@@ -682,27 +682,27 @@ def night_shell_contrast(app: App):
     app.shot("home-night")
     app.nav("chapters")
     assert_shell_contrast(app,
-        '#chaptersWrap .srr-page-head .srr-eyebrow, #chaptersWrap .srr-page-head p, #chaptersWrap .srr-text-link',
-        '#chaptersWrap .srr-searchfield>svg, #chaptersWrap .srr-text-link>svg', "Chapters")
+        '#chaptersWrap .mrr-page-head .mrr-eyebrow, #chaptersWrap .mrr-page-head p, #chaptersWrap .mrr-text-link',
+        '#chaptersWrap .mrr-searchfield>svg, #chaptersWrap .mrr-text-link>svg', "Chapters")
     app.nav("study")
     assert_shell_contrast(app,
-        '#studyWrap .srr-page-head .srr-eyebrow, #studyWrap .srr-page-head p, #studyWrap .srr-tool-card h3, #studyWrap .srr-tool-card p, #studyWrap .srr-text-link',
-        '#studyWrap .srr-tool-card>svg', "Study")
+        '#studyWrap .mrr-page-head .mrr-eyebrow, #studyWrap .mrr-page-head p, #studyWrap .mrr-tool-card h3, #studyWrap .mrr-tool-card p, #studyWrap .mrr-text-link',
+        '#studyWrap .mrr-tool-card>svg', "Study")
     app.nav("more")
     app.action("more", "progress")
     assert_shell_contrast(app,
-        '#progressWrap .srr-page-head .srr-eyebrow, #progressWrap .srr-page-head p, #progressWrap .srr-text-link',
-        '#progressWrap .srr-stat>svg, #progressWrap .srr-text-link>svg', "Progress")
+        '#progressWrap .mrr-page-head .mrr-eyebrow, #progressWrap .mrr-page-head p, #progressWrap .mrr-text-link',
+        '#progressWrap .mrr-stat>svg, #progressWrap .mrr-text-link>svg', "Progress")
     app.nav("study")
     page.locator('#study [data-go="lectures"]').first.click()
     assert_shell_contrast(app,
-        '#lcWrap .srr-page-head .srr-eyebrow, #lcWrap .srr-page-head p, #lcWrap .srr-video-summary p',
-        '#lcWrap .srr-searchfield>svg', "Lectures")
+        '#lcWrap .mrr-page-head .mrr-eyebrow, #lcWrap .mrr-page-head p, #lcWrap .mrr-video-summary p',
+        '#lcWrap .mrr-searchfield>svg', "Lectures")
     app.nav("more")
     app.action("more", "install")
     assert_shell_contrast(app,
-        '#installWrap .srr-page-head .srr-eyebrow, #installWrap .srr-page-head p, #installWrap .srr-install-tabs button span, #installWrap .srr-install-tabs button small',
-        '#installWrap .srr-install-tabs button>svg', "Install")
+        '#installWrap .mrr-page-head .mrr-eyebrow, #installWrap .mrr-page-head p, #installWrap .mrr-install-tabs button span, #installWrap .mrr-install-tabs button small',
+        '#installWrap .mrr-install-tabs button>svg', "Install")
     if original_language != "ar":
         app.language(original_language)
     app.nav("home")
@@ -724,16 +724,16 @@ def more_and_appearance(app: App):
     app.nav("more")
     app.action("more", "appearance")
     page.locator('[data-app-look="night"]').click()
-    page.wait_for_function("localStorage.getItem('srr-hmode') === 'night'")
+    page.wait_for_function("localStorage.getItem('mrr-hmode') === 'night'")
     page.locator('[data-reader-look="eye"]').click()
-    page.wait_for_function("localStorage.getItem('srr-bmode') === 'eye'")
+    page.wait_for_function("localStorage.getItem('mrr-bmode') === 'eye'")
     app.close_sheet()
     app.assert_saved()
     # Theme preference and saved study work must survive a genuine reload.
     page.reload(wait_until="domcontentloaded")
     page.wait_for_function("!document.getElementById('welc')", timeout=6000)
-    assert page.evaluate("localStorage.getItem('srr-hmode')") == "night"
-    assert page.evaluate("localStorage.getItem('srr-bmode')") == "eye"
+    assert page.evaluate("localStorage.getItem('mrr-hmode')") == "night"
+    assert page.evaluate("localStorage.getItem('mrr-bmode')") == "eye"
     app.assert_saved()
     night_shell_contrast(app)
 
@@ -746,16 +746,16 @@ def question_bank(app: App):
     page.locator('#qbank [data-o="0"]').click()
     page.locator("#qbSub").click()
     expect(page.locator("#qbank .qbe")).to_be_visible()
-    current = page.evaluate("JSON.parse(localStorage.getItem('srr-qbcur'))")
+    current = page.evaluate("JSON.parse(localStorage.getItem('mrr-qbcur'))")
     page.locator("#qbank .qblink[data-p]").click()
     expect(page.locator("#reader")).to_be_visible()
     app.nav("qbank")
     expect(page.locator("#qbank .qbe")).to_be_visible()
-    resumed = page.evaluate("JSON.parse(localStorage.getItem('srr-qbcur'))")
+    resumed = page.evaluate("JSON.parse(localStorage.getItem('mrr-qbcur'))")
     assert resumed["ids"] == current["ids"] and resumed["ans"] == current["ans"], "Opening the book lost the active test"
     page.locator("#qbEnd2").click()
     expect(page.locator("#qbBack")).to_be_visible()
-    tests = page.evaluate("JSON.parse(localStorage.getItem('srr-qbtests'))")
+    tests = page.evaluate("JSON.parse(localStorage.getItem('mrr-qbtests'))")
     assert len(tests) == 1 and len(tests[0]["ids"]) == 1
     app.assert_saved()
 
@@ -771,7 +771,7 @@ def locked_access(app: App):
     card = page.locator(f'details[data-chapter="{locked_topic["ch"]}"]')
     if card.get_attribute("open") is None:
         card.locator("summary").click()
-    page.locator(f'#chaptersWrap .srr-ch-topic[data-book-page="{locked_topic["p"]}"]').first.click()
+    page.locator(f'#chaptersWrap .mrr-ch-topic[data-book-page="{locked_topic["p"]}"]').first.click()
     page.wait_for_function("!document.getElementById('reader').hidden || !document.getElementById('sheet').hidden")
     # A locked topic may explain access in a sheet or open its locked reader page.
     if page.locator("#reader").is_visible():
@@ -809,7 +809,7 @@ def activated_account(app: App):
     app.language("en")
     app.action("more", "sync")
     expect(page.locator("#syncGo")).to_be_enabled(timeout=10000)
-    assert not page.locator("#sheetBody #srrDeviceCode, #sheetBody #relGo, #sheetBody #changeDeviceGo").count()
+    assert not page.locator("#sheetBody #mrrDeviceCode, #sheetBody #relGo, #sheetBody #changeDeviceGo").count()
     before = backend.count("/sync")
     with page.expect_response(lambda response: response.url == TEST_SERVER + "/sync" and response.request.method == "POST"):
         page.locator("#syncGo").click()
@@ -817,19 +817,19 @@ def activated_account(app: App):
     assert backend.count("/sync") > before, "Sync now did not issue a sync request"
     app.close_sheet()
     app.action("more", "subscription")
-    expect(page.locator("#srrDeviceCode")).to_have_value("ABCD-EFGH")
+    expect(page.locator("#mrrDeviceCode")).to_have_value("ABCD-EFGH")
     expect(page.locator("#sheetBody")).to_contain_text("SMR-TEST-TEST")
     expect(page.locator("#sheetBody")).to_contain_text(backend.name)
     expect(page.locator("#changeDeviceGo")).to_be_enabled()
     expect(page.locator("#relGo")).to_be_enabled()
     page.locator("#changeDeviceGo").click()
-    expect(page.locator("#srrChangeDeviceHelp")).to_be_visible()
+    expect(page.locator("#mrrChangeDeviceHelp")).to_be_visible()
     page.locator("#relGo").click()
     expect(page.locator("#relGo")).to_have_attribute("data-sure", "1")
     assert backend.count("/release") == 0, "First click removed activation without confirmation"
     app.shot("device-release-confirmation")
     page.locator("#relGo").click()
-    page.wait_for_function("!localStorage.getItem('srr-code')", timeout=15000)
+    page.wait_for_function("!localStorage.getItem('mrr-code')", timeout=15000)
     page.wait_for_function("document.querySelectorAll('#pages .pw.lk').length > 0", timeout=15000)
     page.wait_for_function("!document.getElementById('welc')", timeout=6500)
     assert backend.count("/release") == 1
@@ -843,24 +843,24 @@ def uploaded_topic_videos(app: App):
     first, second, third = [topic for topic in app.meta["topics"] if topic.get("p")][:3]
     app.language("en")
     app.nav("home")
-    recent = page.locator("#recentLecturesList .srr-recent-lecture")
+    recent = page.locator("#recentLecturesList .mrr-recent-lecture")
     expect(recent).to_have_count(2)
     expect(recent.first).to_have_attribute("data-lecture-topic", third["id"])
     app.nav("study")
     page.locator('#study [data-go="lectures"]').first.click()
     expect(page.locator(f'[data-video-topic="{second["id"]}"]')).to_have_class(re.compile(r"\bis-coming\b"))
     first_card = page.locator(f'[data-video-topic="{first["id"]}"]')
-    first_card.locator(".srr-video-open").click()
+    first_card.locator(".mrr-video-open").click()
     video = page.locator("#topicLectureVideo")
     expect(video).to_have_attribute("src", TEST_SERVER + "/video/first.mp4")
     assert video.get_attribute("controls") is not None and video.get_attribute("playsinline") is not None
     page.locator("#lectureVideoSpeed").select_option("1.5")
     assert video.evaluate("element => element.playbackRate") == 1.5
-    assert page.evaluate("localStorage.getItem('srr-vspeed')") == "1.5"
+    assert page.evaluate("localStorage.getItem('mrr-vspeed')") == "1.5"
     app.shot("topic-video-player")
     page.locator("[data-video-book]").click()
     expect(page.locator("#reader")).to_be_visible()
-    page.wait_for_function("key => localStorage.getItem('srr-page') === key", arg=app.keys[first["p"] - 1])
+    page.wait_for_function("key => localStorage.getItem('mrr-page') === key", arg=app.keys[first["p"] - 1])
     app.reader_chrome()
     page.locator("#lisBtn").click()
     expect(page.locator("#topicLectureVideo")).to_have_attribute("src", TEST_SERVER + "/video/first.mp4")
@@ -913,7 +913,7 @@ def long_card_seed(source: Path) -> dict:
     topic, longest = max(cards, key=lambda item: len(item[1][2]))
     longest_key = key(topic, longest)
     known = {key(t, card): 1 for t, card in cards if key(t, card) != longest_key}
-    return {"srr-known": json.dumps(known)}
+    return {"mrr-known": json.dumps(known)}
 
 
 def main() -> int:
@@ -934,7 +934,7 @@ def main() -> int:
     shots = Path(os.environ.get("SRR_SCREENSHOTS", str(ROOT / "test-results"))).resolve()
     browser_path = os.environ.get("SRR_BROWSER_PATH") or shutil.which("chromium") or shutil.which("google-chrome")
     failures = []
-    with tempfile.TemporaryDirectory(prefix="_srr-ui-fixtures-", dir=args.review.parent) as fixture_directory, sync_playwright() as pw:
+    with tempfile.TemporaryDirectory(prefix="_mrr-ui-fixtures-", dir=args.review.parent) as fixture_directory, sync_playwright() as pw:
         fixture_root = Path(fixture_directory)
         for directory in ("img", "audio", "video"):
             target = args.review.parent.resolve() / directory
@@ -945,7 +945,7 @@ def main() -> int:
         account_meta["access"].update({"public_key": signing["public_key"], "server": TEST_SERVER, "trial_hours": 0})
         account_path = fixture_root / "subscriber.html"
         write_fixture(args.student, account_path, account_meta)
-        account_seed = {"srr-dev": "ABCD-EFGH", "srr-act": signing["token"], "srr-code": "SMR-TEST-TEST", "srr-name": "Test Student"}
+        account_seed = {"mrr-dev": "ABCD-EFGH", "mrr-act": signing["token"], "mrr-code": "SMR-TEST-TEST", "mrr-name": "Test Student"}
         backend = MockAccount()
         video_meta = metadata(args.review)
         first, second, third = [topic for topic in video_meta["topics"] if topic.get("p")][:3]

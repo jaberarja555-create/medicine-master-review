@@ -1,29 +1,29 @@
-/* ===== Surgery Master Review in the new app (owner, 11 Nov 2026: exactly like Obstetrics, in the book's own blue). src/v2.css comes from
+/* ===== Medicine Master Review in the new app (owner, 11 Nov 2026: exactly like Obstetrics, in the book's own maroon (Medicine, Dec 2026)). src/v2.css comes from
    tools/port_v2.py; this file adds the blue palette and hides the earlier surgery-blue screens, which the new app replaces. ===== */
-:root[data-pal="srg"][data-pal]{--bg:#EFF6FB;--sf:#fff;--sf2:#F6FAFD;--tx:#0F2740;--sub:#566B80;--pri:#1768B3;--pon:#fff;--sel:#D6E7F6;--bd:#D5E3EF;--deep:#092A46;--deep2:#174B7A;--gold:#C9A24A}
-:root[data-pal="srg"][data-theme="dark"]{--bg:#0E1824;--sf:#162433;--sf2:#1C2D40;--tx:#EAF3FB;--sub:#A3B8CC;--pri:#8CC4F5;--pon:#0A1B2C;--sel:#24384F;--bd:#2A4058;--deep:#08111B;--deep2:#162433}
+:root[data-pal="med"][data-pal]{--bg:#FBF3F4;--sf:#fff;--sf2:#FDF7F8;--tx:#2A1016;--sub:#6E5A60;--pri:#8E1B3A;--pon:#fff;--sel:#F4DCE2;--bd:#EBD5DB;--deep:#4A0D1E;--deep2:#6E1530;--gold:#C9A24A}
+:root[data-pal="med"][data-theme="dark"]{--bg:#1A0F12;--sf:#24161A;--sf2:#2C1B20;--tx:#F8EEF0;--sub:#C4A9B0;--pri:#F2A7B8;--pon:#2A0A14;--sel:#3A2228;--bd:#43282F;--deep:#12080A;--deep2:#24161A}
 #welc{display:none!important}
 .app:not(.rd)>.bar{display:none}
 #home,#sideNav,#readerNav,#chapters,#study,#more,#progress,#install{display:none!important}
 .v2side .art{background-position:center 30%}
 .hbook img{object-fit:cover}
 .chr .im,.chd .ph{background-color:var(--deep)}
-.srr-header-search,.srr-search-button{display:none!important}   /* the old design's search in the reader bar; the app has its own search */
+.mrr-header-search,.mrr-search-button{display:none!important}   /* the old design's search in the reader bar; the app has its own search */
 
 /* the old reader kept 63 px for its retired bottom bar: the page uses the full height, as in Obstetrics and Pediatrics */
-html .app.srr-reader #scroller{bottom:0}
-html .app .srr-reader-nav{display:none!important}
+html .app.mrr-reader #scroller{bottom:0}
+html .app .mrr-reader-nav{display:none!important}
 /* Pen bar in one tidy row (owner, 13 Nov 2026: "pen design ugly and badly placed, especially the bottom bar"):
    the older surgery-blue rules let it wrap, so the close button fell to a second row. */
-html .app.srr-reader #reader .inkbar:not(.imb){flex-wrap:nowrap;justify-content:flex-start;width:auto;max-width:calc(100% - 16px);gap:1px;padding:5px;border-radius:18px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-html .app.srr-reader #reader .inkbar::-webkit-scrollbar{display:none}
-html .app.srr-reader #reader .inkbar button{flex:none;width:40px;height:46px;padding:0;border-radius:12px;gap:3px;font:700 9.5px/1.1 'Cairo','Inter',sans-serif;white-space:nowrap}
-html .app.srr-reader #reader .inkbar button span{white-space:nowrap}
-html .app.srr-reader #reader .inkbar button svg{width:19px;height:19px}
-html .app.srr-reader #reader .inkbar button.ix{width:34px;font-size:15px;color:var(--sub)}
-html .app.srr-reader #reader .inkbar .sep{flex:none;width:1px;height:28px;margin:0 3px}
-html .app.srr-reader #reader .inkbar .tbl{flex:none;font-size:11px}
-html .app.srr-reader #reader .listip{bottom:132px!important;top:auto!important}
-@media (min-width:760px){html .app.srr-reader #reader .listip{bottom:84px!important}}
+html .app.mrr-reader #reader .inkbar:not(.imb){flex-wrap:nowrap;justify-content:flex-start;width:auto;max-width:calc(100% - 16px);gap:1px;padding:5px;border-radius:18px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+html .app.mrr-reader #reader .inkbar::-webkit-scrollbar{display:none}
+html .app.mrr-reader #reader .inkbar button{flex:none;width:40px;height:46px;padding:0;border-radius:12px;gap:3px;font:700 9.5px/1.1 'Cairo','Inter',sans-serif;white-space:nowrap}
+html .app.mrr-reader #reader .inkbar button span{white-space:nowrap}
+html .app.mrr-reader #reader .inkbar button svg{width:19px;height:19px}
+html .app.mrr-reader #reader .inkbar button.ix{width:34px;font-size:15px;color:var(--sub)}
+html .app.mrr-reader #reader .inkbar .sep{flex:none;width:1px;height:28px;margin:0 3px}
+html .app.mrr-reader #reader .inkbar .tbl{flex:none;font-size:11px}
+html .app.mrr-reader #reader .listip{bottom:132px!important;top:auto!important}
+@media (min-width:760px){html .app.mrr-reader #reader .listip{bottom:84px!important}}
 /* Surgical Drugs archived for the House Officer handbook (owner, 14 Nov 2026): no drugs entry in Resources */
 [data-act="dr"]{display:none!important}

@@ -30,8 +30,8 @@ function I(n,c){return '<svg class="v2ic'+(n==='back'?' fwd':'')+(c?' '+c:'')+'"
 document.body.classList.add('v2');
 
 /* ---------- display mode and colour (independent) ---------- */
-var MODE=sp('mode')||'day',PAL=sp('pal')||'srg',MQ=window.matchMedia?matchMedia('(prefers-color-scheme: dark)'):{matches:false};
-var PALS=[['srg','الافتراضي','#1768b3'],['navy','كحلي','#3E64A8'],['green','أخضر فاتح','#A8DDB5'],['orange','برتقالي فاتح','#F3C08A'],['red','أحمر فاتح','#F2ABAF'],['mono','أبيض وأسود','linear-gradient(135deg,#fff 50%,#161616 50%)']];
+var MODE=sp('mode')||'day',PAL=sp('pal')||'med',MQ=window.matchMedia?matchMedia('(prefers-color-scheme: dark)'):{matches:false};
+var PALS=[['med','الافتراضي','#8E1B3A'],['navy','كحلي','#3E64A8'],['green','أخضر فاتح','#A8DDB5'],['orange','برتقالي فاتح','#F3C08A'],['red','أحمر فاتح','#F2ABAF'],['mono','أبيض وأسود','linear-gradient(135deg,#fff 50%,#161616 50%)']];
 function isDark(){return MODE==='night'||(MODE==='auto'&&MQ.matches)}
 function applyLook(){var d=isDark();root.setAttribute('data-pal',PAL);root.setAttribute('data-theme',d?'dark':'light');st('theme',d?'dark':'light');
   SMODE=d?'night':'day';try{setNight()}catch(e){}
@@ -93,7 +93,7 @@ function pill(){var c=lastCur<0?currentPage():lastCur,k=0,n=0;for(var i=0;i<wrap
   var pn=$('pnum');if(!pn.classList.contains('ed'))pn.textContent=(PAGES[c]&&PAGES[c].user?'✎ ':'')+k+' / '+n;
   RP.firstChild.style.width=(n?k/n*100:0)+'%';var t=rtopic(),lab=PAGES[c]?String(PAGES[c].label||''):'';
   $('v2rb').textContent=t?t.no+' '+t.title.charAt(0).toUpperCase()+t.title.slice(1):({rr:'Rapid Review',dr:'Surgical Drugs',cover:'Book cover',fm:lab}[scNow()]||lab);
-  $('v2rs').textContent=t?'Chapter '+t.ch+' · '+chap(t.ch).name:'Surgery Master Review';
+  $('v2rs').textContent=t?'Chapter '+t.ch+' · '+chap(t.ch).name:'Medicine Master Review';
   $('v2rnav').hidden=!t&&!WHOLE;$('rnSl').disabled=$('rnVd').disabled=!t;RBM.hidden=!t;if(t){RBM.classList.toggle('on',!!BM['t:'+t.id]);RBM.setAttribute('aria-pressed',!!BM['t:'+t.id])}}
 /* Speed (12 Nov 2026): while the same page stays in view a scroll rewrites nothing (the shell calls onScroll('s') once per frame) */
 var _os=onScroll;onScroll=function(how){var c0=lastCur;_os.apply(this,arguments);if(how!=='s'||lastCur!==c0)pill()};
@@ -115,7 +115,7 @@ function mediaAll(v,t){FOCUS=t.id;if(v==='v2slides')SCH=t.ch;else LCH=t.ch;go(v)
 function media(v){var t=rtopic();if(!t)return;var vid=v==='v2lect',TI=INFO.timg||{},pic=TI[t.id]||chImg(t.ch),src=((vid?INFO.video:INFO.slides)||{})[t.id],tt=t.no+' '+X(t.title.charAt(0).toUpperCase()+t.title.slice(1));
   var body=src?(vid?'<video class="mvp" controls playsinline preload="metadata" poster="'+pic+'" src="'+X(src)+'"></video>':'<iframe class="mvp" src="'+X(src)+'" title="'+X(t.title)+'"></iframe>')
     :(vid?'<div class="mvp mth" style="background-image:url('+pic+')"><span class="pl">'+I('play')+'</span><span class="sn" lang="ar">قريبًا</span></div>'
-      :'<div class="sld mvp"><span class="sn" lang="ar">قريبًا</span><div class="sx"><i><img src="img/v2_logo.webp" alt="">Surgery Master Review</i><b>'+X(t.title.charAt(0).toUpperCase()+t.title.slice(1))+'</b><ul>'+String(t.sub||'').split(' · ').slice(0,3).map(function(x){return '<li>'+X(x)+'</li>'}).join('')+'</ul></div><span class="sp" style="background-image:url('+pic+')"></span></div>')+
+      :'<div class="sld mvp"><span class="sn" lang="ar">قريبًا</span><div class="sx"><i><img src="img/v2_logo.webp" alt="">Medicine Master Review</i><b>'+X(t.title.charAt(0).toUpperCase()+t.title.slice(1))+'</b><ul>'+String(t.sub||'').split(' · ').slice(0,3).map(function(x){return '<li>'+X(x)+'</li>'}).join('')+'</ul></div><span class="sp" style="background-image:url('+pic+')"></span></div>')+
       '<p class="mvn" lang="ar">'+(vid?'سيُضاف فيديو هذا الموضوع قريبًا، ويظهر هنا فور رفعه.':'ستُضاف محاضرة هذا الموضوع قريبًا، وتظهر هنا فور رفعها.')+'</p>';
   var d=$('v2msheet');if(!d){d=document.createElement('div');d.className='sheet v2msheet';d.id='v2msheet';d.hidden=true;document.body.appendChild(d);
     d.addEventListener('click',function(e){if(e.target===d||e.target.closest('[data-mx]')){var vv=d.querySelector('video');if(vv)vv.pause();d.hidden=true;return}
@@ -199,11 +199,11 @@ R.v2home=function(){var a=access(),lp=lastPage(),has=sp('page')&&lp>0,t=has?topi
     :'<button type="button" class="hcn" data-act="cont"><small>'+(sp('lang')==='en'?'Page ':'صفحة ')+PAGES[lp].bn+'</small><b>'+X(PAGES[lp].label)+'</b></button>';
   var la=spj('lastact'),lal=la?{read:t?t.title:PAGES[lp].label,cards:'البطاقات',qb:'بنك الأسئلة',lect:'الفيديو'}[la.k]:'';
   var sk=0;try{sk=streak()}catch(e){}
-  $('v2homeW').innerHTML='<div class="hgr"><div class="l"><b>Surgery Master Review</b><span>1st Edition · 2026</span></div><h2 lang="ar" dir="rtl">'+greet()+'</h2><p>Surgery Master Review</p></div>'+
+  $('v2homeW').innerHTML='<div class="hgr"><div class="l"><b>Medicine Master Review</b><span>1st Edition · 2026</span></div><h2 lang="ar" dir="rtl">'+greet()+'</h2><p>Medicine Master Review</p></div>'+
    '<div class="v2c hacc" lang="ar">'+I('book')+'<div><b>'+acc[0]+'</b><small>'+acc[1]+'</small></div><button type="button" class="v2btn sm" data-act="sub">'+I(acc[3])+acc[2]+'</button></div>'+
    '<div class="hgrid"><div>'+
     '<div class="v2c hcont hc3"><div class="ph"'+(t?' style="background-image:url('+chImg(t.ch)+')"':'')+'><i class="hpl"><i style="width:'+(t?pct(t.id):0)+'%"></i></i></div><div class="hcb">'+ct+'<button type="button" class="v2btn hgo" data-act="cont" lang="ar">'+(has?'تابع القراءة':'ابدأ القراءة')+I('arrow','fwd2')+'</button></div></div>'+
-    '<div class="v2c hbook"><img src="'+BK.cover+'" alt="Book cover"><div><h3>Surgery Master Review</h3><span class="ed">1st Edition</span>'+
+    '<div class="v2c hbook"><img src="'+BK.cover+'" alt="Book cover"><div><h3>Medicine Master Review</h3><span class="ed">1st Edition</span>'+
       '<div class="ct"><div><b>'+META.chapters.length+'</b><span>chapters</span></div><div><b>'+TOPICS.length+'</b><span>topics</span></div><div><b>'+cTotal()+'</b><span>flashcards</span></div><div><b>'+qTotal()+'</b><span>questions</span></div></div>'+
       '<button type="button" class="v2btn ol" data-act="cover" lang="ar">'+I('book')+'افتح الكتاب كاملًا</button></div></div>'+
    '</div><div>'+
@@ -278,7 +278,7 @@ R.v2slides=function(){var TI=INFO.timg||{},ts=TOPICS.filter(function(t){return !
    '<div class="chf lcf" lang="ar"><button type="button" data-act="sch" data-n="0" class="'+(SCH?'':'on')+'">الكل</button>'+META.chapters.map(function(c){return '<button type="button" data-act="sch" data-n="'+c.n+'" class="'+(SCH===c.n?'on':'')+'"><bdi>Ch '+c.n+'</bdi></button>'}).join('')+'</div>'+
    '<div class="v2c hacc" lang="ar">'+I('slides')+'<div><b>المحاضرات قادمة</b><small>ستُضاف محاضرة لكل موضوع، وتظهر هنا فور رفعها.</small></div></div>'+
    '<div class="vgl">'+ts.map(function(t){var bl=String(t.sub||'').split(' · ').slice(0,3);
-     return '<div class="v2c vcd" id="sl-'+t.id+'"><div class="sld"><span class="sn" lang="ar">قريبًا</span><div class="sx"><i><img src="img/v2_logo.webp" alt="">Surgery Master Review</i><b>'+X(t.title.charAt(0).toUpperCase()+t.title.slice(1))+'</b><ul>'+bl.map(function(x){return '<li>'+X(x)+'</li>'}).join('')+'</ul></div><span class="sp" style="background-image:url('+(TI[t.id]||chImg(t.ch))+')"></span></div>'+
+     return '<div class="v2c vcd" id="sl-'+t.id+'"><div class="sld"><span class="sn" lang="ar">قريبًا</span><div class="sx"><i><img src="img/v2_logo.webp" alt="">Medicine Master Review</i><b>'+X(t.title.charAt(0).toUpperCase()+t.title.slice(1))+'</b><ul>'+bl.map(function(x){return '<li>'+X(x)+'</li>'}).join('')+'</ul></div><span class="sp" style="background-image:url('+(TI[t.id]||chImg(t.ch))+')"></span></div>'+
      '<b>'+t.no+' '+X(t.title.charAt(0).toUpperCase()+t.title.slice(1))+'</b><small>Chapter '+t.ch+' · '+X(chap(t.ch).name)+'</small></div>'}).join('')+'</div>'};
 R.v2dl=function(){$('v2dlW').innerHTML=title('التنزيلات','v2settings')+
   '<div class="v2c sbx" lang="ar"><b>'+I('play')+'محاضرات الفيديو</b><p class="mu">لا توجد محاضرات منزّلة. عند إضافة محاضرات الفيديو يمكنك تنزيلها لمشاهدتها بدون إنترنت، وتظهر هنا.</p><button type="button" class="v2btn sm ol" data-v="v2lect">الفيديو'+I('back')+'</button></div>'+
@@ -304,7 +304,7 @@ R.v2help=function(){$('v2helpW').innerHTML=title('دليل الاستخدام','
 /* About the book (owner's design, 11 Nov 2026): a hero and eight tiles; five open the owner's posters, three lead to places of the app */
 var ABOUT=[['authors','مؤلفا الكتاب','p'],['reviewers','مراجعو الكتاب','p'],['edition','عن هذه الطبعة','p'],['howto','كيف تستخدم الكتاب','p'],['tools','أدوات الدراسة','help:2'],['refs','مراجع الكتاب','p'],['contents','محتويات الكتاب','v2chapters'],['goals','أهدافنا المستقبلية','p'],['rights','حقوق النشر وشروط الاستخدام','p']],POST='authors';
 R.v2about=function(){$('v2aboutW').innerHTML=title('عن الكتاب','v2settings')+
-  '<div class="v2c abh" lang="ar"><img src="'+BK.cover+'" alt="غلاف الكتاب"><div><h3>رفيقك في رحلة تعلّم الجراحة</h3><span class="abl">'+I('book')+'</span><p>تعرّف على الكتاب، وفريقه، وطريقة الاستفادة منه</p></div></div>'+
+  '<div class="v2c abh" lang="ar"><img src="'+BK.cover+'" alt="غلاف الكتاب"><div><h3>رفيقك في رحلة تعلّم الباطنية</h3><span class="abl">'+I('book')+'</span><p>تعرّف على الكتاب، وفريقه، وطريقة الاستفادة منه</p></div></div>'+
   '<div class="abg" lang="ar">'+ABOUT.slice(0,8).map(function(a){return '<button type="button" class="v2c abt" data-act="about" data-k="'+a[0]+'"><span class="im" style="background-image:url(img/abt_'+a[0]+'.jpg)"></span><span class="lb"><b>'+a[1]+'</b>'+I('chev')+'</span></button>'}).join('')+'</div>'+
   '<button type="button" class="v2c hrow" data-act="about" data-k="rights" lang="ar"><span class="ii">'+I('info')+'</span><span><b>حقوق النشر وشروط الاستخدام</b><small>إخلاء المسؤولية العلمية والطبية</small></span>'+I('chev')+'</button>'};
 /* Help (owner, 11 Nov 2026): the author's name and number with three ways to reach him */
@@ -366,7 +366,7 @@ function notifs(){var a=[],d=dueToday(),lp=lastPage(),ac=access();
   if(REQ&&REQ.status==='pending')a.push({id:'req:'+REQ.t,ic:'clock',t:'طلب الاشتراك قيد المراجعة',s:'سيُفتح الكتاب تلقائيًا بعد الموافقة.',act:'sub'});
   if(REQ&&REQ.status==='rejected'&&ac!=='paid')a.push({id:'rej:'+REQ.t,ic:'info',t:'لم يُقبل طلب الاشتراك',s:REQ.reason||'راجع بيانات التحويل وأرسل الطلب من جديد.',act:'sub'});
   if(ac==='expired')a.push({id:'trialend',ic:'lock',t:'انتهت الفترة التجريبية',s:'الموضوع الأول من كل فصل ما زال مفتوحًا. اشترك لفتح الكتاب كاملًا.',act:'sub'});
-  a.push({id:'welcome',ic:'mail',t:'مرحبًا بك في Surgery Master Review',s:'ابدأ المراجعة واستفد من جميع المزايا.'});
+  a.push({id:'welcome',ic:'mail',t:'مرحبًا بك في Medicine Master Review',s:'ابدأ المراجعة واستفد من جميع المزايا.'});
   var ch=0;var sv=0;a.forEach(function(n){if(!NS[n.id]){NS[n.id]=Date.now();sv=1;if(!n.q)ch=1}});if(sv)spj('nseen',NS);if(ch){if(UG)setTimeout(nding,300);else NPEND=true}return a}
 function ago(ts){var m=Math.round((Date.now()-ts)/6e4);return m<1?'الآن':m<60?'قبل '+m+' دقيقة':m<1440?'قبل '+Math.round(m/60)+' ساعة':'قبل '+Math.round(m/1440)+' يوم'}
 var NF='all';
@@ -469,7 +469,7 @@ R.v2pay=function(){var ED=PAY.edit&&REQ&&REQ.status==='pending',p=plan(PAY.plan)
 /* ---------- actions ---------- */
 function idxOf(re){for(var i=0;i<PAGES.length;i++)if(!PAGES[i].user&&re.test(PAGES[i].f||''))return i;return 0}
 /* the saved version this page opened from (for «تحديث الكتاب»): known only when the device holds one saved version */
-try{if(window.caches)caches.keys().then(function(ks){var m=ks.filter(function(k){return /^(orr|prr|srr)-/.test(k)&&!/-audio$/.test(k)});window.__bootC=m.length===1?m:[]})}catch(e){}
+try{if(window.caches)caches.keys().then(function(ks){var m=ks.filter(function(k){return /^(orr|prr|mrr)-/.test(k)&&!/-audio$/.test(k)});window.__bootC=m.length===1?m:[]})}catch(e){}
 var ACT={sub:function(){RETS=V2.indexOf(CURV)>=0&&CURV!=='v2sub'&&CURV!=='v2pay'?CURV:'v2settings';go('v2sub');poll()},
   adddev:function(b){var M=$('dvMsg'),nm=$('dvN').value.trim(),ph=$('dvP').value.replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d)}).trim();
     if(PAY.busy)return;if(!LIC){M.textContent='غير متاح في نسخة المراجعة.';return}if(nm.length<2){M.textContent='اكتب اسمك.';return}if(!/^[0-9+ ]{7,20}$/.test(ph)){M.textContent='اكتب رقم هاتف صحيحًا.';return}
@@ -558,7 +558,7 @@ var ACT={sub:function(){RETS=V2.indexOf(CURV)>=0&&CURV!=='v2sub'&&CURV!=='v2pay'
       if(!('serviceWorker' in navigator)||!navigator.serviceWorker.controller||!window.caches){location.reload();return}
       fetch('sw.js?u='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){var m=t.match(/var C='([^']+)'/),nw=m&&m[1];
         if(!nw){hard();return}
-        return caches.keys().then(function(ks){var mine=ks.filter(function(k){return /^(orr|prr|srr)-/.test(k)&&!/-audio$/.test(k)});
+        return caches.keys().then(function(ks){var mine=ks.filter(function(k){return /^(orr|prr|mrr)-/.test(k)&&!/-audio$/.test(k)});
           if(mine.length===1&&mine[0]===nw){if((window.__bootC||[]).indexOf(nw)>=0)say('لديك أحدث نسخة ✓');else go();return}
           return navigator.serviceWorker.getRegistration().then(function(g){if(!g){hard();return}
             navigator.serviceWorker.addEventListener('controllerchange',go);
@@ -569,7 +569,7 @@ var ACT={sub:function(){RETS=V2.indexOf(CURV)>=0&&CURV!=='v2sub'&&CURV!=='v2pay'
   about:function(b){var a=ABOUT.filter(function(x){return x[0]===b.dataset.k})[0];if(!a)return;
     if(a[2]==='p'){POST=a[0];go('v2poster');$('v2poster').scrollTop=0}else if(a[2].indexOf('help:')===0){go('v2help');var e=$('hlp'+a[2].slice(5));if(e)e.scrollIntoView({block:'start'})}else go(a[2])},
   saveprof:function(){sp('name',$('prN').value.trim());header();try{window.__smrProfile()}catch(e){}go('v2settings')},
-  nophoto:function(){try{localStorage.removeItem('srr-photo')}catch(e){}R.v2profile();header()},
+  nophoto:function(){try{localStorage.removeItem('mrr-photo')}catch(e){}R.v2profile();header()},
   copy:function(b){try{navigator.clipboard.writeText(b.dataset.c);b.innerHTML=I('check');setTimeout(function(){b.innerHTML=I('copy')},1200)}catch(e){}},
   nf:function(b){NF=b.dataset.f;R.v2notif()},
   nall:function(){notifs().forEach(function(n){NR[n.id]=1});spj('nread',NR);R.v2notif();header()},

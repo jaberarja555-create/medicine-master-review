@@ -4,12 +4,12 @@ var UI_LANG=st('lang')==='en'?'en':'ar';
 var SRR_LANGUAGE_READY=false,SRR_LANGUAGE_BUSY=false,SRR_LANGUAGE_FRAME=0,SRR_LANGUAGE_OBSERVER=null;
 var SRR_LANGUAGE_TEXT=new WeakMap(),SRR_LANGUAGE_ATTRS=new WeakMap(),SRR_LANGUAGE_PENDING=new Set();
 function tr(ar,en){return UI_LANG==='en'?en:ar}
-function srrLanguageLabel(){return UI_LANG==='en'?'English':'العربية'}
+function mrrLanguageLabel(){return UI_LANG==='en'?'English':'العربية'}
 var SRR_UI_PAIRS=[
   ['Start reading','ابدأ القراءة'],['Continue studying','تابع المذاكرة'],['Continue reading','تابع القراءة'],
-  ['Your surgical textbook','كتاب الجراحة'],['Your textbook','كتابك'],['Open the book','افتح الكتاب'],['Open your textbook','افتح كتابك'],
+  ['Your medicine textbook','كتاب الباطنية'],['Your textbook','كتابك'],['Open the book','افتح الكتاب'],['Open your textbook','افتح كتابك'],
   ['Welcome back','مرحبًا بعودتك'],['Welcome back,','مرحبًا بعودتك،'],['Good morning,','صباح الخير،'],['Good afternoon,','مرحبًا بك،'],['Good evening,','مساء الخير،'],
-  ['Continue your surgical learning.','واصل مذاكرتك للجراحة.'],['One topic closer to your goals.','كل موضوع يقرّبك من هدفك.'],
+  ['Continue your medicine learning.','واصل مذاكرتك للباطنية.'],['One topic closer to your goals.','كل موضوع يقرّبك من هدفك.'],
   ['Browse the textbook','تصفّح الكتاب'],['Build your recall','ثبّت معلوماتك'],['Clinical & exam-focused review','مراجعة سريرية مركّزة للامتحانات'],
   ['Clinical & exam focused','مراجعة سريرية للامتحانات'],['Clinical. Concise.','سريري ومختصر.'],['Made for your next exam.','جاهز لامتحانك القادم.'],
   ['View details','عرض التفاصيل'],['All chapters','كل الفصول'],['By section','حسب الجزء'],['In progress','قيد المذاكرة'],['All sections','كل الأجزاء'],
@@ -96,8 +96,8 @@ var SRR_UI_PAIRS=[
 ];
 var SRR_UI_EN_TO_AR=Object.create(null),SRR_UI_AR_TO_EN=Object.create(null);
 SRR_UI_PAIRS.forEach(function(p){if(SRR_UI_EN_TO_AR[p[0]]===undefined)SRR_UI_EN_TO_AR[p[0]]=p[1];if(SRR_UI_AR_TO_EN[p[1]]===undefined)SRR_UI_AR_TO_EN[p[1]]=p[0]});
-var SRR_UI_ENGLISH_TITLES=/^(?:Home|Chapters|QBank|Question bank|Question Bank|Study|More|Lectures|Flashcards|Rapid review|Rapid Review|Surgical drugs|Surgical Drugs|Drugs|Clinical & OSCE|OSCE|My notes|My Notes|Surgery Master Review|Book chapters|Book Chapters|Study progress|Study Progress|Recent Lectures|Recent lectures|Upcoming Lectures|Upcoming lectures|Language)$/;
-function srrTranslateUiText(value){
+var SRR_UI_ENGLISH_TITLES=/^(?:Home|Chapters|QBank|Question bank|Question Bank|Study|More|Lectures|Flashcards|Rapid review|Rapid Review|Surgical drugs|Surgical Drugs|Drugs|Clinical & OSCE|OSCE|My notes|My Notes|Medicine Master Review|Book chapters|Book Chapters|Study progress|Study Progress|Recent Lectures|Recent lectures|Upcoming Lectures|Upcoming lectures|Language)$/;
+function mrrTranslateUiText(value){
   if(!value||!value.trim())return value;
   var leading=(value.match(/^\s*/)||[''])[0],trailing=(value.match(/\s*$/)||[''])[0],text=value.trim().replace(/\s+/g,' '),translated;
   if(SRR_UI_ENGLISH_TITLES.test(text))return value;
@@ -146,93 +146,93 @@ function srrTranslateUiText(value){
   }
   return translated===undefined?value:leading+translated+trailing;
 }
-var SRR_UI_PROTECTED='.bk,#bookPages,script,style,svg,canvas,textarea,[contenteditable="true"],[data-no-ui-translate],#homeName,#homeChapterName,.srr-profile-card h3,.srr-profile-name,.fc .tx,.fc .face.q .k,.qbq,.qbo,.qbe p,.qbtop,.qbprev .l,.hli,.gtip,.srr-ch-title h3,.srr-ch-title p,.srr-explore-card b,.srr-continue-learning b,.tdl,.tdhd .tdt,#results .ri b,#results .ri span span,[data-topic-title]';
+var SRR_UI_PROTECTED='.bk,#bookPages,script,style,svg,canvas,textarea,[contenteditable="true"],[data-no-ui-translate],#homeName,#homeChapterName,.mrr-profile-card h3,.mrr-profile-name,.fc .tx,.fc .face.q .k,.qbq,.qbo,.qbe p,.qbtop,.qbprev .l,.hli,.gtip,.mrr-ch-title h3,.mrr-ch-title p,.mrr-explore-card b,.mrr-continue-learning b,.tdl,.tdhd .tdt,#results .ri b,#results .ri span span,[data-topic-title]';
 var SRR_UI_ROOTS='#app>.bar,#sideNav,#tabs,#home,#chaptersWrap,#studyWrap,#moreWrap,#progressWrap,#installWrap,#cards>.wrap,#search>.wrap,#qbank>.wrap,#lectures>.wrap,#readerNav,#rbar,#penFly,#hlbar,.inkbar,.bmmenu,#sheet .in,#nbox,#welc,#opening,#lisTip,#lectureVideoDialog';
-function srrUiProtected(element){
+function mrrUiProtected(element){
   if(!element||element.nodeType!==1)return true;
   if(element.closest(SRR_UI_PROTECTED))return true;
   if(element.closest('#subtitle')&&document.getElementById('reader')&&!document.getElementById('reader').hidden)return true;
-  if(!element.closest('.srr-ch-cover')&&element.matches('.srr-ch-topic>span>b,.srr-ch-topic>span>small'))return true;
+  if(!element.closest('.mrr-ch-cover')&&element.matches('.mrr-ch-topic>span>b,.mrr-ch-topic>span>small'))return true;
   return false;
 }
-function srrUiEligible(element){return element&&element.nodeType===1&&!srrUiProtected(element)&&!!element.closest(SRR_UI_ROOTS)}
-function srrTranslateUiNode(node){
-  var parent=node.parentElement;if(!parent||srrUiProtected(parent))return;
+function mrrUiEligible(element){return element&&element.nodeType===1&&!mrrUiProtected(element)&&!!element.closest(SRR_UI_ROOTS)}
+function mrrTranslateUiNode(node){
+  var parent=node.parentElement;if(!parent||mrrUiProtected(parent))return;
   var state=SRR_LANGUAGE_TEXT.get(node),value=node.nodeValue;
   if(!state||value!==state.output)state={source:value,output:value};
-  var next=srrTranslateUiText(state.source);state.output=next;SRR_LANGUAGE_TEXT.set(node,state);
+  var next=mrrTranslateUiText(state.source);state.output=next;SRR_LANGUAGE_TEXT.set(node,state);
   if(value!==next)node.nodeValue=next;
 }
-function srrTranslateUiAttributes(element){
-  if(srrUiProtected(element))return;
+function mrrTranslateUiAttributes(element){
+  if(mrrUiProtected(element))return;
   var state=SRR_LANGUAGE_ATTRS.get(element)||{};
   ['placeholder','aria-label','title'].forEach(function(attribute){
     if(!element.hasAttribute(attribute))return;
     var value=element.getAttribute(attribute),item=state[attribute];
     if(!item||value!==item.output)item={source:value,output:value};
-    var next=srrTranslateUiText(item.source);item.output=next;state[attribute]=item;
+    var next=mrrTranslateUiText(item.source);item.output=next;state[attribute]=item;
     if(value!==next)element.setAttribute(attribute,next);
   });
   SRR_LANGUAGE_ATTRS.set(element,state);
 }
 var SRR_DIRECTIONS_FRAME=0;
-function srrUiDirections(){
+function mrrUiDirections(){
   var app=document.getElementById('app');if(!app)return;
-  app.lang=UI_LANG;app.classList.toggle('srr-ar',UI_LANG==='ar');
+  app.lang=UI_LANG;app.classList.toggle('mrr-ar',UI_LANG==='ar');
   var direction=UI_LANG==='ar'?'rtl':'ltr';
-  [].forEach.call(document.querySelectorAll('#penFly,#hlbar,.inkbar,.bmmenu,#sheet .in,#nbox,.srr-setting-group,.srr-utility-card,.srr-profile-card,.srr-choice-grid'),function(element){element.lang=UI_LANG;element.dir=direction});
+  [].forEach.call(document.querySelectorAll('#penFly,#hlbar,.inkbar,.bmmenu,#sheet .in,#nbox,.mrr-setting-group,.mrr-utility-card,.mrr-profile-card,.mrr-choice-grid'),function(element){element.lang=UI_LANG;element.dir=direction});
   // Stable physical toolbar order; the labels use the selected device language.
   var rail=document.getElementById('rbar');if(rail){rail.lang=UI_LANG;rail.dir='ltr'}
-  [].forEach.call(document.querySelectorAll('.srr-page-head h2,#tabs button,#sideNav .srr-side-brand,.srr-ch-title h3,.srr-explore-card b,.srr-tool-card h3,.hm-ti h2,.hm-t>b'),function(element){element.lang='en';element.dir='ltr'});
-  [].forEach.call(document.querySelectorAll('.srr-profile-card h3,#homeName,[data-topic-title]'),function(element){element.dir='auto'});
+  [].forEach.call(document.querySelectorAll('.mrr-page-head h2,#tabs button,#sideNav .mrr-side-brand,.mrr-ch-title h3,.mrr-explore-card b,.mrr-tool-card h3,.hm-ti h2,.hm-t>b'),function(element){element.lang='en';element.dir='ltr'});
+  [].forEach.call(document.querySelectorAll('.mrr-profile-card h3,#homeName,[data-topic-title]'),function(element){element.dir='auto'});
 }
-function srrApplyLanguage(rootNode){
+function mrrApplyLanguage(rootNode){
   if(typeof document==='undefined'||SRR_LANGUAGE_BUSY)return;
   SRR_LANGUAGE_BUSY=true;
   if(SRR_LANGUAGE_OBSERVER)SRR_LANGUAGE_OBSERVER.disconnect();
   try{
     var roots=[];
-    if(rootNode&&rootNode.nodeType===3){if(srrUiEligible(rootNode.parentElement))srrTranslateUiNode(rootNode);return}
-    if(rootNode&&rootNode.nodeType===1&&srrUiEligible(rootNode))roots=[rootNode];
-    else if(rootNode&&rootNode.nodeType===1&&!srrUiProtected(rootNode))roots=[].slice.call(rootNode.querySelectorAll(SRR_UI_ROOTS));
+    if(rootNode&&rootNode.nodeType===3){if(mrrUiEligible(rootNode.parentElement))mrrTranslateUiNode(rootNode);return}
+    if(rootNode&&rootNode.nodeType===1&&mrrUiEligible(rootNode))roots=[rootNode];
+    else if(rootNode&&rootNode.nodeType===1&&!mrrUiProtected(rootNode))roots=[].slice.call(rootNode.querySelectorAll(SRR_UI_ROOTS));
     else if(!rootNode||rootNode===document||rootNode===document.body)roots=[].slice.call(document.querySelectorAll(SRR_UI_ROOTS));
     roots.forEach(function(element){
-      if(srrUiProtected(element))return;
-      srrTranslateUiAttributes(element);
-      [].forEach.call(element.querySelectorAll('[placeholder],[aria-label],[title]'),srrTranslateUiAttributes);
+      if(mrrUiProtected(element))return;
+      mrrTranslateUiAttributes(element);
+      [].forEach.call(element.querySelectorAll('[placeholder],[aria-label],[title]'),mrrTranslateUiAttributes);
       // Explicit translations belong on a text-only label, keeping SVG icons intact.
-      [].forEach.call(element.querySelectorAll('[data-i18n-ar][data-i18n-en]'),function(label){if(!srrUiProtected(label)&&!label.children.length)label.textContent=UI_LANG==='ar'?label.dataset.i18nAr:label.dataset.i18nEn});
+      [].forEach.call(element.querySelectorAll('[data-i18n-ar][data-i18n-en]'),function(label){if(!mrrUiProtected(label)&&!label.children.length)label.textContent=UI_LANG==='ar'?label.dataset.i18nAr:label.dataset.i18nEn});
       var walker=document.createTreeWalker(element,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
-      nodes.forEach(srrTranslateUiNode);
+      nodes.forEach(mrrTranslateUiNode);
     });
     /* Speed (12 Nov 2026): the direction pass reads the whole document, so a change inside one panel only asks for it once per frame */
-    if(!rootNode||rootNode===document||rootNode===document.body)srrUiDirections();
-    else if(!SRR_DIRECTIONS_FRAME)SRR_DIRECTIONS_FRAME=requestAnimationFrame(function(){SRR_DIRECTIONS_FRAME=0;srrUiDirections()});
+    if(!rootNode||rootNode===document||rootNode===document.body)mrrUiDirections();
+    else if(!SRR_DIRECTIONS_FRAME)SRR_DIRECTIONS_FRAME=requestAnimationFrame(function(){SRR_DIRECTIONS_FRAME=0;mrrUiDirections()});
   }finally{
     SRR_LANGUAGE_BUSY=false;
     if(SRR_LANGUAGE_OBSERVER&&SRR_LANGUAGE_READY)SRR_LANGUAGE_OBSERVER.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['placeholder','aria-label','title']});
   }
 }
-function srrOpenLanguage(){
+function mrrOpenLanguage(){
   if(typeof openSheet!=='function')return;
-  openSheet('Language','<section class="srr-utility-card srr-language-panel"><h4>'+tr('لغة هذا الجهاز','Language on this device')+'</h4><p>'+tr('اختَر لغة الأزرار والشرح. عناوين الأقسام الرئيسية ومحتوى الكتاب الطبي تظل بالإنجليزية.','Choose the language of controls and guidance. Main section titles and the medical book stay in English.')+'</p><div class="srr-choice-grid">'+
-    '<button type="button" class="srr-choice'+(UI_LANG==='ar'?' on':'')+'" data-ui-lang="ar" aria-pressed="'+(UI_LANG==='ar')+'"><b lang="ar" dir="rtl">العربية</b><small>'+tr('اللغة الافتراضية','Default language')+'</small></button>'+
-    '<button type="button" class="srr-choice'+(UI_LANG==='en'?' on':'')+'" data-ui-lang="en" aria-pressed="'+(UI_LANG==='en')+'"><b lang="en" dir="ltr">English</b><small>'+tr('واجهة إنجليزية','English interface')+'</small></button></div><p>'+tr('الاختيار محفوظ على هذا الجهاز ولا يغيّر ملاحظاتك أو تقدّمك.','This choice is saved on this device and does not change your notes or progress.')+'</p></section>');
-  srrApplyLanguage(document.getElementById('sheet'));
+  openSheet('Language','<section class="mrr-utility-card mrr-language-panel"><h4>'+tr('لغة هذا الجهاز','Language on this device')+'</h4><p>'+tr('اختَر لغة الأزرار والشرح. عناوين الأقسام الرئيسية ومحتوى الكتاب الطبي تظل بالإنجليزية.','Choose the language of controls and guidance. Main section titles and the medical book stay in English.')+'</p><div class="mrr-choice-grid">'+
+    '<button type="button" class="mrr-choice'+(UI_LANG==='ar'?' on':'')+'" data-ui-lang="ar" aria-pressed="'+(UI_LANG==='ar')+'"><b lang="ar" dir="rtl">العربية</b><small>'+tr('اللغة الافتراضية','Default language')+'</small></button>'+
+    '<button type="button" class="mrr-choice'+(UI_LANG==='en'?' on':'')+'" data-ui-lang="en" aria-pressed="'+(UI_LANG==='en')+'"><b lang="en" dir="ltr">English</b><small>'+tr('واجهة إنجليزية','English interface')+'</small></button></div><p>'+tr('الاختيار محفوظ على هذا الجهاز ولا يغيّر ملاحظاتك أو تقدّمك.','This choice is saved on this device and does not change your notes or progress.')+'</p></section>');
+  mrrApplyLanguage(document.getElementById('sheet'));
 }
 function setUiLanguage(language){
   if(language!=='ar'&&language!=='en')return;
-  var languageOpen=!!document.querySelector('#sheetBody .srr-language-panel');
+  var languageOpen=!!document.querySelector('#sheetBody .mrr-language-panel');
   UI_LANG=language;st('lang',language);
-  if(typeof srrRefreshLocalizedUI==='function')srrRefreshLocalizedUI();
-  else if(typeof SRR_READY!=='undefined'&&SRR_READY&&typeof srrUpdateActiveViews==='function')srrUpdateActiveViews();
-  if(languageOpen)srrOpenLanguage();
-  srrApplyLanguage();
+  if(typeof mrrRefreshLocalizedUI==='function')mrrRefreshLocalizedUI();
+  else if(typeof SRR_READY!=='undefined'&&SRR_READY&&typeof mrrUpdateActiveViews==='function')mrrUpdateActiveViews();
+  if(languageOpen)mrrOpenLanguage();
+  mrrApplyLanguage();
   if(languageOpen){var selected=document.querySelector('#sheetBody [data-ui-lang="'+language+'"]');if(selected)try{selected.focus({preventScroll:true})}catch(e){selected.focus()}}
 }
 function initUiLanguage(){
-  if(SRR_LANGUAGE_READY){srrApplyLanguage();return}
-  SRR_LANGUAGE_READY=true;st('lang',UI_LANG);srrApplyLanguage();
+  if(SRR_LANGUAGE_READY){mrrApplyLanguage();return}
+  SRR_LANGUAGE_READY=true;st('lang',UI_LANG);mrrApplyLanguage();
   document.addEventListener('click',function(event){var choice=event.target.closest('[data-ui-lang]');if(!choice)return;event.preventDefault();try{localStorage.setItem('smr-langown','1')}catch(e){}setUiLanguage(choice.dataset.uiLang)});
   /* inside the Student Master Review platform the book follows the platform language unless the student chose one here (owner, 11 Nov 2026) */
   window.__smrLang=function(l){if((l==='ar'||l==='en')&&l!==UI_LANG)setUiLanguage(l)};
@@ -242,15 +242,15 @@ function initUiLanguage(){
       records.forEach(function(record){
         var target=record.target.nodeType===3?record.target.parentElement:record.target;
         if(!target||(target.closest&&target.closest('#pages')))return;   // book pages are never translated: skip their changes at once
-        if(srrUiEligible(target))SRR_LANGUAGE_PENDING.add(target);
+        if(mrrUiEligible(target))SRR_LANGUAGE_PENDING.add(target);
         if(record.addedNodes)[].forEach.call(record.addedNodes,function(node){
-          if(node.nodeType!==1||srrUiProtected(node))return;
-          if(srrUiEligible(node))SRR_LANGUAGE_PENDING.add(node);
-          else [].forEach.call(node.querySelectorAll(SRR_UI_ROOTS),function(element){if(srrUiEligible(element))SRR_LANGUAGE_PENDING.add(element)});
+          if(node.nodeType!==1||mrrUiProtected(node))return;
+          if(mrrUiEligible(node))SRR_LANGUAGE_PENDING.add(node);
+          else [].forEach.call(node.querySelectorAll(SRR_UI_ROOTS),function(element){if(mrrUiEligible(element))SRR_LANGUAGE_PENDING.add(element)});
         });
       });
       if(!SRR_LANGUAGE_PENDING.size||SRR_LANGUAGE_FRAME)return;
-      SRR_LANGUAGE_FRAME=requestAnimationFrame(function(){SRR_LANGUAGE_FRAME=0;var roots=Array.from(SRR_LANGUAGE_PENDING);SRR_LANGUAGE_PENDING.clear();roots.forEach(srrApplyLanguage)});
+      SRR_LANGUAGE_FRAME=requestAnimationFrame(function(){SRR_LANGUAGE_FRAME=0;var roots=Array.from(SRR_LANGUAGE_PENDING);SRR_LANGUAGE_PENDING.clear();roots.forEach(mrrApplyLanguage)});
     });
     SRR_LANGUAGE_OBSERVER.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['placeholder','aria-label','title']});
   }

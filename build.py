@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the Surgery Master Review app into docs/ (one index.html + img/).
+"""Build the Medicine Master Review app into docs/ (one index.html + img/).
 
 Content lives in content/:
   book.json            book details, chapters (colour) and topic list
@@ -900,7 +900,7 @@ def chapter_cover(book, ch, pno):
             f'<h1 class="cvt">{ch["title"]}</h1></div>'
             f'<img class="cvseal" src="img/logo3.webp" alt=""><div class="cvimg"><img src="img/chcover_{ch["no"]}.jpg" alt=""></div>'
             f'<div class="cvin"><h3>In this chapter</h3>{rows}</div>'
-            f'<div class="cvbot"><span>Surgery Master Review</span><i></i><span>{book["edition"]}</span></div></section>\n')
+            f'<div class="cvbot"><span>Medicine Master Review</span><i></i><span>{book["edition"]}</span></div></section>\n')
 
 
 def toc_page_count(book):
@@ -1406,8 +1406,8 @@ def build():
 
     meta_pages = [{'id': 'cover', 'label': 'Cover'}]
     meta_pages += [{'id': f'contents-{i + 1}', 'label': 'Contents'} for i in range(n_contents)]
-    html_pages = [f'<section class="page" id="p1" data-id="cover"><div class="covbg" style="background-image:url(img/cover4.jpg)"></div>'
-                  f'<img class="covimg" src="img/cover4.jpg" alt="{book["subject"]} Master Review, {book["edition"]}, cover"></section>\n']
+    html_pages = [f'<section class="page" id="p1" data-id="cover"><div class="covbg" style="background-image:url(img/cover_med.jpg)"></div>'
+                  f'<img class="covimg" src="img/cover_med.jpg" alt="{book["subject"]} Master Review, {book["edition"]}, cover"></section>\n']
     if authors:
         meta_pages.insert(1, {'id': 'authors', 'label': 'About the authors'})
         html_pages.append(f'<section class="page ab" id="p2" data-id="authors">{authors}{footer(book)}</section>\n')
@@ -1596,7 +1596,7 @@ def build():
     assets = ['./', 'index.html', 'manifest.json'] + sorted('img/' + str(f.relative_to(OUT / 'img')) for f in (OUT / 'img').rglob('*')
                                                         if f.is_file() and f.suffix.lower() in ('.jpg', '.jpeg', '.png', '.webp', '.svg', '.woff', '.woff2', '.gif'))
     sw = (OUT / 'sw.js').read_text()
-    sw = re.sub(r"var C='[^']*',ASSETS=\[.*?\];", lambda m: "var C='srr-" + ver + "',ASSETS=" + json.dumps(assets) + ";", sw, count=1, flags=re.S)
+    sw = re.sub(r"var C='[^']*',ASSETS=\[.*?\];", lambda m: "var C='mrr-" + ver + "',ASSETS=" + json.dumps(assets) + ";", sw, count=1, flags=re.S)
     (OUT / 'sw.js').write_text(sw)
     # Authors' review copy for the claude.ai Artifact preview: a full HTML document with the whole book open (meta review = true).
     art, nrev = re.subn(r'"review":\s*false', '"review": true', page, count=1)

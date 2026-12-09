@@ -1,13 +1,13 @@
 (function(){
 var $=function(id){return document.getElementById(id)};
-function st(k,v){try{if(v===undefined)return localStorage.getItem('srr-'+k);localStorage.setItem('srr-'+k,v)}catch(e){return null}}
+function st(k,v){try{if(v===undefined)return localStorage.getItem('mrr-'+k);localStorage.setItem('mrr-'+k,v)}catch(e){return null}}
 function stj(k,v){if(v===undefined){try{return JSON.parse(st(k))}catch(e){return null}}st(k,JSON.stringify(v))}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
 /* {{UI_LANGUAGE}} */
-function srrAccountText(ar,en){return typeof tr==='function'?tr(ar,en):st('lang')==='en'?en:ar}
-function srrAccountDir(){return st('lang')==='en'?'ltr':'rtl'}
-function srrHasActivation(){return !REVIEW&&!INTRIAL&&!LOCKED&&((!!st('code')&&!!st('act'))||(!!st('k')&&!!ACC.key_hash))}   // old code, or a subscription from the shared system
-function srrStudentName(){return srrHasActivation()?(st('name')||'').trim():''}
+function mrrAccountText(ar,en){return typeof tr==='function'?tr(ar,en):st('lang')==='en'?en:ar}
+function mrrAccountDir(){return st('lang')==='en'?'ltr':'rtl'}
+function mrrHasActivation(){return !REVIEW&&!INTRIAL&&!LOCKED&&((!!st('code')&&!!st('act'))||(!!st('k')&&!!ACC.key_hash))}   // old code, or a subscription from the shared system
+function mrrStudentName(){return mrrHasActivation()?(st('name')||'').trim():''}
 var root=document.documentElement;
 root.setAttribute('data-theme','dark');   // Reader and study modes remain independent; the responsive shell applies its own saved blue day/night look.
 $('themeBtn').onclick=function(){toggleDark()};
@@ -17,20 +17,20 @@ var META=JSON.parse($('meta').textContent), DECKS=JSON.parse($('decks').textCont
 var ACC=META.access||{},FREE={};(ACC.free_topics||[]).forEach(function(t){FREE[t]=1});
 var DEV=st('dev');if(!DEV||!/^[A-Z2-9]{4}-[A-Z2-9]{4}$/.test(DEV)){var AB='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',r=new Uint8Array(8);crypto.getRandomValues(r);DEV='';for(var i=0;i<8;i++){DEV+=AB[r[i]%32];if(i===3)DEV+='-'}st('dev',DEV)}
 /* an activation from before the SMR- codes (no code saved) cannot be switched off or synced: ask for a code once */
-if(st('act')&&!st('code')){try{localStorage.removeItem('srr-act')}catch(e){}}
+if(st('act')&&!st('code')){try{localStorage.removeItem('mrr-act')}catch(e){}}
 var REVIEW=!!META.review;   // review copy for the authors (SRR_REVIEW build): everything open, no activation
 /* free trial (owner, Nov 2026): on opening, the student chooses the trial («النسخة التجريبية لمدة ساعة كاملة») or «الاشتراك في النسخة المدفوعة».
    The trial opens the WHOLE book, cards, QBank and tools for ACC.trial_hours (owner: 1 h) from the moment it is chosen; then
-   only the free topics (the first topic of each chapter) stay open until a code is entered. srr-trial = {s: start, m: latest time seen, x: 1 when ended}; a clock turned back by more than
+   only the free topics (the first topic of each chapter) stay open until a code is entered. mrr-trial = {s: start, m: latest time seen, x: 1 when ended}; a clock turned back by more than
    10 min ends it; the server keeps the first trial start of each device (/trial). */
-var TRIAL_MS=(+ACC.trial_hours||0)*3600e3,TRIAL=(function(){var t=null,now=Date.now();try{t=JSON.parse(localStorage.getItem('srr-trial')||'null')}catch(e){}
-  if(!t||!t.s)return null;if(now<t.m-6e5)t.x=1;t.m=Math.max(t.m,now);if(now>=t.s+TRIAL_MS)t.x=1;try{localStorage.setItem('srr-trial',JSON.stringify(t))}catch(e){}return t})();
+var TRIAL_MS=(+ACC.trial_hours||0)*3600e3,TRIAL=(function(){var t=null,now=Date.now();try{t=JSON.parse(localStorage.getItem('mrr-trial')||'null')}catch(e){}
+  if(!t||!t.s)return null;if(now<t.m-6e5)t.x=1;t.m=Math.max(t.m,now);if(now>=t.s+TRIAL_MS)t.x=1;try{localStorage.setItem('mrr-trial',JSON.stringify(t))}catch(e){}return t})();
 function trialLeft(){return TRIAL_MS&&TRIAL&&!TRIAL.x?Math.max(0,TRIAL.s+TRIAL_MS-Date.now()):0}
 /* old activation codes (SMR-…) work until ACC.old_until (owner, 11 Nov 2026: one month after the new app goes live, as in Obstetrics) */
 var OLDEND=!!(ACC.old_until&&Date.now()>Date.parse(ACC.old_until));
-if(OLDEND&&st('act')){try{localStorage.removeItem('srr-act')}catch(e){}st('ended','1')}
-/* a subscription from the shared system (the same as Obstetrics, book 'srg'): its key is kept in srr-k and checked against ACC.key_hash */
-var SBC=window.BOOK_CFG||{},BOOKID=((window.BOOK_INFO||{}).bk||{}).book||'srg';
+if(OLDEND&&st('act')){try{localStorage.removeItem('mrr-act')}catch(e){}st('ended','1')}
+/* a subscription from the shared system (the same as Obstetrics, book 'med'): its key is kept in mrr-k and checked against ACC.key_hash */
+var SBC=window.BOOK_CFG||{},BOOKID=((window.BOOK_INFO||{}).bk||{}).book||'med';
 var SDEV=st('sdev');if(!/^[0-9a-f]{20}$/.test(SDEV||'')){var rb=new Uint8Array(10);crypto.getRandomValues(rb);SDEV=[].map.call(rb,function(b){return ('0'+b.toString(16)).slice(-2)}).join('');st('sdev',SDEV)}
 window.__sbDev=SDEV;
 if(SBC.url&&SBC.anon)window.__sbRpc=function(n,a){a=a||{};if(/^obs_request_(status|submit)$/.test(n)){var b={};for(var k in a)b[k]=a[k];b.p_book=BOOKID;a=b}
@@ -45,106 +45,106 @@ function trialPost(start){if(SRV==null)return Promise.resolve(null);return fetch
    start is reconciled on the next launch) and the app reloads after a short animation with its own sound */
 function choiceSnd(k){if(k==='trial')chime([523.3,659.3,784,1046.5,1318.5,1568],'triangle');else if(k==='paid')chime([392,523.3,659.3,784],'sine');else if(k==='code')chime([880,1174.7],'sine');else if(k==='ok')chime([523.3,784,1046.5,1568],'triangle');else chime([659.3,523.3],'sine')}
 function openingFx(msg){var d=$('opening');if(!d){d=document.createElement('div');d.id='opening';document.body.appendChild(d)}
-  d.innerHTML='<img src="img/brand-mark.svg" alt=""><b class="ar" dir="'+srrAccountDir()+'">'+msg+'</b><i><span></span></i>';requestAnimationFrame(function(){d.classList.add('on')})}
-function startTrial(){st('chz','1');var now=Date.now(),t={s:now,m:now};try{localStorage.setItem('srr-trial',JSON.stringify(t))}catch(e){}
+  d.innerHTML='<img src="img/brand-mark.svg" alt=""><b class="ar" dir="'+mrrAccountDir()+'">'+msg+'</b><i><span></span></i>';requestAnimationFrame(function(){d.classList.add('on')})}
+function startTrial(){st('chz','1');var now=Date.now(),t={s:now,m:now};try{localStorage.setItem('mrr-trial',JSON.stringify(t))}catch(e){}
   if(SRV!=null)try{fetch(SRV.replace(/\/$/,'')+'/trial',{method:'POST',keepalive:true,cache:'no-store',headers:{'content-type':'application/json'},body:JSON.stringify({dev:DEV,start:now})}).catch(function(){})}catch(e){}
-  choiceSnd('trial');$('sheet').hidden=true;openingFx(srrAccountText('جارٍ فتح الكتاب كاملًا · ','Opening the complete book · ')+trialDur());setTimeout(function(){location.reload()},900)}
-if(INTRIAL&&!TRIAL.r)trialPost(TRIAL.s).then(function(j){if(!j||!j.ok)return;TRIAL.r=1;if(j.start&&j.start<TRIAL.s){TRIAL.s=j.start;if(Date.now()>=TRIAL.s+TRIAL_MS)TRIAL.x=1}try{localStorage.setItem('srr-trial',JSON.stringify(TRIAL))}catch(e){}if(TRIAL.x)location.reload()});
+  choiceSnd('trial');$('sheet').hidden=true;openingFx(mrrAccountText('جارٍ فتح الكتاب كاملًا · ','Opening the complete book · ')+trialDur());setTimeout(function(){location.reload()},900)}
+if(INTRIAL&&!TRIAL.r)trialPost(TRIAL.s).then(function(j){if(!j||!j.ok)return;TRIAL.r=1;if(j.start&&j.start<TRIAL.s){TRIAL.s=j.start;if(Date.now()>=TRIAL.s+TRIAL_MS)TRIAL.x=1}try{localStorage.setItem('mrr-trial',JSON.stringify(TRIAL))}catch(e){}if(TRIAL.x)location.reload()});
 var SRV=ACC.server==='same'?(/^https?:$/.test(location.protocol)&&!/claude|localhost|127\.0/.test(location.hostname)?'':null):(ACC.server||null);
 var LINKCODE=(location.hash.match(/code=([A-Za-z0-9-]{11,16})/)||[])[1];if(LINKCODE){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
 window.addEventListener('hashchange',function(){var m=location.hash.match(/code=([A-Za-z0-9-]{11,16})/);if(m){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}if(LOCKED||INTRIAL)openSub(m[1])}});
 function b64u(s){s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';var b=atob(s),u=new Uint8Array(b.length);for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u}
-/* activation: the student types the code (SMR-XXXX-XXXX); the server binds this device (max 2 per code) and returns
+/* activation: the student types the code (MMR-XXXX-XXXX); the server binds this device (max 2 per code) and returns
    a token = DEVICE.signature, checked here with the public key so the book also opens offline */
 function checkCode(code){code=(code||'').replace(/\s+/g,'');var parts=code.split('.'),sig=parts.pop(),me=DEV.replace('-','');
   if(!window.crypto||!crypto.subtle||!sig||parts.indexOf(me)<0)return Promise.resolve(false);
   return crypto.subtle.importKey('jwk',ACC.public_key,{name:'ECDSA',namedCurve:'P-256'},false,['verify']).then(function(k){
     return crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},k,b64u(sig),new TextEncoder().encode('SMR|surgery|1|'+parts.join(',')))}).catch(function(){return false})}
-function relock(){try{localStorage.removeItem('srr-act');localStorage.removeItem('srr-code');localStorage.removeItem('srr-name')}catch(e){}location.reload()}
+function relock(){try{localStorage.removeItem('mrr-act');localStorage.removeItem('mrr-code');localStorage.removeItem('mrr-name')}catch(e){}location.reload()}
 if(!LOCKED&&!REVIEW&&!INTRIAL&&st('act'))checkCode(st('act')).then(function(ok){if(!ok)return relock();
   /* online check: the authors can switch a code off or reset its devices; offline the book stays open */
   if(SRV!=null&&st('code')&&navigator.onLine!==false)fetch(SRV.replace(/\/$/,'')+'/check?dev='+DEV+'&code='+encodeURIComponent(st('code')),{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&j.ok===false&&j.reason!=='device')relock();else if(j&&j.ok&&typeof j.name==='string'&&j.name!==(st('name')||'')){st('name',j.name);welcomeName()}}).catch(function(){})});
 if(LOCKED){var fd={};Object.keys(ACC.cards||{}).forEach(function(id){if(DECKS[id])fd[id]={short:DECKS[id].short,cards:ACC.cards[id].map(function(j){return DECKS[id].cards[j]})}});DECKS=fd}
 function pageFree(i){var p=META.pages[i];if(!LOCKED||p.user||p.chcover)return true;if(/^(cover|authors|about|reviewers|howto|references|contents|abbr)/.test(p.id))return true;return p.ex?(ACC.free_chapters||[]).indexOf(p.ch)>=0:!!FREE[p.topic]}
-function trialDur(){var h=+ACC.trial_hours||1;return srrAccountText(h===1?'ساعة كاملة':h===2?'ساعتين':h+' ساعة',h===1?'one full hour':h+' hours')}
-function trialTxt(){var ms=trialLeft(),h=Math.floor(ms/36e5),m=Math.floor(ms%36e5/6e4);return srrAccountText('باقي '+(h?h+' ساعة و':'')+m+' دقيقة',(h?h+' h ':'')+m+' min remaining')}
-function srrFreeLabel(){return srrAccountText(ACC.free_label||'جزء من الكتاب',ACC.free_label_en||'the selected free topics')}
-function freeMsg(){var fr=srrAccountText('النسخة المجانية تفتح لك '+freeList()+' مع بطاقاته وأسئلته.','Free access includes '+freeList()+' with their flashcards and questions.');return TRIAL_MS?(TRIALNEW?fr+' '+srrAccountText('ويمكنك أن تجرّب <b>الكتاب كله</b> مع كل الأدوات لمدة '+trialDur()+' مجانًا.','You can also try <b>the complete book</b> and all study tools free for '+trialDur()+'.'):INTRIAL?srrAccountText('أنت الآن في <b>الفترة التجريبية</b>: الكتاب كله مفتوح ('+trialTxt()+').','Your <b>free trial</b> is active: the complete book is open ('+trialTxt()+').'):srrAccountText('انتهت <b>الفترة التجريبية</b>. ','Your <b>free trial has ended</b>. ')+fr):fr}
-function freeList(){if(ACC.free_label)return '<b>'+esc(srrFreeLabel())+'</b>';return '<bdi class="en" dir="ltr"><b>'+(ACC.free_names||[]).map(esc).join(' · ')+'</b></bdi>'}   // Medical topic names stay English and left-to-right.
+function trialDur(){var h=+ACC.trial_hours||1;return mrrAccountText(h===1?'ساعة كاملة':h===2?'ساعتين':h+' ساعة',h===1?'one full hour':h+' hours')}
+function trialTxt(){var ms=trialLeft(),h=Math.floor(ms/36e5),m=Math.floor(ms%36e5/6e4);return mrrAccountText('باقي '+(h?h+' ساعة و':'')+m+' دقيقة',(h?h+' h ':'')+m+' min remaining')}
+function mrrFreeLabel(){return mrrAccountText(ACC.free_label||'جزء من الكتاب',ACC.free_label_en||'the selected free topics')}
+function freeMsg(){var fr=mrrAccountText('النسخة المجانية تفتح لك '+freeList()+' مع بطاقاته وأسئلته.','Free access includes '+freeList()+' with their flashcards and questions.');return TRIAL_MS?(TRIALNEW?fr+' '+mrrAccountText('ويمكنك أن تجرّب <b>الكتاب كله</b> مع كل الأدوات لمدة '+trialDur()+' مجانًا.','You can also try <b>the complete book</b> and all study tools free for '+trialDur()+'.'):INTRIAL?mrrAccountText('أنت الآن في <b>الفترة التجريبية</b>: الكتاب كله مفتوح ('+trialTxt()+').','Your <b>free trial</b> is active: the complete book is open ('+trialTxt()+').'):mrrAccountText('انتهت <b>الفترة التجريبية</b>. ','Your <b>free trial has ended</b>. ')+fr):fr}
+function freeList(){if(ACC.free_label)return '<b>'+esc(mrrFreeLabel())+'</b>';return '<bdi class="en" dir="ltr"><b>'+(ACC.free_names||[]).map(esc).join(' · ')+'</b></bdi>'}   // Medical topic names stay English and left-to-right.
 function E(t){return '<span class="en">'+t+'</span>'}
-function subHtml(code){var wa=(ACC.whatsapp||'').replace(/[^0-9]/g,''),who=esc(srrAccountText('د. ارجا','Dr. Arja'));
-  var msg=srrAccountText('السلام عليكم د. ارجا، أرغب في الاشتراك في كتاب Surgery Master Review.','Hello Dr. Arja, I would like to subscribe to Surgery Master Review.');
-  return '<div class="subx ar" dir="'+srrAccountDir()+'"><img class="sublogo" src="img/brand-mark.svg" alt="">'+
-  (TRIALNEW?'<button type="button" class="chc tr" data-trial="1"><span><b>'+srrAccountText('جرّب أولًا: النسخة التجريبية لمدة '+trialDur(),'Try it first: a free trial for '+trialDur())+'</b><small>'+srrAccountText('مجانًا، الكتاب كله مع كل الأدوات','The complete book and all study tools, free')+'</small></span></button>':'')+'<p class="lead">'+freeMsg()+' '+srrAccountText('اشترك مرة واحدة لتفتح <b>الكتاب كاملًا</b>، وكل البطاقات، وبنك الأسئلة كاملًا، طوال هذه الطبعة.','Subscribe once to unlock <b>the complete book</b>, all flashcards and the full question bank for this edition.')+'</p>'+
-  (ACC.price?'<div class="price">'+srrAccountText('قيمة الاشتراك: ','Subscription price: ')+esc(ACC.price)+'</div>':'')+
-  '<b class="ssth">'+srrAccountText('طريقة الاشتراك','How to subscribe')+'</b><ol class="sst">'+
-  '<li>'+srrAccountText('<b>حوّل قيمة الاشتراك</b> عن طريق تطبيق بنكك','<b>Transfer the subscription price</b> using your banking app')+(ACC.bankak_account?srrAccountText(' إلى الحساب رقم ',' to account ')+ '<b class="sel" dir="ltr">'+esc(ACC.bankak_account)+'</b>'+(ACC.bankak_name?srrAccountText(' باسم ',' in the name of ')+ '<bdi dir="auto" data-no-ui-translate="1">'+esc(ACC.bankak_name)+'</bdi>':''):srrAccountText('، وسنرسل لك رقم الحساب في واتساب','; we will send you the account details on WhatsApp'))+'.</li>'+
-  '<li>'+srrAccountText('<b>اضغط زر واتساب</b> في الأسفل، وأرسل صورة إشعار التحويل إلى ','<b>Press the WhatsApp button</b> below and send a picture of the transfer receipt to ')+who+(ACC.whatsapp_local?srrAccountText(' على الرقم ',' at ')+ '<b dir="ltr">'+esc(ACC.whatsapp_local)+'</b>':'')+'.</li>'+
-  '<li>'+srrAccountText('سنرسل لك <b>كود التفعيل</b> في واتساب. اكتبه في الخانة أدناه واضغط <b>تفعيل</b>.','We will send your <b>activation code</b> on WhatsApp. Enter it below and press <b>Activate</b>.')+'</li></ol>'+
-  '<p class="muted">'+srrAccountText('الكود الواحد يفتح <b>جهازين</b> (الهاتف والحاسوب مثلًا)، فاكتبه في كل جهاز. ويكفي الاتصال بالإنترنت مرة واحدة عند التفعيل.','One code opens <b>two devices</b>, such as a phone and computer. Enter it on each device. An internet connection is needed when activating.')+'</p>'+
-  (wa?'<a class="btn wa" id="waBtn" href="https://wa.me/'+wa+'?text='+encodeURIComponent(msg)+'" target="_blank" rel="noopener">'+srrAccountText('اضغط هنا لمراسلة '+who+' في واتساب','Contact '+who+' on WhatsApp')+'</a>':'')+
-  '<b class="ssth">'+srrAccountText('عندك كود التفعيل؟','Already have an activation code?')+'</b>'+
-  '<input id="actIn" class="actin" dir="ltr" placeholder="SMR-XXXX-XXXX" autocomplete="off" autocapitalize="characters" spellcheck="false" value="'+esc(code||'')+'"><button type="button" class="btn" id="actGo">'+srrAccountText('تفعيل','Activate')+'</button><p class="muted" id="actMsg"></p></div>'}
+function subHtml(code){var wa=(ACC.whatsapp||'').replace(/[^0-9]/g,''),who=esc(mrrAccountText('د. ارجا','Dr. Arja'));
+  var msg=mrrAccountText('السلام عليكم د. ارجا، أرغب في الاشتراك في كتاب Medicine Master Review.','Hello Dr. Arja, I would like to subscribe to Medicine Master Review.');
+  return '<div class="subx ar" dir="'+mrrAccountDir()+'"><img class="sublogo" src="img/brand-mark.svg" alt="">'+
+  (TRIALNEW?'<button type="button" class="chc tr" data-trial="1"><span><b>'+mrrAccountText('جرّب أولًا: النسخة التجريبية لمدة '+trialDur(),'Try it first: a free trial for '+trialDur())+'</b><small>'+mrrAccountText('مجانًا، الكتاب كله مع كل الأدوات','The complete book and all study tools, free')+'</small></span></button>':'')+'<p class="lead">'+freeMsg()+' '+mrrAccountText('اشترك مرة واحدة لتفتح <b>الكتاب كاملًا</b>، وكل البطاقات، وبنك الأسئلة كاملًا، طوال هذه الطبعة.','Subscribe once to unlock <b>the complete book</b>, all flashcards and the full question bank for this edition.')+'</p>'+
+  (ACC.price?'<div class="price">'+mrrAccountText('قيمة الاشتراك: ','Subscription price: ')+esc(ACC.price)+'</div>':'')+
+  '<b class="ssth">'+mrrAccountText('طريقة الاشتراك','How to subscribe')+'</b><ol class="sst">'+
+  '<li>'+mrrAccountText('<b>حوّل قيمة الاشتراك</b> عن طريق تطبيق بنكك','<b>Transfer the subscription price</b> using your banking app')+(ACC.bankak_account?mrrAccountText(' إلى الحساب رقم ',' to account ')+ '<b class="sel" dir="ltr">'+esc(ACC.bankak_account)+'</b>'+(ACC.bankak_name?mrrAccountText(' باسم ',' in the name of ')+ '<bdi dir="auto" data-no-ui-translate="1">'+esc(ACC.bankak_name)+'</bdi>':''):mrrAccountText('، وسنرسل لك رقم الحساب في واتساب','; we will send you the account details on WhatsApp'))+'.</li>'+
+  '<li>'+mrrAccountText('<b>اضغط زر واتساب</b> في الأسفل، وأرسل صورة إشعار التحويل إلى ','<b>Press the WhatsApp button</b> below and send a picture of the transfer receipt to ')+who+(ACC.whatsapp_local?mrrAccountText(' على الرقم ',' at ')+ '<b dir="ltr">'+esc(ACC.whatsapp_local)+'</b>':'')+'.</li>'+
+  '<li>'+mrrAccountText('سنرسل لك <b>كود التفعيل</b> في واتساب. اكتبه في الخانة أدناه واضغط <b>تفعيل</b>.','We will send your <b>activation code</b> on WhatsApp. Enter it below and press <b>Activate</b>.')+'</li></ol>'+
+  '<p class="muted">'+mrrAccountText('الكود الواحد يفتح <b>جهازين</b> (الهاتف والحاسوب مثلًا)، فاكتبه في كل جهاز. ويكفي الاتصال بالإنترنت مرة واحدة عند التفعيل.','One code opens <b>two devices</b>, such as a phone and computer. Enter it on each device. An internet connection is needed when activating.')+'</p>'+
+  (wa?'<a class="btn wa" id="waBtn" href="https://wa.me/'+wa+'?text='+encodeURIComponent(msg)+'" target="_blank" rel="noopener">'+mrrAccountText('اضغط هنا لمراسلة '+who+' في واتساب','Contact '+who+' on WhatsApp')+'</a>':'')+
+  '<b class="ssth">'+mrrAccountText('عندك كود التفعيل؟','Already have an activation code?')+'</b>'+
+  '<input id="actIn" class="actin" dir="ltr" placeholder="MMR-XXXX-XXXX" autocomplete="off" autocapitalize="characters" spellcheck="false" value="'+esc(code||'')+'"><button type="button" class="btn" id="actGo">'+mrrAccountText('تفعيل','Activate')+'</button><p class="muted" id="actMsg"></p></div>'}
 var ACT_ERR={unknown:'هذا الكود غير صحيح. تأكد منه واكتبه كما وصلك.',off:'هذا الكود موقوف. تواصل مع د. ارجا.',full:'هذا الكود مفعّل على جهازين من قبل. لتنقله إلى هذا الجهاز: افتح الكتاب في الجهاز القديم، ثم Subscription ← إزالة الكود من هذا الجهاز. إذا فقدت الجهاز القديم فتواصل مع د. ارجا.',server:'حدثت مشكلة في الخادم. حاول مرة أخرى بعد قليل.',net:'لا يوجد اتصال بالإنترنت. التفعيل يحتاج إلى الإنترنت مرة واحدة فقط؛ تأكد من الاتصال وحاول مرة أخرى.',here:'التفعيل يعمل من رابط الكتاب الأصلي فقط.'};
-function srrActivationError(reason){var en={unknown:'This code is not valid. Check it and enter it exactly as received.',off:'This code is disabled. Contact Dr. Arja.',full:'This code is already active on two devices. To move it here, open the book on the old device, then Subscription → Remove activation from this device. If you no longer have the old device, contact Dr. Arja.',server:'There was a server problem. Please try again shortly.',net:'There is no internet connection. Activation needs a connection; reconnect and try again.',here:'Activation works from the original book link only.'};return srrAccountText(ACT_ERR[reason]||ACT_ERR.server,en[reason]||en.server)}
+function mrrActivationError(reason){var en={unknown:'This code is not valid. Check it and enter it exactly as received.',off:'This code is disabled. Contact Dr. Arja.',full:'This code is already active on two devices. To move it here, open the book on the old device, then Subscription → Remove activation from this device. If you no longer have the old device, contact Dr. Arja.',server:'There was a server problem. Please try again shortly.',net:'There is no internet connection. Activation needs a connection; reconnect and try again.',here:'Activation works from the original book link only.'};return mrrAccountText(ACT_ERR[reason]||ACT_ERR.server,en[reason]||en.server)}
 function activate(code){var msg=$('actMsg'),go=$('actGo');code=(code||'').toUpperCase().replace(/[^A-Z0-9]/g,'');
-  if(!/^SMR[A-Z0-9]{8}$/.test(code)){msg.textContent=srrAccountText('يكون الكود بهذا الشكل: SMR-XXXX-XXXX','The code should look like this: SMR-XXXX-XXXX');return}
-  if(SRV==null){msg.textContent=srrActivationError('here');return}
-  msg.textContent=srrAccountText('جارٍ التفعيل…','Activating…');go.disabled=true;
+  if(!/^SMR[A-Z0-9]{8}$/.test(code)){msg.textContent=mrrAccountText('يكون الكود بهذا الشكل: MMR-XXXX-XXXX','The code should look like this: MMR-XXXX-XXXX');return}
+  if(SRV==null){msg.textContent=mrrActivationError('here');return}
+  msg.textContent=mrrAccountText('جارٍ التفعيل…','Activating…');go.disabled=true;
   fetch(SRV.replace(/\/$/,'')+'/activate',{method:'POST',cache:'no-store',headers:{'content-type':'application/json'},body:JSON.stringify({code:code,dev:DEV})})
     .then(function(r){return r.json()}).then(function(j){
-      if(!j||!j.ok){go.disabled=false;msg.textContent=srrActivationError(j&&j.reason);return}
-      return checkCode(j.token).then(function(ok){if(!ok){go.disabled=false;msg.textContent=srrActivationError('server');return}
-        st('act',j.token);st('code',j.code);st('name',typeof j.name==='string'?j.name:'');msg.textContent=srrAccountText('تم التفعيل بنجاح! يُفتح الكتاب كاملًا الآن…','Activation complete! Opening the complete book…');choiceSnd('ok');$('sheet').hidden=true;openingFx(srrAccountText('تم التفعيل · جارٍ فتح الكتاب كاملًا','Activated · opening the complete book'));setTimeout(function(){location.reload()},1000)})})
-    .catch(function(){go.disabled=false;msg.textContent=srrActivationError('net')})}
+      if(!j||!j.ok){go.disabled=false;msg.textContent=mrrActivationError(j&&j.reason);return}
+      return checkCode(j.token).then(function(ok){if(!ok){go.disabled=false;msg.textContent=mrrActivationError('server');return}
+        st('act',j.token);st('code',j.code);st('name',typeof j.name==='string'?j.name:'');msg.textContent=mrrAccountText('تم التفعيل بنجاح! يُفتح الكتاب كاملًا الآن…','Activation complete! Opening the complete book…');choiceSnd('ok');$('sheet').hidden=true;openingFx(mrrAccountText('تم التفعيل · جارٍ فتح الكتاب كاملًا','Activated · opening the complete book'));setTimeout(function(){location.reload()},1000)})})
+    .catch(function(){go.disabled=false;msg.textContent=mrrActivationError('net')})}
 function openChoose(){
   var ic1='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>',
       ic2='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8l4 10h12l4-10-6 4-4-7-4 7z"/></svg>',
       ic3='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M10.8 12.2L20 3M16 7l3 3M14 9l2 2"/></svg>';
-  openSheet(srrAccountText('مرحبًا بك في الكتاب','Welcome to the book'),'<div class="chz ar" dir="'+srrAccountDir()+'"><img class="sublogo" src="img/brand-mark.svg" alt=""><p class="lead">'+srrAccountText('اختر طريقة فتح الكتاب:','Choose how to open the book:')+'</p>'+
-    (TRIALNEW?'<button type="button" class="chc tr" id="chTrial"><i>'+ic1+'</i><span><b>'+srrAccountText('النسخة التجريبية لمدة '+trialDur(),'Free trial for '+trialDur())+'</b><small>'+srrAccountText('مجانًا: الكتاب كله، البطاقات، بنك الأسئلة وكل أدوات المذاكرة. يبدأ الوقت من لحظة الضغط، وبعده يبقى '+esc(srrFreeLabel())+' مفتوحًا.','Free: the complete book, flashcards, question bank and study tools. Time starts when you press this button; afterwards, '+esc(srrFreeLabel())+' remain open.')+'</small></span></button>'
-      :'<div class="chc tr off"><i>'+ic1+'</i><span><b>'+srrAccountText('النسخة التجريبية','Free trial')+(INTRIAL?': '+trialTxt():srrAccountText(': انتهت',': ended'))+'</b><small>'+(INTRIAL?srrAccountText('الكتاب كله مفتوح لك حتى نهاية الفترة.','The complete book stays open until your trial ends.'):srrAccountText('استُخدمت الفترة التجريبية على هذا الجهاز، ويبقى '+esc(srrFreeLabel())+' مفتوحًا.','The trial has been used on this device; '+esc(srrFreeLabel())+' remain open.'))+'</small></span></div>')+
-    '<button type="button" class="chc pd" id="chPaid"><i>'+ic2+'</i><span><b>'+srrAccountText('الاشتراك في النسخة المدفوعة','Subscribe to the full edition')+'</b><small>'+(ACC.price?esc(ACC.price)+' · ':'')+srrAccountText('الكتاب كاملًا طوال الطبعة على جهازين، مع مزامنة ملاحظاتك.','The complete book for this edition on two devices, with note syncing.')+'</small></span></button>'+
-    '<button type="button" class="chc cd" id="chCode"><i>'+ic3+'</i><span><b>'+srrAccountText('عندي كود تفعيل','I have an activation code')+'</b><small>'+srrAccountText('اكتب الكود الذي وصلك في واتساب.','Enter the code you received on WhatsApp.')+'</small></span></button>'+
-    '<button type="button" class="chfree" id="chFree">'+srrAccountText('متابعة بالنسخة المجانية: ','Continue with free access: ')+esc(srrFreeLabel())+'</button></div>');
+  openSheet(mrrAccountText('مرحبًا بك في الكتاب','Welcome to the book'),'<div class="chz ar" dir="'+mrrAccountDir()+'"><img class="sublogo" src="img/brand-mark.svg" alt=""><p class="lead">'+mrrAccountText('اختر طريقة فتح الكتاب:','Choose how to open the book:')+'</p>'+
+    (TRIALNEW?'<button type="button" class="chc tr" id="chTrial"><i>'+ic1+'</i><span><b>'+mrrAccountText('النسخة التجريبية لمدة '+trialDur(),'Free trial for '+trialDur())+'</b><small>'+mrrAccountText('مجانًا: الكتاب كله، البطاقات، بنك الأسئلة وكل أدوات المذاكرة. يبدأ الوقت من لحظة الضغط، وبعده يبقى '+esc(mrrFreeLabel())+' مفتوحًا.','Free: the complete book, flashcards, question bank and study tools. Time starts when you press this button; afterwards, '+esc(mrrFreeLabel())+' remain open.')+'</small></span></button>'
+      :'<div class="chc tr off"><i>'+ic1+'</i><span><b>'+mrrAccountText('النسخة التجريبية','Free trial')+(INTRIAL?': '+trialTxt():mrrAccountText(': انتهت',': ended'))+'</b><small>'+(INTRIAL?mrrAccountText('الكتاب كله مفتوح لك حتى نهاية الفترة.','The complete book stays open until your trial ends.'):mrrAccountText('استُخدمت الفترة التجريبية على هذا الجهاز، ويبقى '+esc(mrrFreeLabel())+' مفتوحًا.','The trial has been used on this device; '+esc(mrrFreeLabel())+' remain open.'))+'</small></span></div>')+
+    '<button type="button" class="chc pd" id="chPaid"><i>'+ic2+'</i><span><b>'+mrrAccountText('الاشتراك في النسخة المدفوعة','Subscribe to the full edition')+'</b><small>'+(ACC.price?esc(ACC.price)+' · ':'')+mrrAccountText('الكتاب كاملًا طوال الطبعة على جهازين، مع مزامنة ملاحظاتك.','The complete book for this edition on two devices, with note syncing.')+'</small></span></button>'+
+    '<button type="button" class="chc cd" id="chCode"><i>'+ic3+'</i><span><b>'+mrrAccountText('عندي كود تفعيل','I have an activation code')+'</b><small>'+mrrAccountText('اكتب الكود الذي وصلك في واتساب.','Enter the code you received on WhatsApp.')+'</small></span></button>'+
+    '<button type="button" class="chfree" id="chFree">'+mrrAccountText('متابعة بالنسخة المجانية: ','Continue with free access: ')+esc(mrrFreeLabel())+'</button></div>');
   $('chFree').onclick=function(){choiceSnd('free');st('chz','1');setMust(false);$('sheet').hidden=true};
   if($('chTrial'))$('chTrial').onclick=function(){this.disabled=true;startTrial()};
   $('chPaid').onclick=function(){choiceSnd('paid');openSub()};$('chCode').onclick=function(){choiceSnd('code');openSub();setTimeout(function(){var x=$('actIn');if(x){x.scrollIntoView({block:'center'});x.focus()}},250)}}
 /* the student removes the code from this device himself (owner, Nov 2026): first tap asks to confirm, the second removes it
    (after a last sync, so nothing is lost); the device then locks and the code can open another device */
 function releaseCode(){var b=$('relGo'),m=$('relMsg');if(!b||!m)return;
-  if(!srrHasActivation()){m.textContent=srrAccountText('لا يوجد كود تفعيل فعّال لإزالته من هذا الجهاز.','There is no active activation code to remove from this device.');return}
-  if(!b.dataset.sure){b.dataset.sure='1';b.textContent=srrAccountText('تأكيد: أزل الكود من هذا الجهاز','Confirm: remove activation from this device');b.classList.add('sure');m.textContent=srrAccountText('سيُقفل الكتاب في هذا الجهاز، ويمكنك استعمال الكود في جهاز آخر. ملاحظاتك المحلية لن تُحذف.','This device will lock and its place will become available for another device. Your local notes will not be deleted.');return}
-  if(SRV==null){m.textContent=srrAccountText('هذا يعمل من رابط الكتاب الأصلي فقط.','This control works from the original student app link.');return}
-  if(navigator.onLine===false){m.textContent=srrAccountText('تحتاج إلى الإنترنت لإزالة التفعيل. تأكد من الاتصال وحاول مرة أخرى.','Connect to the internet before removing activation.');return}
-  if(NOTE||pending||picked){m.textContent=srrAccountText('احفظ الملاحظة أو أغلق أداة التحديد أولًا، ثم حاول مرة أخرى.','Save your note or close the current selection, then try again.');return}
-  b.disabled=true;m.textContent=srrAccountText('جارٍ مزامنة المذاكرة وإزالة التفعيل…','Syncing your study and removing activation…');
+  if(!mrrHasActivation()){m.textContent=mrrAccountText('لا يوجد كود تفعيل فعّال لإزالته من هذا الجهاز.','There is no active activation code to remove from this device.');return}
+  if(!b.dataset.sure){b.dataset.sure='1';b.textContent=mrrAccountText('تأكيد: أزل الكود من هذا الجهاز','Confirm: remove activation from this device');b.classList.add('sure');m.textContent=mrrAccountText('سيُقفل الكتاب في هذا الجهاز، ويمكنك استعمال الكود في جهاز آخر. ملاحظاتك المحلية لن تُحذف.','This device will lock and its place will become available for another device. Your local notes will not be deleted.');return}
+  if(SRV==null){m.textContent=mrrAccountText('هذا يعمل من رابط الكتاب الأصلي فقط.','This control works from the original student app link.');return}
+  if(navigator.onLine===false){m.textContent=mrrAccountText('تحتاج إلى الإنترنت لإزالة التفعيل. تأكد من الاتصال وحاول مرة أخرى.','Connect to the internet before removing activation.');return}
+  if(NOTE||pending||picked){m.textContent=mrrAccountText('احفظ الملاحظة أو أغلق أداة التحديد أولًا، ثم حاول مرة أخرى.','Save your note or close the current selection, then try again.');return}
+  b.disabled=true;m.textContent=mrrAccountText('جارٍ مزامنة المذاكرة وإزالة التفعيل…','Syncing your study and removing activation…');
   var syncingBeforeRelease=!!SYNC,waitStarted=Date.now();
   function waitForCurrentSync(){if(!syncing)return Promise.resolve();if(Date.now()-waitStarted>20000)return Promise.reject({reason:'sync'});return new Promise(function(resolve){setTimeout(resolve,200)}).then(waitForCurrentSync)}
   waitForCurrentSync().then(function(){return typeof syncNow==='function'?syncNow():Promise.resolve()}).then(waitForCurrentSync).then(function(){
     if(syncingBeforeRelease&&syncErr)throw {reason:'sync'};
     return fetch(SRV.replace(/\/$/,'')+'/release',{method:'POST',cache:'no-store',headers:{'content-type':'application/json'},body:JSON.stringify({code:st('code'),dev:DEV,token:st('act')})}).then(function(r){return r.json()})})
-  .then(function(j){if(!j||(!j.ok&&j.reason!=='reset'&&j.reason!=='unknown')){b.disabled=false;m.textContent=srrAccountText('تعذّرت الإزالة. حاول مرة أخرى بعد قليل.','Activation could not be removed. Try again shortly.');return}
-    choiceSnd('free');m.textContent=srrAccountText('تمت إزالة التفعيل من هذا الجهاز. ملاحظاتك المحلية محفوظة.','Activation was removed from this device. Your local notes remain saved.');setTimeout(relock,900)})
-  .catch(function(e){b.disabled=false;m.textContent=e&&e.reason==='sync'?srrAccountText('لم تكتمل المزامنة؛ لم تتم إزالة الكود. أعد المحاولة بعد حفظ المذاكرة.','Sync did not finish, so activation was not removed. Retry after your study has synced.'):srrAccountText('تعذّر الاتصال. لم تتم إزالة الكود؛ تأكد من الإنترنت وحاول مرة أخرى.','The connection failed. Activation was not removed; reconnect and retry.')})}
-function srrSubscriptionDeviceCard(){var active=srrHasActivation(),disabled=active?'':' disabled aria-disabled="true"',code=active?st('code'):'',name=srrStudentName();
-  return '<section class="srr-subscription-device" dir="'+srrAccountDir()+'"><h4>'+srrAccountText('الاشتراك وهذا الجهاز','Subscription & this device')+'</h4>'+
-    '<p class="srr-status" id="subscriptionAccessState">'+esc(REVIEW?srrAccountText('معاينة خاصة · لا يوجد تفعيل حقيقي','Private review · no real activation'):active?srrAccountText('هذا الجهاز مفعّل','This device is activated'):INTRIAL?srrAccountText('الفترة التجريبية','Trial access'):srrAccountText('النسخة المجانية','Free access'))+'</p>'+
-    (name?'<p class="srr-subscription-name" dir="auto">'+esc(srrProfileName())+'</p>':'')+
-    (code?'<div class="devc"><span>'+srrAccountText('كود التفعيل','Activation code')+'</span><b dir="ltr">'+esc(code)+'</b></div>':'')+
-    '<label for="srrDeviceCode">'+srrAccountText('رمز هذا الجهاز','This device code')+'</label><input id="srrDeviceCode" class="srr-device-code" dir="ltr" readonly value="'+esc(DEV)+'"><button type="button" class="chip" data-srr-action="copy-device">'+srrAccountText('نسخ رمز الجهاز','Copy device code')+'</button><p id="srrCopyStatus" role="status"></p>'+
-    '<div class="srr-device-actions"><button type="button" class="btn" id="changeDeviceGo"'+disabled+'>'+srrAccountText('تغيير الجهاز','Change device')+'</button><button type="button" class="chip relb" id="relGo"'+disabled+'>'+srrAccountText('إزالة الكود من هذا الجهاز','Remove activation from this device')+'</button></div>'+
-    '<div id="srrChangeDeviceHelp" class="srr-change-device-help" hidden><ol><li>'+srrAccountText('زامن ملاحظاتك وتقدّمك من قسم Sync.','Sync your notes and progress from Sync.')+'</li><li>'+srrAccountText('أزل التفعيل من هذا الجهاز بالزر أدناه، ثم أكّد الإزالة.','Remove activation from this device and confirm the removal.')+'</li><li>'+srrAccountText('افتح الكتاب على الجهاز الجديد وأدخل كود التفعيل نفسه.','Open the book on your new device and enter the same activation code.')+'</li></ol></div>'+
-    '<p class="muted" id="relMsg" role="status">'+(active?srrAccountText('تغيير الجهاز يحرّر مكانه في الاشتراك، ولا يمسح ملاحظاتك المحلية.','Changing a device frees its subscription place without erasing local notes.'):REVIEW?srrAccountText('هذه الأزرار ظاهرة لمراجعة التصميم. تعمل على جهاز الطالب بعد تفعيل كوده في التطبيق الأصلي.','These controls are shown for design review. They work in the student app after a real code is activated.'):srrAccountText('تعمل إدارة الأجهزة بعد تفعيل كود الاشتراك.','Device management becomes available after activating a subscription code.'))+'</p></section>'}
-function srrBindSubscriptionDevice(){if($('relGo'))$('relGo').onclick=releaseCode;if($('changeDeviceGo'))$('changeDeviceGo').onclick=function(){if(!srrHasActivation())return;var h=$('srrChangeDeviceHelp');if(h)h.hidden=false;var b=$('relGo');if(b)b.focus()}}
-function openSub(code){if(REVIEW||srrHasActivation()){openSheet('Subscription','<div class="srr-subscription ar" dir="'+srrAccountDir()+'">'+
-    '<p class="lead">'+(REVIEW?srrAccountText('هذه معاينة خاصة بالمالك. لا تستخدم كود طالب حقيقي، ولا تغيّر أجهزة الاشتراك.','This owner review does not use a real student activation code or change subscription devices.'):srrAccountText('اشتراكك يفتح الكتاب كاملًا على هذا الجهاز. معلومات التفعيل وإدارة الجهاز موجودة هنا.','Your subscription opens the complete book on this device. Activation and device management are kept here.'))+'</p>'+srrSubscriptionDeviceCard()+'</div>');srrBindSubscriptionDevice();return}
-  openSheet('Subscription',(TRIALNEW?'<button type="button" class="chback ar" dir="'+srrAccountDir()+'" data-choose="1">'+srrAccountText('→ الرجوع إلى الخيارات','← Back to access options')+'</button>':'')+subHtml(code)+srrSubscriptionDeviceCard());srrBindSubscriptionDevice();
+  .then(function(j){if(!j||(!j.ok&&j.reason!=='reset'&&j.reason!=='unknown')){b.disabled=false;m.textContent=mrrAccountText('تعذّرت الإزالة. حاول مرة أخرى بعد قليل.','Activation could not be removed. Try again shortly.');return}
+    choiceSnd('free');m.textContent=mrrAccountText('تمت إزالة التفعيل من هذا الجهاز. ملاحظاتك المحلية محفوظة.','Activation was removed from this device. Your local notes remain saved.');setTimeout(relock,900)})
+  .catch(function(e){b.disabled=false;m.textContent=e&&e.reason==='sync'?mrrAccountText('لم تكتمل المزامنة؛ لم تتم إزالة الكود. أعد المحاولة بعد حفظ المذاكرة.','Sync did not finish, so activation was not removed. Retry after your study has synced.'):mrrAccountText('تعذّر الاتصال. لم تتم إزالة الكود؛ تأكد من الإنترنت وحاول مرة أخرى.','The connection failed. Activation was not removed; reconnect and retry.')})}
+function mrrSubscriptionDeviceCard(){var active=mrrHasActivation(),disabled=active?'':' disabled aria-disabled="true"',code=active?st('code'):'',name=mrrStudentName();
+  return '<section class="mrr-subscription-device" dir="'+mrrAccountDir()+'"><h4>'+mrrAccountText('الاشتراك وهذا الجهاز','Subscription & this device')+'</h4>'+
+    '<p class="mrr-status" id="subscriptionAccessState">'+esc(REVIEW?mrrAccountText('معاينة خاصة · لا يوجد تفعيل حقيقي','Private review · no real activation'):active?mrrAccountText('هذا الجهاز مفعّل','This device is activated'):INTRIAL?mrrAccountText('الفترة التجريبية','Trial access'):mrrAccountText('النسخة المجانية','Free access'))+'</p>'+
+    (name?'<p class="mrr-subscription-name" dir="auto">'+esc(mrrProfileName())+'</p>':'')+
+    (code?'<div class="devc"><span>'+mrrAccountText('كود التفعيل','Activation code')+'</span><b dir="ltr">'+esc(code)+'</b></div>':'')+
+    '<label for="mrrDeviceCode">'+mrrAccountText('رمز هذا الجهاز','This device code')+'</label><input id="mrrDeviceCode" class="mrr-device-code" dir="ltr" readonly value="'+esc(DEV)+'"><button type="button" class="chip" data-mrr-action="copy-device">'+mrrAccountText('نسخ رمز الجهاز','Copy device code')+'</button><p id="mrrCopyStatus" role="status"></p>'+
+    '<div class="mrr-device-actions"><button type="button" class="btn" id="changeDeviceGo"'+disabled+'>'+mrrAccountText('تغيير الجهاز','Change device')+'</button><button type="button" class="chip relb" id="relGo"'+disabled+'>'+mrrAccountText('إزالة الكود من هذا الجهاز','Remove activation from this device')+'</button></div>'+
+    '<div id="mrrChangeDeviceHelp" class="mrr-change-device-help" hidden><ol><li>'+mrrAccountText('زامن ملاحظاتك وتقدّمك من قسم Sync.','Sync your notes and progress from Sync.')+'</li><li>'+mrrAccountText('أزل التفعيل من هذا الجهاز بالزر أدناه، ثم أكّد الإزالة.','Remove activation from this device and confirm the removal.')+'</li><li>'+mrrAccountText('افتح الكتاب على الجهاز الجديد وأدخل كود التفعيل نفسه.','Open the book on your new device and enter the same activation code.')+'</li></ol></div>'+
+    '<p class="muted" id="relMsg" role="status">'+(active?mrrAccountText('تغيير الجهاز يحرّر مكانه في الاشتراك، ولا يمسح ملاحظاتك المحلية.','Changing a device frees its subscription place without erasing local notes.'):REVIEW?mrrAccountText('هذه الأزرار ظاهرة لمراجعة التصميم. تعمل على جهاز الطالب بعد تفعيل كوده في التطبيق الأصلي.','These controls are shown for design review. They work in the student app after a real code is activated.'):mrrAccountText('تعمل إدارة الأجهزة بعد تفعيل كود الاشتراك.','Device management becomes available after activating a subscription code.'))+'</p></section>'}
+function mrrBindSubscriptionDevice(){if($('relGo'))$('relGo').onclick=releaseCode;if($('changeDeviceGo'))$('changeDeviceGo').onclick=function(){if(!mrrHasActivation())return;var h=$('mrrChangeDeviceHelp');if(h)h.hidden=false;var b=$('relGo');if(b)b.focus()}}
+function openSub(code){if(REVIEW||mrrHasActivation()){openSheet('Subscription','<div class="mrr-subscription ar" dir="'+mrrAccountDir()+'">'+
+    '<p class="lead">'+(REVIEW?mrrAccountText('هذه معاينة خاصة بالمالك. لا تستخدم كود طالب حقيقي، ولا تغيّر أجهزة الاشتراك.','This owner review does not use a real student activation code or change subscription devices.'):mrrAccountText('اشتراكك يفتح الكتاب كاملًا على هذا الجهاز. معلومات التفعيل وإدارة الجهاز موجودة هنا.','Your subscription opens the complete book on this device. Activation and device management are kept here.'))+'</p>'+mrrSubscriptionDeviceCard()+'</div>');mrrBindSubscriptionDevice();return}
+  openSheet('Subscription',(TRIALNEW?'<button type="button" class="chback ar" dir="'+mrrAccountDir()+'" data-choose="1">'+mrrAccountText('→ الرجوع إلى الخيارات','← Back to access options')+'</button>':'')+subHtml(code)+mrrSubscriptionDeviceCard());mrrBindSubscriptionDevice();
   $('actGo').onclick=function(){activate($('actIn').value)};$('actIn').onkeydown=function(e){if(e.key==='Enter')activate(this.value)};
   if(code)activate(code)}
 document.addEventListener('click',function(e){if(e.target.closest('[data-choose]')){choiceSnd('free');openChoose();return}if(e.target.closest('[data-trial]')){startTrial();return}if(e.target.closest('[data-sub]'))(TRIALNEW?openChoose:openSub)()});
 var TOPICS=META.topics, PAGES=META.pages, NP=PAGES.length;
-/* the student's own blank note pages (side-rail button): stored in srr-upg as id -> {a: key of the book page they follow, n: time made};
+/* the student's own blank note pages (side-rail button): stored in mrr-upg as id -> {a: key of the book page they follow, n: time made};
    they get their own keys (their id), so book page keys and everything saved on book pages stay the same */
 var BOOKN=PAGES.length,UPG=stj('upg')||{};
 (function(){var n={},ok={};PAGES.forEach(function(p,i){p.bn=i+1;var g=p.ex?'ex'+p.ch:p.topic;ok[g?g+':'+(n[g]=(n[g]||0)+1):p.id]=i});
@@ -160,7 +160,7 @@ var PKEY=[],byKey={},KEYOF={};(function(){var n={};PAGES.forEach(function(p,i){v
 
 /* ---------- saved state ---------- */
 var readSet=stj('prog')||{};          // pageKey -> 1 done, 2 mastered (set by the student with the page button)
-try{localStorage.removeItem('srr-read')}catch(e){}  // old automatic 'read' marks are not trusted
+try{localStorage.removeItem('mrr-read')}catch(e){}  // old automatic 'read' marks are not trusted
 var HL=stj('hl')||{};                 // pageId -> [{s,e,c,t}]
 var KNOWN=stj('known')||{};           // cardKey -> 1
 var PROGU=stj('progu')||{};          // pageKey -> time of the student's last change (for sync)
@@ -206,7 +206,7 @@ function fitCover(){
   var w=frame.clientWidth||112;cm.style.transform='scale('+(w/816)+')';
 }fitCover();
 /* page size (side-rail panel): auto = page width up to the screen, 'width' = fill the screen width, 'page' = the whole page
-   in view, or a fixed scale (1 = 816 px wide). − / + and Ctrl + mouse wheel (or touchpad pinch) step by 10 %. Saved in srr-zoom. */
+   in view, or a fixed scale (1 = 816 px wide). − / + and Ctrl + mouse wheel (or touchpad pinch) step by 10 %. Saved in mrr-zoom. */
 var ZM=st('zoom')||'auto';
 function zscale(){var sc=$('scroller'),W=sc.clientWidth-16,H=sc.clientHeight-20;if(ZM==='width')return W/816;if(ZM==='page')return Math.min(W/816,H/1152);if(ZM==='auto')return Math.min(W,816)/816;return +ZM||1}
 function layout(){var s=zscale(),avail=816*s;if(avail<100)return;$('zoomLbl').textContent=zlabel();
@@ -304,7 +304,7 @@ function railSpace(){var r=$('rbar'),sc=$('scroller');if(!r||!sc)return;var w=(r
   if(sc._rw===w)return;sc._rw=w;var cur=currentPage(),wp=wraps[cur],f=wp&&wp.offsetHeight?(sc.scrollTop-wp.offsetTop)/wp.offsetHeight:0;
   sc.style.top=w+'px';sc.style.right='0px';layout();if(wp)sc.scrollTop=wp.offsetTop+f*wp.offsetHeight}
 window.addEventListener('resize',fitRail);
-function updPr(c){var b=$('prBtn'),pg=PAGES[c]||{};b.hidden=!pg.topic;var proxy=document.querySelector('#readerNav [data-srr-action="page-progress"]');if(proxy)proxy.disabled=!pg.topic;b.classList.toggle('soon',LOCKED&&!pageFree(c));var v=readSet[PKEY[c]]||0;b.className='pr'+v;b.querySelector('svg').innerHTML=PRS[v][1];$('prLbl').textContent=prL(v)}
+function updPr(c){var b=$('prBtn'),pg=PAGES[c]||{};b.hidden=!pg.topic;var proxy=document.querySelector('#readerNav [data-mrr-action="page-progress"]');if(proxy)proxy.disabled=!pg.topic;b.classList.toggle('soon',LOCKED&&!pageFree(c));var v=readSet[PKEY[c]]||0;b.className='pr'+v;b.querySelector('svg').innerHTML=PRS[v][1];$('prLbl').textContent=prL(v)}
 var actx=null;function chime(notes,type){try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();var t0=actx.currentTime+.02;
   notes.forEach(function(f,i){var o=actx.createOscillator(),g=actx.createGain(),t=t0+i*.09;o.type=type;o.frequency.value=f;
     g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.18,t+.015);g.gain.exponentialRampToValueAtTime(.001,t+.55);o.connect(g);g.connect(actx.destination);o.start(t);o.stop(t+.6)})}catch(e){}}
@@ -422,7 +422,7 @@ window.addEventListener('resize',function(){if(LAZY)setTimeout(function(){try{de
 
 /* night */
 /* book page look (owner): the top-bar button (shown in the reader) opens 3 choices: day (white pages, the default),
-   eye comfort (warm, softer paper, less blue light) and night (dark pages). Saved in srr-bmode. */
+   eye comfort (warm, softer paper, less blue light) and night (dark pages). Saved in mrr-bmode. */
 var BMODES={day:{l:'نهار',d:'صفحات بيضاء',i:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'},
   eye:{l:'حماية العين',d:'لون دافي ومريح للقراية الطويلة',i:'<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>'},
   night:{l:'ليلي',d:'صفحات غامقة',i:'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>'}};
@@ -437,9 +437,9 @@ function setNight(){var r=$('reader');r.classList.toggle('night',BMODE==='night'
 var bmMenu=document.createElement('div');bmMenu.className='bmmenu';bmMenu.hidden=true;bmMenu.lang='ar';document.body.appendChild(bmMenu);
 function bmOpen(){var sv=studyV(),cur=sv?SMODE:BMODE,SD={day:'خلفية فاتحة',eye:'لون دافئ مريح للعين',night:'خلفية غامقة'};bmMenu.innerHTML='<b>'+(sv?'لون الشاشة':'لون الصفحات')+'</b>'+Object.keys(BMODES).map(function(m){return '<button type="button" data-bm="'+m+'" class="'+(m===cur?'cur':'')+'">'+bmSvg(m)+'<span>'+BMODES[m].l+'<small>'+(sv?SD[m]:BMODES[m].d)+'</small></span></button>'}).join('');
   var r=$('themeBtn').getBoundingClientRect();bmMenu.style.top=(r.bottom+6)+'px';bmMenu.style.right=Math.max(8,innerWidth-r.right)+'px';bmMenu.hidden=false}
-/* Home day / night colours (owner, Nov 2026): sun/moon button in the top bar on Home, saved in srr-hmode */
+/* Home day / night colours (owner, Nov 2026): sun/moon button in the top bar on Home, saved in mrr-hmode */
 var HMODE=st('hmode')==='night'?'night':'day';
-function setHm(){$('home').classList.toggle('dark',HMODE==='night');$('app').classList.toggle('srr-night',HMODE==='night');$('hmMode').innerHTML=HMODE==='night'?
+function setHm(){$('home').classList.toggle('dark',HMODE==='night');$('app').classList.toggle('mrr-night',HMODE==='night');$('hmMode').innerHTML=HMODE==='night'?
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>':
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
   $('hmMode').title=HMODE==='night'?'Day colours':'Night colours'}
@@ -478,28 +478,28 @@ var SRR_ICON_PATHS={
   star:'<path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3z"/>',
   check:'<path d="M5 12l4 4L19 6"/>'
 };
-function srrIcon(name){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(SRR_ICON_PATHS[name]||SRR_ICON_PATHS.book)+'</svg>'}
-function srrProfileName(){var n=srrStudentName();return n?(/^(?:dr(?:\.\s*|\s+)|doctor\s+|د(?:\.\s*|\s+)|دكتور\s+)/i.test(n)?n:srrAccountText('د. ','Dr. ')+n):srrAccountText('دكتور','Doctor')}
-function srrStats(){var o={pages:0,read:0,mastered:0,topics:0,doneTopics:0,cards:0,known:0,totalQuestions:0,answered:0,correct:0,notes:0,highlights:0,streak:0};
+function mrrIcon(name){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(SRR_ICON_PATHS[name]||SRR_ICON_PATHS.book)+'</svg>'}
+function mrrProfileName(){var n=mrrStudentName();return n?(/^(?:dr(?:\.\s*|\s+)|doctor\s+|د(?:\.\s*|\s+)|دكتور\s+)/i.test(n)?n:mrrAccountText('د. ','Dr. ')+n):mrrAccountText('دكتور','Doctor')}
+function mrrStats(){var o={pages:0,read:0,mastered:0,topics:0,doneTopics:0,cards:0,known:0,totalQuestions:0,answered:0,correct:0,notes:0,highlights:0,streak:0};
   (TOPICS||[]).forEach(function(t){var n=t.pages.length,r=topicRead(t);o.pages+=n;o.read+=r;o.mastered+=topicMast(t);o.topics++;if(n&&r===n)o.doneTopics++});
   Object.keys(DECKS||{}).forEach(function(id){o.cards+=DECKS[id].cards.length;o.known+=deckKnown(id)});
   (typeof QS!=='undefined'?QS:[]).forEach(function(q){o.totalQuestions++;var a=QU[q.id];if(a&&a.c!==undefined){o.answered++;if(a.c)o.correct++}});
   Object.keys(HL||{}).forEach(function(k){(HL[k]||[]).forEach(function(h){if(h.n)o.notes++;if(h.c!=='n')o.highlights++})});
   if(typeof streak==='function')o.streak=streak();return o}
-function srrChapters(){var part='Chapters',by={};(TOPICS||[]).forEach(function(t){by[t.id]=t});return (META.contents||[]).map(function(ch){if(ch.part)part=ch.part;var ts=ch.topics.map(function(t){return by[t.id]}).filter(function(t){return t&&t.p&&t.pages.length}),r=0,m=0,n=0;ts.forEach(function(t){r+=topicRead(t);m+=topicMast(t);n+=t.pages.length});return {data:ch,section:part,topics:ts,read:r,mastered:m,pages:n}}).filter(function(c){return c.topics.length})}
-function srrPageTitle(i){var p=PAGES[i]||{};if(p.user){var b=i;while(b>0&&!PAGES[b].bn)b--;return 'Your note page · after p '+(PAGES[b].bn||1)}return 'Page '+(p.bn||1)+' · '+(p.label||'Your textbook')}
-function srrTrack(value,label){return '<span class="srr-track" role="img" aria-label="'+esc(label||value+'% complete')+'"><i style="width:'+Math.max(0,Math.min(100,value))+'%"></i></span>'}
-function srrRing(value,label){return '<div class="srr-ring" style="--value:'+value+'" role="img" aria-label="'+esc(label||value+'% read')+'"><span><b>'+value+'<small>%</small></b><small>Read</small></span></div>'}
-function srrUpdateActiveViews(){if(!SRR_READY)return;if(CURV==='home')refreshHome();else if(CURV==='chapters')srrRenderChapterList();else if(CURV==='study')renderStudy();else if(CURV==='more')renderMore();else if(CURV==='progress')renderProgress()}
+function mrrChapters(){var part='Chapters',by={};(TOPICS||[]).forEach(function(t){by[t.id]=t});return (META.contents||[]).map(function(ch){if(ch.part)part=ch.part;var ts=ch.topics.map(function(t){return by[t.id]}).filter(function(t){return t&&t.p&&t.pages.length}),r=0,m=0,n=0;ts.forEach(function(t){r+=topicRead(t);m+=topicMast(t);n+=t.pages.length});return {data:ch,section:part,topics:ts,read:r,mastered:m,pages:n}}).filter(function(c){return c.topics.length})}
+function mrrPageTitle(i){var p=PAGES[i]||{};if(p.user){var b=i;while(b>0&&!PAGES[b].bn)b--;return 'Your note page · after p '+(PAGES[b].bn||1)}return 'Page '+(p.bn||1)+' · '+(p.label||'Your textbook')}
+function mrrTrack(value,label){return '<span class="mrr-track" role="img" aria-label="'+esc(label||value+'% complete')+'"><i style="width:'+Math.max(0,Math.min(100,value))+'%"></i></span>'}
+function mrrRing(value,label){return '<div class="mrr-ring" style="--value:'+value+'" role="img" aria-label="'+esc(label||value+'% read')+'"><span><b>'+value+'<small>%</small></b><small>Read</small></span></div>'}
+function mrrUpdateActiveViews(){if(!SRR_READY)return;if(CURV==='home')refreshHome();else if(CURV==='chapters')mrrRenderChapterList();else if(CURV==='study')renderStudy();else if(CURV==='more')renderMore();else if(CURV==='progress')renderProgress()}
 
 var views=['home','reader','cards','search','qbank','lectures','chapters','study','more','progress','install'];
 function show(v,back){if(views.indexOf(v)<0)return;var old=CURV;if(v!==old&&!back){SRR_HISTORY.push(old);if(SRR_HISTORY.length>30)SRR_HISTORY.shift()}
-  if(v!==old&&typeof srrCloseLectureVideo==='function')srrCloseLectureVideo();
+  if(v!==old&&typeof mrrCloseLectureVideo==='function')mrrCloseLectureVideo();
   if(v!=='reader'&&typeof setImm==='function')setImm(false);if(v!=='reader'&&window.__xrClear)window.__xrClear();views.forEach(function(x){if($(x))$(x).hidden=x!==v});CURV=v;
-  $('app').classList.toggle('srr-reader',v==='reader');
+  $('app').classList.toggle('mrr-reader',v==='reader');
   var tab=v==='cards'||v==='lectures'?'study':v==='progress'||v==='install'?'more':v==='reader'?'chapters':v;
   [].forEach.call(document.querySelectorAll('#tabs [data-go],#sideNav [data-go]'),function(b){var on=b.dataset.go===(b.closest('#tabs')?tab:v==='reader'?'chapters':v);b.classList.toggle('on',on);if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
-  [].forEach.call(document.querySelectorAll('#sideNav [data-srr-action="progress"]'),function(b){b.classList.toggle('on',v==='progress')});
+  [].forEach.call(document.querySelectorAll('#sideNav [data-mrr-action="progress"]'),function(b){b.classList.toggle('on',v==='progress')});
   $('backBtn').hidden=v==='home';$('backBtn').setAttribute('aria-label','Back');$('hmMode').hidden=v==='reader'||studyV();$('themeBtn').hidden=!(v==='reader'||studyV());
   setNight();bmMenu.hidden=true;$('rbShow').hidden=v!=='reader'||!$('rbar').classList.contains('off');hideBar();if(typeof closeToc==='function')closeToc();if(!MUST)$('sheet').hidden=true;
   var labels={home:META.edition,chapters:'Book chapters',study:'Study tools',more:'Your study & settings',progress:'Study progress',cards:'Flashcards',search:'Search the book',lectures:'Topic video lectures',install:'Install the App',qbank:'Question bank'};
@@ -511,59 +511,59 @@ function show(v,back){if(views.indexOf(v)<0)return;var old=CURV;if(v!==old&&!bac
   if(v==='reader'){var savedPage=lastPage();layout();if(old!=='reader'&&wraps[savedPage])$('scroller').scrollTop=Math.max(0,wraps[savedPage].offsetTop-10);onScroll();requestAnimationFrame(railSpace)}
   if(v==='lectures')renderLect();
   if(v==='qbank'){if(CUR&&CUR.done&&CUR.review===undefined)CUR=null;CUR&&!CUR.done?renderQ():renderQB()}}
-function srrOpenChapter(n){SRR_CHAPTER_QUERY='';SRR_CHAPTER_FILTER='all';SRR_CHAPTER_SECTION='';SRR_CHAPTER_OPEN[n]=true;show('chapters');requestAnimationFrame(function(){var c=document.querySelector('#chaptersWrap [data-chapter="'+n+'"]');if(c)c.scrollIntoView({block:'start',behavior:'smooth'})})}
-function srrAction(action){if(action==='progress'){show('progress');return true}
+function mrrOpenChapter(n){SRR_CHAPTER_QUERY='';SRR_CHAPTER_FILTER='all';SRR_CHAPTER_SECTION='';SRR_CHAPTER_OPEN[n]=true;show('chapters');requestAnimationFrame(function(){var c=document.querySelector('#chaptersWrap [data-chapter="'+n+'"]');if(c)c.scrollIntoView({block:'start',behavior:'smooth'})})}
+function mrrAction(action){if(action==='progress'){show('progress');return true}
   if(action==='notes'){openSheet('Notes & highlights',hlHtml());return true}
   if(action==='rapid'){if(META.rr)goPage(META.rr-1);return true}
   if(action==='drugs'){if(META.dr)goPage(META.dr-1);return true}
-  if(action==='osce'){srrOpenChapter(18);return true}
+  if(action==='osce'){mrrOpenChapter(18);return true}
   if(action==='daily'){curDeck='daily';started=false;show('cards');return true}
   if(action==='clear-chapter-filters'){SRR_CHAPTER_QUERY='';SRR_CHAPTER_FILTER='all';SRR_CHAPTER_SECTION='';renderChapters();return true}
   return typeof openSrrUtility==='function'&&openSrrUtility(action)}
 document.addEventListener('click',function(e){var g=e.target.closest('[data-go]');if(g&&!e.target.closest('.bk')){e.preventDefault();var v=g.dataset.go;if(v==='reader')goIdx(lastPage());else show(v);return}
   var p=e.target.closest('[data-book-page]');if(p&&!e.target.closest('.bk')){e.preventDefault();var n=+p.dataset.bookPage;if(n>0&&n<=BOOKN){if(!MUST)$('sheet').hidden=true;goPage(n-1)}return}
   var ri=e.target.closest('[data-reader-page]');if(ri){e.preventDefault();goIdx(+ri.dataset.readerPage);return}
-  var ch=e.target.closest('[data-open-chapter]');if(ch){e.preventDefault();srrOpenChapter(+ch.dataset.openChapter);return}
-  var a=e.target.closest('[data-srr-action]');if(a&&!e.target.closest('#readerNav')){e.preventDefault();srrAction(a.dataset.srrAction);return}
+  var ch=e.target.closest('[data-open-chapter]');if(ch){e.preventDefault();mrrOpenChapter(+ch.dataset.openChapter);return}
+  var a=e.target.closest('[data-mrr-action]');if(a&&!e.target.closest('#readerNav')){e.preventDefault();mrrAction(a.dataset.mrrAction);return}
   var t=e.target.closest('.tp[data-p],.htp[data-p]');if(t)goPage(+t.dataset.p-1)});
 $('backBtn').onclick=function(){var target=SRR_HISTORY.pop();while(target===CURV&&SRR_HISTORY.length)target=SRR_HISTORY.pop();show(views.indexOf(target)>=0?target:'home',true)};
-if($('readerNav'))$('readerNav').addEventListener('click',function(e){var b=e.target.closest('[data-srr-action]');if(!b)return;e.preventDefault();e.stopPropagation();
-  if(b.dataset.srrAction==='reader-tools'){var hideTools=!$('rbar').classList.contains('off');if(hideTools)penFly(false);setRail(hideTools);return}
-  if(b.dataset.srrAction==='page-progress'){if(!(PAGES[currentPage()]||{}).topic)return;if($('rbar').classList.contains('off')){setRail(false);setTimeout(function(){if(CURV==='reader')$('prBtn').click()},80)}else $('prBtn').click()}});
-window.addEventListener('online',srrUpdateActiveViews);window.addEventListener('offline',srrUpdateActiveViews);
+if($('readerNav'))$('readerNav').addEventListener('click',function(e){var b=e.target.closest('[data-mrr-action]');if(!b)return;e.preventDefault();e.stopPropagation();
+  if(b.dataset.mrrAction==='reader-tools'){var hideTools=!$('rbar').classList.contains('off');if(hideTools)penFly(false);setRail(hideTools);return}
+  if(b.dataset.mrrAction==='page-progress'){if(!(PAGES[currentPage()]||{}).topic)return;if($('rbar').classList.contains('off')){setRail(false);setTimeout(function(){if(CURV==='reader')$('prBtn').click()},80)}else $('prBtn').click()}});
+window.addEventListener('online',mrrUpdateActiveViews);window.addEventListener('offline',mrrUpdateActiveViews);
 
-function srrChapterCard(c,query){var ch=c.data,ts=c.topics,rv=pct(c.read,c.pages),kc=kCov(ch.no),img=ch.no===19?'drcover.jpg':'chcover_'+ch.no+'.jpg';
+function mrrChapterCard(c,query){var ch=c.data,ts=c.topics,rv=pct(c.read,c.pages),kc=kCov(ch.no),img=ch.no===19?'drcover.jpg':'chcover_'+ch.no+'.jpg';
   if(query&&ch.title.toLowerCase().indexOf(query)<0&&c.section.toLowerCase().indexOf(query)<0)ts=ts.filter(function(t){return (t.title+' '+t.no+' '+(t.sub||'')).toLowerCase().indexOf(query)>=0});
   var summary=ts.slice(0,3).map(function(t){return t.title}).join(' · ');
-  return '<details class="srr-chapter-card" data-chapter="'+ch.no+'"'+(query||SRR_CHAPTER_OPEN[ch.no]?' open':'')+'><summary><img src="img/'+img+'" alt="" loading="lazy"><span class="srr-ch-title"><span class="srr-chapter-number">Chapter '+ch.no+'</span><h3>'+esc(ch.title)+'</h3><p>'+esc(summary)+'</p>'+srrTrack(rv,rv+'% of chapter pages read')+'<small>'+c.read+'/'+c.pages+' pages read'+(c.mastered?' · '+c.mastered+' mastered':'')+'</small></span><span class="srr-chevron">'+srrIcon('chevron')+'</span></summary><div class="srr-chapter-topics">'+
-    '<button type="button" class="srr-ch-topic srr-ch-cover" data-book-page="'+(kc||c.topics[0].p)+'">'+srrIcon('book')+'<span><b>'+(kc?'Chapter cover':'Start this chapter')+'</b><small>Open the textbook</small></span>'+srrIcon('chevron')+'</button>'+
-    ts.map(function(t){var r=topicRead(t),m=topicMast(t),locked=LOCKED&&!FREE[t.id];return '<button type="button" class="srr-ch-topic" data-book-page="'+t.p+'"><span class="srr-topic-number">'+esc(t.no)+'</span><span><b>'+esc(t.title)+'</b><small>'+esc(t.sub||'')+'</small>'+(locked?'':tprog(r,m,t.pages.length))+'</span><span class="srr-topic-status">'+(locked?srrIcon('lock'):m===t.pages.length?srrIcon('star'):r===t.pages.length?srrIcon('check'):'p '+t.p)+'</span></button>'}).join('')+'</div></details>'}
-function renderChapters(){var cs=srrChapters(),o=srrStats(),sections=[];cs.forEach(function(c){if(sections.indexOf(c.section)<0)sections.push(c.section)});
-  $('chaptersWrap').innerHTML='<div class="srr-page-head"><span class="srr-eyebrow">Your surgical textbook</span><h2>Book chapters</h2><p>'+cs.length+' chapters · '+esc(META.edition)+'</p></div>'+
-    '<label class="srr-searchfield">'+srrIcon('search')+'<input type="search" id="chapterQuery" placeholder="Find a chapter or topic…" aria-label="Find a chapter or topic" value="'+esc(SRR_CHAPTER_QUERY)+'"></label>'+
-    '<div class="srr-filterbar" role="group" aria-label="Chapter filters">'+[['all','All chapters'],['section','By section'],['progress','In progress']].map(function(x){return '<button type="button" data-ch-filter="'+x[0]+'" class="'+(x[0]===SRR_CHAPTER_FILTER?'on':'')+'" aria-pressed="'+(x[0]===SRR_CHAPTER_FILTER)+'">'+x[1]+'</button>'}).join('')+'</div>'+
-    '<label class="srr-section-select"'+(SRR_CHAPTER_FILTER==='section'?'':' hidden')+'>Section<select id="chapterSection"><option value="">All sections</option>'+sections.map(function(x){return '<option value="'+esc(x)+'"'+(x===SRR_CHAPTER_SECTION?' selected':'')+'>'+esc(x)+'</option>'}).join('')+'</select></label>'+
-    '<div class="srr-chapter-overview"><b>Reading progress <span>'+pct(o.read,o.pages)+'%</span></b>'+srrTrack(pct(o.read,o.pages))+'</div><div id="chapterList" class="srr-chapter-grid"></div><div class="srr-book-links"><button type="button" class="srr-text-link" data-book-page="1">Open book cover '+srrIcon('chevron')+'</button><button type="button" class="srr-text-link" data-srr-action="help">How to use the app '+srrIcon('chevron')+'</button></div>';
-  srrRenderChapterList()}
-function srrRenderChapterList(){var host=$('chapterList');if(!host)return;var q=SRR_CHAPTER_QUERY.trim().toLowerCase(),cs=srrChapters().filter(function(c){if(SRR_CHAPTER_FILTER==='progress'&&(!c.read||c.read>=c.pages))return false;if(SRR_CHAPTER_FILTER==='section'&&SRR_CHAPTER_SECTION&&c.section!==SRR_CHAPTER_SECTION)return false;return !q||(c.data.title+' '+c.section+' '+c.data.no+' '+c.topics.map(function(t){return t.title+' '+t.no+' '+(t.sub||'')}).join(' ')).toLowerCase().indexOf(q)>=0}),last='';
-  host.innerHTML=cs.length?cs.map(function(c){var h='';if(last!==c.section){last=c.section;h='<h3 class="srr-section-label">'+esc(last)+'</h3>'}return h+srrChapterCard(c,q)}).join(''):'<div class="srr-empty"><h3>No matching chapters</h3><p>'+(SRR_CHAPTER_FILTER==='progress'?'Mark pages Done or Mastered in the reader to track your progress.':'Try another word or clear the filters.')+'</p><button type="button" class="chip" data-srr-action="clear-chapter-filters">Show all chapters</button></div>'}
-$('chaptersWrap').addEventListener('input',function(e){if(e.target.id==='chapterQuery'){SRR_CHAPTER_QUERY=e.target.value;srrRenderChapterList()}});
-$('chaptersWrap').addEventListener('change',function(e){if(e.target.id==='chapterSection'){SRR_CHAPTER_SECTION=e.target.value;srrRenderChapterList()}});
-$('chaptersWrap').addEventListener('click',function(e){var b=e.target.closest('[data-ch-filter]');if(!b)return;SRR_CHAPTER_FILTER=b.dataset.chFilter;[].forEach.call($('chaptersWrap').querySelectorAll('[data-ch-filter]'),function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',String(x===b))});var s=$('chaptersWrap').querySelector('.srr-section-select');if(s)s.hidden=SRR_CHAPTER_FILTER!=='section';srrRenderChapterList()});
+  return '<details class="mrr-chapter-card" data-chapter="'+ch.no+'"'+(query||SRR_CHAPTER_OPEN[ch.no]?' open':'')+'><summary><img src="img/'+img+'" alt="" loading="lazy"><span class="mrr-ch-title"><span class="mrr-chapter-number">Chapter '+ch.no+'</span><h3>'+esc(ch.title)+'</h3><p>'+esc(summary)+'</p>'+mrrTrack(rv,rv+'% of chapter pages read')+'<small>'+c.read+'/'+c.pages+' pages read'+(c.mastered?' · '+c.mastered+' mastered':'')+'</small></span><span class="mrr-chevron">'+mrrIcon('chevron')+'</span></summary><div class="mrr-chapter-topics">'+
+    '<button type="button" class="mrr-ch-topic mrr-ch-cover" data-book-page="'+(kc||c.topics[0].p)+'">'+mrrIcon('book')+'<span><b>'+(kc?'Chapter cover':'Start this chapter')+'</b><small>Open the textbook</small></span>'+mrrIcon('chevron')+'</button>'+
+    ts.map(function(t){var r=topicRead(t),m=topicMast(t),locked=LOCKED&&!FREE[t.id];return '<button type="button" class="mrr-ch-topic" data-book-page="'+t.p+'"><span class="mrr-topic-number">'+esc(t.no)+'</span><span><b>'+esc(t.title)+'</b><small>'+esc(t.sub||'')+'</small>'+(locked?'':tprog(r,m,t.pages.length))+'</span><span class="mrr-topic-status">'+(locked?mrrIcon('lock'):m===t.pages.length?mrrIcon('star'):r===t.pages.length?mrrIcon('check'):'p '+t.p)+'</span></button>'}).join('')+'</div></details>'}
+function renderChapters(){var cs=mrrChapters(),o=mrrStats(),sections=[];cs.forEach(function(c){if(sections.indexOf(c.section)<0)sections.push(c.section)});
+  $('chaptersWrap').innerHTML='<div class="mrr-page-head"><span class="mrr-eyebrow">Your medicine textbook</span><h2>Book chapters</h2><p>'+cs.length+' chapters · '+esc(META.edition)+'</p></div>'+
+    '<label class="mrr-searchfield">'+mrrIcon('search')+'<input type="search" id="chapterQuery" placeholder="Find a chapter or topic…" aria-label="Find a chapter or topic" value="'+esc(SRR_CHAPTER_QUERY)+'"></label>'+
+    '<div class="mrr-filterbar" role="group" aria-label="Chapter filters">'+[['all','All chapters'],['section','By section'],['progress','In progress']].map(function(x){return '<button type="button" data-ch-filter="'+x[0]+'" class="'+(x[0]===SRR_CHAPTER_FILTER?'on':'')+'" aria-pressed="'+(x[0]===SRR_CHAPTER_FILTER)+'">'+x[1]+'</button>'}).join('')+'</div>'+
+    '<label class="mrr-section-select"'+(SRR_CHAPTER_FILTER==='section'?'':' hidden')+'>Section<select id="chapterSection"><option value="">All sections</option>'+sections.map(function(x){return '<option value="'+esc(x)+'"'+(x===SRR_CHAPTER_SECTION?' selected':'')+'>'+esc(x)+'</option>'}).join('')+'</select></label>'+
+    '<div class="mrr-chapter-overview"><b>Reading progress <span>'+pct(o.read,o.pages)+'%</span></b>'+mrrTrack(pct(o.read,o.pages))+'</div><div id="chapterList" class="mrr-chapter-grid"></div><div class="mrr-book-links"><button type="button" class="mrr-text-link" data-book-page="1">Open book cover '+mrrIcon('chevron')+'</button><button type="button" class="mrr-text-link" data-mrr-action="help">How to use the app '+mrrIcon('chevron')+'</button></div>';
+  mrrRenderChapterList()}
+function mrrRenderChapterList(){var host=$('chapterList');if(!host)return;var q=SRR_CHAPTER_QUERY.trim().toLowerCase(),cs=mrrChapters().filter(function(c){if(SRR_CHAPTER_FILTER==='progress'&&(!c.read||c.read>=c.pages))return false;if(SRR_CHAPTER_FILTER==='section'&&SRR_CHAPTER_SECTION&&c.section!==SRR_CHAPTER_SECTION)return false;return !q||(c.data.title+' '+c.section+' '+c.data.no+' '+c.topics.map(function(t){return t.title+' '+t.no+' '+(t.sub||'')}).join(' ')).toLowerCase().indexOf(q)>=0}),last='';
+  host.innerHTML=cs.length?cs.map(function(c){var h='';if(last!==c.section){last=c.section;h='<h3 class="mrr-section-label">'+esc(last)+'</h3>'}return h+mrrChapterCard(c,q)}).join(''):'<div class="mrr-empty"><h3>No matching chapters</h3><p>'+(SRR_CHAPTER_FILTER==='progress'?'Mark pages Done or Mastered in the reader to track your progress.':'Try another word or clear the filters.')+'</p><button type="button" class="chip" data-mrr-action="clear-chapter-filters">Show all chapters</button></div>'}
+$('chaptersWrap').addEventListener('input',function(e){if(e.target.id==='chapterQuery'){SRR_CHAPTER_QUERY=e.target.value;mrrRenderChapterList()}});
+$('chaptersWrap').addEventListener('change',function(e){if(e.target.id==='chapterSection'){SRR_CHAPTER_SECTION=e.target.value;mrrRenderChapterList()}});
+$('chaptersWrap').addEventListener('click',function(e){var b=e.target.closest('[data-ch-filter]');if(!b)return;SRR_CHAPTER_FILTER=b.dataset.chFilter;[].forEach.call($('chaptersWrap').querySelectorAll('[data-ch-filter]'),function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',String(x===b))});var s=$('chaptersWrap').querySelector('.mrr-section-select');if(s)s.hidden=SRR_CHAPTER_FILTER!=='section';mrrRenderChapterList()});
 $('chaptersWrap').addEventListener('toggle',function(e){if(e.target.matches('details[data-chapter]'))SRR_CHAPTER_OPEN[e.target.dataset.chapter]=e.target.open},true);
 
-function renderStudy(){var o=srrStats(),d=typeof daily==='function'?daily():null,recorded=(typeof VIDEO_LECTURES!=='undefined'?VIDEO_LECTURES:[]).length;
+function renderStudy(){var o=mrrStats(),d=typeof daily==='function'?daily():null,recorded=(typeof VIDEO_LECTURES!=='undefined'?VIDEO_LECTURES:[]).length;
   var tools=[['Flashcards','cards','cards',null,o.cards+' cards · topics & daily recall'],['Lectures','video','lectures',null,recorded?tr('شاهد محاضرات الفيديو حسب الموضوع','Watch recorded topic lectures'):tr('محاضرات فيديو حسب الموضوع · قريبًا','Topic video lectures · coming soon')],['Rapid review','rapid',null,'rapid','Exam recap cards for every topic'],['Surgical drugs','drugs',null,'drugs','Uses, doses, side effects & cautions'],['Clinical & OSCE','osce',null,'osce','History, examination & practical stations'],['My notes','notes',null,'notes',o.notes+' notes · '+o.highlights+' highlights']];
-  $('studyWrap').innerHTML='<div class="srr-page-head"><span class="srr-eyebrow">Your study tools</span><h2>Choose how to review</h2><p>One place for your textbook, recall and clinical revision.</p></div>'+
-    (d&&d.keys.length?'<button type="button" class="srr-daily-feature" data-srr-action="daily">'+srrIcon('cards')+'<span><small>Daily review</small><b>'+(d.done.length>=d.keys.length?'Today’s cards are done':d.keys.length+' cards for today')+'</b><span>'+d.done.length+' / '+d.keys.length+' completed'+(o.streak?' · '+o.streak+'-day streak':'')+'</span></span><strong>'+(d.done.length>=d.keys.length?'Review':'Start')+' '+srrIcon('chevron')+'</strong></button>':'')+
-    '<div class="srr-tool-grid">'+tools.map(function(t){return '<button type="button" class="srr-tool-card" '+(t[2]?'data-go="'+t[2]+'"':'data-srr-action="'+t[3]+'"')+'>'+srrIcon(t[1])+'<h3>'+t[0]+'</h3><p>'+esc(t[4])+'</p>'+srrIcon('chevron')+'</button>'}).join('')+'</div>'+
-    '<button type="button" class="srr-continue-learning" data-go="reader"><img src="img/cover4.jpg" alt=""><span><small>Continue learning</small><b>'+esc((PAGES[lastPage()]||{}).label||'Open your textbook')+'</b><span>'+esc(srrPageTitle(lastPage()))+'</span></span>'+srrIcon('chevron')+'</button><button type="button" class="srr-text-link" data-srr-action="progress">Your study progress '+srrIcon('chevron')+'</button>'}
-function renderProgress(){var o=srrStats(),rv=pct(o.read,o.pages),cs=srrChapters();
+  $('studyWrap').innerHTML='<div class="mrr-page-head"><span class="mrr-eyebrow">Your study tools</span><h2>Choose how to review</h2><p>One place for your textbook, recall and clinical revision.</p></div>'+
+    (d&&d.keys.length?'<button type="button" class="mrr-daily-feature" data-mrr-action="daily">'+mrrIcon('cards')+'<span><small>Daily review</small><b>'+(d.done.length>=d.keys.length?'Today’s cards are done':d.keys.length+' cards for today')+'</b><span>'+d.done.length+' / '+d.keys.length+' completed'+(o.streak?' · '+o.streak+'-day streak':'')+'</span></span><strong>'+(d.done.length>=d.keys.length?'Review':'Start')+' '+mrrIcon('chevron')+'</strong></button>':'')+
+    '<div class="mrr-tool-grid">'+tools.map(function(t){return '<button type="button" class="mrr-tool-card" '+(t[2]?'data-go="'+t[2]+'"':'data-mrr-action="'+t[3]+'"')+'>'+mrrIcon(t[1])+'<h3>'+t[0]+'</h3><p>'+esc(t[4])+'</p>'+mrrIcon('chevron')+'</button>'}).join('')+'</div>'+
+    '<button type="button" class="mrr-continue-learning" data-go="reader"><img src="img/cover_med.jpg" alt=""><span><small>Continue learning</small><b>'+esc((PAGES[lastPage()]||{}).label||'Open your textbook')+'</b><span>'+esc(mrrPageTitle(lastPage()))+'</span></span>'+mrrIcon('chevron')+'</button><button type="button" class="mrr-text-link" data-mrr-action="progress">Your study progress '+mrrIcon('chevron')+'</button>'}
+function renderProgress(){var o=mrrStats(),rv=pct(o.read,o.pages),cs=mrrChapters();
   var cards=[['Pages read',o.read,o.pages,'book'],['Mastered pages',o.mastered,o.pages,'star'],['Known flashcards',o.known,o.cards,'cards'],['Questions used',o.answered,o.totalQuestions,'qbank']];
-  $('progressWrap').innerHTML='<div class="srr-page-head"><span class="srr-eyebrow">Your study</span><h2>Study progress</h2><p>Your saved reading, recall and question-bank results.</p></div><section class="srr-progress-summary">'+srrRing(rv,'Reading progress: '+rv+'%')+'<div><h3>'+o.read+' of '+o.pages+' textbook pages read</h3><p>Reading progress follows the pages you mark Done or Mastered. Your personal note pages do not change textbook completion.</p></div></section>'+
-    '<div class="srr-stats-grid">'+cards.map(function(x){return '<div class="srr-stat">'+srrIcon(x[3])+'<b>'+x[1]+'<small> / '+x[2]+'</small></b><span>'+x[0]+'</span>'+srrTrack(pct(x[1],x[2]))+'</div>'}).join('')+'</div>'+
-    '<div class="srr-progress-extra"><div class="srr-utility-card"><h3>Question accuracy</h3><b>'+(o.answered?pct(o.correct,o.answered)+'%':'—')+'</b><p>'+o.correct+' correct of '+o.answered+' answered questions</p><button type="button" class="srr-text-link" data-go="qbank">Open QBank '+srrIcon('chevron')+'</button></div><div class="srr-utility-card"><h3>Daily flashcards</h3><b>'+o.streak+'-day streak</b><p>'+o.doneTopics+' of '+o.topics+' topics fully read</p><button type="button" class="srr-text-link" data-srr-action="daily">Open today’s cards '+srrIcon('chevron')+'</button></div></div><h3 class="srr-section-label">By chapter</h3>'+
-    cs.map(function(c){return '<button type="button" class="srr-progress-row" data-open-chapter="'+c.data.no+'"><span class="srr-chapter-number">'+c.data.no+'</span><span><b>'+esc(c.data.title)+'</b><small>'+c.read+'/'+c.pages+' read · '+c.mastered+' mastered</small>'+srrTrack(pct(c.read,c.pages))+'</span>'+srrIcon('chevron')+'</button>'}).join('')}
+  $('progressWrap').innerHTML='<div class="mrr-page-head"><span class="mrr-eyebrow">Your study</span><h2>Study progress</h2><p>Your saved reading, recall and question-bank results.</p></div><section class="mrr-progress-summary">'+mrrRing(rv,'Reading progress: '+rv+'%')+'<div><h3>'+o.read+' of '+o.pages+' textbook pages read</h3><p>Reading progress follows the pages you mark Done or Mastered. Your personal note pages do not change textbook completion.</p></div></section>'+
+    '<div class="mrr-stats-grid">'+cards.map(function(x){return '<div class="mrr-stat">'+mrrIcon(x[3])+'<b>'+x[1]+'<small> / '+x[2]+'</small></b><span>'+x[0]+'</span>'+mrrTrack(pct(x[1],x[2]))+'</div>'}).join('')+'</div>'+
+    '<div class="mrr-progress-extra"><div class="mrr-utility-card"><h3>Question accuracy</h3><b>'+(o.answered?pct(o.correct,o.answered)+'%':'—')+'</b><p>'+o.correct+' correct of '+o.answered+' answered questions</p><button type="button" class="mrr-text-link" data-go="qbank">Open QBank '+mrrIcon('chevron')+'</button></div><div class="mrr-utility-card"><h3>Daily flashcards</h3><b>'+o.streak+'-day streak</b><p>'+o.doneTopics+' of '+o.topics+' topics fully read</p><button type="button" class="mrr-text-link" data-mrr-action="daily">Open today’s cards '+mrrIcon('chevron')+'</button></div></div><h3 class="mrr-section-label">By chapter</h3>'+
+    cs.map(function(c){return '<button type="button" class="mrr-progress-row" data-open-chapter="'+c.data.no+'"><span class="mrr-chapter-number">'+c.data.no+'</span><span><b>'+esc(c.data.title)+'</b><small>'+c.read+'/'+c.pages+' read · '+c.mastered+' mastered</small>'+mrrTrack(pct(c.read,c.pages))+'</span>'+mrrIcon('chevron')+'</button>'}).join('')}
 
 /* ---------- home ---------- */
 function topicRead(t){var n=0;t.pages.forEach(function(id){if(readSet[KEYOF[id]])n++});return n}
@@ -571,7 +571,7 @@ function tprog(rr,mm,nn){return '<span class="tpg"><span class="tpb"><i class="d
 function topicMast(t){var n=0;t.pages.forEach(function(id){if(readSet[KEYOF[id]]===2)n++});return n}
 function deckKnown(id){var n=0;(DECKS[id]?DECKS[id].cards:[]).forEach(function(c){if(KNOWN[cardKey(id,c)])n++});return n}
 function pct(a,b){return b?Math.round(a/b*100):0}
-function srrRenderHomeNotes(){
+function mrrRenderHomeNotes(){
   var host=$('homeNotesList');if(!host)return;
   var entries=[],notes=0,highlights=0,personal=[];
   PAGES.forEach(function(p,i){
@@ -579,49 +579,49 @@ function srrRenderHomeNotes(){
     (HL[PKEY[i]]||[]).forEach(function(h,j){if(h.n)notes++;if(h.c!=='n')highlights++;entries.push({i:i,h:h,order:+h.u||+h.at||i*100+j})});
   });
   entries.sort(function(a,b){return b.order-a.order});
-  var counts='<div class="srr-note-counts"><button type="button" data-note-tab="n"><b>'+notes+'</b><span>'+tr('ملاحظات','Notes')+'</span></button><button type="button" data-note-tab="h"><b>'+highlights+'</b><span>'+tr('تظليلات','Highlights')+'</span></button></div>';
-  var previews=entries.slice(0,2).map(function(x){var pg=PAGES[x.i],text=String(x.h.n||x.h.t||'');return '<button type="button" class="srr-note-preview" data-reader-page="'+x.i+'">'+srrIcon(x.h.n?'notes':'book')+'<span><small>'+esc(tr('صفحة ','Page ')+(pg.bn||'✎'))+'</small><b dir="auto" data-no-ui-translate="1">'+esc(text.length>150?text.slice(0,147)+'…':text)+'</b></span>'+srrIcon('chevron')+'</button>'}).join('');
-  if(!entries.length)previews='<div class="srr-notes-empty">'+srrIcon('notes')+'<p>'+tr('ملاحظاتك وتظليلك ستظهر هنا. حدّد نصًا في الكتاب لإضافة ملاحظة أو تظليل.','Your notes and highlights will appear here. Select text in the book to add a note or highlight.')+'</p><button type="button" class="srr-text-link" data-go="reader">'+tr('افتح الكتاب','Open the book')+' '+srrIcon('chevron')+'</button></div>';
-  if(personal.length){var latest=personal[personal.length-1];previews+='<button type="button" class="srr-note-preview" data-reader-page="'+latest.i+'">'+srrIcon('notes')+'<span><b>'+tr('صفحاتي الشخصية','My personal note pages')+'</b><small>'+tr(personal.length+' صفحة محفوظة',personal.length+' saved pages')+'</small></span>'+srrIcon('chevron')+'</button>'}
+  var counts='<div class="mrr-note-counts"><button type="button" data-note-tab="n"><b>'+notes+'</b><span>'+tr('ملاحظات','Notes')+'</span></button><button type="button" data-note-tab="h"><b>'+highlights+'</b><span>'+tr('تظليلات','Highlights')+'</span></button></div>';
+  var previews=entries.slice(0,2).map(function(x){var pg=PAGES[x.i],text=String(x.h.n||x.h.t||'');return '<button type="button" class="mrr-note-preview" data-reader-page="'+x.i+'">'+mrrIcon(x.h.n?'notes':'book')+'<span><small>'+esc(tr('صفحة ','Page ')+(pg.bn||'✎'))+'</small><b dir="auto" data-no-ui-translate="1">'+esc(text.length>150?text.slice(0,147)+'…':text)+'</b></span>'+mrrIcon('chevron')+'</button>'}).join('');
+  if(!entries.length)previews='<div class="mrr-notes-empty">'+mrrIcon('notes')+'<p>'+tr('ملاحظاتك وتظليلك ستظهر هنا. حدّد نصًا في الكتاب لإضافة ملاحظة أو تظليل.','Your notes and highlights will appear here. Select text in the book to add a note or highlight.')+'</p><button type="button" class="mrr-text-link" data-go="reader">'+tr('افتح الكتاب','Open the book')+' '+mrrIcon('chevron')+'</button></div>';
+  if(personal.length){var latest=personal[personal.length-1];previews+='<button type="button" class="mrr-note-preview" data-reader-page="'+latest.i+'">'+mrrIcon('notes')+'<span><b>'+tr('صفحاتي الشخصية','My personal note pages')+'</b><small>'+tr(personal.length+' صفحة محفوظة',personal.length+' saved pages')+'</small></span>'+mrrIcon('chevron')+'</button>'}
   host.innerHTML=counts+previews;
 }
 document.addEventListener('click',function(e){var b=e.target.closest('[data-note-tab]');if(!b)return;HLTAB=b.dataset.noteTab;st('hltab',HLTAB);openSheet('Notes & highlights',hlHtml())});
-function srrRefreshLocalizedUI(){
+function mrrRefreshLocalizedUI(){
   if(!SRR_READY)return;
-  srrUpdateActiveViews();
+  mrrUpdateActiveViews();
   if(CURV==='lectures')renderLect();if(CURV==='install')renderInstallGuide();
   if(CURV==='reader'){var page=currentPage();updLis(page);updPr(page)}
   welcomeName();
 }
-function refreshHome(){var i=lastPage(),p=PAGES[i]||{},o=srrStats(),rv=pct(o.read,o.pages),hour=new Date().getHours();
-  $('homeGreeting').textContent=hour<12?'Good morning,':hour<18?'Good afternoon,':'Good evening,';$('homeName').textContent=srrProfileName();
-  $('contK').textContent=st('page')?'Continue studying':'Start reading';$('contT').textContent=st('page')?srrPageTitle(i):'Your surgical textbook';
-  var bp=p,b=i;while(bp.user&&b>0)bp=PAGES[--b];var cs=srrChapters(),ch=cs.filter(function(c){return c.data.no===bp.ch})[0];
-  $('homeChapterName').textContent=ch?'Chapter '+ch.data.no+' · '+ch.data.title:'Clinical & exam-focused review';$('homeBookDetails').textContent=st('page')?srrPageTitle(i):cs.length+' chapters · '+META.edition;
+function refreshHome(){var i=lastPage(),p=PAGES[i]||{},o=mrrStats(),rv=pct(o.read,o.pages),hour=new Date().getHours();
+  $('homeGreeting').textContent=hour<12?'Good morning,':hour<18?'Good afternoon,':'Good evening,';$('homeName').textContent=mrrProfileName();
+  $('contK').textContent=st('page')?'Continue studying':'Start reading';$('contT').textContent=st('page')?mrrPageTitle(i):'Your medicine textbook';
+  var bp=p,b=i;while(bp.user&&b>0)bp=PAGES[--b];var cs=mrrChapters(),ch=cs.filter(function(c){return c.data.no===bp.ch})[0];
+  $('homeChapterName').textContent=ch?'Chapter '+ch.data.no+' · '+ch.data.title:'Clinical & exam-focused review';$('homeBookDetails').textContent=st('page')?mrrPageTitle(i):cs.length+' chapters · '+META.edition;
   var cv=ch?pct(ch.read,ch.pages):rv;$('homeBookPercent').textContent=cv+'%';$('homeBookBar').style.width=cv+'%';
-  $('prog').innerHTML='<div class="srr-home-progress">'+srrRing(rv,'Reading progress: '+rv+'%')+'<div class="srr-progress-details">'+[['Reading',o.read,o.pages],['Flashcards',o.known,o.cards],['Questions',o.answered,o.totalQuestions]].map(function(x){return '<div><span>'+x[0]+'</span><strong>'+x[1]+' / '+x[2]+'</strong>'+srrTrack(pct(x[1],x[2]))+'</div>'}).join('')+'</div></div><p class="srr-progress-caption">'+o.mastered+' mastered pages'+(o.answered?' · '+pct(o.correct,o.answered)+'% question accuracy':'')+'</p>';
-  $('topics').innerHTML='<div class="srr-explore-grid">'+cs.slice(0,4).map(function(c){return '<button type="button" class="srr-explore-card" data-open-chapter="'+c.data.no+'"><img src="img/'+(c.data.no===19?'drcover.jpg':'chcover_'+c.data.no+'.jpg')+'" alt="" loading="lazy"><span><small>Chapter '+c.data.no+'</small><b>'+esc(c.data.title)+'</b>'+srrTrack(pct(c.read,c.pages))+'</span>'+srrIcon('chevron')+'</button>'}).join('')+'</div>';
+  $('prog').innerHTML='<div class="mrr-home-progress">'+mrrRing(rv,'Reading progress: '+rv+'%')+'<div class="mrr-progress-details">'+[['Reading',o.read,o.pages],['Flashcards',o.known,o.cards],['Questions',o.answered,o.totalQuestions]].map(function(x){return '<div><span>'+x[0]+'</span><strong>'+x[1]+' / '+x[2]+'</strong>'+mrrTrack(pct(x[1],x[2]))+'</div>'}).join('')+'</div></div><p class="mrr-progress-caption">'+o.mastered+' mastered pages'+(o.answered?' · '+pct(o.correct,o.answered)+'% question accuracy':'')+'</p>';
+  $('topics').innerHTML='<div class="mrr-explore-grid">'+cs.slice(0,4).map(function(c){return '<button type="button" class="mrr-explore-card" data-open-chapter="'+c.data.no+'"><img src="img/'+(c.data.no===19?'drcover.jpg':'chcover_'+c.data.no+'.jpg')+'" alt="" loading="lazy"><span><small>Chapter '+c.data.no+'</small><b>'+esc(c.data.title)+'</b>'+mrrTrack(pct(c.read,c.pages))+'</span>'+mrrIcon('chevron')+'</button>'}).join('')+'</div>';
   if(typeof deckIds!=='undefined'&&deckIds.length){$('dailyBtn').hidden=false;refreshDaily()}else $('dailyBtn').hidden=true;
   if($('toolHl'))$('toolHl').textContent=o.notes||o.highlights?o.notes+' notes · '+o.highlights+' highlights':'Notes & highlights';
-  srrRenderRecentLectures();srrRenderHomeNotes();
+  mrrRenderRecentLectures();mrrRenderHomeNotes();
   if($('toolCards'))$('toolCards').textContent=o.cards+' cards';if($('toolQb'))$('toolQb').textContent=o.totalQuestions+' questions'}
 
 /* Utilities reorganize existing access, preferences and local study features. */
 var SRR_OFFLINE_STATE={text:'Checking saved book content…',checked:0,pending:false};
-function srrAccessLabel(){return REVIEW?srrAccountText('معاينة المالك','Author review'):INTRIAL?srrAccountText('تجريبي','Trial'):LOCKED?srrAccountText('مجاني','Free access'):srrAccountText('مفعّل','Activated')}
-function srrSyncLabel(){
-  if(REVIEW)return srrAccountText('هذه معاينة خاصة؛ المذاكرة محفوظة على هذا الجهاز فقط.','This private review saves study on this device only.');
-  if(INTRIAL)return srrAccountText('المذاكرة التجريبية محفوظة على هذا الجهاز.','Trial study is saved on this device.');
-  if(LOCKED)return srrAccountText('المذاكرة محفوظة محليًا؛ تتاح المزامنة في النسخة المفعّلة.','Study is saved locally; cloud sync is available in the activated app.');
-  if(navigator.onLine===false)return srrAccountText('أنت غير متصل؛ تغييراتك محفوظة على هذا الجهاز.','You are offline; changes remain saved on this device.');
-  if(syncing)return srrAccountText('جارٍ مزامنة مذاكرتك…','Syncing your study…');
-  if(syncErr)return srrAccountText('تحتاج المزامنة إلى المحاولة مرة أخرى؛ عملك المحلي محفوظ.','Sync needs another attempt; your local work is saved.');
-  if(SYNC){var t=+st('synced')||0;return t?srrAccountText('آخر مزامنة: ','Last synced: ')+ago(t):srrAccountText('جاهز للمزامنة','Ready to sync');}
-  return SRV==null?srrAccountText('المزامنة تعمل من رابط التطبيق الأصلي.','Sync is available from the original app link.'):srrAccountText('تحقّق من حالة التفعيل في Subscription.','Check activation status in Subscription.');
+function mrrAccessLabel(){return REVIEW?mrrAccountText('معاينة المالك','Author review'):INTRIAL?mrrAccountText('تجريبي','Trial'):LOCKED?mrrAccountText('مجاني','Free access'):mrrAccountText('مفعّل','Activated')}
+function mrrSyncLabel(){
+  if(REVIEW)return mrrAccountText('هذه معاينة خاصة؛ المذاكرة محفوظة على هذا الجهاز فقط.','This private review saves study on this device only.');
+  if(INTRIAL)return mrrAccountText('المذاكرة التجريبية محفوظة على هذا الجهاز.','Trial study is saved on this device.');
+  if(LOCKED)return mrrAccountText('المذاكرة محفوظة محليًا؛ تتاح المزامنة في النسخة المفعّلة.','Study is saved locally; cloud sync is available in the activated app.');
+  if(navigator.onLine===false)return mrrAccountText('أنت غير متصل؛ تغييراتك محفوظة على هذا الجهاز.','You are offline; changes remain saved on this device.');
+  if(syncing)return mrrAccountText('جارٍ مزامنة مذاكرتك…','Syncing your study…');
+  if(syncErr)return mrrAccountText('تحتاج المزامنة إلى المحاولة مرة أخرى؛ عملك المحلي محفوظ.','Sync needs another attempt; your local work is saved.');
+  if(SYNC){var t=+st('synced')||0;return t?mrrAccountText('آخر مزامنة: ','Last synced: ')+ago(t):mrrAccountText('جاهز للمزامنة','Ready to sync');}
+  return SRV==null?mrrAccountText('المزامنة تعمل من رابط التطبيق الأصلي.','Sync is available from the original app link.'):mrrAccountText('تحقّق من حالة التفعيل في Subscription.','Check activation status in Subscription.');
 }
-function srrSettingRow(label,description,icon,action){return '<button type="button" class="srr-setting-row" data-srr-action="'+action+'">'+srrIcon(icon)+'<span><b>'+esc(label)+'</b><small>'+esc(description)+'</small></span>'+srrIcon('chevron')+'</button>'}
-function srrSettingGroup(title,rows){return '<section class="srr-setting-group"><h3>'+esc(title)+'</h3>'+rows.join('')+'</section>'}
-function srrCheckOffline(){
+function mrrSettingRow(label,description,icon,action){return '<button type="button" class="mrr-setting-row" data-mrr-action="'+action+'">'+mrrIcon(icon)+'<span><b>'+esc(label)+'</b><small>'+esc(description)+'</small></span>'+mrrIcon('chevron')+'</button>'}
+function mrrSettingGroup(title,rows){return '<section class="mrr-setting-group"><h3>'+esc(title)+'</h3>'+rows.join('')+'</section>'}
+function mrrCheckOffline(){
   if(SRR_OFFLINE_STATE.pending||Date.now()-SRR_OFFLINE_STATE.checked<30000)return;
   SRR_OFFLINE_STATE.pending=true;
   var request;
@@ -631,101 +631,101 @@ function srrCheckOffline(){
   check.then(function(saved){SRR_OFFLINE_STATE.text=saved?'Book text is saved for offline reading':'Open the book online to save an offline copy';})
     .catch(function(){SRR_OFFLINE_STATE.text='Offline availability could not be checked on this browser';})
     .then(function(){SRR_OFFLINE_STATE.pending=false;SRR_OFFLINE_STATE.checked=Date.now();
-      [].forEach.call(document.querySelectorAll('[data-srr-offline-status]'),function(el){el.textContent=SRR_OFFLINE_STATE.text;});
+      [].forEach.call(document.querySelectorAll('[data-mrr-offline-status]'),function(el){el.textContent=SRR_OFFLINE_STATE.text;});
     });
 }
 function renderMore(){
   var host=$('moreWrap');if(!host)return;
-  var name=srrProfileName(),initials=name.replace(/^(dr\.?|doctor)\s+/i,'').split(/\s+/).filter(Boolean).slice(0,2).map(function(w){return w.charAt(0)}).join('').toUpperCase()||'DR';
+  var name=mrrProfileName(),initials=name.replace(/^(dr\.?|doctor)\s+/i,'').split(/\s+/).filter(Boolean).slice(0,2).map(function(w){return w.charAt(0)}).join('').toUpperCase()||'DR';
   var appearance=HMODE==='night'?'Blue theme · Night':'Blue theme · Day';
-  host.innerHTML='<header class="srr-page-head"><span class="srr-eyebrow">Your app</span><h2>More</h2><p>Everything that supports your study.</p></header>'+
-    '<div class="srr-profile-card"><span class="srr-avatar" aria-hidden="true">'+esc(initials)+'</span><span><h3>'+esc(name)+'</h3><p>Surgery Master Review</p><small>'+esc(META.edition)+'</small></span><b class="srr-status">'+esc(srrAccessLabel())+'</b></div>'+
-    srrSettingGroup('Your study',[
-      srrSettingRow('Study progress','Reading, flashcards and questions','progress','progress'),
-      srrSettingRow('Sync',srrSyncLabel(),'sync','sync'),
-      '<button type="button" class="srr-setting-row" data-srr-action="offline">'+srrIcon('download')+'<span><b>Offline & downloads</b><small data-srr-offline-status>'+esc(SRR_OFFLINE_STATE.text)+'</small></span>'+srrIcon('chevron')+'</button>'
+  host.innerHTML='<header class="mrr-page-head"><span class="mrr-eyebrow">Your app</span><h2>More</h2><p>Everything that supports your study.</p></header>'+
+    '<div class="mrr-profile-card"><span class="mrr-avatar" aria-hidden="true">'+esc(initials)+'</span><span><h3>'+esc(name)+'</h3><p>Medicine Master Review</p><small>'+esc(META.edition)+'</small></span><b class="mrr-status">'+esc(mrrAccessLabel())+'</b></div>'+
+    mrrSettingGroup('Your study',[
+      mrrSettingRow('Study progress','Reading, flashcards and questions','progress','progress'),
+      mrrSettingRow('Sync',mrrSyncLabel(),'sync','sync'),
+      '<button type="button" class="mrr-setting-row" data-mrr-action="offline">'+mrrIcon('download')+'<span><b>Offline & downloads</b><small data-mrr-offline-status>'+esc(SRR_OFFLINE_STATE.text)+'</small></span>'+mrrIcon('chevron')+'</button>'
     ])+
-    srrSettingGroup('Preferences',[
-      srrSettingRow('Appearance',appearance,'theme','appearance'),
-      srrSettingRow('Language',typeof srrLanguageLabel==='function'?srrLanguageLabel():srrAccountText('العربية · هذا الجهاز','English · this device'),'info','language'),
-      srrSettingRow('Reading preferences','Page look, zoom and stylus','book','reader-preferences')
+    mrrSettingGroup('Preferences',[
+      mrrSettingRow('Appearance',appearance,'theme','appearance'),
+      mrrSettingRow('Language',typeof mrrLanguageLabel==='function'?mrrLanguageLabel():mrrAccountText('العربية · هذا الجهاز','English · this device'),'info','language'),
+      mrrSettingRow('Reading preferences','Page look, zoom and stylus','book','reader-preferences')
     ])+
-    srrSettingGroup('Access & help',[
-      srrSettingRow('Subscription',INTRIAL?'Trial · '+trialTxt():LOCKED?'Free topics, purchase and activation':'Access and activation information','lock','subscription'),
-      srrSettingRow('Install the App',tr('دليل مصوّر لـ Android وiPhone والكمبيوتر','Illustrated guide for Android, iPhone and computer'),'download','install'),
-      srrSettingRow('How to use the app','Arabic instructions and reader tools','help','help'),
-      srrSettingRow('Help & book information','Contact, authors, reviewers and references','info','about')
+    mrrSettingGroup('Access & help',[
+      mrrSettingRow('Subscription',INTRIAL?'Trial · '+trialTxt():LOCKED?'Free topics, purchase and activation':'Access and activation information','lock','subscription'),
+      mrrSettingRow('Install the App',tr('دليل مصوّر لـ Android وiPhone والكمبيوتر','Illustrated guide for Android, iPhone and computer'),'download','install'),
+      mrrSettingRow('How to use the app','Arabic instructions and reader tools','help','help'),
+      mrrSettingRow('Help & book information','Contact, authors, reviewers and references','info','about')
     ])+
-    '<p class="srr-status">'+srrIcon('device')+'Your study is saved on this device.</p>';
-  srrCheckOffline();
+    '<p class="mrr-status">'+mrrIcon('device')+'Your study is saved on this device.</p>';
+  mrrCheckOffline();
 }
-function srrUtilityCard(title,body){return '<section class="srr-utility-card"><h4>'+esc(title)+'</h4>'+body+'</section>'}
-function srrModeChoices(attribute,current,options){return '<div class="srr-choice-grid">'+options.map(function(o){return '<button type="button" class="srr-choice'+(current===o[0]?' on':'')+'" '+attribute+'="'+o[0]+'" aria-pressed="'+(current===o[0]?'true':'false')+'">'+esc(o[1])+'</button>'}).join('')+'</div>'}
-function srrOpenAppearance(){
+function mrrUtilityCard(title,body){return '<section class="mrr-utility-card"><h4>'+esc(title)+'</h4>'+body+'</section>'}
+function mrrModeChoices(attribute,current,options){return '<div class="mrr-choice-grid">'+options.map(function(o){return '<button type="button" class="mrr-choice'+(current===o[0]?' on':'')+'" '+attribute+'="'+o[0]+'" aria-pressed="'+(current===o[0]?'true':'false')+'">'+esc(o[1])+'</button>'}).join('')+'</div>'}
+function mrrOpenAppearance(){
   var looks=[['day','Day'],['eye','Eye comfort'],['night','Night']];
   openSheet('Appearance',
-    srrUtilityCard('App appearance','<p>Choose the look of Home, Chapters, Study and More.</p>'+srrModeChoices('data-app-look',HMODE,[['day','Blue day'],['night','Blue night']]))+
-    srrUtilityCard('Book pages','<p>The book keeps its own paper colour.</p>'+srrModeChoices('data-reader-look',BMODE,looks))+
-    srrUtilityCard('Flashcards & QBank',srrModeChoices('data-study-look',SMODE,looks)));
+    mrrUtilityCard('App appearance','<p>Choose the look of Home, Chapters, Study and More.</p>'+mrrModeChoices('data-app-look',HMODE,[['day','Blue day'],['night','Blue night']]))+
+    mrrUtilityCard('Book pages','<p>The book keeps its own paper colour.</p>'+mrrModeChoices('data-reader-look',BMODE,looks))+
+    mrrUtilityCard('Flashcards & QBank',mrrModeChoices('data-study-look',SMODE,looks)));
 }
-function srrOpenReaderPreferences(){
+function mrrOpenReaderPreferences(){
   openSheet('Reading preferences',
-    srrUtilityCard('Book pages',srrModeChoices('data-reader-look',BMODE,[['day','Day'],['eye','Eye comfort'],['night','Night']]))+
-    srrUtilityCard('Page size','<p>Keep your place while choosing how the book fits your screen. Pinch or use the reader’s zoom tool for other sizes.</p>'+srrModeChoices('data-reader-zoom',ZM,[['auto','Normal'],['width','Fit width'],['page','Whole page']]))+
-    srrUtilityCard('Stylus mode','<p>When enabled, the stylus draws while your fingers scroll. Palm rejection stays enabled with the existing drawing tools.</p>'+srrModeChoices('data-reader-stylus',STYL?'on':'off',[['off','Finger & stylus'],['on','Stylus draws']])));
+    mrrUtilityCard('Book pages',mrrModeChoices('data-reader-look',BMODE,[['day','Day'],['eye','Eye comfort'],['night','Night']]))+
+    mrrUtilityCard('Page size','<p>Keep your place while choosing how the book fits your screen. Pinch or use the reader’s zoom tool for other sizes.</p>'+mrrModeChoices('data-reader-zoom',ZM,[['auto','Normal'],['width','Fit width'],['page','Whole page']]))+
+    mrrUtilityCard('Stylus mode','<p>When enabled, the stylus draws while your fingers scroll. Palm rejection stays enabled with the existing drawing tools.</p>'+mrrModeChoices('data-reader-stylus',STYL?'on':'off',[['off','Finger & stylus'],['on','Stylus draws']])));
 }
-function srrOpenSync(){
-  openSheet('Sync','<div class="srr-sync-summary" dir="'+srrAccountDir()+'">'+
-    '<p>'+srrAccountText('زامن ملاحظاتك وتظليلك ورسومك وصفحاتك الشخصية وتقدّمك والكروت ونتائج الأسئلة بين أجهزتك المفعّلة.','Keep notes, highlights, drawings, personal pages, reading progress, flashcards and question results together across your activated devices.')+'</p>'+
-    syncBar()+'<p class="muted">'+srrAccountText('تُحفظ تغييراتك على الجهاز أولًا. المزامنة لا تمسح ملاحظاتك المحلية.','Changes save on this device first. Sync does not erase local notes.')+'</p></div>');
+function mrrOpenSync(){
+  openSheet('Sync','<div class="mrr-sync-summary" dir="'+mrrAccountDir()+'">'+
+    '<p>'+mrrAccountText('زامن ملاحظاتك وتظليلك ورسومك وصفحاتك الشخصية وتقدّمك والكروت ونتائج الأسئلة بين أجهزتك المفعّلة.','Keep notes, highlights, drawings, personal pages, reading progress, flashcards and question results together across your activated devices.')+'</p>'+
+    syncBar()+'<p class="muted">'+mrrAccountText('تُحفظ تغييراتك على الجهاز أولًا. المزامنة لا تمسح ملاحظاتك المحلية.','Changes save on this device first. Sync does not erase local notes.')+'</p></div>');
 }
-function srrOpenOffline(){
+function mrrOpenOffline(){
   openSheet('Offline & downloads',
-    srrUtilityCard(tr('الكتاب والمذاكرة','Your book & study'),'<p class="srr-status" data-srr-offline-status>'+esc(SRR_OFFLINE_STATE.text)+'</p><p>'+tr('ملاحظاتك وتقدّمك محفوظة على هذا الجهاز. افتح الكتاب وصوره بالإنترنت أولًا ليحفظها المتصفح للاستخدام لاحقًا.','Your notes and progress are saved on this device. Open the book and its images while online first so the browser can save them for later use.')+'</p>')+
-    srrUtilityCard('Video lectures','<p>'+tr('المحاضرات المسجّلة حسب الموضوع قريبًا. تحتاج مشاهدة الفيديو إلى الإنترنت؛ لا توجد تنزيلات فيديو متاحة حاليًا.','Recorded lectures by topic are coming soon. Video playback needs an internet connection; video downloads are not available yet.')+'</p><button type="button" class="chip" data-go="lectures">'+tr('عرض المحاضرات','Open Lectures')+'</button>')+
-    srrUtilityCard('Install the App','<p>'+tr('اتبع الدليل المصوّر لإضافة التطبيق على Android أو iPhone أو الكمبيوتر.','Follow the illustrated guide to add the app on Android, iPhone or computer.')+'</p><button type="button" class="btn" data-srr-action="install">'+tr('افتح دليل التثبيت','Open installation guide')+'</button>'));
-  srrCheckOffline();
+    mrrUtilityCard(tr('الكتاب والمذاكرة','Your book & study'),'<p class="mrr-status" data-mrr-offline-status>'+esc(SRR_OFFLINE_STATE.text)+'</p><p>'+tr('ملاحظاتك وتقدّمك محفوظة على هذا الجهاز. افتح الكتاب وصوره بالإنترنت أولًا ليحفظها المتصفح للاستخدام لاحقًا.','Your notes and progress are saved on this device. Open the book and its images while online first so the browser can save them for later use.')+'</p>')+
+    mrrUtilityCard('Video lectures','<p>'+tr('المحاضرات المسجّلة حسب الموضوع قريبًا. تحتاج مشاهدة الفيديو إلى الإنترنت؛ لا توجد تنزيلات فيديو متاحة حاليًا.','Recorded lectures by topic are coming soon. Video playback needs an internet connection; video downloads are not available yet.')+'</p><button type="button" class="chip" data-go="lectures">'+tr('عرض المحاضرات','Open Lectures')+'</button>')+
+    mrrUtilityCard('Install the App','<p>'+tr('اتبع الدليل المصوّر لإضافة التطبيق على Android أو iPhone أو الكمبيوتر.','Follow the illustrated guide to add the app on Android, iPhone or computer.')+'</p><button type="button" class="btn" data-mrr-action="install">'+tr('افتح دليل التثبيت','Open installation guide')+'</button>'));
+  mrrCheckOffline();
 }
-function srrFrontLinks(items){return items.map(function(item){
+function mrrFrontLinks(items){return items.map(function(item){
   var p=PAGES.filter(function(pg){return !pg.user&&pg.id===item[0]})[0];
-  return p&&p.bn?'<button type="button" class="srr-setting-row" data-book-page="'+p.bn+'">'+srrIcon('book')+'<span><b>'+esc(item[1])+'</b><small>Open in the book · page '+p.bn+'</small></span>'+srrIcon('chevron')+'</button>':'';
+  return p&&p.bn?'<button type="button" class="mrr-setting-row" data-book-page="'+p.bn+'">'+mrrIcon('book')+'<span><b>'+esc(item[1])+'</b><small>Open in the book · page '+p.bn+'</small></span>'+mrrIcon('chevron')+'</button>':'';
 }).join('')}
-function srrOpenHelp(){
+function mrrOpenHelp(){
   openSheet('How to use the app',
-    srrUtilityCard('Start here','<p>'+srrAccountText('ارجع لمكانك في القراءة من Home، وتصفّح الكتاب من Chapters، وأنشئ امتحاناتك وراجعها في QBank. تجد أدوات المراجعة في Study، والإعدادات والاشتراك في More.','Home resumes your reading. Chapters opens the book. QBank creates and reviews tests. Study holds your review tools. More contains preferences and access.')+'</p><button type="button" class="chip" data-srr-action="welcome-preview">'+srrAccountText('عرض رسالة الترحيب','Show the welcome message')+'</button>')+
-    srrFrontLinks([['howto-1',srrAccountText('طريقة استعمال التطبيق','How to use the app')],['howto-2',srrAccountText('أدوات المذاكرة','Study tools')]])+
-    srrUtilityCard(srrAccountText('المساعدة والدعم','Help & support'),
-      srrSettingRow('Install the App',srrAccountText('دليل مصوّر لـ Android وiPhone والكمبيوتر','Illustrated guide for Android, iPhone and computer'),'download','install')+
-      srrSettingRow(srrAccountText('تواصل مع د. ارجا','Contact Dr. Arja'),srrAccountText('واتساب · 0116984258','WhatsApp · 0116984258'),'info','about'))+
-    srrUtilityCard('Inside the reader','<p>'+srrAccountText('استعمل Contents وLecture وProgress وTools. زر Lecture يفتح فيديو الموضوع الحالي عندما يكون متاحًا. حدّد الكلام للتظليل أو الخط أو إضافة ملاحظة. أنت تختار حالة القراءة بنفسك: لم أقرأها، قرأتها، أو أتقنتها.','Use Contents, Lecture, Progress and Tools. Lecture opens the video for the current topic when available. Select text for highlighting, underline or a note. Page progress is always chosen by you: Not read, Done or Mastered.')+'</p><p>'+srrAccountText('اضغط رقم الصفحة للانتقال، وزر لون الصفحة لاختيار النهار أو حماية العين أو الليل.','Use the page-number pill to jump, and the page colour button for Day, Eye comfort or Night.')+'</p>'));
+    mrrUtilityCard('Start here','<p>'+mrrAccountText('ارجع لمكانك في القراءة من Home، وتصفّح الكتاب من Chapters، وأنشئ امتحاناتك وراجعها في QBank. تجد أدوات المراجعة في Study، والإعدادات والاشتراك في More.','Home resumes your reading. Chapters opens the book. QBank creates and reviews tests. Study holds your review tools. More contains preferences and access.')+'</p><button type="button" class="chip" data-mrr-action="welcome-preview">'+mrrAccountText('عرض رسالة الترحيب','Show the welcome message')+'</button>')+
+    mrrFrontLinks([['howto-1',mrrAccountText('طريقة استعمال التطبيق','How to use the app')],['howto-2',mrrAccountText('أدوات المذاكرة','Study tools')]])+
+    mrrUtilityCard(mrrAccountText('المساعدة والدعم','Help & support'),
+      mrrSettingRow('Install the App',mrrAccountText('دليل مصوّر لـ Android وiPhone والكمبيوتر','Illustrated guide for Android, iPhone and computer'),'download','install')+
+      mrrSettingRow(mrrAccountText('تواصل مع د. ارجا','Contact Dr. Arja'),mrrAccountText('واتساب · 0116984258','WhatsApp · 0116984258'),'info','about'))+
+    mrrUtilityCard('Inside the reader','<p>'+mrrAccountText('استعمل Contents وLecture وProgress وTools. زر Lecture يفتح فيديو الموضوع الحالي عندما يكون متاحًا. حدّد الكلام للتظليل أو الخط أو إضافة ملاحظة. أنت تختار حالة القراءة بنفسك: لم أقرأها، قرأتها، أو أتقنتها.','Use Contents, Lecture, Progress and Tools. Lecture opens the video for the current topic when available. Select text for highlighting, underline or a note. Page progress is always chosen by you: Not read, Done or Mastered.')+'</p><p>'+mrrAccountText('اضغط رقم الصفحة للانتقال، وزر لون الصفحة لاختيار النهار أو حماية العين أو الليل.','Use the page-number pill to jump, and the page colour button for Day, Eye comfort or Night.')+'</p>'));
 }
-function srrOpenAbout(){
+function mrrOpenAbout(){
   var wa=(ACC.whatsapp||'').replace(/[^0-9]/g,''),phone=String(ACC.whatsapp_local||'0116984258').replace(/[^0-9+() -]/g,''),tel=phone.replace(/[^0-9+]/g,'');
   openSheet('Help & book information',
-    srrUtilityCard('Surgery Master Review','<p>Student Master Note Series</p><p>'+esc(META.edition)+'</p>')+
-    srrFrontLinks([['authors','About the authors'],['about','About this edition'],['reviewers','Reviewers'],['references','References']])+
-    srrUtilityCard(srrAccountText('تواصل مع د. ارجا','Contact Dr. Arja'),'<p>'+srrAccountText('للاشتراك أو المساعدة في الكتاب، تواصل مع د. ارجا.','For subscription or book support, contact Dr. Arja.')+'</p><div class="srr-contact-actions">'+
-      (wa?'<a class="btn" href="https://wa.me/'+wa+'" target="_blank" rel="noopener">'+srrAccountText('واتساب','Open WhatsApp')+'</a>':'<button type="button" class="chip" data-srr-action="subscription">'+srrAccountText('مساعدة الاشتراك','Subscription help')+'</button>')+
-      '<a class="srr-contact-phone" href="tel:'+esc(tel)+'"><span>'+srrAccountText('الهاتف','Phone')+'</span><bdi dir="ltr" data-no-ui-translate="1">'+esc(phone)+'</bdi></a></div>'));
+    mrrUtilityCard('Medicine Master Review','<p>Student Master Note Series</p><p>'+esc(META.edition)+'</p>')+
+    mrrFrontLinks([['authors','About the authors'],['about','About this edition'],['reviewers','Reviewers'],['references','References']])+
+    mrrUtilityCard(mrrAccountText('تواصل مع د. ارجا','Contact Dr. Arja'),'<p>'+mrrAccountText('للاشتراك أو المساعدة في الكتاب، تواصل مع د. ارجا.','For subscription or book support, contact Dr. Arja.')+'</p><div class="mrr-contact-actions">'+
+      (wa?'<a class="btn" href="https://wa.me/'+wa+'" target="_blank" rel="noopener">'+mrrAccountText('واتساب','Open WhatsApp')+'</a>':'<button type="button" class="chip" data-mrr-action="subscription">'+mrrAccountText('مساعدة الاشتراك','Subscription help')+'</button>')+
+      '<a class="mrr-contact-phone" href="tel:'+esc(tel)+'"><span>'+mrrAccountText('الهاتف','Phone')+'</span><bdi dir="ltr" data-no-ui-translate="1">'+esc(phone)+'</bdi></a></div>'));
 }
-function srrCopyDevice(){
-  var input=$('srrDeviceCode'),status=$('srrCopyStatus');
-  function fallback(){if(input){input.focus();input.select();}if(status)status.textContent=srrAccountText('حدّد رمز الجهاز أعلاه وانسخه.','Select and copy the device code above.');}
-  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(DEV).then(function(){if(status)status.textContent=srrAccountText('تم نسخ رمز الجهاز.','Device code copied.');}).catch(fallback);}else fallback();
+function mrrCopyDevice(){
+  var input=$('mrrDeviceCode'),status=$('mrrCopyStatus');
+  function fallback(){if(input){input.focus();input.select();}if(status)status.textContent=mrrAccountText('حدّد رمز الجهاز أعلاه وانسخه.','Select and copy the device code above.');}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(DEV).then(function(){if(status)status.textContent=mrrAccountText('تم نسخ رمز الجهاز.','Device code copied.');}).catch(fallback);}else fallback();
 }
 function openSrrUtility(action){
-  if(action==='sync'){srrOpenSync();return true;}
-  if(action==='offline'){srrOpenOffline();return true;}
-  if(action==='appearance'){srrOpenAppearance();return true;}
-  if(action==='language'){if(typeof srrOpenLanguage==='function')srrOpenLanguage();return true;}
-  if(action==='reader-preferences'){srrOpenReaderPreferences();return true;}
+  if(action==='sync'){mrrOpenSync();return true;}
+  if(action==='offline'){mrrOpenOffline();return true;}
+  if(action==='appearance'){mrrOpenAppearance();return true;}
+  if(action==='language'){if(typeof mrrOpenLanguage==='function')mrrOpenLanguage();return true;}
+  if(action==='reader-preferences'){mrrOpenReaderPreferences();return true;}
   if(action==='subscription'){openSub();return true;}
-  if(action==='help'){srrOpenHelp();return true;}
-  if(action==='about'){srrOpenAbout();return true;}
-  if(action==='copy-device'){srrCopyDevice();return true;}
-  if(action==='sync-now'){if(srrCanSync())syncNow();return true;}
-  if(action==='welcome-preview'){srrShowWelcome();return true;}
-  if(action==='install'){srrOpenInstallGuide();return true;}
+  if(action==='help'){mrrOpenHelp();return true;}
+  if(action==='about'){mrrOpenAbout();return true;}
+  if(action==='copy-device'){mrrCopyDevice();return true;}
+  if(action==='sync-now'){if(mrrCanSync())syncNow();return true;}
+  if(action==='welcome-preview'){mrrShowWelcome();return true;}
+  if(action==='install'){mrrOpenInstallGuide();return true;}
   if(action==='open-lectures'){if(!MUST)$('sheet').hidden=true;show('lectures');return true;}
   return false;
 }
@@ -740,8 +740,8 @@ document.addEventListener('click',function(e){
     else{ZM=b.dataset.readerZoom;st('zoom',ZM);}
   }
   else if(b.dataset.readerStylus){setStyl(b.dataset.readerStylus==='on');}
-  if(typeof srrUpdateActiveViews==='function')srrUpdateActiveViews();
-  if(pref)srrOpenReaderPreferences();else srrOpenAppearance();
+  if(typeof mrrUpdateActiveViews==='function')mrrUpdateActiveViews();
+  if(pref)mrrOpenReaderPreferences();else mrrOpenAppearance();
 });
 
 $('pill').textContent=META.pill;
@@ -749,7 +749,7 @@ $('contBtn').onclick=function(){goIdx(lastPage())};
 $('coverBtn').onclick=function(){goPage(0)};if($('hmCover')){$('hmCover').onclick=function(){goPage(0)};$('hmCover').style.cursor='pointer'}
 if(LOCKED||INTRIAL){$('trialCard').hidden=false;var tcu=function(){$('trialCard').querySelector('b').textContent=INTRIAL?'الفترة التجريبية · '+trialTxt():TRIALNEW?'جرّب الكتاب كله · '+trialDur()+' مجانًا':'النسخة المجانية';$('trialTxt').innerHTML=INTRIAL?'الكتاب كله مفتوح لك الآن. بعد انتهاء الفترة يبقى '+esc(ACC.free_label||'جزء من الكتاب')+' مفتوحًا.':TRIALNEW?'الكتاب كله مع كل الأدوات مجانًا، أو اشترك في النسخة المدفوعة.':freeMsg()+' اشترك لتفتح الكتاب كاملًا.';$('trialCard').querySelector('i').textContent=TRIALNEW?'اضغط هنا للاختيار':'اضغط هنا للاشتراك'};tcu();if(INTRIAL)setInterval(tcu,30000)}else if(!REVIEW&&st('code')){$('trialCard').hidden=false;$('trialCard').classList.add('subd');$('trialCard').querySelector('b').textContent='أنت مشترك · الكتاب مفتوح كاملًا';$('trialTxt').innerHTML='الكود <bdi dir="ltr">'+esc(st('code'))+'</bdi> · لنقل الكتاب إلى جهاز آخر';$('trialCard').querySelector('i').textContent='إدارة الجهاز'}if($('hmToc'))$('hmToc').onclick=function(){$('tocBtn').click()};
 $('rrTool').onclick=function(){if(META.rr)goPage(META.rr-1)};
-if($('osceTool'))$('osceTool').onclick=function(){srrOpenChapter(18)};
+if($('osceTool'))$('osceTool').onclick=function(){mrrOpenChapter(18)};
 if($('drTool')){if(META.dr)$('drTool').onclick=function(){goPage(META.dr-1)};else $('drTool').hidden=true}
 
 /* ---------- sheet: contents and highlights ---------- */
@@ -774,7 +774,7 @@ function tocDrawer(){var cur=tocCur(),cs=META.contents,curCh=null,curT=null;
   if(META.rr&&cur>=META.rr){curCh=null;curT=null}
   cs.forEach(function(ch){var kc=kCov(ch.no);if(kc&&kc===cur){curCh=ch.no;curT='cov'+ch.no}});
   if(curCh!=null&&TDOPEN[curCh]===undefined)TDOPEN[curCh]=1;
-  var h='<button type="button" class="tdrr tdcov'+(cur===1?' cur':'')+'" data-tp="1"><span class="tdn">'+BOOKI+'</span><span class="tdt">Book cover<small>Surgery Master Review · p 1</small></span></button>',lastPart='';
+  var h='<button type="button" class="tdrr tdcov'+(cur===1?' cur':'')+'" data-tp="1"><span class="tdn">'+BOOKI+'</span><span class="tdt">Book cover<small>Medicine Master Review · p 1</small></span></button>',lastPart='';
   cs.forEach(function(ch,k){var ps=ch.topics.filter(function(t){return t.p}).map(function(t){return t.p}),kc=kCov(ch.no),a=kc||(ps.length?Math.min.apply(null,ps):0),
       nx=cs.slice(k+1).map(function(c){var q=c.topics.filter(function(t){return t.p}).map(function(t){return t.p});return kCov(c.no)||(q.length?Math.min.apply(null,q):0)}).filter(Boolean)[0],
       b=nx?nx-1:(META.rr?META.rr-1:0),open=!!TDOPEN[ch.no],col=ch.color||'#1f4e8c';
@@ -805,11 +805,11 @@ $('tocBtn').onclick=function(){tocDrawer()};
 var HLTAB=st('hltab')==='h'?'h':'n';
 function hlHtml(){var notes=[],hls=[];PAGES.forEach(function(p,i){(HL[PKEY[i]]||[]).forEach(function(h){var x={i:i,h:h};if(h.n)notes.push(x);if(h.c!=='n')hls.push(x)})});
   var note=HLTAB==='n',list=note?notes:hls;
-  var tabs='<div class="seg hltabs" role="group" aria-label="'+esc(srrAccountText('عرض الملاحظات أو التظليل','Show notes or highlights'))+'">'+[['n',srrAccountText('الملاحظات','Notes'),notes.length],['h',srrAccountText('التظليل','Highlights'),hls.length]].map(function(t){return '<button type="button" data-ht="'+t[0]+'" class="'+(HLTAB===t[0]?'on':'')+'" aria-pressed="'+(HLTAB===t[0])+'"><b>'+t[1]+'</b><span>'+t[2]+'</span></button>'}).join('')+'</div>';
-  var hint=note?srrAccountText('اضغط على الملاحظة لفتح صفحتها في الكتاب.','Tap a note to open its textbook page.'):srrAccountText('اضغط على التظليل للرجوع إلى مكانه في الكتاب.','Tap a highlight to return to its textbook page.');
-  var empty=note?srrAccountText('لا توجد ملاحظات بعد. حدّد كلامًا في الكتاب واختَر «ملاحظة» لكتابة ملاحظتك.','No notes yet. Select text in the reader and choose Note to write one.'):srrAccountText('لا يوجد تظليل بعد. حدّد كلامًا في الكتاب واختَر لونًا للتظليل.','No highlights yet. Select text in the reader and choose a highlight colour.');
-  return '<section class="srr-notes-panel" dir="'+srrAccountDir()+'">'+tabs+'<p class="srr-notes-hint">'+hint+'</p><div class="srr-notes-list">'+(list.length?list.map(function(x){var page=PAGES[x.i],quote=String(x.h.t||''),body=note?'<span class="hn" dir="auto" data-no-ui-translate="1">'+esc(x.h.n)+'</span>'+(quote?'<span class="hq" dir="auto" data-no-ui-translate="1">“'+esc(quote)+'”</span>':''):'<span class="srr-highlight-text" dir="auto" data-no-ui-translate="1">'+esc(quote)+'</span>'+(x.h.n?'<span class="srr-note-caption">'+srrAccountText('ملاحظة','Note')+'</span><span class="hn" dir="auto" data-no-ui-translate="1">'+esc(x.h.n)+'</span>':'');
-    return '<button class="hli'+(note?' isn':'')+'" type="button" data-pi="'+x.i+'"><i class="'+esc(x.h.c||'n')+'" aria-hidden="true"></i><span class="srr-note-content"><span class="srr-note-heading"><b class="srr-note-page">'+srrAccountText('صفحة ','Page ')+'<bdi>'+(page.bn||'✎')+'</bdi></b><span class="srr-note-topic" dir="ltr" data-no-ui-translate="1">'+esc(page.label||'')+'</span></span>'+body+'</span><span class="srr-note-open" aria-hidden="true">'+srrIcon('chevron')+'</span></button>'}).join(''):'<p class="srr-notes-empty">'+empty+'</p>')+'</div></section>'}
+  var tabs='<div class="seg hltabs" role="group" aria-label="'+esc(mrrAccountText('عرض الملاحظات أو التظليل','Show notes or highlights'))+'">'+[['n',mrrAccountText('الملاحظات','Notes'),notes.length],['h',mrrAccountText('التظليل','Highlights'),hls.length]].map(function(t){return '<button type="button" data-ht="'+t[0]+'" class="'+(HLTAB===t[0]?'on':'')+'" aria-pressed="'+(HLTAB===t[0])+'"><b>'+t[1]+'</b><span>'+t[2]+'</span></button>'}).join('')+'</div>';
+  var hint=note?mrrAccountText('اضغط على الملاحظة لفتح صفحتها في الكتاب.','Tap a note to open its textbook page.'):mrrAccountText('اضغط على التظليل للرجوع إلى مكانه في الكتاب.','Tap a highlight to return to its textbook page.');
+  var empty=note?mrrAccountText('لا توجد ملاحظات بعد. حدّد كلامًا في الكتاب واختَر «ملاحظة» لكتابة ملاحظتك.','No notes yet. Select text in the reader and choose Note to write one.'):mrrAccountText('لا يوجد تظليل بعد. حدّد كلامًا في الكتاب واختَر لونًا للتظليل.','No highlights yet. Select text in the reader and choose a highlight colour.');
+  return '<section class="mrr-notes-panel" dir="'+mrrAccountDir()+'">'+tabs+'<p class="mrr-notes-hint">'+hint+'</p><div class="mrr-notes-list">'+(list.length?list.map(function(x){var page=PAGES[x.i],quote=String(x.h.t||''),body=note?'<span class="hn" dir="auto" data-no-ui-translate="1">'+esc(x.h.n)+'</span>'+(quote?'<span class="hq" dir="auto" data-no-ui-translate="1">“'+esc(quote)+'”</span>':''):'<span class="mrr-highlight-text" dir="auto" data-no-ui-translate="1">'+esc(quote)+'</span>'+(x.h.n?'<span class="mrr-note-caption">'+mrrAccountText('ملاحظة','Note')+'</span><span class="hn" dir="auto" data-no-ui-translate="1">'+esc(x.h.n)+'</span>':'');
+    return '<button class="hli'+(note?' isn':'')+'" type="button" data-pi="'+x.i+'"><i class="'+esc(x.h.c||'n')+'" aria-hidden="true"></i><span class="mrr-note-content"><span class="mrr-note-heading"><b class="mrr-note-page">'+mrrAccountText('صفحة ','Page ')+'<bdi>'+(page.bn||'✎')+'</bdi></b><span class="mrr-note-topic" dir="ltr" data-no-ui-translate="1">'+esc(page.label||'')+'</span></span>'+body+'</span><span class="mrr-note-open" aria-hidden="true">'+mrrIcon('chevron')+'</span></button>'}).join(''):'<p class="mrr-notes-empty">'+empty+'</p>')+'</div></section>'}
 document.addEventListener('click',function(e){var b=e.target.closest('[data-ht]');if(!b)return;HLTAB=b.dataset.ht;st('hltab',HLTAB);$('sheetBody').innerHTML=hlHtml()});
 if($('hlTool'))$('hlTool').onclick=function(){openSheet('Notes & highlights',hlHtml())};
 $('sheetX').onclick=function(){if(MUST)return;$('sheet').hidden=true};
@@ -942,11 +942,11 @@ pagesEl.addEventListener('pointerup',function(){var d=penDrag;penDrag=null;if(d&
 pagesEl.addEventListener('pointercancel',function(){penDrag=null});
 
 /* ---------- drawing pen (قلم): free-hand ink on the page in red, black, blue or orange ----------
-   Strokes are saved per page key in srr-ink as SVG points in page units (816 × 1152), so they scale with zoom.
+   Strokes are saved per page key in mrr-ink as SVG points in page units (816 × 1152), so they scale with zoom.
    With the pen on: one finger / the mouse draws, two fingers scroll; links and words on the page do not react. */
 var IMGU={},IMS=null,IDBP=null,imgAt0=null;   // pictures on pages (see the صورة block below)
 var INK=stj('ink')||{},IHEX={r:'#dc2626',k:'#111827',b:'#1d4ed8',o:'#ea580c',g:'#15803d',v:'#7c3aed',y:'#facc15'},ICOLS=['k','b','r','g','v','o','y'],ICOL=ICOLS.indexOf(st('icol'))>=0?st('icol'):'r',INKON=false,ISZ=[1.6,2.6,4,6,9,13],ISI=Math.max(1,Math.min(6,+st('isz')||2)),inkS=null,inkPts={},inkPan=null;
-/* each stroke has an id and u (time drawn); undo / clear leave tombstones in srr-inkdel so sync never brings a stroke back */
+/* each stroke has an id and u (time drawn); undo / clear leave tombstones in mrr-inkdel so sync never brings a stroke back */
 var INKDEL=stj('inkdel')||{};function rid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,7)}
 (function(){var ch=false;Object.keys(INK).forEach(function(k){INK[k].forEach(function(x){if(!x.id){x.id=rid();x.u=0;ch=true}})});if(ch)stj('ink',INK)})();
 function saveInk(){stj('ink',INK);stj('inkdel',INKDEL);if(typeof syncSoon==='function')syncSoon();gcommit()}
@@ -1097,7 +1097,7 @@ $('inkBtn').onclick=function(e){e.stopPropagation();var f=$('penFly');if(!f.hidd
 function inkXY(pw,e,r){r=r||pw.getBoundingClientRect();return [(e.clientX-r.left)*816/r.width,(e.clientY-r.top)*1152/r.height]}
 function inkMid(){var a=Object.keys(inkPts).map(function(k){return inkPts[k]});return [(a[0][0]+a[1][0])/2,(a[0][1]+a[1][1])/2]}
 /* stylus mode (palm rejection): once a stylus is used, only the stylus draws; fingers scroll the page (with momentum),
-   and touches while the stylus is on or near the screen are ignored (the palm). Switch in the pen panel; saved in srr-styl. */
+   and touches while the stylus is on or near the screen are ignored (the palm). Switch in the pen panel; saved in mrr-styl. */
 var STYL=st('styl')==='1',penAt=0,panPts={},panV=null,momRaf=0;
 function setStyl(on){STYL=on;st('styl',on?'1':'0');$('reader').classList.toggle('styl',on)}
 $('reader').classList.toggle('styl',STYL);
@@ -1170,15 +1170,15 @@ function inkEnd(e){if(panPts[e.pointerId]){var lone=Object.keys(panPts).length==
 /* ---------- pictures on the page (owner, Nov 2026): pen tool صورة. Tap an empty place (or choose the tool) to add a picture from the
    phone; tap a picture to select it: drag = move, corner dots = resize (keeps the shape), قص = crop by dragging the edges,
    تثبيت = fix it in place (no move, resize or crop until released), حذف = delete. The picture itself (made smaller, JPEG) lives on
-   this device in IndexedDB 'srr-img'; the item {t:'i', src, x, y, w, h, cr:[cx,cy,cw,ch], lk} is saved and synced with the drawings,
+   this device in IndexedDB 'mrr-img'; the item {t:'i', src, x, y, w, h, cr:[cx,cy,cw,ch], lk} is saved and synced with the drawings,
    so a picture added on another device shows as a grey frame. */
 /* (declared at the top with INK: drawings with pictures are drawn at start-up, before this block runs) */
-function idb(){return IDBP||(IDBP=new Promise(function(res,rej){var r=indexedDB.open('srr-img',1);r.onupgradeneeded=function(){r.result.createObjectStore('img')};r.onsuccess=function(){res(r.result)};r.onerror=function(){rej(r.error)}}))}
+function idb(){return IDBP||(IDBP=new Promise(function(res,rej){var r=indexedDB.open('mrr-img',1);r.onupgradeneeded=function(){r.result.createObjectStore('img')};r.onsuccess=function(){res(r.result)};r.onerror=function(){rej(r.error)}}))}
 function idbDo(mode,f){return idb().then(function(db){return new Promise(function(res,rej){var t=db.transaction('img',mode),q=f(t.objectStore('img'));t.oncomplete=function(){res(q&&q.result)};t.onerror=function(){rej(t.error)}})})}
 function imgUrl(id){var u=IMGU[id];if(u)return u==='l'?undefined:u==='n'?null:u;IMGU[id]='l';
   idbDo('readonly',function(o){return o.get(id)}).then(function(b){if(b){IMGU[id]=URL.createObjectURL(b);imgRedraw(id)}else imgFetch(id)}).catch(function(){imgFetch(id)});return undefined}
 /* pictures travel between the devices of one code through the server (POST /img): each picture is uploaded once
-   (srr-imgup), and a device that meets a picture it does not have downloads it */
+   (mrr-imgup), and a device that meets a picture it does not have downloads it */
 var IMGUP=stj('imgup')||{},imgBusy=false;
 function imgPost(body){body.code=st('code');body.dev=DEV;body.token=st('act');
   return fetch(SRV.replace(/\/$/,'')+'/img',{method:'POST',cache:'no-store',headers:{'content-type':'application/json'},body:JSON.stringify(body)}).then(function(r){return r.json()})}
@@ -1337,7 +1337,7 @@ function hlMerge(a,b){var items={},del={},out={},cut=Date.now()-180*864e5;
 function progData(){var o={};Object.keys(readSet).concat(Object.keys(PROGU)).forEach(function(k){o[k]=[readSet[k]||0,PROGU[k]||0]});return o}
 function progApply(pg){var r={},u={};Object.keys(pg).forEach(function(k){if(pg[k][0])r[k]=pg[k][0];u[k]=pg[k][1]});
   if(JSON.stringify(r)===JSON.stringify(readSet))return;readSet=r;PROGU=u;stj('prog',readSet);stj('progu',PROGU);
-  srrUpdateActiveViews();if(!$('reader').hidden)updPr(currentPage())}
+  mrrUpdateActiveViews();if(!$('reader').hidden)updPr(currentPage())}
 var SYNC=(HASK&&!!window.__sbRpc)||(!REVIEW&&!INTRIAL&&!LOCKED&&SRV!=null&&!!st('code')&&!!st('act')),syncing=false,syncAgain=false,syncT=null,syncErr='';
 function syncSoon(){if(!SYNC)return;clearTimeout(syncT);syncT=setTimeout(function(){syncNow()},4000)}
 function syncPost(body){if(HASK&&window.__sbRpc){var dv=window.__sbDev;   /* shared system: the subscription's saved data, versioned */
@@ -1348,9 +1348,9 @@ function hlApply(m){progApply(m.prog||{});smApply(m.sm||{});inkApply(m.ink||{},m
   var touched={};Object.keys(HL).concat(Object.keys(m.hl)).forEach(function(k){touched[k]=1});
   HL=m.hl;HLDEL=m.del;HLPREV=hsnap();stj('hl',HL);stj('hldel',HLDEL);reanchorHL();
   Object.keys(touched).forEach(function(k){if(byKey[k]!==undefined)renderPage(byKey[k])});
-  srrUpdateActiveViews();if(!$('sheet').hidden&&$('sheetBody').querySelector('.srr-notes-panel'))$('sheetBody').innerHTML=hlHtml()}
+  mrrUpdateActiveViews();if(!$('sheet').hidden&&$('sheetBody').querySelector('.mrr-notes-panel'))$('sheetBody').innerHTML=hlHtml()}
 window.__smrSync=function(){return syncNow()};   // the book opened or closed inside Student Master Review
-function syncNow(tries){if(!srrHasActivation()||!SYNC||navigator.onLine===false)return Promise.resolve();
+function syncNow(tries){if(!mrrHasActivation()||!SYNC||navigator.onLine===false)return Promise.resolve();
   if(syncing){syncAgain=true;return Promise.resolve()}
   if(NOTE||pending||picked){syncSoon();return Promise.resolve()}      // the student is busy with a highlight: sync a bit later
   syncing=true;syncErr='';showSync();
@@ -1373,15 +1373,15 @@ function oldPull(){if(!HASK||!SYNC||st('wkmig')||!st('code')||!st('act')||SRV==n
 window.__oldPull=function(){HASK=!!(st('k')&&ACC.key_hash);if(HASK){SYNC=true;setTimeout(oldPull,1500);syncSoon()}};
 setTimeout(oldPull,6000);
 function ago(t){var m=Math.round((Date.now()-t)/6e4);return m<1?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' d ago'}
-function srrCanSync(){return srrHasActivation()&&SYNC&&(SRV!=null||!!window.__sbRpc)&&navigator.onLine!==false&&!syncing}
-function syncBar(){var t=+st('synced')||0,msg=srrSyncLabel();
-  if(syncErr==='big')msg=srrAccountText('حجم البيانات أكبر من حد المزامنة. قلّل الرسوم الكبيرة ثم أعد المحاولة.','Saved data is above the sync limit. Reduce large drawings and retry.');
-  var disabled=srrCanSync()?'':' disabled aria-disabled="true"';
-  var button='<button type="button" class="btn srr-sync-action" id="syncGo"'+disabled+'>'+srrIcon('sync')+'<span>'+srrAccountText(syncing?'جارٍ المزامنة…':'مزامنة الآن',syncing?'Syncing…':'Sync now')+'</span></button>';
-  return '<div class="syncb" id="syncBar"><span class="srr-sync-state" role="status" aria-live="polite">'+srrIcon(SYNC&&!syncErr?'check':'sync')+'<span>'+esc(msg)+'</span></span>'+button+'</div>';
+function mrrCanSync(){return mrrHasActivation()&&SYNC&&(SRV!=null||!!window.__sbRpc)&&navigator.onLine!==false&&!syncing}
+function syncBar(){var t=+st('synced')||0,msg=mrrSyncLabel();
+  if(syncErr==='big')msg=mrrAccountText('حجم البيانات أكبر من حد المزامنة. قلّل الرسوم الكبيرة ثم أعد المحاولة.','Saved data is above the sync limit. Reduce large drawings and retry.');
+  var disabled=mrrCanSync()?'':' disabled aria-disabled="true"';
+  var button='<button type="button" class="btn mrr-sync-action" id="syncGo"'+disabled+'>'+mrrIcon('sync')+'<span>'+mrrAccountText(syncing?'جارٍ المزامنة…':'مزامنة الآن',syncing?'Syncing…':'Sync now')+'</span></button>';
+  return '<div class="syncb" id="syncBar"><span class="mrr-sync-state" role="status" aria-live="polite">'+mrrIcon(SYNC&&!syncErr?'check':'sync')+'<span>'+esc(msg)+'</span></span>'+button+'</div>';
 }
-function showSync(){var b=$('syncBar');if(b)b.outerHTML=syncBar();srrUpdateActiveViews()}
-document.addEventListener('click',function(e){var b=e.target.closest('#syncGo');if(b&&!b.disabled&&srrCanSync())syncNow()});
+function showSync(){var b=$('syncBar');if(b)b.outerHTML=syncBar();mrrUpdateActiveViews()}
+document.addEventListener('click',function(e){var b=e.target.closest('#syncGo');if(b&&!b.disabled&&mrrCanSync())syncNow()});
 if(SYNC){setTimeout(function(){syncNow()},1500);
   document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')syncNow();else if(syncT){clearTimeout(syncT);syncNow()}});
   window.addEventListener('online',function(){syncNow()})}
@@ -1391,14 +1391,14 @@ if(SYNC){setTimeout(function(){syncNow()},1500);
    a failed upload is tried again every 30 s; while the app is open it also checks for changes from the other devices every 3 minutes, and it
    uploads when the app is closed or put in the background. */
 (function(){if(!SYNC)return;
-  var RE=/^srr-(hl2?|hldel|ink|inkdel|prog|progu|known2?|upg|qb|qbtests|bm|streak)$/,dirty=false,late=false;try{dirty=localStorage.getItem('srr-dirty')==='1'}catch(e){}
-  function mark(v){dirty=v;try{localStorage.setItem('srr-dirty',v?'1':'0')}catch(e){}}
+  var RE=/^mrr-(hl2?|hldel|ink|inkdel|prog|progu|known2?|upg|qb|qbtests|bm|streak)$/,dirty=false,late=false;try{dirty=localStorage.getItem('mrr-dirty')==='1'}catch(e){}
+  function mark(v){dirty=v;try{localStorage.setItem('mrr-dirty',v?'1':'0')}catch(e){}}
   var si=Storage.prototype.setItem;
   Storage.prototype.setItem=function(k,v){var watch=this===window.localStorage&&RE.test(k),old=watch?this.getItem(k):null;si.apply(this,arguments);
     if(watch&&old!==String(v)){if(syncing)late=true;else{mark(true);syncSoon()}}};   // a change made during a sync is sent by the next one
   var _sn=syncNow;syncNow=function(){var was=dirty;late=false;return _sn.apply(this,arguments).then(function(r){if(!syncErr&&!syncing&&was)mark(false);if(late){late=false;mark(true);syncSoon()}return r})};
   function due(){return !document.hidden&&navigator.onLine!==false&&!syncing}
-  setInterval(function(){if(!due())return;if(dirty||syncErr==='net')syncNow();else if(Date.now()-(+localStorage.getItem('srr-synced')||0)>18e4)syncNow()},30000);
+  setInterval(function(){if(!due())return;if(dirty||syncErr==='net')syncNow();else if(Date.now()-(+localStorage.getItem('mrr-synced')||0)>18e4)syncNow()},30000);
   window.addEventListener('pagehide',function(){if(dirty)syncNow()});
   document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden'&&dirty)syncNow()});
   window.__autoSync={dirty:function(){return dirty},now:function(){return syncNow()}};
@@ -1660,18 +1660,18 @@ function smMerge(a,b,cut){var o={};[a,b].forEach(function(x){Object.keys(x||{}).
   Object.keys(o).forEach(function(n){Object.keys(o[n]).forEach(function(k){if(o[n][k][0]===null&&o[n][k][1]<cut)delete o[n][k]})});return o}
 function smApply(sm){var ch=false;Object.keys(SM).forEach(function(n){var m=sm[n];if(!m)return;var v={},u={};Object.keys(m).forEach(function(k){if(m[k][0]!==null)v[k]=m[k][0];u[k]=m[k][1]});
   SMU[n]=u;if(JSON.stringify(v)!==JSON.stringify(SM[n].get())){SM[n].set(v);ch=true}SMP[n]=smSnap(n)});stj('smu',SMU);
-  if(ch){srrUpdateActiveViews();if(!$('qbank').hidden&&typeof renderQB==='function'&&!CUR)renderQB()}}
+  if(ch){mrrUpdateActiveViews();if(!$('qbank').hidden&&typeof renderQB==='function'&&!CUR)renderQB()}}
 /* Welcome is shown on every opening; mandatory access choices follow it instead of covering it. */
-function welcomeTitle(){return srrAccountText('مرحبًا، ','Welcome, ')+srrProfileName()}
-function welcomeName(){var t=document.querySelector('#welc .wt');if(t)t.textContent=welcomeTitle();srrUpdateActiveViews()}
-function srrShowWelcome(after){
+function welcomeTitle(){return mrrAccountText('مرحبًا، ','Welcome, ')+mrrProfileName()}
+function welcomeName(){var t=document.querySelector('#welc .wt');if(t)t.textContent=welcomeTitle();mrrUpdateActiveViews()}
+function mrrShowWelcome(after){
   if($('welc')){welcomeName();return;}
-  var active=srrHasActivation(),code=active?st('code'):'',signature=code?code.slice(0,4)+'••••-'+code.slice(-4):'',w=document.createElement('div');
+  var active=mrrHasActivation(),code=active?st('code'):'',signature=code?code.slice(0,4)+'••••-'+code.slice(-4):'',w=document.createElement('div');
   w.id='welc';w.setAttribute('role','dialog');w.setAttribute('aria-modal','true');w.setAttribute('aria-labelledby','welcomeText');
-  w.innerHTML='<div class="wcard"><img src="img/brand-mark.svg" alt=""><div class="wt" id="welcomeText" dir="auto"></div><p class="srr-welcome-subtitle">'+
-    srrAccountText('خطوة جديدة نحو إتقان الجراحة','One topic closer to mastering surgery')+'</p>'+
-    (signature?'<div class="wsig"><span class="wln"></span><span class="wc">'+srrAccountText('كودك','Your code')+' <b dir="ltr">'+esc(signature)+'</b></span></div>':'')+
-    '<div class="ws">Surgery Master Review · '+esc(META.edition)+'</div><button type="button" class="srr-welcome-close" id="welcClose">'+srrAccountText('ابدأ المذاكرة','Start studying')+'</button></div>';
+  w.innerHTML='<div class="wcard"><img src="img/brand-mark.svg" alt=""><div class="wt" id="welcomeText" dir="auto"></div><p class="mrr-welcome-subtitle">'+
+    mrrAccountText('خطوة جديدة نحو إتقان الباطنية','One topic closer to mastering medicine')+'</p>'+
+    (signature?'<div class="wsig"><span class="wln"></span><span class="wc">'+mrrAccountText('كودك','Your code')+' <b dir="ltr">'+esc(signature)+'</b></span></div>':'')+
+    '<div class="ws">Medicine Master Review · '+esc(META.edition)+'</div><button type="button" class="mrr-welcome-close" id="welcClose">'+mrrAccountText('ابدأ المذاكرة','Start studying')+'</button></div>';
   var app=$('app'),previousFocus=document.activeElement,wasInert=app&&app.inert;if(app)app.inert=true;
   document.body.appendChild(w);welcomeName();
   var closed=false,timer;
@@ -1684,20 +1684,20 @@ function srrShowWelcome(after){
 GLAST=gsnap();updUR();
 initInstallGuide();
 SRR_READY=true;show('home',true);initUiLanguage();
-if(!window.BOOK_INFO)srrShowWelcome(function(){   /* the new app (BOOK_INFO) has its own greeting and choices */
+if(!window.BOOK_INFO)mrrShowWelcome(function(){   /* the new app (BOOK_INFO) has its own greeting and choices */
   if(LINKCODE&&(LOCKED||INTRIAL)){openSub(LINKCODE);return;}
   /* owner, 11 Nov 2026: after the greeting, a device that is not subscribed and not in a trial is offered the choices on every opening
      (subscribe · trial while it is unused · free); only the first opening must be answered */
   if((TRIALNEW&&!st('chz'))||(TRIALEND&&TRIAL&&!TRIAL.seen)||(LOCKED&&!INTRIAL&&!REVIEW)){
     if(TRIALNEW&&!st('chz'))setMust(true);
-    if(TRIALEND){TRIAL.seen=1;try{localStorage.setItem('srr-trial',JSON.stringify(TRIAL))}catch(e){}}
+    if(TRIALEND){TRIAL.seen=1;try{localStorage.setItem('mrr-trial',JSON.stringify(TRIAL))}catch(e){}}
     openChoose();
   }
 });
 if('serviceWorker' in navigator&&location.protocol.indexOf('http')===0){navigator.serviceWorker.register('sw.js').then(function(g){var t=Date.now();document.addEventListener('visibilitychange',function(){if(!document.hidden&&g&&g.update&&Date.now()-t>18e5){t=Date.now();try{g.update().catch(function(){})}catch(e){}}})}).catch(function(){})}   // the saved copy opens at once; a new version is looked for in the background (also when the app comes back to the screen after 30 minutes)
 /* Student Master Review platform (owner, 11 Nov 2026): the book's real progress, sent to the platform's Progress page when the book runs inside it */
-window.__smrStats=function(){var o=srrStats(),r={pages:{total:o.pages,read:o.read,mastered:o.mastered},q:{total:o.totalQuestions,answered:o.answered,correct:o.correct,wrong:o.answered-o.correct},cards:{total:o.cards,known:o.known},topics:{total:o.topics,done:o.doneTopics},streak:o.streak||0,ch:[]};
-  try{srrChapters().forEach(function(c){if(c.pages)r.ch.push({n:c.data.no,name:c.data.title,read:c.read,mastered:c.mastered,total:c.pages})})}catch(e){}return r};
+window.__smrStats=function(){var o=mrrStats(),r={pages:{total:o.pages,read:o.read,mastered:o.mastered},q:{total:o.totalQuestions,answered:o.answered,correct:o.correct,wrong:o.answered-o.correct},cards:{total:o.cards,known:o.known},topics:{total:o.topics,done:o.doneTopics},streak:o.streak||0,ch:[]};
+  try{mrrChapters().forEach(function(c){if(c.pages)r.ch.push({n:c.data.no,name:c.data.title,read:c.read,mastered:c.mastered,total:c.pages})})}catch(e){}return r};
 /* the page-progress label changes with the app language */
 try{new MutationObserver(function(){try{var c=currentPage();if(c!=null)updPr(c)}catch(e){}}).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']})}catch(e){}
 

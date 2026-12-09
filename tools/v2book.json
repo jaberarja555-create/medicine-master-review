@@ -1,20 +1,20 @@
 {
  "_": "Book settings for tools/port_v2.py: the Obstetrics app code is copied with these replacements (owner, 11 Nov 2026: Surgery exactly like Obstetrics, in its own blue).",
- "prefix": "srr",
+ "prefix": "mrr",
  "pal": [
-  "srg",
+  "med",
   "الافتراضي",
-  "#1768b3",
-  "#EFF6FB"
+  "#8E1B3A",
+  "#FBF3F4"
  ],
  "replace": [
   [
    "Obstetrics Master Review",
-   "Surgery Master Review"
+   "Medicine Master Review"
   ],
   [
    "<b>Obstetrics<span>",
-   "<b>Surgery<span>"
+   "<b>Medicine<span>"
   ],
   [
    "4th Edition · 2026",
@@ -34,7 +34,7 @@
   ],
   [
    "learning obstetrics",
-   "learning surgery"
+   "learning medicine"
   ],
   [
    "أدوية التوليد",
@@ -42,11 +42,11 @@
   ],
   [
    "تعلّم التوليد",
-   "تعلّم الجراحة"
+   "تعلّم الباطنية"
   ],
   [
    "OBS-XXXX-XXXX",
-   "SMR-XXXX-XXXX"
+   "MMR-XXXX-XXXX"
   ],
   [
    "الكتاب مقسّم إلى سبعة فصول",
@@ -74,35 +74,33 @@
   ]
  ],
  "bk": {
-  "name": "Surgery Master Review",
-  "short": "Surgery",
+  "name": "Medicine Master Review",
+  "short": "Medicine",
   "ed": "1st Edition",
-  "book": "srg",
-  "osce": 18,
+  "book": "med",
+  "osce": 11,
   "drugs": 0,
-  "cover": "img/cover4.jpg",
+  "cover": "img/cover_med.jpg",
   "chFallback": [
-   "img/cover4.jpg"
+   "img/cover_med.jpg"
   ],
-  "prefix": "srr",
-  "code": "SMR",
+  "prefix": "mrr",
+  "code": "MMR",
   "aboutImg": {
    "authors": "img/abt_authors.jpg",
-   "reviewers": "img/abt_reviewers.jpg",
    "edition": "img/abt_edition.jpg",
    "howto": "img/abt_howto.jpg",
    "tools": "img/abt_tools.jpg",
    "refs": "img/abt_refs.jpg",
-   "contents": "img/abt_contents.jpg",
-   "rr": "img/rrcover.jpg"
+   "contents": "img/cover_med.jpg",
+   "rr": "img/cover_med.jpg"
   }
  },
  "access": {
   "_": "Merged into META.access by the new-app build. key_hash = SHA-256 of this book's key in Supabase (obs_book_keys, printed by migration 009 when it is applied); old_until = launch day + one month (old PMR codes stop then).",
   "supabase_url": "https://kgdmjeffeqfdlfnjnnek.supabase.co",
   "supabase_anon": "sb_publishable_aUgkKc4QpItV4yKKViVFCg_dipnUdDl",
-  "key_hash": "bc52a398de0d99cb5dd3c2e24fa4980630e979928a4e3bd6723a7b7df04df7d0",
-  "old_until": "2026-12-12T23:59:59+02:00",
+  "key_hash": "468206738a0575ed84d5b340f0281b138093565d2630519bacf0a8b6177082b0",
   "plans": [
    {
     "id": "month",

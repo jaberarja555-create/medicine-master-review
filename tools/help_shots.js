@@ -9,7 +9,7 @@ const SHOTS = [['home', []], ['chapters', ['#v2nav [data-v=v2chapters]', '[data-
   for (const [name, steps] of SHOTS) {
     const ctx = await b.newContext({ viewport: { width: 390, height: 760 }, deviceScaleFactor: 1.5, isMobile: true, hasTouch: true });
     await ctx.route(/supabase|workers\.dev|fonts\.g/, r => r.abort());
-    await ctx.addInitScript(() => { try { localStorage.setItem('srr-chz', '1'); } catch (e) {} });
+    await ctx.addInitScript(() => { try { localStorage.setItem('mrr-chz', '1'); } catch (e) {} });
     const p = await ctx.newPage();
     await p.goto(URL); await p.waitForTimeout(2200); await p.click('#v2welGo'); await p.waitForTimeout(1500);
     const c = await p.$('#v2chz [data-c="free"]'); if (c && await c.isVisible()) { await c.click(); await p.waitForTimeout(400); }

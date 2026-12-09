@@ -21,10 +21,10 @@ BK = {
                deep='#0E472C', pri='#1E7A4C', sel='#D5EEDF', bg='#F0F7F3', bd='#CFE4D7', gold='#C9A24A',
                series_line='وكتاب <b class="en">Pediatric Master Review</b> هو كتاب طب الأطفال في السلسلة، بعد كتابي النساء والتوليد والجراحة.',
                teach='طب الأطفال'),
-    False: dict(name='Surgery Master Review', ar='الجراحة', cover='cover4.jpg', subj='الجراحة',
-                deep='#092A46', pri='#1768B3', sel='#D6E7F6', bg='#EFF6FB', bd='#CFE0EE', gold='#C9A24A',
-                series_line='وكتاب <b class="en">Surgery Master Review</b> هو كتاب الجراحة في السلسلة، بعد كتاب النساء والتوليد.',
-                teach='الجراحة'),
+    False: dict(name='Medicine Master Review', ar='الباطنية', cover='cover_med.jpg', subj='الطب الباطني',
+                deep='#4A0D1E', pri='#8E1B3A', sel='#F4DCE2', bg='#FBF3F4', bd='#EBD5DB', gold='#C9A24A',
+                series_line='وكتاب <b class="en">Medicine Master Review</b> هو كتاب الطب الباطني في السلسلة، بعد كتب النساء والتوليد والجراحة وطب الأطفال.',
+                teach='الطب الباطني'),
 }[PED]
 # posters sent by the owner: shown as the whole page (Surgery references, 12 Nov 2026)
 OWNER = {k: f'ab_{k}.jpg' for k in ('authors', 'reviewers', 'edition', 'howto', 'tools', 'refs')
@@ -34,6 +34,7 @@ ed1 = [c for c in book['chapters'] if not c.get('edition')]
 ids = [t['id'] if isinstance(t, dict) else t for c in ed1 for t in c.get('topics', [])]
 HASDR = 'drugs' in ids  # Surgery archived its drugs chapter for the House Officer handbook (owner, 14 Nov 2026)
 ncards = nq = 0
+nrr = sum(1 for i in ids if (C / 'rr' / f'{i}.json').exists())
 for i in ids:
     for d, kind in ((C / 'decks' / f'{i}.json', 'c'), (C / 'qbank' / f'{i}.json', 'q')):
         if d.exists():
@@ -142,8 +143,8 @@ def wrap(key, body, cls=''):
     return f'<div class="fp {cls}" data-fp="{key}" dir="rtl" lang="ar">{body}</div>\n'
 
 
-SERIES_EN = (f'<b>{BK["name"]}</b> is the {"pediatrics" if PED else "surgery"} book of the series, after '
-             + ('the Obstetrics and Surgery books.' if PED else 'the Obstetrics book.'))
+SERIES_EN = (f'<b>{BK["name"]}</b> is the {"pediatrics" if PED else "internal medicine"} book of the series, after '
+             + ('the Obstetrics and Surgery books.' if PED else 'the Obstetrics, Surgery and Pediatrics books.'))
 
 
 # ---------- 1. authors ----------
@@ -198,33 +199,35 @@ def authors():
 def about():
     parts = L(('طب الأطفال العام (النمو والتطور والتطعيم، والتغذية، وحديثو الولادة، والوراثة)، والأمراض المعدية، وأمراض الأجهزة، '
                'والطوارئ والتسمم، والفحص السريري ومحطات OSCE، وأدوية الأطفال وجرعاتها') if PED else (
-               'المبادئ العامة، والبطن، والثدي والغدة الدرقية، والجلد والأنسجة الرخوة، ' + ('والفحص السريري ومحطات OSCE، وأدوية الجراحة' if HASDR else 'والفحص السريري ومحطات OSCE')),
+               'أمراض القلب، والجهاز التنفسي، والغدد الصماء والسكري، والجهاز الهضمي والكبد، والكلى، والجهاز العصبي، وأمراض الدم، '
+               'والأمراض المعدية والمدارية، والروماتيزم، والطوارئ الباطنية، والفحص السريري ومحطات OSCE'),
               ('general paediatrics (growth, development and immunisation, nutrition, the newborn and genetics), infectious diseases, '
                'the systems, emergencies and poisoning, clinical examination and OSCE stations, and paediatric drugs and doses') if PED else (
-               'general principles, the abdomen, the breast and thyroid, skin and soft tissue, and clinical examination and OSCE stations'
-               + (', and surgical drugs' if HASDR else '')))
+               'cardiology, respiratory medicine, endocrinology and diabetes, gastroenterology and hepatology, nephrology, neurology, '
+               'haematology, infectious and tropical diseases, rheumatology, medical emergencies, and clinical examination and OSCE stations'))
     base = L(('المحتوى مبنيّ على الممارسة المعمول بها في المستشفيات السودانية والبرامج الوطنية، وتمّت مراجعته على أحدث إرشادات منظمة الصحة '
               'العالمية والمراجع المعتمدة في طب الأطفال.') if PED else (
-              'المحتوى مبنيّ على أحدث الإرشادات العلمية والمراجع الجراحية المعتمدة، مع ملاحظات قصيرة عن الممارسة المحلية حيث تختلف.'),
+              'المحتوى مبنيّ على أحدث الإرشادات العلمية والمراجع المعتمدة في الطب الباطني، مع ملاحظات قصيرة عن الممارسة المحلية حيث تختلف.'),
              ('The content follows the practice of Sudanese hospitals and the national programmes, checked against the latest WHO '
               'guidelines and standard paediatric references.') if PED else (
-              'The content follows the latest guidelines and standard surgical references, with short notes on local practice where it differs.'))
-    nxt = '' if PED else ('<p class="fp-nx">' + ic("layers") + L(
-        'في الطبعة الثانية بإذن الله: المسالك البولية، والأوعية الدموية، وجراحة الأطفال، وجراحة الصدر، وجراحة المخ والأعصاب.',
-        'Coming in the second edition: urology, vascular surgery, paediatric surgery, thoracic surgery and neurosurgery.') + '</p>')
+              'The content follows the latest guidelines and standard references in internal medicine, with short notes on local practice where it differs.'))
+    nxt = ''
     dose = L('من كل جرعة دواء حسب وزن الطفل' if PED else 'من جرعات الأدوية وخطط العلاج',
              "every drug dose for the child's weight" if PED else 'drug doses and treatment plans')
     side = cover('fp-cov fp-covs')
     b = head('عن هذه الطبعة', 'About this edition', side=side)
     b += ('<div class="fp-stats">'
           f'<div><b>{len(ed1)}</b><span>{L("فصلًا", "chapters")}</span></div><div><b>{len(ids)}</b><span>{L("موضوعًا", "topics")}</span></div>'
-          f'<div><b>{num(ncards)}</b><span>{L("بطاقة مراجعة", "flashcards")}</span></div><div><b>{num(nq)}</b><span>{L("سؤالًا مع الشرح", "questions with explanations")}</span></div></div>')
+          + (f'<div><b>{num(ncards)}</b><span>{L("بطاقة مراجعة", "flashcards")}</span></div>' if ncards else '')
+          + (f'<div><b>{num(nq)}</b><span>{L("سؤالًا مع الشرح", "questions with explanations")}</span></div>' if nq else
+             f'<div><b>{num(nrr)}</b><span>{L("ملخّصًا للمراجعة السريعة", "Rapid Review summaries")}</span></div>') + '</div>')
     b += L(f'<div class="fp-c fp-lead"><p>تغطّي <b>الطبعة الأولى</b> مادة {BK["subj"]} لطلاب الطب في <b>{len(ed1)} فصلًا</b>: {parts}. '
-           'ومع الكتاب بطاقات مراجعة لكل موضوع، وبنك أسئلة مع شرح الإجابات، ومراجعة سريعة تلخّص كل موضوع استعدادًا للامتحان.</p>'
+           + ('ومع الكتاب بطاقات مراجعة لكل موضوع، وبنك أسئلة مع شرح الإجابات، ومراجعة سريعة' if ncards and nq else 'ومع الكتاب مراجعة سريعة')
+           + ' تلخّص كل موضوع استعدادًا للامتحان.</p>'
            f'<p>{base}</p>{nxt}</div>',
-           f'<div class="fp-c fp-lead"><p>The <b>first edition</b> covers {"paediatrics" if PED else "surgery"} for medical students in '
-           f'<b>{len(ed1)} chapters</b>: {parts}. With the book come flashcards for every topic, a question bank with explained answers, '
-           'and a Rapid Review that summarises every topic for the examination.</p>'
+           f'<div class="fp-c fp-lead"><p>The <b>first edition</b> covers {"paediatrics" if PED else "internal medicine"} for medical students in '
+           f'<b>{len(ed1)} chapters</b>: {parts}. ' + ('With the book come flashcards for every topic, a question bank with explained answers, and a Rapid Review'
+           if ncards and nq else 'With the book comes a Rapid Review') + ' that summarises every topic for the examination.</p>'
            f'<p>{base}</p>{nxt}</div>')
     b += ('<div class="fp-g2">'
           f'<div class="fp-c"><div class="fp-ct">{ic("shield")}{L("إخلاء المسؤولية", "Disclaimer")}</div>'
@@ -264,7 +267,7 @@ def about():
           'ملخّصاتهم أجيالًا من الطلاب. وشكرًا لكل طالب يقرأ هذا الكتاب: ملاحظاتكم تجعل الطبعة القادمة أفضل — راسلونا على واتساب '
           '<b class="en">0116984258</b>.</p>',
           '<p>Praise be to God, by whose grace good works are completed. We thank our parents for their constant support, our teachers at '
-          f'the Faculty of Medicine, University of Shendi, who taught us {"paediatrics" if PED else "surgery"} on the wards and in the '
+          f'the Faculty of Medicine, University of Shendi, who taught us {"paediatrics" if PED else "medicine"} on the wards and in the '
           'lecture halls, and the colleagues whose notes have helped generations of students. Thank you to every student who reads this '
           'book: your comments make the next edition better. Write to us on WhatsApp <b>0116984258</b>.</p>') + '</div>')
     return wrap('edition', b)
@@ -429,47 +432,37 @@ def tools():
 # ---------- 6. references, Surgery: two pages in the layout of the owner's posters (16 Nov 2026: "the resource page is congested, use
 # these"). His posters named books that were not used (Clements & McKee, Oxford Handbook), wrong editions and "relied on significant parts of
 # Case Files"; the pages say what resources/README.md lists. Covers are cut from his posters (content/img/ref_*.jpg).
+# Medicine (9 Dec 2026): the resources listed in CLAUDE.md; no cover pictures, so each book gets a drawn cover (5th item)
 SRG_BOOKS = [
-    ('ref_bailey.jpg', "Bailey &amp; Love's Short Practice of Surgery", ('الطبعة 28', '28th edition'),
-     ('للتحقق من المعلومات والتصنيفات الجراحية.', 'Fact-checking and surgical classifications.')),
-    ('ref_ellis.jpg', 'Ellis: General Surgery Lecture Notes', ('الطبعة 13', '13th edition'),
-     ('الفيزيولوجيا المرضية، والدقة والعمق.', 'Pathophysiology, accuracy and depth.')),
-    ('', 'Pocket Surgery (Pocket Notebook)', ('الطبعة الثانية', '2nd edition'),
-     ('القيم الطبيعية، والمقاييس، والتصنيفات، وخطوات العلاج.', 'Normal values, scores, classifications and management algorithms.')),
-    ('ref_casefiles.jpg', 'Case Files: Surgery', ('الطبعة الرابعة', '4th edition'),
-     ('حالات سريرية ونقاط القرار.', 'Clinical vignettes and decision points.')),
-    ('ref_longcases.jpg', 'Long Cases in General Surgery', ('الطبعة الثانية', '2nd edition'),
-     ('أخذ القصة المرضية والفحص وعرض الحالة.', 'History taking, examination and case presentation.')),
+    ('', 'Notes &amp; Notes for MRCP (Dr. Yousif Hamad)', ('الطبعة الثالثة، 2022', '3rd edition, 2022'),
+     ('للتحقق من المعلومات وتحديثها على الإرشادات الحديثة.', 'Fact-checking and updating against current guidelines.'), ('MRCP', 'Notes &amp;<br>Notes', '2022')),
+    ('', 'The Only MRCP Notes (Dr. Abuelgasim)', ('الطبعة الرابعة، 2012', '4th edition, 2012'),
+     ('القوائم الكلاسيكية والتصنيفات؛ وحُدّث ما تغيّر منها.', 'Classic lists and classifications; what has changed was updated.'), ('MRCP', 'The Only<br>Notes', '4th Edition')),
+    ('', 'El-Zohry Internal Medicine Notes', None,
+     ('قوائم الامتحانات والتصنيفات في القلب والصدر والهضمي والكلى والغدد والأعصاب والروماتيزم.',
+      'Examination lists and classifications in cardiology, chest, gastroenterology, kidney, endocrine, neurology and rheumatology.'),
+     ('INTERNAL MEDICINE', 'El-Zohry<br>Notes', 'Seven systems')),
 ]
 SRG_LOCAL = [
-    ('ref_mojahid.jpg', None, 'Mojahid sheet', ('مذكّرة محاضرات مبنية على Bailey &amp; Love وقصر العيني: ترتيب الفصول، والممارسة في المستشفيات المحلية، ومنها خطط السوائل واختيار الأدوية.',
-     'Lecture notes based on Bailey &amp; Love and Kasr Al-Ainy: chapter order and local hospital practice, including fluid regimens and drug choices.')),
-    ('', 'clip', 'Surgery MCQ bank (6th year)', ('أسئلة امتحانات سابقة حدّدت ما يُركَّز عليه؛ وراجعنا الإجابات وصحّحنا الخاطئ منها.',
-     'Past examination questions guided the emphasis and coverage; the answers were checked and corrected.')),
-    ('ref_khcases.jpg', None, 'University of Khartoum: Surgery cases', ('حالات جمعتها وحلّتها الدفعة 89: لأسئلة الحالات و«الخطوة التالية».',
-     'Cases collected and solved by Batch 89, for case questions and the best next step.')),
-    ('', 'note', 'Surgical Problems (Brema, 2017)', ('ملاحظات مبنية على المشكلات الشائعة في المستشفى، مع تفاصيل الكبد والقنوات الصفراوية.',
-     'Problem-based notes on common hospital presentations, with hepatobiliary detail.')),
+    ('', 'note', "Dr. Arja's internal medicine notes", ('مذكّرة المؤلف التي بُني عليها الكتاب: ترتيب المواضيع ونقاط الامتحان.',
+     "The author's own notes on which the book was built: the order of topics and the examination points.")),
+    ('', 'clip', 'Kibreet Notes in Internal Medicine (part 1)', ('مراجعات الخرطوم للأجهزة: الإجابات المحلية والأسئلة الأكثر تكرارًا.',
+     'Khartoum reviews of the systems: local answers and frequent examination questions.')),
+    ('', 'clip', 'Kibreet Notes (part 2)', ('أمراض الدم والقلب والروماتيزم والطوارئ.', 'Haematology, cardiology, rheumatology and emergencies.')),
+    ('', 'steth', 'University of Khartoum: Medicine long cases (Dr. Mayada)', ('حالات طويلة بأسئلتها: للحالات و«الخطوة التالية» ومحطات OSCE.',
+     'Long cases with their questions, for case questions, the best next step and OSCE stations.')),
 ]
-SRG_OSCE = [
-    ('', 'clip', 'University of Khartoum: OSCE', None, ('محطات الدفعة 89: الصور والأدوات وأسئلة الفحص.',
-     'Batch 89 stations: spotters, instruments and examination questions.')),
-    ('ref_shendi.jpg', None, 'University of Shendi: General Surgery OSCE stations', None, ('القصة المرضية المركّزة، والفحص، والإجراءات، والإرشاد، وتفسير الفحوص.',
-     'Focused history, physical examination, procedures, counselling and data interpretation.')),
-    ('ref_bedside.jpg', None, 'Bedside Techniques: Methods of Clinical Examination', ('الطبعة الرابعة', '4th edition'), ('طرق الفحص بجانب السرير ومهارات الفحص السريري.',
-     'Bedside examination methods and clinical examination skills.')),
-]
+SRG_OSCE = []
 SRG_GUIDES = [
-    ('bed', 'ATLS (American College of Surgeons)', ('المسح الأولي، ودرجات النزف، وإنعاش مرضى الإصابات.', 'Primary survey, classes of haemorrhage and trauma resuscitation.')),
-    ('drip', 'Surviving Sepsis Campaign', ('التعرّف على الإنتان والصدمة الإنتانية وعلاجهما في الساعة الأولى.', 'Recognition and first-hour management of sepsis and septic shock.')),
-    ('clip', 'NICE (UK)', ('السوائل الوريدية، ورعاية ما حول العملية، والوقاية من الجلطات الوريدية، وكثير من الحالات الشائعة.',
-                          'IV fluid therapy, peri-operative care, VTE prophylaxis and many common conditions.')),
-    ('gut', 'WSES (World Society of Emergency Surgery)', ('البطن الحاد، والتهاب الزائدة، والتهابات البطن، والإصابات.', 'Acute abdomen, appendicitis, intra-abdominal infection and trauma.')),
-    ('layers', 'ACG · ESGE · Baveno VII', ('نزف الجهاز الهضمي، والتهاب البنكرياس، والمريء، وارتفاع ضغط الوريد البابي.',
-                                          'Gastrointestinal bleeding, pancreatitis, the oesophagus and portal hypertension.')),
-    ('steth', 'ATA · Bethesda 2023', ('عقيدات الغدة الدرقية وسرطانها.', 'Thyroid nodules and thyroid cancer.')),
-    ('book', 'AJCC 8 · NCCN', ('تصنيف مراحل السرطان وعلاجه (الثدي، والقولون والمستقيم، والميلانوما).', 'Cancer staging and treatment (breast, colorectal, melanoma).')),
-    ('shield', 'IWGDF / IDSA 2023 · Brain Trauma Foundation', ('القدم السكرية، وإصابات الرأس الشديدة.', 'The diabetic foot, and severe head injury.')),
+    ('heart', 'ESC (European Society of Cardiology)', ('المتلازمات التاجية الحادة والمزمنة، وفشل القلب، والرجفان الأذيني، وارتفاع ضغط الدم.',
+                                                       'Acute and chronic coronary syndromes, heart failure, atrial fibrillation and hypertension.')),
+    ('clip', 'NICE (UK)', ('ارتفاع ضغط الدم، والسكتة الدماغية، والصرع، وكثير من الحالات الشائعة.', 'Hypertension, stroke, epilepsy and many common conditions.')),
+    ('leaf', 'GOLD · GINA', ('مرض الانسداد الرئوي المزمن، والربو.', 'Chronic obstructive pulmonary disease and asthma.')),
+    ('drip', 'ADA · JBDS', ('السكري ومضاعفاته الحادة (الحماض الكيتوني وفرط الأسمولية).', 'Diabetes and its acute complications (DKA and HHS).')),
+    ('gut', 'AASLD · EASL · ACG · Baveno VII', ('أمراض الكبد، والتليّف، ونزف الجهاز الهضمي.', 'Liver disease, cirrhosis and gastrointestinal bleeding.')),
+    ('layers', 'KDIGO', ('إصابة الكلى الحادة، ومرض الكلى المزمن، والتهاب الكبيبات.', 'Acute kidney injury, chronic kidney disease and glomerulonephritis.')),
+    ('shield', 'WHO', ('الملاريا، والسل، وفيروس نقص المناعة البشرية، والليشمانيا الحشوية.', 'Malaria, tuberculosis, HIV and visceral leishmaniasis.')),
+    ('bolt', 'Resuscitation Council UK · EULAR · ACR', ('الإنعاش والحساسية المفرطة، وأمراض الروماتيزم.', 'Resuscitation and anaphylaxis, and the rheumatic diseases.')),
 ]
 
 
@@ -484,19 +477,20 @@ def refs_srg(n):
              sub_en='The scientific references and teaching sources used to prepare this book.')
     if n == 1:
         bk = ''
-        for img, t, ed, d in SRG_BOOKS:
+        for img, t, ed, d, pn in SRG_BOOKS:
             cv = (f'<img src="img/{img}" alt="">' if img else
-                  '<div class="fp-pn"><span>POCKET NOTEBOOK</span><b>Pocket<br>Surgery</b><i>Second Edition</i></div>')
+                  f'<div class="fp-pn" dir="ltr"><span>{pn[0]}</span><b>{pn[1]}</b><i>{pn[2]}</i></div>')
             bk += (f'<div class="fp-bk"><div class="fp-bkc">{cv}</div><div class="fp-bkt"><b class="en">{t}</b>'
-                   f'<span class="fp-ed">{L(*ed)}</span><p>{L(*d)}</p></div></div>')
-        b += sec(L('الكتب المرجعية', 'Textbooks'), f'<div class="fp-shelf">{bk}</div>'
-                 + f'<p class="fp-rnote">{L("أسئلة هذا الكتاب مكتوبة من جديد، وليست منسوخة من Case Files.", "The questions in this book are original, not copied from Case Files.")}</p>', 'book')
+                   + (f'<span class="fp-ed">{L(*ed)}</span>' if ed else '') + f'<p>{L(*d)}</p></div></div>')
+        b += sec(L('الكتب المرجعية', 'Textbooks'), f'<div class="fp-shelf" style="grid-template-columns:repeat({len(SRG_BOOKS)},1fr)">{bk}</div>'
+                 + f'<p class="fp-rnote">{L("نص الكتاب وأسئلته مكتوبة من جديد، وليست منسوخة من هذه المراجع.", "The text and questions of this book are original, not copied from these references.")}</p>', 'book')
         ls = ''.join(f'<div class="fp-c fp-ls">{thumb(img, icon)}<div><b class="en">{t}</b><p>{L(*d)}</p></div></div>' for img, icon, t, d in SRG_LOCAL)
         b += sec(L('المصادر المحلية', 'Local sources'), f'<div class="fp-g2">{ls}</div>', 'note')
         return wrap('refs', b, 'fp-refs')
     os_ = ''.join(f'<div class="fp-c fp-os">{thumb(img, icon, "fp-oth")}<b class="en">{t}</b>'
                   + (f'<span class="fp-ed">{L(*ed)}</span>' if ed else '') + f'<p>{L(*d)}</p></div>' for img, icon, t, ed, d in SRG_OSCE)
-    b += sec(L('الفحص السريري ومحطات OSCE', 'OSCE and clinical examination'), f'<div class="fp-g3">{os_}</div>', 'steth')
+    if SRG_OSCE:
+        b += sec(L('الفحص السريري ومحطات OSCE', 'OSCE and clinical examination'), f'<div class="fp-g3">{os_}</div>', 'steth')
     gd = ''.join(f'<div class="fp-c fp-gd"><div class="fp-gi">{ic(k, "fp-i")}</div><div><b class="en">{t}</b><p>{L(*d)}</p></div></div>' for k, t, d in SRG_GUIDES)
     b += sec(L('الإرشادات', 'Guidelines'), f'<div class="fp-g2">{gd}</div>', 'shield')
     b += ('<p class="fp-motto fp-sm">' + L('الصور السريرية من مصادر مفتوحة ومجموعات تعليمية، وكل صورة بجانب نصّها؛ والرسوم والمخطّطات رُسمت لهذا '
@@ -675,8 +669,8 @@ html:not([data-lang=en]) .fp[lang=en],html[data-lang=en] .fp[lang=ar]{display:no
 .fp-bk{display:flex;flex-direction:column;align-items:stretch;position:relative}
 .fp-bkc{height:198px;display:flex;align-items:flex-end;justify-content:center;padding:0 6px}
 .fp-bkc img{max-height:192px;max-width:100%;border-radius:3px;box-shadow:0 8px 16px rgba(0,0,0,.28)}
-.fp-pn{width:128px;height:186px;border-radius:3px;background:linear-gradient(180deg,#fff 0 58%,#1e4f8a 58%);border:1px solid #c8d3e2;box-shadow:0 8px 16px rgba(0,0,0,.28);
-  display:flex;flex-direction:column;align-items:center;padding:10px 6px;font-family:'Inter',sans-serif;color:#1e4f8a;text-align:center}
+.fp-pn{width:128px;height:186px;border-radius:3px;background:linear-gradient(180deg,#fff 0 58%,PRI 58%);border:1px solid BD;box-shadow:0 8px 16px rgba(0,0,0,.28);
+  display:flex;flex-direction:column;align-items:center;padding:10px 6px;font-family:'Inter',sans-serif;color:DEEP;text-align:center}
 .fp-pn span{font-size:6pt;letter-spacing:1.5px;font-weight:800}.fp-pn b{font:800 15pt/1.05 'Inter',sans-serif;margin-top:12px}.fp-pn i{margin-top:auto;color:#fff;font-size:7pt;font-style:normal;font-weight:700}
 .fp-bkt{margin-top:16px;flex:1;background:rgba(255,255,255,.92);border:1px solid var(--fpbd);border-radius:12px;padding:8px 7px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:5px;box-shadow:0 4px 12px rgba(20,40,30,.06)}
 .fp-bkt b{font:700 10.6pt/1.25 'Source Serif 4','NB Serif',Georgia,serif;color:var(--fpd)}
@@ -711,6 +705,9 @@ def main():
               'howto-app.html': howto, 'howto-tools.html': tools, 'references.html': references}
     if not PED:
         makers['references-2.html'] = lambda: refs_srg(2)
+        del makers['reviewers.html']   # Medicine has no reviewers yet (9 Dec 2026)
+        if (C / 'reviewers.html').exists():
+            (C / 'reviewers.html').unlink()
     pages = {}
     for f, mk in makers.items():
         out = ''

@@ -11,7 +11,7 @@ const MARGIN = 75, GAP = 10, CONT_TOP = 48, JOIN = 40;  // a box piece at the to
   const PC = process.env.PCACHE;   // tuning aid: PCACHE=<file> reuses the measurements of an earlier run
   if (PC && fs.existsSync(PC)) data = JSON.parse(fs.readFileSync(PC, 'utf8'));
   else for (let pass = 0; pass < 3; pass++) {   // pass 1 learns the column widths of split tables; then measure again with them
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'srr-measure-'));
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'mrr-measure-'));
     execSync('python3 build.py', { cwd: __dirname, stdio: 'ignore', env: { ...process.env, SRR_MEASURE: '1', SRR_OUT: tmp } });
     const browser = await pw.chromium.launch();
     const page = await browser.newPage({ viewport: { width: 900, height: 1200 } });

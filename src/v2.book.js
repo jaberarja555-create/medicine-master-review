@@ -50,7 +50,7 @@ window.__lic=window.__sbRpc?{dev:SDEV,kind:kindOf,label:labelOf,rpc:window.__sbR
   trialLeft:trialTxt,trialDur:trialDur,startTrial:function(){startTrial()},
   adopt:function(j){return sha(j.key||'').then(function(h){if(h!==ACC.key_hash)throw new Error('key');keyMeta(j);st('k',j.key);if(j.code)st('scode',j.code);st('kc',String(Date.now()));
     choiceSnd('ok');openingFx('تم تفعيل اشتراكك · جارٍ فتح الكتاب كاملًا');setTimeout(function(){location.reload()},1100)})},
-  /* an old activation code (PMR- or SMR-XXXX-XXXX) typed in the new app: first the shared system (the owner moves the old codes there,
+  /* an old activation code (PMR- or MMR-XXXX-XXXX) typed in the new app: first the shared system (the owner moves the old codes there,
      13 Nov 2026), then the book's own server (Worker), as before */
   activate:function(code,say){code=String(code||'').toUpperCase().replace(/[^A-Z0-9]/g,'');
     if(code.slice(0,3)!==BK.code||!/^[A-Z]{3}[A-Z0-9]{8}$/.test(code)){say('يكون الكود بهذا الشكل: '+BK.code+'-XXXX-XXXX');return}

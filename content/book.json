@@ -578,15 +578,9 @@
   "price": "15,000 جنيه سوداني",
   "bankak_account": "4674587",
   "bankak_name": "سعاد عبدالكريم",
-  "public_key": {
-   "kty": "EC",
-   "x": "m7S3yOX6euuUdfiNfEgLRU3X-jFEXTOanQgHDfpFRTM",
-   "y": "o9UNpu1d4QeInUySeta0BxT2hCXopwZSeYsGd_aSB7w",
-   "crv": "P-256"
-  },
   "whatsapp_local": "0116984258",
   "contact_name": "د.عبدالجليل",
-  "server": "same",
+  "server": null,
   "trial_hours": 1,
   "free_label": "الموضوع الأول من كل فصل"
  }

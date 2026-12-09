@@ -6,7 +6,7 @@
       own (device id, activation, trial, name, language), so the subscription and the synced notes follow with no new code and no extra device.
    2) Opened on its own address (old link or installed book app): a short notice; the end of the page saves what is not yet online and moves
       the student into the platform. */
-(function(){var PX='srr';
+(function(){var PX='mrr';
   try{var m=location.hash.match(/smr-move=([A-Za-z0-9+\/=%_-]+)/);if(m){var o=JSON.parse(decodeURIComponent(escape(atob(decodeURIComponent(m[1])))));
     var mine=localStorage.getItem(PX+'-k')||localStorage.getItem(PX+'-act')||localStorage.getItem(PX+'-code');
     if(!mine)Object.keys(o).forEach(function(k){if(k.indexOf(PX+'-')===0&&typeof o[k]==='string')localStorage.setItem(k,o[k])});
@@ -22,7 +22,7 @@
    The book's device identity is also kept in a cookie of studentmasterreview.com. An iPhone copies a site's cookies into the Home-screen app
    when the app is installed (iOS 17.2 and later), so the installed app starts with the same device number as Safari: the same subscription,
    no request and no extra device. The cookie is used only when this storage has no identity of its own; it is renewed at every opening. */
-(function(){var PX='srr',ID='srr-sdev',KEYS=["srr-dev", "srr-act", "srr-code", "srr-sdev", "srr-trial", "srr-chz", "srr-name", "srr-sname", "srr-lang", "srr-mode", "srr-pal", "srr-tel", "srr-req"],CK='smrid_'+PX;if(!/(^|\.)studentmasterreview\.com$/.test(location.hostname))return;
+(function(){var PX='mrr',ID='mrr-sdev',KEYS=["mrr-dev", "mrr-act", "mrr-code", "mrr-sdev", "mrr-trial", "mrr-chz", "mrr-name", "mrr-sname", "mrr-lang", "mrr-mode", "mrr-pal", "mrr-tel", "mrr-req"],CK='smrid_'+PX;if(!/(^|\.)studentmasterreview\.com$/.test(location.hostname))return;
   function rd(){var m=document.cookie.match(new RegExp('(?:^|; )'+CK+'=([^;]*)'));if(!m)return null;try{return JSON.parse(decodeURIComponent(escape(atob(decodeURIComponent(m[1])))))}catch(e){return null}}
   function wr(){try{if(!localStorage.getItem(ID))return;var o={};KEYS.forEach(function(k){var v=localStorage.getItem(k);if(v!=null&&v.length<700)o[k]=v});
     var v=encodeURIComponent(btoa(unescape(encodeURIComponent(JSON.stringify(o)))));if(v.length>3800)return;
@@ -63,121 +63,121 @@
 </style>
 </head><body>
 <div class="app" id="app">
-  <aside class="srr-sidebar" id="sideNav" aria-label="App sidebar">
-    <button type="button" class="srr-side-brand" data-go="home" aria-label="Surgery Master Review home">
+  <aside class="mrr-sidebar" id="sideNav" aria-label="App sidebar">
+    <button type="button" class="mrr-side-brand" data-go="home" aria-label="Medicine Master Review home">
       <img src="img/brand-mark.svg" alt="">
       <span>{{SUBJECT}}<strong>Master Review</strong><small>Student Master Note Series</small></span>
     </button>
-    <nav class="srr-side-links" aria-label="Main navigation">
+    <nav class="mrr-side-links" aria-label="Main navigation">
       <button type="button" data-go="home" class="on" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></button>
       <button type="button" data-go="chapters"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/></svg><span>Chapters</span></button>
       <button type="button" data-go="qbank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><span>Question bank</span></button>
       <button type="button" data-go="cards"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="14" height="16" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg><span>Flashcards</span></button>
       <button type="button" data-go="lectures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M10 8l6 4-6 4V8z"/></svg><span>Lectures</span></button>
       <button type="button" data-go="study"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L2 8l10 5 10-5-10-5zM2 12l10 5 10-5M2 16l10 5 10-5"/></svg><span>Study hub</span></button>
-      <span class="srr-side-group">Study tools</span>
-      <button type="button" data-srr-action="rapid"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg><span>Rapid review</span></button>
-      <button type="button" data-srr-action="drugs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="8.5" width="19" height="7" rx="3.5" transform="rotate(-35 12 12)"/><path d="M9.2 7.9l5.6 8.2"/></svg><span>Surgical drugs</span></button>
-      <button type="button" data-srr-action="osce"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v5a5 5 0 0 0 10 0V3M3 3h4M13 3h4M10 13v3a5 5 0 0 0 10 0v-1"/><circle cx="20" cy="12" r="3"/></svg><span>Clinical &amp; OSCE</span></button>
-      <button type="button" data-srr-action="notes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg><span>My notes</span></button>
-      <span class="srr-side-group">Your study</span>
-      <button type="button" data-srr-action="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 16h3v5H5zM11 10h3v11h-3zM17 3h3v18h-3z"/></svg><span>Progress</span></button>
-      <button type="button" data-srr-action="sync"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.1 6a8 8 0 0 1 13 1L20 9M4 15l.9 2a8 8 0 0 0 13 1"/></svg><span>Sync</span></button>
-      <button type="button" data-srr-action="subscription"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h4"/></svg><span>Subscription</span></button>
+      <span class="mrr-side-group">Study tools</span>
+      <button type="button" data-mrr-action="rapid"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg><span>Rapid review</span></button>
+      <button type="button" data-mrr-action="drugs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="8.5" width="19" height="7" rx="3.5" transform="rotate(-35 12 12)"/><path d="M9.2 7.9l5.6 8.2"/></svg><span>Surgical drugs</span></button>
+      <button type="button" data-mrr-action="osce"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v5a5 5 0 0 0 10 0V3M3 3h4M13 3h4M10 13v3a5 5 0 0 0 10 0v-1"/><circle cx="20" cy="12" r="3"/></svg><span>Clinical &amp; OSCE</span></button>
+      <button type="button" data-mrr-action="notes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg><span>My notes</span></button>
+      <span class="mrr-side-group">Your study</span>
+      <button type="button" data-mrr-action="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 16h3v5H5zM11 10h3v11h-3zM17 3h3v18h-3z"/></svg><span>Progress</span></button>
+      <button type="button" data-mrr-action="sync"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.1 6a8 8 0 0 1 13 1L20 9M4 15l.9 2a8 8 0 0 0 13 1"/></svg><span>Sync</span></button>
+      <button type="button" data-mrr-action="subscription"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h4"/></svg><span>Subscription</span></button>
       <button type="button" data-go="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg><span>More</span></button>
     </nav>
-    <div class="srr-side-footer"><svg class="srr-side-art" viewBox="0 580 680 625" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><image href="img/cover4.jpg" width="1024" height="1446"/></svg><span>Clinical. Concise.<br>Made for your next exam.</span></div>
+    <div class="mrr-side-footer"><svg class="mrr-side-art" viewBox="0 580 680 625" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><image href="img/cover4.jpg" width="1024" height="1446"/></svg><span>Clinical. Concise.<br>Made for your next exam.</span></div>
   </aside>
   <header class="bar">
     <button class="ib" id="backBtn" type="button" aria-label="Home" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
     <img class="blogo" src="img/brand-mark.svg" alt="">
     <h1 id="title">{{SUBJECT}} <b>Master Review</b><small id="subtitle">{{EDITION}}</small></h1>
-    <button type="button" class="srr-header-search" data-go="search" aria-label="Search the book"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span>Search chapters, topics, or keywords…</span></button>
-    <button type="button" class="ib srr-search-button" data-go="search" aria-label="Search the book"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></button>
+    <button type="button" class="mrr-header-search" data-go="search" aria-label="Search the book"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span>Search chapters, topics, or keywords…</span></button>
+    <button type="button" class="ib mrr-search-button" data-go="search" aria-label="Search the book"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></button>
     <button class="ib rbshow" id="rbShow" type="button" hidden aria-label="إظهار الأدوات" title="إظهار الأدوات"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v16h-6"/><path d="M10 8l-4 4 4 4"/></svg></button>
     <button class="ib" id="hmMode" type="button" aria-label="Day or night colours"></button>
     <button class="ib" id="themeBtn" type="button" hidden aria-label="Switch light or dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
   </header>
 
-  <section class="view" id="home"><div class="wrap hm srr-home">
-    <section class="srr-home-hero srr-surgeon-hero" aria-labelledby="homeGreeting">
-      <div class="srr-hero-art" aria-hidden="true"><svg class="srr-hero-photo" viewBox="-300 590 900 390" preserveAspectRatio="xMaxYMid meet"><defs><linearGradient id="srrHeroFade"><stop offset="0" stop-color="white" stop-opacity="0"/><stop offset=".28" stop-color="white" stop-opacity=".72"/><stop offset=".52" stop-color="white"/></linearGradient><mask id="srrHeroPhotoMask" maskUnits="userSpaceOnUse" x="0" y="600" width="600" height="500"><rect x="0" y="600" width="600" height="500" fill="url(#srrHeroFade)"/></mask></defs><image href="img/cover4.jpg" width="1024" height="1446" mask="url(#srrHeroPhotoMask)"/></svg></div>
-      <div class="srr-hero-copy">
-        <span class="srr-eyebrow">Welcome back</span>
+  <section class="view" id="home"><div class="wrap hm mrr-home">
+    <section class="mrr-home-hero mrr-surgeon-hero" aria-labelledby="homeGreeting">
+      <div class="mrr-hero-art" aria-hidden="true"><svg class="mrr-hero-photo" viewBox="-300 590 900 390" preserveAspectRatio="xMaxYMid meet"><defs><linearGradient id="mrrHeroFade"><stop offset="0" stop-color="white" stop-opacity="0"/><stop offset=".28" stop-color="white" stop-opacity=".72"/><stop offset=".52" stop-color="white"/></linearGradient><mask id="mrrHeroPhotoMask" maskUnits="userSpaceOnUse" x="0" y="600" width="600" height="500"><rect x="0" y="600" width="600" height="500" fill="url(#mrrHeroFade)"/></mask></defs><image href="img/cover4.jpg" width="1024" height="1446" mask="url(#mrrHeroPhotoMask)"/></svg></div>
+      <div class="mrr-hero-copy">
+        <span class="mrr-eyebrow">Welcome back</span>
         <h2><span id="homeGreeting">Welcome back,</span> <strong id="homeName">Doctor</strong></h2>
-        <p>Continue your surgical learning.<br>One topic closer to your goals.</p>
-        <button class="hm-cont" id="contBtn" type="button"><span class="k" id="contK">Start reading</span><span class="t" id="contT">Your surgical textbook</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span></button>
+        <p>Continue your medicine learning.<br>One topic closer to your goals.</p>
+        <button class="hm-cont" id="contBtn" type="button"><span class="k" id="contK">Start reading</span><span class="t" id="contT">Your medicine textbook</span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span></button>
       </div>
     </section>
-    <div class="srr-home-grid">
-      <div class="srr-main-column">
-        <section class="hm-card srr-compact-textbook" aria-label="Your textbook">
+    <div class="mrr-home-grid">
+      <div class="mrr-main-column">
+        <section class="hm-card mrr-compact-textbook" aria-label="Your textbook">
           <div class="hm-top">
             <div class="cv" id="hmCover" aria-hidden="true"><div class="bk" id="coverMini"></div></div>
             <div class="hm-ti">
-              <span class="srr-eyebrow">Textbook</span>
+              <span class="mrr-eyebrow">Textbook</span>
               <h2>{{SUBJECT}}<span>Master Review</span></h2>
               <span class="pill" id="pill"></span>
-              <b id="homeChapterName">Your surgical textbook</b>
+              <b id="homeChapterName">Your medicine textbook</b>
               <small id="homeBookDetails">Clinical &amp; exam focused</small>
             </div>
           </div>
-          <div class="srr-book-footer">
-            <div class="srr-book-progress"><span><i id="homeBookBar"></i></span><b id="homeBookPercent">0%</b></div>
+          <div class="mrr-book-footer">
+            <div class="mrr-book-progress"><span><i id="homeBookBar"></i></span><b id="homeBookPercent">0%</b></div>
             <button type="button" class="hm-cov" id="coverBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/></svg><span dir="auto">Open the book</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
           </div>
         </section>
-        <div class="srr-study-shortcuts">
-          <div class="sh srr-primary-title"><h3>Start a study session</h3></div>
-          <div class="hm-grid srr-primary-tools">
+        <div class="mrr-study-shortcuts">
+          <div class="sh mrr-primary-title"><h3>Start a study session</h3></div>
+          <div class="hm-grid mrr-primary-tools">
             <button type="button" class="hm-t" data-go="chapters"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/></svg><b>Chapters</b><span>Browse the textbook</span></button>
             <button type="button" class="hm-t" data-go="qbank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><b>QBank</b><span id="toolQb">MCQs</span></button>
             <button type="button" class="hm-t" data-go="cards"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="14" height="16" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg><b>Flashcards</b><span id="toolCards">Build your recall</span></button>
             <button type="button" class="hm-t" data-go="lectures"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M10 8l6 4-6 4V8z"/></svg><b>Lectures</b><span id="lectSub">Topic video lectures · coming soon</span></button>
           </div>
           <div class="sh"><h3>Study tools</h3></div>
-          <div class="hm-grid srr-secondary-tools">
+          <div class="hm-grid mrr-secondary-tools">
             <button type="button" class="hm-t" id="rrTool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg><b>Rapid review</b><span>Exam recap cards</span></button>
             <button type="button" class="hm-t" id="drTool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="8.5" width="19" height="7" rx="3.5" transform="rotate(-35 12 12)"/><path d="M9.2 7.9l5.6 8.2"/></svg><b>Drugs</b><span>Doses &amp; cautions</span></button>
             <button type="button" class="hm-t" id="osceTool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v5a5 5 0 0 0 10 0V3M3 3h4M13 3h4M10 13v3a5 5 0 0 0 10 0v-1"/><circle cx="20" cy="12" r="3"/></svg><b>OSCE</b><span>Clinical examination</span></button>
             <button type="button" class="hm-t" id="hlTool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg><b>My notes</b><span id="toolHl">Notes &amp; highlights</span></button>
           </div>
-          <div class="hm-grid srr-phone-utilities">
-            <button type="button" class="hm-t" data-srr-action="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 16h3v5H5zM11 10h3v11h-3zM17 3h3v18h-3z"/></svg><b data-no-ui-translate="1">Progress</b></button>
-            <button type="button" class="hm-t" data-srr-action="sync"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M6.1 6a8 8 0 0 1 13 1L20 9M4 15l.9 2a8 8 0 0 0 13 1"/></svg><b data-no-ui-translate="1">Sync</b></button>
-            <button type="button" class="hm-t" data-srr-action="subscription"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></svg><b data-no-ui-translate="1">Subscription</b></button>
-            <button type="button" class="hm-t" data-srr-action="help"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 2-3 4M12 17h.01"/></svg><b data-no-ui-translate="1">Help</b></button>
+          <div class="hm-grid mrr-phone-utilities">
+            <button type="button" class="hm-t" data-mrr-action="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 16h3v5H5zM11 10h3v11h-3zM17 3h3v18h-3z"/></svg><b data-no-ui-translate="1">Progress</b></button>
+            <button type="button" class="hm-t" data-mrr-action="sync"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M6.1 6a8 8 0 0 1 13 1L20 9M4 15l.9 2a8 8 0 0 0 13 1"/></svg><b data-no-ui-translate="1">Sync</b></button>
+            <button type="button" class="hm-t" data-mrr-action="subscription"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></svg><b data-no-ui-translate="1">Subscription</b></button>
+            <button type="button" class="hm-t" data-mrr-action="help"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 2-3 4M12 17h.01"/></svg><b data-no-ui-translate="1">Help</b></button>
           </div>
         </div>
-        <section class="srr-home-notes" id="homeNotesCard" aria-labelledby="homeNotesTitle">
-          <div class="sh"><h3 id="homeNotesTitle">My Notes &amp; Highlights</h3><button type="button" class="srr-text-link" data-srr-action="notes">View all <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+        <section class="mrr-home-notes" id="homeNotesCard" aria-labelledby="homeNotesTitle">
+          <div class="sh"><h3 id="homeNotesTitle">My Notes &amp; Highlights</h3><button type="button" class="mrr-text-link" data-mrr-action="notes">View all <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
           <div id="homeNotesList"></div>
         </section>
       </div>
-      <div class="srr-side-column">
-        <section class="srr-progress-card" aria-labelledby="homeProgressTitle">
-          <div class="sh"><h3 id="homeProgressTitle">Your progress</h3><button type="button" class="srr-text-link" data-srr-action="progress">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+      <div class="mrr-side-column">
+        <section class="mrr-progress-card" aria-labelledby="homeProgressTitle">
+          <div class="sh"><h3 id="homeProgressTitle">Your progress</h3><button type="button" class="mrr-text-link" data-mrr-action="progress">View details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
           <div class="prog" id="prog"></div>
         </section>
         <button class="daily" id="dailyBtn" type="button"><span class="di"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="14" height="16" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg></span><span class="dx"><span class="k">Daily flashcards</span><span class="t" id="dailyT">10 cards for today</span><span class="dots" id="dailyDots"></span></span><span class="ds" id="dailyS"></span><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span></button>
-        <section class="srr-recent-lectures" id="recentLecturesCard" aria-labelledby="recentLecturesTitle">
-          <div class="sh"><h3 id="recentLecturesTitle">Recent Lectures</h3><button type="button" class="srr-text-link" data-go="lectures">View all <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+        <section class="mrr-recent-lectures" id="recentLecturesCard" aria-labelledby="recentLecturesTitle">
+          <div class="sh"><h3 id="recentLecturesTitle">Recent Lectures</h3><button type="button" class="mrr-text-link" data-go="lectures">View all <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
           <div id="recentLecturesList"></div>
         </section>
         <button type="button" class="trial ar" dir="rtl" id="trialCard" data-sub="1" hidden><b>النسخة المجانية</b><span id="trialTxt"></span><i>اضغط هنا للاشتراك</i></button>
       </div>
     </div>
-    <section class="srr-home-explore" aria-labelledby="homeExploreTitle">
-      <div class="sh"><h3 id="homeExploreTitle">Explore the textbook</h3><button type="button" class="srr-text-link" data-go="chapters">All chapters <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+    <section class="mrr-home-explore" aria-labelledby="homeExploreTitle">
+      <div class="sh"><h3 id="homeExploreTitle">Explore the textbook</h3><button type="button" class="mrr-text-link" data-go="chapters">All chapters <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
       <div class="topics" id="topics"></div>
     </section>
   </div></section>
 
-  <section class="view srr-hub-view" id="chapters" hidden aria-label="Book chapters"><div class="wrap srr-hub-wrap" id="chaptersWrap"></div></section>
-  <section class="view srr-hub-view" id="study" hidden aria-label="Study tools"><div class="wrap srr-hub-wrap" id="studyWrap"></div></section>
-  <section class="view srr-hub-view" id="more" hidden aria-label="More options"><div class="wrap srr-hub-wrap" id="moreWrap"></div></section>
-  <section class="view srr-hub-view" id="progress" hidden aria-label="Study progress"><div class="wrap srr-hub-wrap" id="progressWrap"></div></section>
-  <section class="view srr-hub-view" id="install" hidden aria-label="Install the App"><div class="wrap srr-hub-wrap" id="installWrap"></div></section>
+  <section class="view mrr-hub-view" id="chapters" hidden aria-label="Book chapters"><div class="wrap mrr-hub-wrap" id="chaptersWrap"></div></section>
+  <section class="view mrr-hub-view" id="study" hidden aria-label="Study tools"><div class="wrap mrr-hub-wrap" id="studyWrap"></div></section>
+  <section class="view mrr-hub-view" id="more" hidden aria-label="More options"><div class="wrap mrr-hub-wrap" id="moreWrap"></div></section>
+  <section class="view mrr-hub-view" id="progress" hidden aria-label="Study progress"><div class="wrap mrr-hub-wrap" id="progressWrap"></div></section>
+  <section class="view mrr-hub-view" id="install" hidden aria-label="Install the App"><div class="wrap mrr-hub-wrap" id="installWrap"></div></section>
 
   <section class="view" id="reader" hidden>
     <div id="scroller"><div id="pages"></div></div>
@@ -196,11 +196,11 @@
       <button type="button" id="zoomBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M11 8v6M8 11h6M21 21l-4.3-4.3"/></svg><span id="zoomLbl">الحجم</span></button>
       <div class="urw"><button type="button" id="urUndo" disabled aria-label="تراجع"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg>تراجع</button><button type="button" id="urRedo" disabled aria-label="إعادة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14l5-5-5-5"/><path d="M20 9H9a5 5 0 0 0 0 10h3"/></svg>إعادة</button></div>
     </div>
-    <nav class="srr-reader-nav" id="readerNav" aria-label="Reader navigation">
+    <nav class="mrr-reader-nav" id="readerNav" aria-label="Reader navigation">
       <button type="button" id="tocBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>Contents</span></button>
       <button type="button" id="lisBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M10 8l6 4-6 4V8z"/></svg><span id="lisLbl">Lecture</span></button>
-      <button type="button" data-srr-action="page-progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 16h3v5H5zM11 10h3v11h-3zM17 3h3v18h-3z"/></svg><span>Progress</span></button>
-      <button type="button" data-srr-action="reader-tools"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21l7-7M14 4a5 5 0 0 0-5 6l5 5a5 5 0 0 0 6-5l-4 2-4-4z"/></svg><span>Tools</span></button>
+      <button type="button" data-mrr-action="page-progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 16h3v5H5zM11 10h3v11h-3zM17 3h3v18h-3z"/></svg><span>Progress</span></button>
+      <button type="button" data-mrr-action="reader-tools"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21l7-7M14 4a5 5 0 0 0-5 6l5 5a5 5 0 0 0 6-5l-4 2-4-4z"/></svg><span>Tools</span></button>
     </nav>
 
   </section>
@@ -257,7 +257,7 @@
    carrying the device identity in the link (never to a server: it is after the #). */
 /* (owner, 13 Nov 2026: new address studentmasterreview.com) the platform's old address asks this book, in a hidden frame, for its identity
    (#smr-ident): the same keys are sent to that parent only, after saving what is not yet online. */
-(function(){var IDT=false;try{IDT=window.top!==window.self&&/smr-ident/.test(location.hash)}catch(e){}if(!window.__smrMove&&!IDT)return;var PX='srr',ID='surgery',KEYS=["srr-dev", "srr-act", "srr-code", "srr-sdev", "srr-trial", "srr-chz", "srr-name", "srr-sname", "srr-lang", "srr-mode", "srr-pal", "srr-tel", "srr-req"],done=false;
+(function(){var IDT=false;try{IDT=window.top!==window.self&&/smr-ident/.test(location.hash)}catch(e){}if(!window.__smrMove&&!IDT)return;var PX='mrr',ID='medicine',KEYS=["mrr-dev", "mrr-act", "mrr-code", "mrr-sdev", "mrr-trial", "mrr-chz", "mrr-name", "mrr-sname", "mrr-lang", "mrr-mode", "mrr-pal", "mrr-tel", "mrr-req"],done=false;
   function go(){if(done)return;done=true;var o={},n=0;KEYS.forEach(function(k){try{var v=localStorage.getItem(k);if(v!=null&&v.length<4000){o[k]=v;n++}}catch(e){}});
     var lc=(location.hash.match(/code=([A-Za-z0-9-]{11,16})/)||[])[1];if(lc){o.__code=lc;n++}   // an activation link from WhatsApp keeps its code
     var b=n?encodeURIComponent(btoa(unescape(encodeURIComponent(JSON.stringify(o))))):'';
@@ -335,7 +335,7 @@
   });
   /* One name and one picture (owner, 12 Nov 2026: "the user name from the main app should be the same inside the books, and also the picture"):
      the platform sends its profile to the book; a change made inside the book goes back to the platform, which passes it to the other books. */
-  var PFX = 'srr', pfIn = false;
+  var PFX = 'mrr', pfIn = false;
   function pfGet() { var n = '', p = ''; try { n = (localStorage.getItem(PFX + '-name') || localStorage.getItem(PFX + '-sname') || '').trim(); p = localStorage.getItem(PFX + '-photo') || ''; } catch (e) {} return { name: n, photo: p }; }
   function pfUp(init) { try { var o = pfGet(); window.parent.postMessage({ smr: 'profile', init: !!init, name: o.name, photo: o.photo }, org); } catch (e) {} }
   function profIn(d) { if (typeof d.name !== 'string' || typeof d.photo !== 'string') return; pfIn = true;
