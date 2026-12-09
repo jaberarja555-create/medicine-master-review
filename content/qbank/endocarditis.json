@@ -1,0 +1,137 @@
+[
+{
+"q": "A 30-year-old injecting drug user has fever, a pansystolic murmur louder in inspiration and multiple lung nodules. The most likely organism is:",
+"o": [
+"Staphylococcus aureus",
+"Enterococcus faecalis",
+"Viridans streptococci",
+"Candida albicans",
+"Streptococcus bovis"
+],
+"a": 0,
+"e": "Right-sided (tricuspid) endocarditis in drug users is usually S. aureus; septic emboli go to the lungs.",
+"k": "Injecting drug use, right-sided (tricuspid) endocarditis",
+"s": "new",
+"d": 1
+},
+{
+"q": "Blood cultures from a 65-year-old with endocarditis grow Streptococcus bovis. The next step besides antibiotics is:",
+"o": [
+"Colonoscopy",
+"Abdominal ultrasound",
+"Dental review",
+"Bone marrow biopsy",
+"Urine culture"
+],
+"a": 0,
+"e": "S. bovis endocarditis is associated with colorectal cancer, so a colonoscopy is arranged.",
+"k": "arrange a colonoscopy to look for colorectal cancer",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which lesion of infective endocarditis is painful?",
+"o": [
+"Splinter haemorrhage",
+"Conjunctival petechia",
+"Roth spot",
+"Osler's node",
+"Janeway lesion"
+],
+"a": 3,
+"e": "Osler's nodes are painful immune nodules on the finger pulps; Janeway lesions are painless embolic macules.",
+"k": "Osler's nodes are painful",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient on treatment for aortic valve endocarditis develops a new first-degree heart block. The most likely cause is:",
+"o": [
+"Myocardial infarction",
+"Gentamicin toxicity",
+"Hyperkalaemia",
+"Digoxin",
+"Aortic root abscess"
+],
+"a": 4,
+"e": "A new prolonged PR interval suggests an aortic root abscess and needs TOE and urgent surgical review.",
+"k": "A new prolonged PR interval suggests an aortic root abscess",
+"s": "new",
+"d": 2
+},
+{
+"q": "By the modified Duke criteria, definite endocarditis is diagnosed with:",
+"o": [
+"3 minor",
+"1 major and 1 minor",
+"1 major and 3 minor",
+"1 major alone",
+"2 minor"
+],
+"a": 2,
+"e": "Definite: 2 major, 1 major and 3 minor, or 5 minor; possible: 1 major and 1 minor, or 3 minor.",
+"k": "2 major; or 1 major and 3 minor; or 5 minor",
+"s": "new",
+"d": 2
+},
+{
+"q": "The commonest cause of culture-negative endocarditis is:",
+"o": [
+"Brucella",
+"HACEK organisms",
+"Antibiotics before cultures",
+"Fungi",
+"Coxiella"
+],
+"a": 2,
+"e": "Prior antibiotics are the commonest cause; slow-growing organisms (HACEK, Brucella, Coxiella, Bartonella) and fungi follow.",
+"k": "Antibiotics before cultures",
+"s": "new",
+"d": 1
+},
+{
+"q": "Three weeks after aortic valve replacement a patient has fever and positive blood cultures. The most likely organism is:",
+"o": [
+"HACEK",
+"Enterococcus",
+"Streptococcus bovis",
+"Streptococcus viridans",
+"Staphylococcus epidermidis"
+],
+"a": 4,
+"e": "Early prosthetic valve endocarditis is caused by coagulase-negative staphylococci and S. aureus acquired at operation.",
+"k": "Coagulase-negative staphylococci",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with endocarditis has severe aortic regurgitation and pulmonary oedema despite antibiotics. The best management is:",
+"o": [
+"Diuretics only",
+"Urgent valve surgery",
+"Continue antibiotics for 6 weeks",
+"Repeat cultures",
+"Add rifampicin"
+],
+"a": 1,
+"e": "Heart failure from a destroyed valve is the commonest and most urgent indication for surgery.",
+"k": "the commonest and most urgent indication",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which patient should receive antibiotic prophylaxis before a dental extraction (ESC)?",
+"o": [
+"Coronary stent",
+"Hypertrophic cardiomyopathy",
+"Pacemaker",
+"Previous infective endocarditis",
+"Mitral valve prolapse without regurgitation"
+],
+"a": 3,
+"e": "Prophylaxis is for high-risk patients: previous endocarditis, prosthetic valve or repair material, unrepaired cyanotic congenital heart disease.",
+"k": "Antibiotic prophylaxis (ESC) only for high-risk patients",
+"s": "new",
+"d": 2
+}
+]

@@ -1,0 +1,152 @@
+[
+{
+"q": "A 25-year-old woman has sudden palpitations; the ECG shows a regular narrow-complex tachycardia at 190. BP is normal. Vagal manoeuvres fail. The next step is:",
+"o": [
+"Oral flecainide",
+"Synchronised DC shock",
+"IV adenosine 6 mg rapid bolus",
+"IV digoxin",
+"IV amiodarone"
+],
+"a": 2,
+"e": "Stable SVT: vagal manoeuvres, then adenosine 6, 12, 18 mg.",
+"k": "IV 6 mg rapid bolus",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with SVT also has asthma. Instead of adenosine the best drug is:",
+"o": [
+"IV digoxin",
+"IV verapamil",
+"Propranolol",
+"IV amiodarone",
+"Atropine"
+],
+"a": 1,
+"e": "Adenosine causes bronchospasm in asthma; IV verapamil is the alternative (not with a β-blocker).",
+"k": "IV verapamil (not with a β-blocker)",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 70-year-old hypertensive woman with AF has no other risk factors. Her CHA₂DS₂-VASc score is:",
+"o": [
+"5",
+"4",
+"2",
+"3",
+"1"
+],
+"a": 1,
+"e": "Hypertension 1, age 70 (65–74) 1, female sex 1: total 3; without the sex point 2, so anticoagulate.",
+"k": "ex category: female",
+"s": "new",
+"d": 3
+},
+{
+"q": "A man with permanent AF and a mechanical mitral valve needs anticoagulation. The drug is:",
+"o": [
+"Dabigatran",
+"Aspirin with clopidogrel",
+"Warfarin",
+"Apixaban",
+"Rivaroxaban"
+],
+"a": 2,
+"e": "Warfarin is required with a mechanical valve or moderate–severe mitral stenosis.",
+"k": "Warfarin (INR 2–3) is required",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 30-year-old man with WPW develops AF with a broad, irregular QRS at 220 and normal BP. Which drug is CONTRAINDICATED?",
+"o": [
+"DC cardioversion",
+"Flecainide",
+"Verapamil",
+"Ibutilide",
+"Procainamide"
+],
+"a": 2,
+"e": "AV-node blockers (adenosine, verapamil, digoxin) can speed conduction down the accessory pathway and cause VF.",
+"k": "must not be treated with AV-node blockers",
+"s": "new",
+"d": 3
+},
+{
+"q": "A patient on clarithromycin and haloperidol develops polymorphic VT twisting around the baseline. The first drug is:",
+"o": [
+"IV amiodarone",
+"IV adenosine",
+"IV verapamil",
+"IV magnesium sulphate 2 g",
+"IV lidocaine"
+],
+"a": 3,
+"e": "Torsades de pointes is treated with IV magnesium even if magnesium is normal, plus stopping QT-prolonging drugs.",
+"k": "IV magnesium sulphate 2 g",
+"s": "new",
+"d": 2
+},
+{
+"q": "An ECG shows a constant PR interval with sudden non-conducted P waves. The correct management is:",
+"o": [
+"Reassurance",
+"Atropine only",
+"Digoxin",
+"Permanent pacemaker",
+"Stop β-blockers and observe"
+],
+"a": 3,
+"e": "Mobitz II is disease below the AV node and can progress to complete block: a pacemaker is needed.",
+"k": "Mobitz II",
+"s": "new",
+"d": 2
+},
+{
+"q": "In cardiac arrest with ventricular fibrillation, adrenaline 1 mg is first given:",
+"o": [
+"Only in asystole",
+"Before the first shock",
+"After the first shock",
+"After 10 minutes",
+"After the third shock"
+],
+"a": 4,
+"e": "In shockable rhythms adrenaline and amiodarone 300 mg are given after the third shock, then adrenaline every 3–5 minutes.",
+"k": "after the third shock",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient on long-term amiodarone develops a dry cough and bilateral basal crackles. The likely cause is:",
+"o": [
+"Heart failure from amiodarone",
+"Hypothyroidism",
+"Asthma",
+"Pneumonia",
+"Pulmonary fibrosis"
+],
+"a": 4,
+"e": "Amiodarone causes pulmonary fibrosis; monitor the chest X-ray.",
+"k": "pulmonary fibrosis",
+"s": "new",
+"d": 1
+},
+{
+"q": "Atrial fibrillation that has lasted 5 days needs elective cardioversion. The correct approach is:",
+"o": [
+"Digoxin then cardiovert",
+"Cardiovert at once",
+"Anticoagulate 3 weeks before (or TOE) and at least 4 weeks after",
+"Cardioversion is never done",
+"Give aspirin and cardiovert"
+],
+"a": 2,
+"e": "AF longer than 24–48 hours: anticoagulate 3 weeks before or exclude thrombus with TOE, and at least 4 weeks after.",
+"k": "anticoagulate for 3 weeks before",
+"s": "new",
+"d": 2
+}
+]

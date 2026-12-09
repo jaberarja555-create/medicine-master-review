@@ -1,0 +1,107 @@
+[
+{
+"q": "A 30-year-old man has sharp chest pain relieved by sitting forward. ECG shows widespread concave ST elevation with PR depression. The first-line treatment is:",
+"o": [
+"Prednisolone",
+"Morphine and nitrates",
+"Thrombolysis",
+"Primary PCI",
+"Ibuprofen with colchicine"
+],
+"a": 4,
+"e": "Acute pericarditis: NSAID (or aspirin) with colchicine for 3 months and a PPI.",
+"k": "Colchicine",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which ECG finding favours pericarditis over STEMI?",
+"o": [
+"Reciprocal ST depression",
+"PR depression",
+"Q waves",
+"Convex ST elevation",
+"ST elevation in II, III and aVF only"
+],
+"a": 1,
+"e": "PR depression and widespread saddle-shaped ST elevation without reciprocal change favour pericarditis.",
+"k": "PR depression (the most specific sign)",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with hypotension, a raised JVP, muffled heart sounds and pulsus paradoxus after chest trauma most likely has:",
+"o": [
+"Aortic dissection",
+"Myocardial contusion",
+"Cardiac tamponade",
+"Tension pneumothorax",
+"Massive haemothorax"
+],
+"a": 2,
+"e": "Beck's triad with pulsus paradoxus is cardiac tamponade.",
+"k": "Beck's triad",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man treated for TB two years ago has ascites, a JVP that rises on inspiration, a pericardial knock and a normal-sized heart. The diagnosis is:",
+"o": [
+"Constrictive pericarditis",
+"Tricuspid stenosis",
+"Nephrotic syndrome",
+"Dilated cardiomyopathy",
+"Liver cirrhosis"
+],
+"a": 0,
+"e": "Ascites with a high JVP, Kussmaul's sign and a knock after TB is constrictive pericarditis, often misdiagnosed as cirrhosis.",
+"k": "often misdiagnosed as liver cirrhosis",
+"s": "new",
+"d": 2
+},
+{
+"q": "Pulsus paradoxus is defined as a fall in systolic BP during inspiration of more than:",
+"o": [
+"30 mmHg",
+"40 mmHg",
+"10 mmHg",
+"5 mmHg",
+"20 mmHg"
+],
+"a": 2,
+"e": "More than 10 mmHg; seen in tamponade (and severe asthma).",
+"k": "more than 10 mmHg",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which is the best investigation to confirm a pericardial effusion and tamponade?",
+"o": [
+"Echocardiography",
+"CT chest",
+"ECG",
+"Cardiac catheterisation",
+"Chest X-ray"
+],
+"a": 0,
+"e": "Echo shows the effusion and right ventricular diastolic collapse.",
+"k": "right ventricular collapse in diastole",
+"s": "new",
+"d": 1
+},
+{
+"q": "Why is colchicine added to an NSAID in acute pericarditis?",
+"o": [
+"It relieves pain faster",
+"It halves the risk of recurrence",
+"It treats TB",
+"It prevents tamponade",
+"It replaces the PPI"
+],
+"a": 1,
+"e": "Colchicine for 3 months halves recurrences.",
+"k": "halves the risk of recurrence",
+"s": "new",
+"d": 1
+}
+]

@@ -1,0 +1,248 @@
+[
+[
+"Definition",
+"What clinic BP defines hypertension?",
+"140/90 mmHg or more, confirmed by ambulatory or home monitoring.",
+1
+],
+[
+"Definition",
+"What ABPM average defines stage 1 hypertension?",
+"135/85 mmHg or more.",
+2
+],
+[
+"Definition",
+"What clinic BP defines stage 2 hypertension?",
+"160/100 mmHg or more (ABPM 150/95 or more).",
+2
+],
+[
+"Definition",
+"What clinic BP needs a same-day assessment for organ damage?",
+"180/120 mmHg or more.",
+1
+],
+[
+"Definition",
+"What is white-coat hypertension?",
+"BP higher in the clinic than at home or on ambulatory monitoring.",
+1
+],
+[
+"Definition",
+"Why must the cuff size be correct?",
+"A small cuff on a large arm reads falsely high.",
+1
+],
+[
+"Secondary causes",
+"What is the commonest secondary cause of hypertension?",
+"Renal disease.",
+1
+],
+[
+"Secondary causes",
+"What is the commonest endocrine cause of hypertension?",
+"Primary aldosteronism (Conn's syndrome).",
+1
+],
+[
+"Secondary causes",
+"What clue suggests Conn's syndrome?",
+"Hypokalaemia.",
+1
+],
+[
+"Secondary causes",
+"What causes renal artery stenosis in young women?",
+"Fibromuscular dysplasia.",
+2
+],
+[
+"Secondary causes",
+"Which signs suggest coarctation of the aorta?",
+"Radio-femoral delay, weak femoral pulses, rib notching on chest X-ray.",
+1
+],
+[
+"Secondary causes",
+"Name four drugs that raise blood pressure.",
+"Combined oral contraceptive, NSAIDs, steroids, decongestants, erythropoietin, liquorice.",
+2
+],
+[
+"Secondary causes",
+"When should a secondary cause be looked for?",
+"Age under 40, sudden or severe hypertension, resistant hypertension, or low potassium.",
+2
+],
+[
+"Organ damage",
+"What are the ECG voltage signs of LVH?",
+"Tall R in V5–V6 and deep S in V1–V2.",
+1
+],
+[
+"Retinopathy",
+"What is grade 2 hypertensive retinopathy?",
+"AV nipping.",
+1
+],
+[
+"Retinopathy",
+"What is grade 3 hypertensive retinopathy?",
+"Flame haemorrhages, cotton-wool spots, hard exudates.",
+1
+],
+[
+"Retinopathy",
+"What defines grade 4 retinopathy?",
+"Papilloedema (malignant hypertension).",
+1
+],
+[
+"Lifestyle",
+"What salt intake is advised in hypertension?",
+"Under 6 g a day.",
+1
+],
+[
+"Targets",
+"What is the clinic BP target under 80 years?",
+"Under 140/90 (ABPM or home 5 mmHg lower).",
+1
+],
+[
+"Targets",
+"What is the clinic BP target at 80 years or over?",
+"Under 150/90.",
+2
+],
+[
+"Treatment",
+"When is stage 1 hypertension treated with drugs?",
+"Under 80 with organ damage, cardiovascular or kidney disease, diabetes, or 10-year risk 10% or more.",
+2
+],
+[
+"Treatment",
+"What is the first drug under 55 (not of African origin)?",
+"An ACE inhibitor or ARB.",
+1
+],
+[
+"Treatment",
+"What is the first drug at 55 or over, or in Black African patients?",
+"A calcium-channel blocker (amlodipine).",
+1
+],
+[
+"Treatment",
+"What is the first drug in a diabetic patient at any age?",
+"An ACE inhibitor or ARB.",
+1
+],
+[
+"Treatment",
+"Why is an ARB preferred to an ACE inhibitor in Black patients?",
+"ACE inhibitors cause more angioedema.",
+2
+],
+[
+"Treatment",
+"What is step 3 of hypertension treatment?",
+"ACE inhibitor + calcium-channel blocker + thiazide-like diuretic.",
+1
+],
+[
+"Treatment",
+"What is added at step 4 when potassium is 4.5 mmol/L or less?",
+"Spironolactone.",
+2
+],
+[
+"Associated conditions",
+"Which antihypertensive helps benign prostatic hyperplasia?",
+"An α-blocker (doxazosin).",
+1
+],
+[
+"Associated conditions",
+"In phaeochromocytoma, which blocker is given first?",
+"An α-blocker (phenoxybenzamine), then a β-blocker.",
+2
+],
+[
+"Associated conditions",
+"Which antihypertensive lowers uric acid?",
+"Losartan.",
+2
+],
+[
+"Associated conditions",
+"Which antihypertensives are used in pregnancy?",
+"Labetalol, nifedipine, methyldopa.",
+1
+],
+[
+"Associated conditions",
+"Why are ACE inhibitors contraindicated in pregnancy?",
+"They damage the fetal kidney.",
+1
+],
+[
+"Adverse effects",
+"Name three metabolic side effects of thiazides.",
+"Low potassium and sodium; raised uric acid, glucose and calcium.",
+2
+],
+[
+"Adverse effects",
+"What is the commonest side effect of amlodipine?",
+"Ankle oedema.",
+1
+],
+[
+"Adverse effects",
+"Which adverse effect of verapamil is typical?",
+"Constipation (also bradycardia and heart block).",
+2
+],
+[
+"Emergency",
+"What defines a hypertensive emergency?",
+"Severe BP (usually over 180/120) with acute organ damage.",
+1
+],
+[
+"Emergency",
+"How fast is BP lowered in a hypertensive emergency?",
+"MAP down by no more than 25% in the first hour, then to about 160/100 over 2–6 hours.",
+2
+],
+[
+"Emergency",
+"What is the exception to slow lowering of BP?",
+"Aortic dissection: systolic under 120 within 20 minutes.",
+2
+],
+[
+"Emergency",
+"Why is sublingual nifedipine dangerous?",
+"A rapid fall can cause stroke, blindness or MI.",
+2
+],
+[
+"Emergency",
+"Above what BP is BP lowered in acute ischaemic stroke?",
+"220/120 (185/110 before thrombolysis).",
+3
+],
+[
+"Monitoring",
+"When are potassium and creatinine checked after starting an ACE inhibitor?",
+"1–2 weeks after starting or increasing the dose.",
+2
+]
+]

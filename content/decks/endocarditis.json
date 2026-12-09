@@ -1,0 +1,224 @@
+[
+[
+"Classification",
+"Which organism causes acute endocarditis?",
+"Staphylococcus aureus, often on a normal valve.",
+1
+],
+[
+"Classification",
+"Which organisms cause subacute endocarditis?",
+"Viridans streptococci and enterococci, on a damaged valve.",
+1
+],
+[
+"Predisposing factors",
+"What is the strongest risk factor for infective endocarditis?",
+"Previous endocarditis.",
+1
+],
+[
+"Microbiology",
+"Which organism causes tricuspid endocarditis in injecting drug users?",
+"Staphylococcus aureus.",
+1
+],
+[
+"Microbiology",
+"Which organism causes early prosthetic valve endocarditis?",
+"Coagulase-negative staphylococci (S. epidermidis) and S. aureus.",
+2
+],
+[
+"Microbiology",
+"Which organism links endocarditis with colorectal cancer?",
+"Streptococcus bovis (S. gallolyticus).",
+1
+],
+[
+"Microbiology",
+"What is the next step when blood cultures grow Streptococcus bovis?",
+"Colonoscopy to look for colorectal cancer.",
+2
+],
+[
+"Microbiology",
+"Which organism causes endocarditis after bowel or urinary procedures in the elderly?",
+"Enterococci.",
+2
+],
+[
+"Clinical features",
+"What is the commonest sign of infective endocarditis?",
+"Fever.",
+1
+],
+[
+"Clinical features",
+"What are Osler's nodes?",
+"Painful immune nodules on the finger pulps.",
+1
+],
+[
+"Clinical features",
+"What are Janeway lesions?",
+"Painless embolic macules on the palms and soles.",
+1
+],
+[
+"Clinical features",
+"What are Roth spots?",
+"Retinal haemorrhages with pale centres.",
+1
+],
+[
+"Clinical features",
+"Where do right-sided vegetations embolise?",
+"To the lungs: multiple septic emboli and lung abscesses.",
+2
+],
+[
+"Clinical features",
+"What causes heart block in infective endocarditis?",
+"An aortic root abscess.",
+2
+],
+[
+"Investigations",
+"How are blood cultures taken in suspected endocarditis?",
+"Three sets from separate venepunctures, at least 30 minutes apart, before antibiotics.",
+1
+],
+[
+"Investigations",
+"When is transoesophageal echo needed?",
+"Negative TTE with high suspicion, a prosthetic valve, or to look for an abscess.",
+2
+],
+[
+"Investigations",
+"What does a new prolonged PR interval suggest in endocarditis?",
+"An aortic root abscess.",
+2
+],
+[
+"Investigations",
+"Which complement finding occurs with heavy infection?",
+"Low C3 and C4.",
+2
+],
+[
+"Duke criteria",
+"What are the two major Duke criteria?",
+"Positive blood cultures with a typical organism; evidence on imaging (vegetation, abscess, perforation, dehiscence).",
+1
+],
+[
+"Duke criteria",
+"What makes endocarditis definite by the Duke criteria?",
+"2 major; or 1 major and 3 minor; or 5 minor.",
+2
+],
+[
+"Duke criteria",
+"What makes endocarditis possible by the Duke criteria?",
+"1 major and 1 minor; or 3 minor.",
+2
+],
+[
+"Duke criteria",
+"Do several immunological signs count as several minor criteria?",
+"No: together they count as one minor criterion.",
+3
+],
+[
+"Culture-negative endocarditis",
+"What is the commonest cause of culture-negative endocarditis?",
+"Antibiotics given before cultures.",
+1
+],
+[
+"Culture-negative endocarditis",
+"Name the HACEK organisms.",
+"Haemophilus, Aggregatibacter, Cardiobacterium, Eikenella, Kingella.",
+2
+],
+[
+"Culture-negative endocarditis",
+"Which culture-negative cause is important in Sudan?",
+"Brucella.",
+2
+],
+[
+"Culture-negative endocarditis",
+"What is Libman–Sacks endocarditis?",
+"Non-infective vegetations in SLE and antiphospholipid syndrome.",
+2
+],
+[
+"Antibiotics",
+"How long are IV antibiotics given in endocarditis?",
+"4–6 weeks (at least 6 for a prosthetic valve).",
+1
+],
+[
+"Antibiotics",
+"What is the empirical regimen for native valve endocarditis?",
+"Ampicillin with flucloxacillin and gentamicin (vancomycin with gentamicin if allergic or MRSA likely).",
+2
+],
+[
+"Antibiotics",
+"What is the empirical regimen for prosthetic valve endocarditis?",
+"Vancomycin, gentamicin and rifampicin.",
+2
+],
+[
+"Antibiotics",
+"How is enterococcal endocarditis treated?",
+"Amoxicillin with gentamicin, or amoxicillin with ceftriaxone, for 6 weeks.",
+2
+],
+[
+"Monitoring",
+"Within how many days should fever settle on correct treatment?",
+"5–7 days.",
+2
+],
+[
+"Monitoring",
+"Which drug levels are checked during treatment?",
+"Gentamicin and vancomycin, with kidney function twice weekly and hearing.",
+2
+],
+[
+"Surgery",
+"What is the commonest and most urgent indication for surgery?",
+"Heart failure from a destroyed valve.",
+2
+],
+[
+"Surgery",
+"Which vegetation size is an indication for surgery to prevent emboli?",
+"10 mm or more with an embolic event or severe valve dysfunction; over 30 mm.",
+3
+],
+[
+"Prophylaxis",
+"Which patients receive antibiotic prophylaxis before dental procedures (ESC)?",
+"High risk only: previous endocarditis, prosthetic valve or repair material, unrepaired cyanotic congenital heart disease.",
+2
+],
+[
+"Prophylaxis",
+"What is the prophylactic dose of amoxicillin?",
+"2 g orally 30–60 minutes before the procedure.",
+1
+],
+[
+"Prophylaxis",
+"Is prophylaxis given before colonoscopy or urinary procedures?",
+"No.",
+2
+]
+]

@@ -1,0 +1,122 @@
+[
+{
+"q": "A 12-year-old has migratory painful arthritis of the knees and ankles 3 weeks after a sore throat, fever 38.5 °C and a raised ASO. ESR is 60 mm/h. The diagnosis is best supported by:",
+"o": [
+"Three minor criteria",
+"One major criterion alone",
+"Raised ASO alone",
+"Two major criteria",
+"One major and two minor criteria"
+],
+"a": 4,
+"e": "Arthritis (major) plus fever and raised ESR (minor), with evidence of streptococcal infection, meets the Jones criteria.",
+"k": "plus 2 major, or 1 major and 2 minor criteria",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 13-year-old girl has jerky movements and emotional lability. ASO titre is normal. The diagnosis is:",
+"o": [
+"Tic disorder",
+"Not rheumatic fever because ASO is normal",
+"Huntington's disease",
+"Wilson's disease",
+"Rheumatic fever: chorea alone is enough"
+],
+"a": 4,
+"e": "Chorea appears months after the throat infection, when the ASO may be normal; it alone is enough for the diagnosis.",
+"k": "Chorea alone is enough for the diagnosis",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which feature of acute rheumatic fever leaves permanent damage?",
+"o": [
+"Arthritis",
+"Erythema marginatum",
+"Chorea",
+"Carditis",
+"Subcutaneous nodules"
+],
+"a": 3,
+"e": "Carditis is the only feature that leaves damage; the arthritis never causes deformity.",
+"k": "The only feature that leaves damage",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 16-year-old had rheumatic carditis with residual mitral regurgitation. Secondary prophylaxis should continue for:",
+"o": [
+"10 years or until age 40, whichever is longer",
+"Until symptoms resolve",
+"5 years",
+"1 year",
+"Until age 21"
+],
+"a": 0,
+"e": "Carditis with residual valve disease: 10 years or until age 40, sometimes for life.",
+"k": "10 years, or until age 40",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which is a MINOR Jones criterion?",
+"o": [
+"Polyarthritis",
+"Sydenham's chorea",
+"Subcutaneous nodules",
+"Erythema marginatum",
+"Prolonged PR interval"
+],
+"a": 4,
+"e": "Minor criteria: fever, monoarthralgia, raised ESR/CRP and a prolonged PR interval.",
+"k": "prolonged PR interval for age",
+"s": "new",
+"d": 1
+},
+{
+"q": "The preferred drug for secondary prophylaxis of rheumatic fever is:",
+"o": [
+"Ceftriaxone monthly",
+"Oral penicillin V once weekly",
+"Benzathine penicillin G 1.2 million units IM every 3–4 weeks",
+"Oral amoxicillin daily",
+"Azithromycin monthly"
+],
+"a": 2,
+"e": "IM benzathine penicillin every 3–4 weeks is preferred; oral penicillin V twice daily is less effective.",
+"k": "benzathine penicillin G 1.2 million units IM every 3–4 weeks",
+"s": "new",
+"d": 1
+},
+{
+"q": "Arthritis in acute rheumatic fever typically:",
+"o": [
+"Causes deformity",
+"Responds dramatically to aspirin within 48 hours",
+"Is painless",
+"Lasts for months in one joint",
+"Affects small joints of the hands symmetrically"
+],
+"a": 1,
+"e": "The arthritis is migratory, in large joints, very painful and responds to aspirin within 48 hours.",
+"k": "responds dramatically to aspirin within 48 hours",
+"s": "new",
+"d": 1
+},
+{
+"q": "A child with rheumatic carditis has a soft mid-diastolic murmur at the apex. This is:",
+"o": [
+"Graham Steell murmur",
+"Carey Coombs murmur",
+"Austin Flint murmur",
+"Innocent flow murmur",
+"Mitral stenosis"
+],
+"a": 1,
+"e": "The Carey Coombs murmur is caused by a swollen mitral valve in acute carditis.",
+"k": "Carey Coombs murmur",
+"s": "new",
+"d": 2
+}
+]

@@ -1,0 +1,167 @@
+[
+{
+"q": "A 60-year-old man has 40 minutes of central chest pain. The ECG shows ST elevation in II, III and aVF. The blocked artery is most likely the:",
+"o": [
+"Left main stem",
+"Diagonal branch",
+"Left anterior descending",
+"Left circumflex",
+"Right coronary"
+],
+"a": 4,
+"e": "Inferior leads (II, III, aVF) usually reflect right coronary occlusion (about 85%).",
+"k": "Right coronary (about 85%)",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with an inferior STEMI has BP 80/50 mmHg, a raised JVP and clear lungs. The next step is:",
+"o": [
+"IV nitrate infusion",
+"IV fluid bolus",
+"Sublingual GTN",
+"IV morphine 10 mg",
+"IV furosemide"
+],
+"a": 1,
+"e": "Right ventricular infarction depends on preload: give IV fluids and avoid nitrates, diuretics and large doses of morphine.",
+"k": "give IV fluids, and avoid nitrates",
+"s": "new",
+"d": 2
+},
+{
+"q": "Chest pain returns 4 days after a myocardial infarction. Which test best detects reinfarction?",
+"o": [
+"LDH",
+"Troponin T",
+"Myoglobin",
+"CK-MB",
+"Troponin I"
+],
+"a": 3,
+"e": "Troponin from the first infarction stays raised for 7–14 days; CK-MB returns to normal in 2–3 days, so a new rise means reinfarction.",
+"k": "measure CK-MB",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with STEMI arrives at a hospital without PCI; the nearest PCI centre is 3 hours away. The best treatment is:",
+"o": [
+"Wait for troponin result",
+"Fibrinolysis within 10 minutes, then transfer",
+"CABG",
+"Transfer for primary PCI",
+"Heparin alone and observe"
+],
+"a": 1,
+"e": "When PCI cannot be done within 120 minutes, fibrinolysis is given within 10 minutes of diagnosis, then the patient is transferred to a PCI centre.",
+"k": "Fibrinolysis within 10 minutes of diagnosis",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which is an ABSOLUTE contraindication to fibrinolysis?",
+"o": [
+"Oral anticoagulant therapy",
+"Previous intracranial haemorrhage",
+"Active peptic ulcer",
+"Pregnancy",
+"BP 185/110 mmHg"
+],
+"a": 1,
+"e": "Any previous intracranial haemorrhage is absolute; the others are relative contraindications.",
+"k": "Any previous intracranial haemorrhage",
+"s": "new",
+"d": 2
+},
+{
+"q": "Five days after an anterior MI, a man develops sudden breathlessness and a new loud pansystolic murmur at the left sternal edge with a thrill. The diagnosis is:",
+"o": [
+"Papillary muscle rupture",
+"Free wall rupture",
+"Dressler's syndrome",
+"Ventricular septal rupture",
+"Left ventricular aneurysm"
+],
+"a": 3,
+"e": "VSD rupture (3–5 days) gives a pansystolic murmur at the left sternal edge with a thrill and right heart failure; papillary muscle rupture gives an apical murmur with pulmonary oedema.",
+"k": "New pansystolic murmur at the left sternal edge with a thrill",
+"s": "new",
+"d": 2
+},
+{
+"q": "Oxygen in acute coronary syndrome should be given when:",
+"o": [
+"Saturation is below 90%",
+"There is ST elevation",
+"Troponin is raised",
+"Every patient on arrival",
+"Pain is severe"
+],
+"a": 0,
+"e": "Routine oxygen gives no benefit; it is given only when saturation is below 90%.",
+"k": "Only when oxygen saturation is below 90%",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 54-year-old man with chest pain has a normal ECG and a high-sensitivity troponin that is raised and rising at 1 hour. The diagnosis is:",
+"o": [
+"Vasospastic angina",
+"Stable angina",
+"Unstable angina",
+"NSTEMI",
+"STEMI"
+],
+"a": 3,
+"e": "A rising troponin without ST elevation is NSTEMI; with a normal troponin it would be unstable angina.",
+"k": "troponin raised",
+"s": "new",
+"d": 1
+},
+{
+"q": "Three weeks after an MI a patient has fever, pleuritic chest pain, a pericardial rub and a raised ESR. The diagnosis is:",
+"o": [
+"Free wall rupture",
+"Reinfarction",
+"Pulmonary embolism",
+"Dressler's syndrome",
+"Infective endocarditis"
+],
+"a": 3,
+"e": "Dressler's syndrome is an immune pericarditis 1–8 weeks after MI, treated with aspirin or an NSAID and colchicine.",
+"k": "Dressler's syndrome",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient on clopidogrel needs a proton pump inhibitor. Which is preferred?",
+"o": [
+"Sucralfate",
+"Ranitidine",
+"Pantoprazole",
+"Esomeprazole",
+"Omeprazole"
+],
+"a": 2,
+"e": "Omeprazole reduces the effect of clopidogrel; pantoprazole is preferred.",
+"k": "pantoprazole is preferred",
+"s": "new",
+"d": 2
+},
+{
+"q": "After an anterior STEMI, an ECG shows sinus rhythm with complete heart block. The correct statement is:",
+"o": [
+"Atropine always corrects it",
+"It is usually temporary and needs no treatment",
+"It is a bad sign and needs a pacemaker",
+"It indicates reperfusion",
+"It is caused by right coronary occlusion"
+],
+"a": 2,
+"e": "AV block with anterior infarction means damage to the conducting system and needs pacing; block after inferior infarction is usually temporary.",
+"k": "AV block with an anterior infarction is a bad sign",
+"s": "new",
+"d": 3
+}
+]

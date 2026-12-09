@@ -1,0 +1,152 @@
+[
+{
+"q": "A breathless 68-year-old man has NT-proBNP of 60 pg/mL. The best conclusion is:",
+"o": [
+"Heart failure is very unlikely",
+"Echocardiography is urgent",
+"Start furosemide",
+"Heart failure is confirmed",
+"Repeat BNP in a week"
+],
+"a": 0,
+"e": "BNP has a high negative predictive value: NT-proBNP below 125 pg/mL in chronic symptoms makes heart failure very unlikely.",
+"k": "BNP has a high negative predictive value",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which drug does NOT reduce mortality in heart failure with reduced ejection fraction?",
+"o": [
+"Bisoprolol",
+"Dapagliflozin",
+"Spironolactone",
+"Digoxin",
+"Sacubitril–valsartan"
+],
+"a": 3,
+"e": "Digoxin reduces hospital admissions but does not prolong life; furosemide also relieves congestion without reducing deaths.",
+"k": "digoxin and furosemide",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient in acute pulmonary oedema has BP 150/90 mmHg and oxygen saturation 84%. Besides oxygen and IV furosemide, the best next drug is:",
+"o": [
+"IV morphine 10 mg",
+"IV dobutamine",
+"IV noradrenaline",
+"Oral bisoprolol",
+"IV GTN"
+],
+"a": 4,
+"e": "GTN reduces preload and afterload when systolic BP is over 110 mmHg; inotropes are for poor perfusion; a β-blocker is not started acutely.",
+"k": "GTN sublingual or IV infusion",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 75-year-old woman on digoxin and furosemide has nausea, confusion and yellow vision. The most likely precipitant is:",
+"o": [
+"Hypocalcaemia",
+"Hyponatraemia",
+"Hypokalaemia",
+"Hyperkalaemia",
+"Hypermagnesaemia"
+],
+"a": 2,
+"e": "Hypokalaemia from the diuretic is the most important precipitant of digoxin toxicity.",
+"k": "Hypokalaemia (the most important)",
+"s": "new",
+"d": 2
+},
+{
+"q": "A man with HFrEF on maximal ramipril, bisoprolol and spironolactone has ejection fraction 30% and QRS 160 ms with LBBB. The added treatment is:",
+"o": [
+"Ivabradine",
+"Verapamil",
+"Digoxin",
+"Amlodipine",
+"Cardiac resynchronisation therapy"
+],
+"a": 4,
+"e": "Resynchronisation is indicated with ejection fraction 35% or less and a broad QRS (150 ms or more, especially LBBB).",
+"k": "broad QRS (150 ms or more",
+"s": "new",
+"d": 3
+},
+{
+"q": "A man with HFrEF develops a dry cough on enalapril. The best change is:",
+"o": [
+"Add codeine",
+"Losartan",
+"Hydralazine alone",
+"Increase the dose",
+"Stop all treatment"
+],
+"a": 1,
+"e": "ACE-inhibitor cough is due to bradykinin; an ARB such as candesartan or losartan is used instead.",
+"k": "change to an ARB",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which is a cause of high-output heart failure?",
+"o": [
+"Hypertension",
+"Aortic stenosis",
+"Mitral stenosis",
+"Constrictive pericarditis",
+"Thiamine deficiency"
+],
+"a": 4,
+"e": "Beriberi (thiamine deficiency), anaemia, thyrotoxicosis, pregnancy, AV fistula and Paget's disease cause high-output failure.",
+"k": "beriberi (thiamine deficiency)",
+"s": "new",
+"d": 2
+},
+{
+"q": "Before starting sacubitril–valsartan, a patient's ACE inhibitor must be stopped for at least:",
+"o": [
+"24 hours",
+"7 days",
+"12 hours",
+"36 hours",
+"6 hours"
+],
+"a": 3,
+"e": "Combining them raises the risk of angioedema; the ACE inhibitor is stopped 36 hours before.",
+"k": "stop the ACE inhibitor 36 hours before",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient admitted with decompensated heart failure needs a painkiller for knee osteoarthritis. Which should be avoided?",
+"o": [
+"Ibuprofen",
+"Physiotherapy",
+"Topical capsaicin",
+"Intra-articular steroid",
+"Paracetamol"
+],
+"a": 0,
+"e": "NSAIDs retain salt and water and are a common precipitant of decompensation.",
+"k": "NSAIDs",
+"s": "new",
+"d": 1
+},
+{
+"q": "Spironolactone causes painful gynaecomastia in a man with heart failure. The best replacement is:",
+"o": [
+"Amiloride",
+"Digoxin",
+"Eplerenone",
+"Bendroflumethiazide",
+"Furosemide"
+],
+"a": 2,
+"e": "Eplerenone is a selective aldosterone antagonist that does not cause gynaecomastia.",
+"k": "eplerenone does not cause it",
+"s": "new",
+"d": 2
+}
+]

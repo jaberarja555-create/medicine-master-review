@@ -1,0 +1,27 @@
+"""Write a topic's flashcards (content/decks/<id>.json) and questions (content/qbank/<id>.json) and check them.
+cards: [(section, question, answer, level 1–3)]; qs: [(stem, [5 options], answer index, explanation, link text from the topic, level)]."""
+import json, os, re, subprocess, random
+R = os.path.join(os.path.dirname(__file__), '..', '..')
+def norm(s): return re.sub(r'\s+', ' ', s).lower().strip()
+def put(tid, cards, qs):
+    import html as H
+    raw = open(os.path.join(R, 'content', 'topics', tid + '.html')).read()
+    txt = re.sub(r'\s+([,;:.)])', r'\1', re.sub(r'\(\s+', '(', norm(H.unescape(re.sub(r'<[^>]+>', ' ', raw)))))
+    seen = set()
+    for c in cards:
+        assert len(c) == 4 and c[3] in (1, 2, 3), c
+        assert c[1] not in seen, c[1]; seen.add(c[1])
+    out = []
+    for q in qs:
+        stem, o, a, e, k, d = q
+        assert len(o) == 5 and len(set(o)) == 5 and 0 <= a < 5 and d in (1, 2, 3), stem
+        if re.sub(r'\s+([,;:.)])', r'\1', norm(k)) not in txt: print(f'  {tid}: link text not in topic: {k!r}')
+        rnd = random.Random(stem)            # options in a fixed shuffled order, so the answers are spread over A–E
+        idx = list(range(5)); rnd.shuffle(idx)
+        o2 = [o[i] for i in idx]; a2 = idx.index(a)
+        out.append({'q': stem, 'o': o2, 'a': a2, 'e': e, 'k': k, 's': 'new', 'd': d})
+    os.makedirs(os.path.join(R, 'content', 'decks'), exist_ok=True); os.makedirs(os.path.join(R, 'content', 'qbank'), exist_ok=True)
+    json.dump([list(c) for c in cards], open(os.path.join(R, 'content', 'decks', tid + '.json'), 'w'), ensure_ascii=False, indent=0)
+    json.dump(out, open(os.path.join(R, 'content', 'qbank', tid + '.json'), 'w'), ensure_ascii=False, indent=0)
+    ans = [q['a'] for q in out]
+    print(f'{tid}: {len(cards)} cards, {len(qs)} questions, answer positions {[ans.count(i) for i in range(5)]}')

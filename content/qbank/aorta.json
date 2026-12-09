@@ -1,0 +1,107 @@
+[
+{
+"q": "A 58-year-old hypertensive man has sudden tearing chest pain radiating to the back, BP 170/90 in the right arm and 135/80 in the left. The best test if he is stable is:",
+"o": [
+"CT angiography",
+"Coronary angiography",
+"Exercise ECG",
+"Chest X-ray only",
+"Abdominal ultrasound"
+],
+"a": 0,
+"e": "Suspected aortic dissection: CT angiography in a stable patient; TOE at the bedside if unstable.",
+"k": "The test of choice in a stable patient",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 72-year-old smoker with a known 4.2 cm AAA is reviewed. The correct plan is:",
+"o": [
+"Immediate open repair",
+"Yearly ultrasound surveillance and risk-factor control",
+"EVAR now",
+"No follow-up",
+"CT every month"
+],
+"a": 1,
+"e": "At 3–4.4 cm, yearly ultrasound; repair at 5.5 cm in men or growth over 1 cm a year.",
+"k": "yearly at 3–4.4 cm",
+"s": "new",
+"d": 1
+},
+{
+"q": "A dissection involving the ascending aorta should be treated by:",
+"o": [
+"Emergency surgery",
+"Thrombolysis",
+"TEVAR only for complications",
+"Medical treatment alone",
+"Observation"
+],
+"a": 0,
+"e": "Stanford type A needs emergency graft replacement; without surgery about half die within days.",
+"k": "Needs emergency surgery",
+"s": "new",
+"d": 1
+},
+{
+"q": "In acute aortic dissection, the first drug given to control BP is:",
+"o": [
+"Oral amlodipine",
+"Sublingual nifedipine",
+"IV labetalol",
+"IV nitroprusside alone",
+"IV hydralazine"
+],
+"a": 2,
+"e": "A β-blocker (labetalol or esmolol) first to slow the heart, then a vasodilator if needed; never a vasodilator alone.",
+"k": "IV labetalol (or esmolol) first",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 70-year-old man presents with \"renal colic\" on the left, hypotension and a pulsatile abdominal mass. The diagnosis is:",
+"o": [
+"Diverticulitis",
+"Ruptured abdominal aortic aneurysm",
+"Ureteric stone",
+"Pyelonephritis",
+"Acute pancreatitis"
+],
+"a": 1,
+"e": "An older man with \"first renal colic\" needs his aorta checked; rupture causes shock and a pulsatile mass.",
+"k": "mistaken for renal colic",
+"s": "new",
+"d": 1
+},
+{
+"q": "A tall young man with long fingers, upward lens dislocation and a dilated aortic root most likely has:",
+"o": [
+"Ehlers–Danlos syndrome",
+"Homocystinuria",
+"Klinefelter syndrome",
+"Turner syndrome",
+"Marfan syndrome"
+],
+"a": 4,
+"e": "Marfan syndrome (FBN1): lens dislocation usually upwards (downwards in homocystinuria).",
+"k": "usually upwards",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with chest pain has ST elevation in II, III and aVF and a new early diastolic murmur. Before thrombolysis, which must be excluded?",
+"o": [
+"Aortic dissection",
+"Pericarditis",
+"Pulmonary embolism",
+"Pneumothorax",
+"Oesophageal rupture"
+],
+"a": 0,
+"e": "Dissection can block the right coronary (inferior MI) and cause AR; thrombolysis can be fatal.",
+"k": "Thrombolysis is contraindicated",
+"s": "new",
+"d": 3
+}
+]

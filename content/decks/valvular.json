@@ -1,0 +1,272 @@
+[
+[
+"Assessment",
+"What load does a stenosis place on the heart?",
+"A pressure load on the chamber before the valve.",
+1
+],
+[
+"Assessment",
+"What does a displaced, thrusting apex indicate?",
+"Volume overload with a dilated ventricle (MR, AR).",
+2
+],
+[
+"Assessment",
+"What does a heaving, undisplaced apex indicate?",
+"Pressure overload with a thick ventricle (AS, hypertension).",
+2
+],
+[
+"Assessment",
+"Which valve lesion gives a tapping apex?",
+"Mitral stenosis (palpable loud S1).",
+1
+],
+[
+"Assessment",
+"Why are right-sided murmurs louder in inspiration?",
+"Venous return to the right heart increases.",
+2
+],
+[
+"Assessment",
+"What is the commonest valve abnormality overall?",
+"Mitral valve prolapse.",
+1
+],
+[
+"Clinical features",
+"Describe the murmur of mitral stenosis.",
+"Mid-diastolic rumble at the apex with presystolic accentuation, heard with the bell, patient on the left side.",
+1
+],
+[
+"Clinical features",
+"Describe the murmur of aortic regurgitation.",
+"Early diastolic at the left sternal edge, patient sitting forward in held expiration.",
+1
+],
+[
+"Clinical features",
+"Describe the murmur of aortic stenosis.",
+"Ejection systolic at the aortic area, radiating to the carotids.",
+1
+],
+[
+"Clinical features",
+"Which pulse is typical of aortic stenosis?",
+"Slow rising, small volume, with a narrow pulse pressure.",
+1
+],
+[
+"Clinical features",
+"Which pulse is typical of aortic regurgitation?",
+"Collapsing (water-hammer) with a wide pulse pressure.",
+1
+],
+[
+"Eponyms",
+"What is the Graham Steell murmur?",
+"Early diastolic murmur of pulmonary regurgitation from pulmonary hypertension (e.g. severe MS).",
+2
+],
+[
+"Eponyms",
+"What is the Austin Flint murmur?",
+"A mid-diastolic murmur at the apex in severe AR: the jet hits the anterior mitral cusp.",
+2
+],
+[
+"Eponyms",
+"What is Quincke's sign?",
+"Nail-bed pulsation in aortic regurgitation.",
+2
+],
+[
+"Eponyms",
+"What is Traube's sign?",
+"Pistol-shot sound over the femoral arteries in AR.",
+2
+],
+[
+"Manoeuvres",
+"What does Valsalva or standing do to the murmur of HOCM?",
+"Makes it louder (and makes the MVP click earlier).",
+2
+],
+[
+"Mitral stenosis",
+"At what valve area is mitral stenosis severe?",
+"1.5 cm² or less (normal 4–6 cm²).",
+2
+],
+[
+"Mitral stenosis",
+"What is Ortner's syndrome?",
+"Hoarseness from a large left atrium pressing on the recurrent laryngeal nerve.",
+2
+],
+[
+"Mitral stenosis",
+"Name two clinical signs of severe mitral stenosis.",
+"Opening snap closer to S2; a longer murmur; signs of pulmonary hypertension.",
+2
+],
+[
+"Mitral stenosis",
+"What is the ECG sign of left atrial enlargement?",
+"P mitrale: a broad, notched P wave.",
+1
+],
+[
+"Mitral stenosis",
+"Name three chest X-ray signs of mitral stenosis.",
+"Straight left heart border, double right heart border, splayed carina, upper lobe diversion.",
+2
+],
+[
+"Mitral stenosis",
+"Why is a β-blocker useful in mitral stenosis?",
+"A slower heart rate lengthens diastole so the ventricle fills.",
+2
+],
+[
+"Mitral stenosis",
+"When is percutaneous balloon valvotomy chosen?",
+"Symptomatic severe MS with a pliable non-calcified valve, no left atrial thrombus and no more than mild MR.",
+3
+],
+[
+"Mitral stenosis",
+"Which anticoagulant is used in AF with moderate or severe mitral stenosis?",
+"Warfarin (INR 2–3); new oral anticoagulants are not used.",
+2
+],
+[
+"Mitral regurgitation",
+"Name three causes of acute mitral regurgitation.",
+"Infective endocarditis, papillary muscle rupture after MI, chordal rupture.",
+2
+],
+[
+"Mitral regurgitation",
+"Why does acute MR cause sudden pulmonary oedema?",
+"The small, normal left atrium cannot absorb the leak.",
+3
+],
+[
+"Mitral regurgitation",
+"When is surgery advised for asymptomatic severe MR?",
+"Ejection fraction 60% or less, LV end-systolic diameter 40 mm or more, AF or pulmonary hypertension.",
+3
+],
+[
+"Mitral valve prolapse",
+"What are the auscultatory signs of mitral valve prolapse?",
+"A mid-systolic click followed by a late systolic murmur, both earlier on standing or Valsalva.",
+2
+],
+[
+"Aortic stenosis",
+"What is the commonest cause of aortic stenosis over 65?",
+"Degenerative calcification of a normal valve.",
+1
+],
+[
+"Aortic stenosis",
+"What is the commonest cause of aortic stenosis under 65?",
+"A bicuspid valve calcifying early (or rheumatic disease).",
+1
+],
+[
+"Aortic stenosis",
+"Which syndrome causes supravalvular aortic stenosis?",
+"Williams syndrome (elfin face, hypercalcaemia).",
+2
+],
+[
+"Aortic stenosis",
+"What is the symptom triad of aortic stenosis?",
+"Angina, exertional syncope, breathlessness.",
+1
+],
+[
+"Aortic stenosis",
+"Which symptom of aortic stenosis carries the worst prognosis?",
+"Breathlessness (heart failure): about 2 years survival without valve replacement.",
+2
+],
+[
+"Aortic stenosis",
+"Does a loud murmur mean severe aortic stenosis?",
+"No; a soft S2, slow-rising pulse and late-peaking murmur indicate severity.",
+2
+],
+[
+"Aortic stenosis",
+"Which echo values define severe aortic stenosis?",
+"Peak velocity 4 m/s or more, mean gradient 40 mmHg or more, valve area under 1 cm².",
+2
+],
+[
+"Aortic stenosis",
+"When is TAVI chosen over surgical valve replacement?",
+"Age 75 or more, or high surgical risk.",
+2
+],
+[
+"Aortic stenosis",
+"Why are nitrates avoided in severe aortic stenosis?",
+"The fixed valve cannot raise output, so blood pressure falls.",
+2
+],
+[
+"Aortic regurgitation",
+"Which infection is the classic cause of an ascending aortic aneurysm with AR?",
+"Syphilitic aortitis.",
+2
+],
+[
+"Aortic regurgitation",
+"When is surgery advised in asymptomatic severe AR?",
+"Ejection fraction 50% or less or end-systolic diameter over 50 mm.",
+3
+],
+[
+"Right-sided valves",
+"What is the commonest cause of tricuspid regurgitation?",
+"Functional: a dilated right ventricle from pulmonary hypertension.",
+2
+],
+[
+"Right-sided valves",
+"What JVP sign shows tricuspid regurgitation?",
+"Giant V waves (with a pulsatile liver).",
+2
+],
+[
+"Right-sided valves",
+"Why does carcinoid heart disease spare the left heart?",
+"The lungs inactivate serotonin.",
+3
+],
+[
+"Prosthetic valves",
+"What is the INR target for a mechanical mitral valve?",
+"2.5–3.5 (aortic 2–3, depending on the valve).",
+2
+],
+[
+"Prosthetic valves",
+"Which valve is preferred in a woman planning pregnancy?",
+"A bioprosthetic valve (warfarin harms the fetus).",
+2
+],
+[
+"Prosthetic valves",
+"How long does a bioprosthetic valve last?",
+"About 10–15 years.",
+1
+]
+]

@@ -1,0 +1,284 @@
+[
+[
+"Classification",
+"What ejection fraction defines heart failure with reduced ejection fraction?",
+"40% or less.",
+1
+],
+[
+"Classification",
+"What ejection fraction defines heart failure with preserved ejection fraction?",
+"50% or more, with a stiff ventricle that fills poorly.",
+1
+],
+[
+"Classification",
+"What is the ejection fraction in mildly reduced heart failure?",
+"41–49%; treated much like HFrEF.",
+1
+],
+[
+"Classification",
+"Left failure is a \"disease of symptoms\"; right failure is a disease of…?",
+"Signs: raised JVP, enlarged liver, ascites, oedema.",
+2
+],
+[
+"Causes",
+"What is the commonest cause of heart failure?",
+"Ischaemic heart disease.",
+1
+],
+[
+"Causes",
+"What is the commonest cause of right heart failure?",
+"Left heart failure.",
+1
+],
+[
+"Causes",
+"Name four causes of high-output heart failure.",
+"Severe anaemia, thyrotoxicosis, pregnancy, arteriovenous fistula, Paget's disease, beriberi.",
+2
+],
+[
+"Precipitating factors",
+"Name four drugs that can precipitate heart failure.",
+"NSAIDs, steroids, verapamil, pioglitazone.",
+2
+],
+[
+"Clinical features",
+"Name three symptoms of left heart failure.",
+"Exertional breathlessness, orthopnoea, paroxysmal nocturnal dyspnoea, frothy pink sputum.",
+1
+],
+[
+"Clinical features",
+"Which heart sound is typical of left ventricular failure?",
+"A third heart sound (S3 gallop).",
+1
+],
+[
+"Clinical features",
+"Which pulse is typical of severe left ventricular failure?",
+"Pulsus alternans.",
+2
+],
+[
+"NYHA classification",
+"What is NYHA class III?",
+"Less than ordinary activity (dressing, going to the bathroom) causes symptoms.",
+1
+],
+[
+"NYHA classification",
+"What is NYHA class IV?",
+"Symptoms at rest.",
+1
+],
+[
+"Investigations",
+"Which NT-proBNP value makes chronic heart failure very unlikely?",
+"Below 125 pg/mL (BNP below 35).",
+2
+],
+[
+"Investigations",
+"What is the NT-proBNP cut-off in acute breathlessness?",
+"300 pg/mL (BNP 100).",
+2
+],
+[
+"Investigations",
+"What is the key investigation in heart failure?",
+"Echocardiography.",
+1
+],
+[
+"Investigations",
+"Why does a normal BNP help in a breathless patient?",
+"It has a high negative predictive value: heart failure is virtually excluded, so the cause is likely in the lungs.",
+2
+],
+[
+"Investigations",
+"Name three causes of a raised BNP other than heart failure.",
+"Old age, kidney failure, atrial fibrillation, pulmonary embolism.",
+2
+],
+[
+"Chest X-ray",
+"What are the ABCDE signs of pulmonary oedema on chest X-ray?",
+"Alveolar (bat's wing) oedema, Kerley B lines, Cardiomegaly, upper lobe Diversion, pleural Effusions.",
+1
+],
+[
+"Chest X-ray",
+"What are Kerley B lines?",
+"Short horizontal lines at the lung edges: interstitial oedema.",
+2
+],
+[
+"Acute pulmonary oedema",
+"What is the first IV furosemide dose in acute pulmonary oedema?",
+"40 mg (or 1–2.5 times the usual oral dose).",
+1
+],
+[
+"Acute pulmonary oedema",
+"When is GTN given in acute pulmonary oedema?",
+"When systolic BP is over 110 mmHg.",
+2
+],
+[
+"Acute pulmonary oedema",
+"When are inotropes given in acute heart failure?",
+"Only with poor perfusion or cardiogenic shock: dobutamine, noradrenaline if BP stays low.",
+2
+],
+[
+"Acute pulmonary oedema",
+"Why is morphine not given routinely in acute pulmonary oedema?",
+"It increases the need for ventilation.",
+2
+],
+[
+"Acute pulmonary oedema",
+"Is a β-blocker started during acute pulmonary oedema?",
+"No: it is started once the patient is stable and dry, at a low dose.",
+2
+],
+[
+"Monitoring the response",
+"Which urine output shows a good diuretic response in the first 6 hours?",
+"Over 100–150 mL an hour (urine sodium over 50–70 mmol/L at 2 hours).",
+3
+],
+[
+"Monitoring the response",
+"What is done when urine output stays poor despite a loop diuretic?",
+"Double the dose, or add a thiazide or acetazolamide.",
+3
+],
+[
+"General measures",
+"What weight gain warns of fluid build-up in heart failure?",
+"Over 2 kg in 3 days.",
+2
+],
+[
+"Drug treatment",
+"Name the four drug classes that reduce deaths in HFrEF.",
+"ACE inhibitor/ARNI, β-blocker, aldosterone antagonist, SGLT2 inhibitor.",
+1
+],
+[
+"Drug treatment",
+"How long must an ACE inhibitor be stopped before sacubitril–valsartan?",
+"36 hours.",
+2
+],
+[
+"Drug treatment",
+"Which β-blockers are used in heart failure?",
+"Bisoprolol, carvedilol, metoprolol succinate, nebivolol.",
+2
+],
+[
+"Drug treatment",
+"Which two heart failure drugs do not reduce mortality?",
+"Digoxin (reduces admissions) and furosemide (relieves congestion).",
+2
+],
+[
+"Further treatment",
+"When is ivabradine added?",
+"Sinus rhythm with heart rate 70 or more despite a β-blocker.",
+2
+],
+[
+"Further treatment",
+"When is IV iron given in heart failure?",
+"Ferritin under 100 µg/L, or 100–299 with transferrin saturation under 20%.",
+3
+],
+[
+"Further treatment",
+"When is cardiac resynchronisation indicated?",
+"Ejection fraction 35% or less with QRS 150 ms or more, especially LBBB.",
+3
+],
+[
+"Further treatment",
+"When is an ICD indicated in heart failure?",
+"Ejection fraction 35% or less despite 3 months of treatment, or after ventricular arrhythmia.",
+3
+],
+[
+"Further treatment",
+"Which combination is added in black patients or when ACE inhibitors and ARBs cannot be used?",
+"Hydralazine with isosorbide dinitrate.",
+2
+],
+[
+"HFpEF",
+"Which drug reduces admissions in heart failure with preserved ejection fraction?",
+"An SGLT2 inhibitor.",
+2
+],
+[
+"Adverse effects",
+"Why do ACE inhibitors cause a dry cough?",
+"Bradykinin is not broken down; change to an ARB.",
+2
+],
+[
+"Adverse effects",
+"Which aldosterone antagonist does not cause gynaecomastia?",
+"Eplerenone.",
+2
+],
+[
+"Adverse effects",
+"Name a rare serious adverse effect of SGLT2 inhibitors.",
+"Euglycaemic ketoacidosis (stop before surgery and in acute illness).",
+2
+],
+[
+"Digoxin toxicity",
+"What is the most important precipitant of digoxin toxicity?",
+"Hypokalaemia.",
+1
+],
+[
+"Digoxin toxicity",
+"Which visual symptom suggests digoxin toxicity?",
+"Yellow-green vision (xanthopsia).",
+1
+],
+[
+"Digoxin toxicity",
+"Which arrhythmia is typical of digoxin toxicity?",
+"Atrial tachycardia with block (also ventricular ectopics, AV block).",
+2
+],
+[
+"Digoxin toxicity",
+"Does \"reverse tick\" ST depression mean digoxin toxicity?",
+"No: it shows digoxin effect.",
+2
+],
+[
+"Digoxin toxicity",
+"What is the antidote for life-threatening digoxin toxicity?",
+"Digoxin-specific antibody fragments.",
+1
+],
+[
+"Prognosis",
+"Name four poor prognostic features in heart failure.",
+"High BNP, low ejection fraction, NYHA IV, hyponatraemia, kidney impairment, anaemia, cachexia.",
+2
+]
+]

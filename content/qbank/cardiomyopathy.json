@@ -1,0 +1,122 @@
+[
+{
+"q": "A 19-year-old footballer faints during a match. His father died suddenly at 35. He has an ejection systolic murmur louder on Valsalva. The diagnosis is:",
+"o": [
+"Hypertrophic cardiomyopathy",
+"Dilated cardiomyopathy",
+"Aortic stenosis",
+"Long QT syndrome",
+"Mitral valve prolapse"
+],
+"a": 0,
+"e": "HCM is autosomal dominant; its outflow murmur gets louder with Valsalva or standing.",
+"k": "louder with Valsalva or standing",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which drug should be AVOIDED in obstructive hypertrophic cardiomyopathy?",
+"o": [
+"Disopyramide",
+"Verapamil",
+"Mavacamten",
+"Bisoprolol",
+"Glyceryl trinitrate"
+],
+"a": 4,
+"e": "Nitrates and vasodilators reduce filling and afterload, increasing the obstruction.",
+"k": "Avoid drugs that reduce filling or afterload",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 60-year-old woman has chest pain and ST elevation after her son's death. Angiography shows normal coronaries and apical ballooning. The diagnosis is:",
+"o": [
+"Prinzmetal angina",
+"Pericarditis",
+"Takotsubo cardiomyopathy",
+"Myocarditis",
+"Aortic dissection"
+],
+"a": 2,
+"e": "Takotsubo (stress) cardiomyopathy recovers within weeks.",
+"k": "Takotsubo",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman develops heart failure 2 months after delivery. Echo shows a dilated, poorly contracting left ventricle. The diagnosis is:",
+"o": [
+"Rheumatic MR",
+"Takotsubo",
+"Peripartum cardiomyopathy",
+"Restrictive cardiomyopathy",
+"HCM"
+],
+"a": 2,
+"e": "Peripartum cardiomyopathy: last month of pregnancy to 5 months after delivery; recurrence risk in later pregnancies.",
+"k": "Peripartum cardiomyopathy",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which is a cause of restrictive cardiomyopathy?",
+"o": [
+"Thiamine deficiency",
+"Amyloidosis",
+"Alcohol",
+"Coxsackie B",
+"Doxorubicin"
+],
+"a": 1,
+"e": "Amyloid, sarcoid, haemochromatosis, endomyocardial fibrosis and radiation cause restrictive cardiomyopathy; the others cause dilated.",
+"k": "Amyloidosis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 25-year-old has chest pain a week after flu, raised troponin, widespread T changes and normal coronary angiography. The best confirmatory test is:",
+"o": [
+"Repeat angiography",
+"Holter monitor",
+"Exercise test",
+"CT pulmonary angiogram",
+"Cardiac MRI"
+],
+"a": 4,
+"e": "Cardiac MRI confirms myocarditis.",
+"k": "Cardiac MRI confirms it",
+"s": "new",
+"d": 2
+},
+{
+"q": "A heavy drinker has heart failure with a dilated, globally hypokinetic left ventricle and normal coronaries. Apart from heart failure drugs, the most important step is:",
+"o": [
+"Stop alcohol",
+"Heart transplant",
+"Septal myectomy",
+"Thiamine alone",
+"Steroids"
+],
+"a": 0,
+"e": "Alcoholic cardiomyopathy may improve after stopping alcohol.",
+"k": "stop alcohol",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which echocardiographic finding is typical of hypertrophic obstructive cardiomyopathy?",
+"o": [
+"Pericardial effusion",
+"Systolic anterior motion of the mitral valve",
+"Apical ballooning",
+"Vegetation",
+"Global hypokinesia"
+],
+"a": 1,
+"e": "Asymmetrical septal hypertrophy with systolic anterior motion of the mitral valve and an outflow gradient.",
+"k": "systolic anterior motion of the mitral valve",
+"s": "new",
+"d": 2
+}
+]

@@ -1655,7 +1655,7 @@ def build():
             decks[t['id']] = {'short': t.get('short', text(t['title'])), 'cards': json.loads(f.read_text())}
 
     # Question bank: content/qbank/<topic>.json → [[topic, stem, options, answer, explanation, page, source]]
-    page_text = [re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', h))).lower() for h in html_pages]
+    page_text = [re.sub(r'\s+([,;:.)])', r'\1', re.sub(r'\(\s+', '(', re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', h))))).lower() for h in html_pages]
     pidx = {p['id']: i for i, p in enumerate(meta_pages)}
     qbank = {'topics': [], 'qs': [], 'parts': []}
     for c in book['chapters']:   # question bank screen groups the chapters by part
@@ -1670,7 +1670,7 @@ def build():
         qbank['topics'].append({'id': t['id'], 'no': t['no'], 'ch': ch['no'], 'short': t.get('short', text(t['title']))})
         for q in json.loads(f.read_text()):
             assert len(q['o']) == 5 and 0 <= q['a'] < 5, (t['id'], q['q'][:60])
-            k = re.sub(r'\s+', ' ', q.get('k', '')).lower().strip()
+            k = re.sub(r'\s+([,;:.)])', r'\1', re.sub(r'\s+', ' ', q.get('k', ''))).lower().strip()
             hit = next((i for i in pages if k and k in page_text[i]), None)
             if hit is None:  # Formula / Clue switch / Numbers moved to the Exam corner or Key numbers
                 hit = next((i for i in range(len(page_text)) if k and k in page_text[i]), None)

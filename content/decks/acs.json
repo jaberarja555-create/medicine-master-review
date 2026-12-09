@@ -1,0 +1,260 @@
+[
+[
+"Classification",
+"What is the common cause of all three acute coronary syndromes?",
+"Rupture or erosion of a coronary plaque with thrombus.",
+1
+],
+[
+"Classification",
+"What separates NSTEMI from unstable angina?",
+"The troponin: raised in NSTEMI, normal in unstable angina.",
+1
+],
+[
+"Classification",
+"What separates STEMI from NSTEMI?",
+"The ECG: ST elevation in STEMI (complete occlusion, transmural infarction).",
+1
+],
+[
+"Silent myocardial infarction",
+"In which patients is painless myocardial infarction commoner?",
+"Diabetes (autonomic neuropathy), the elderly and women, after surgery, and a transplanted heart.",
+2
+],
+[
+"Universal definition",
+"What is the universal definition of myocardial infarction?",
+"A rise and/or fall of troponin with at least one value above the 99th percentile, plus at least one sign of ischaemia.",
+2
+],
+[
+"Electrocardiography",
+"What ST elevation in V2–V3 defines STEMI in a man over 40?",
+"At least 2 mm (2.5 mm under 40 years; 1.5 mm in women); at least 1 mm in limb leads.",
+3
+],
+[
+"Electrocardiography",
+"Which leads show an inferior infarction, and which artery is usually blocked?",
+"II, III and aVF; the right coronary artery (about 85%).",
+1
+],
+[
+"Electrocardiography",
+"Which leads show an anterior infarction?",
+"V1–V4 (left anterior descending artery).",
+1
+],
+[
+"Electrocardiography",
+"Which leads show a lateral infarction?",
+"I, aVL, V5–V6 (left circumflex).",
+1
+],
+[
+"Electrocardiography",
+"How does a posterior infarction appear on the standard ECG?",
+"ST depression in V1–V3 with tall R waves; ST elevation in V7–V9.",
+2
+],
+[
+"Electrocardiography",
+"Which lead shows right ventricular infarction?",
+"V4R (ST elevation).",
+2
+],
+[
+"Electrocardiography",
+"Name three STEMI equivalents.",
+"New LBBB with ongoing pain; posterior infarction; left main occlusion (widespread ST depression with ST elevation in aVR).",
+3
+],
+[
+"Electrocardiography",
+"What does the Wellens pattern mean?",
+"Deep T inversion in V2–V3 after pain settles: critical proximal LAD stenosis; angiography soon, no exercise test.",
+3
+],
+[
+"Cardiac biomarkers",
+"What is the most sensitive and specific marker of myocardial infarction?",
+"Cardiac troponin I or T.",
+1
+],
+[
+"Cardiac biomarkers",
+"Which marker detects reinfarction, and why?",
+"CK-MB, because it returns to normal in 2–3 days while troponin stays raised for 7–14 days.",
+2
+],
+[
+"Cardiac biomarkers",
+"Which cardiac marker rises first?",
+"Myoglobin (1–2 hours), but it is not specific to the heart.",
+2
+],
+[
+"Cardiac biomarkers",
+"Name three non-ischaemic causes of a raised troponin.",
+"Myocarditis, pulmonary embolism, sepsis, kidney failure, heart failure.",
+2
+],
+[
+"Initial management",
+"What is the loading dose of aspirin in ACS?",
+"150–300 mg chewed, then 75–100 mg daily for life.",
+1
+],
+[
+"Initial management",
+"Which P2Y12 inhibitor is preferred in ACS?",
+"Ticagrelor 180 mg then 90 mg twice daily (or prasugrel before PCI); clopidogrel when these are unavailable, with lysis or high bleeding risk.",
+2
+],
+[
+"Initial management",
+"When is oxygen given in ACS?",
+"Only when the oxygen saturation is below 90%.",
+1
+],
+[
+"Initial management",
+"When are nitrates contraindicated in ACS?",
+"Systolic BP under 90 mmHg, right ventricular infarction, or a recent PDE5 inhibitor.",
+2
+],
+[
+"Initial management",
+"Why is morphine given only for severe pain in ACS?",
+"It delays the absorption of oral P2Y12 inhibitors.",
+3
+],
+[
+"Reperfusion in STEMI",
+"Within how many hours of symptom onset is reperfusion indicated in STEMI?",
+"12 hours (later if pain or instability continue).",
+1
+],
+[
+"Reperfusion in STEMI",
+"When is primary PCI chosen over fibrinolysis?",
+"When it can be done within 120 minutes of diagnosis.",
+2
+],
+[
+"Reperfusion in STEMI",
+"When is rescue PCI needed after fibrinolysis?",
+"Less than 50% ST resolution at 60–90 minutes, continuing pain or instability.",
+2
+],
+[
+"Reperfusion in STEMI",
+"What arrhythmia is a harmless sign of reperfusion?",
+"Accelerated idioventricular rhythm.",
+2
+],
+[
+"Fibrinolytic therapy",
+"Why is streptokinase not given a second time?",
+"It produces antibodies (allergy and loss of effect).",
+2
+],
+[
+"Fibrinolytic therapy",
+"Name four absolute contraindications to fibrinolysis.",
+"Any previous intracranial haemorrhage; ischaemic stroke within 6 months; GI bleeding or major trauma/surgery within a month; aortic dissection; bleeding disorder.",
+2
+],
+[
+"NSTEMI and unstable angina",
+"Which score guides the timing of angiography in NSTE-ACS?",
+"The GRACE score (high risk over 140).",
+2
+],
+[
+"NSTEMI and unstable angina",
+"When is immediate angiography (within 2 hours) needed in NSTE-ACS?",
+"Haemodynamic instability or shock, refractory pain, life-threatening arrhythmia, mechanical complication, acute heart failure.",
+3
+],
+[
+"Secondary prevention",
+"How long is dual antiplatelet therapy given after ACS (ESC 2023)?",
+"12 months (1–6 months with a high bleeding risk).",
+2
+],
+[
+"Secondary prevention",
+"What is the LDL target after ACS?",
+"Below 55 mg/dL (1.4 mmol/L), with atorvastatin 80 mg and ezetimibe if needed.",
+2
+],
+[
+"Secondary prevention",
+"Which PPI is preferred with clopidogrel?",
+"Pantoprazole; omeprazole reduces the effect of clopidogrel.",
+2
+],
+[
+"Complications",
+"What causes most early deaths after myocardial infarction?",
+"Ventricular fibrillation.",
+1
+],
+[
+"Complications",
+"A new pansystolic murmur at the apex with acute pulmonary oedema 2–7 days after MI suggests…?",
+"Papillary muscle rupture (acute mitral regurgitation).",
+2
+],
+[
+"Complications",
+"A new pansystolic murmur at the left sternal edge with a thrill 3–5 days after MI suggests…?",
+"Ventricular septal rupture.",
+2
+],
+[
+"Complications",
+"What is Dressler's syndrome?",
+"An immune pericarditis 1–8 weeks after MI: fever, pleuritic pain, effusions, raised ESR.",
+2
+],
+[
+"Complications",
+"Persistent ST elevation 6 weeks after MI suggests…?",
+"Left ventricular aneurysm.",
+2
+],
+[
+"Complications",
+"Which anti-inflammatory is used for early post-infarction pericarditis?",
+"Aspirin; other NSAIDs and steroids delay scar healing.",
+3
+],
+[
+"Killip classification",
+"What is Killip class IV?",
+"Cardiogenic shock (30-day mortality about 81%).",
+1
+],
+[
+"Right ventricular infarction",
+"What is the triad of right ventricular infarction?",
+"Hypotension, raised JVP and clear lungs.",
+2
+],
+[
+"Right ventricular infarction",
+"How is hypotension in right ventricular infarction treated?",
+"IV fluids; avoid nitrates, diuretics and large doses of morphine.",
+2
+],
+[
+"Right ventricular infarction",
+"Why does inferior infarction cause bradycardia and heart block?",
+"The right coronary artery supplies the AV node (about 90%) and SA node (about 60%).",
+2
+]
+]

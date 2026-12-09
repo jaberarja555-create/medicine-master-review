@@ -1,0 +1,152 @@
+[
+{
+"q": "A 28-year-old woman has a malar flush, irregularly irregular pulse, tapping apex and a mid-diastolic rumble at the apex. The most likely lesion is:",
+"o": [
+"Tricuspid stenosis",
+"Aortic regurgitation",
+"Mitral stenosis",
+"Mitral regurgitation",
+"Mitral valve prolapse"
+],
+"a": 2,
+"e": "Malar flush, AF, tapping apex (loud S1) and an apical mid-diastolic rumble are the picture of rheumatic mitral stenosis.",
+"k": "Mid-diastolic rumble at the apex",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 72-year-old man has exertional syncope, a slow-rising pulse and an ejection systolic murmur radiating to the carotids. The most likely cause is:",
+"o": [
+"Degenerative calcific aortic stenosis",
+"Rheumatic aortic stenosis",
+"Williams syndrome",
+"Bicuspid aortic valve",
+"HOCM"
+],
+"a": 0,
+"e": "Over 65, aortic stenosis is usually degenerative calcification of a normal valve.",
+"k": "degenerative calcification of a normal valve",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which sign indicates severe aortic stenosis?",
+"o": [
+"A loud murmur",
+"A collapsing pulse",
+"A loud S2",
+"A soft or absent S2",
+"A wide pulse pressure"
+],
+"a": 3,
+"e": "A soft S2, slow-rising pulse, narrow pulse pressure and late-peaking murmur indicate severity; loudness does not.",
+"k": "The loudness of the murmur does not measure severity",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with AF and moderate rheumatic mitral stenosis needs anticoagulation. The drug of choice is:",
+"o": [
+"Aspirin",
+"Warfarin",
+"Apixaban",
+"Rivaroxaban",
+"Dabigatran"
+],
+"a": 1,
+"e": "New oral anticoagulants are not used in AF with moderate or severe mitral stenosis or a mechanical valve.",
+"k": "warfarin is required",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with severe aortic regurgitation has a mid-diastolic murmur at the apex. This is:",
+"o": [
+"Carey Coombs murmur",
+"Duroziez's sign",
+"Graham Steell murmur",
+"Opening snap",
+"Austin Flint murmur"
+],
+"a": 4,
+"e": "In severe AR the regurgitant jet hits the anterior mitral cusp, producing the Austin Flint murmur.",
+"k": "Austin Flint",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 30-year-old woman has symptomatic severe mitral stenosis with a pliable, non-calcified valve, mild MR and no atrial thrombus. The best treatment is:",
+"o": [
+"Medical treatment only",
+"Mitral valve replacement",
+"Open commissurotomy",
+"TAVI",
+"Percutaneous balloon valvotomy"
+],
+"a": 4,
+"e": "Balloon valvotomy is the first choice when the valve is pliable, not calcified, with no left atrial thrombus and no more than mild MR.",
+"k": "Percutaneous balloon valvotomy",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which manoeuvre makes the murmur of hypertrophic obstructive cardiomyopathy louder?",
+"o": [
+"Handgrip",
+"Leg raising",
+"Valsalva",
+"Squatting",
+"Expiration"
+],
+"a": 2,
+"e": "Valsalva or standing reduces venous return and increases outflow obstruction, so the HOCM murmur becomes louder.",
+"k": "Louder HOCM murmur",
+"s": "new",
+"d": 2
+},
+{
+"q": "A man with liver metastases from a carcinoid tumour develops a pansystolic murmur louder in inspiration. The lesion is:",
+"o": [
+"Mitral stenosis",
+"Tricuspid regurgitation",
+"Ventricular septal defect",
+"Mitral regurgitation",
+"Aortic stenosis"
+],
+"a": 1,
+"e": "Carcinoid heart disease affects the right-sided valves (TR and PS); the lungs inactivate serotonin.",
+"k": "Carcinoid heart disease",
+"s": "new",
+"d": 2
+},
+{
+"q": "In severe aortic stenosis, which symptom carries the shortest survival without valve replacement?",
+"o": [
+"Angina",
+"Syncope",
+"Breathlessness",
+"Fatigue",
+"Palpitations"
+],
+"a": 2,
+"e": "Survival is about 5 years after angina, 3 after syncope and 2 after heart failure.",
+"k": "breathlessness is the most serious symptom",
+"s": "new",
+"d": 2
+},
+{
+"q": "Sudden pulmonary oedema and shock 5 days after an inferior MI with a new apical pansystolic murmur. The cause is:",
+"o": [
+"Papillary muscle rupture",
+"Rheumatic MR",
+"Aortic dissection",
+"Mitral valve prolapse",
+"Functional MR"
+],
+"a": 0,
+"e": "Acute MR from papillary muscle rupture causes sudden pulmonary oedema because the small atrium cannot absorb the leak.",
+"k": "papillary muscle rupture after infarction",
+"s": "new",
+"d": 2
+}
+]

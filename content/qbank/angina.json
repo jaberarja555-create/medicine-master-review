@@ -1,0 +1,137 @@
+[
+{
+"q": "A 58-year-old man has central chest tightness on climbing stairs that settles with rest in 3 minutes. His resting ECG is normal. According to NICE, the first investigation is:",
+"o": [
+"Invasive coronary angiography",
+"Chest X-ray",
+"CT coronary angiography",
+"Serum troponin",
+"Exercise ECG"
+],
+"a": 2,
+"e": "CT coronary angiography is the first-line test when angina is suspected. An exercise ECG gives only a probability; invasive angiography is kept for inconclusive or high-risk results.",
+"k": "The first-line test when angina is suspected",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which drug combination should be avoided in stable angina?",
+"o": [
+"Verapamil and bisoprolol",
+"Bisoprolol and isosorbide mononitrate",
+"Bisoprolol and amlodipine",
+"Aspirin and atorvastatin",
+"Amlodipine and atorvastatin"
+],
+"a": 0,
+"e": "Verapamil with a β-blocker can cause heart block and heart failure. A β-blocker is combined with a dihydropyridine such as amlodipine.",
+"k": "Verapamil with a β-blocker can cause heart block",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 35-year-old woman who smokes wakes at 3 am with chest pain. An ECG during the pain shows ST elevation that resolves within minutes. Which drug should be avoided?",
+"o": [
+"Amlodipine",
+"Diltiazem",
+"Propranolol",
+"Isosorbide mononitrate",
+"Sublingual GTN"
+],
+"a": 2,
+"e": "This is vasospastic (Prinzmetal) angina. β-blockers leave α-receptors unopposed and worsen the spasm; calcium-channel blockers and nitrates are the treatment.",
+"k": "β-blockers must be avoided in vasospastic angina",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient takes isosorbide mononitrate twice daily and finds it less effective. The best advice is:",
+"o": [
+"Add sildenafil",
+"Switch to a nitrate patch worn all day",
+"Take it at 8 am and 2 pm",
+"Stop aspirin",
+"Double the dose"
+],
+"a": 2,
+"e": "Continuous nitrate use causes tolerance. A nitrate-free gap of 8–12 hours is kept by taking the doses at 8 am and 2 pm.",
+"k": "isosorbide mononitrate is taken at 8 am and 2 pm",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 62-year-old diabetic man has three-vessel coronary disease and an ejection fraction of 35%. The preferred revascularisation is:",
+"o": [
+"Thrombolysis",
+"PCI with drug-eluting stents",
+"Medical treatment only",
+"PCI with bare-metal stents",
+"CABG"
+],
+"a": 4,
+"e": "CABG is preferred for left main and three-vessel disease, especially with diabetes or a reduced ejection fraction.",
+"k": "three-vessel disease, especially with diabetes",
+"s": "new",
+"d": 2
+},
+{
+"q": "Two weeks after PCI with a drug-eluting stent, a patient stops clopidogrel and develops chest pain with ST elevation. The most likely cause is:",
+"o": [
+"Coronary spasm",
+"Pericarditis",
+"Aortic dissection",
+"Stent thrombosis",
+"In-stent restenosis"
+],
+"a": 3,
+"e": "Stent thrombosis occurs mostly in the first month, and its commonest cause is stopping antiplatelet drugs early. Restenosis presents later (3–12 months) as returning angina.",
+"k": "Stent thrombosis (mostly in the first month",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which treatment improves survival in stable angina?",
+"o": [
+"Sublingual GTN",
+"Ranolazine",
+"Aspirin and a statin",
+"PCI",
+"Ivabradine"
+],
+"a": 2,
+"e": "In stable angina aspirin and a statin reduce infarction and death; PCI and anti-anginal drugs relieve symptoms only.",
+"k": "medicines (aspirin, statin) reduce deaths",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 50-year-old woman has exertional angina and a positive stress test, but her coronary angiogram is normal. The most likely diagnosis is:",
+"o": [
+"Vasospastic angina",
+"Unstable angina",
+"Aortic stenosis",
+"Oesophageal spasm",
+"Microvascular angina"
+],
+"a": 4,
+"e": "Microvascular angina (syndrome X) is exertional angina from small-vessel disease with a positive stress test and normal coronary arteries.",
+"k": "Positive stress test with normal coronary angiogram",
+"s": "new",
+"d": 2
+},
+{
+"q": "Chest pain is LEAST likely to be angina when it:",
+"o": [
+"Is reproduced by pressing the chest wall",
+"Comes on after a heavy meal",
+"Spreads to the jaw",
+"Comes on with emotion",
+"Is relieved by GTN"
+],
+"a": 0,
+"e": "Pain reproduced by pressing the chest wall, pointed to with one finger, or changing with posture or breathing is unlikely to be angina.",
+"k": "reproduced by pressing the chest wall",
+"s": "new",
+"d": 1
+}
+]

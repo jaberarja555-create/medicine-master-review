@@ -1,0 +1,137 @@
+[
+{
+"q": "A 45-year-old man of Sudanese (Black African) origin has confirmed stage 2 hypertension and no diabetes. The first drug (NICE) is:",
+"o": [
+"Doxazosin",
+"Indapamide",
+"Ramipril",
+"Amlodipine",
+"Bisoprolol"
+],
+"a": 3,
+"e": "Patients of Black African origin start with a calcium-channel blocker at any age.",
+"k": "Black African or Caribbean origin: a calcium-channel blocker",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 30-year-old woman with hypertension has potassium 2.9 mmol/L and is not on diuretics. The most useful test is:",
+"o": [
+"Dexamethasone suppression test",
+"Urinary catecholamines",
+"Renal ultrasound",
+"TSH",
+"Aldosterone–renin ratio"
+],
+"a": 4,
+"e": "Hypertension with hypokalaemia suggests primary aldosteronism; measure the aldosterone–renin ratio.",
+"k": "aldosterone–renin ratio",
+"s": "new",
+"d": 2
+},
+{
+"q": "An 18-year-old has BP 170/100 in both arms and weak, delayed femoral pulses. The diagnosis is:",
+"o": [
+"Phaeochromocytoma",
+"Renal artery stenosis",
+"Coarctation of the aorta",
+"Takayasu arteritis",
+"Conn's syndrome"
+],
+"a": 2,
+"e": "Hypertension in the arms with radio-femoral delay is coarctation; rib notching on X-ray.",
+"k": "radio-femoral delay",
+"s": "new",
+"d": 1
+},
+{
+"q": "Fundoscopy shows flame haemorrhages, cotton-wool spots and papilloedema in a man with BP 230/140. This is:",
+"o": [
+"Grade 4 retinopathy",
+"Grade 1 retinopathy",
+"Grade 2 retinopathy",
+"Diabetic retinopathy",
+"Grade 3 retinopathy"
+],
+"a": 0,
+"e": "Papilloedema makes it grade 4: malignant hypertension, a hypertensive emergency.",
+"k": "Grade 3 with papilloedema",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with BP 220/130 and confusion is admitted. In the first hour mean arterial pressure should be lowered by:",
+"o": [
+"Not at all",
+"Under 120 systolic",
+"To normal immediately",
+"No more than 25%",
+"50%"
+],
+"a": 3,
+"e": "Lower MAP by no more than 25% in the first hour, then to about 160/100 over 2–6 hours; rapid falls cause ischaemia.",
+"k": "no more than 25% in the first hour",
+"s": "new",
+"d": 2
+},
+{
+"q": "A hypertensive man with gout needs a drug change. Which should be stopped?",
+"o": [
+"Amlodipine",
+"Bendroflumethiazide",
+"Doxazosin",
+"Ramipril",
+"Losartan"
+],
+"a": 1,
+"e": "Thiazides raise uric acid; losartan lowers it.",
+"k": "Avoid thiazides (raise uric acid)",
+"s": "new",
+"d": 1
+},
+{
+"q": "Resistant hypertension on ACE inhibitor, amlodipine and indapamide, with potassium 4.0 mmol/L and good adherence confirmed. The next drug is:",
+"o": [
+"Bisoprolol",
+"Spironolactone",
+"Furosemide",
+"Doxazosin",
+"Hydralazine"
+],
+"a": 1,
+"e": "Step 4 with potassium 4.5 mmol/L or less: spironolactone; above 4.5: α- or β-blocker.",
+"k": "Potassium 4.5 mmol/L or less: spironolactone",
+"s": "new",
+"d": 2
+},
+{
+"q": "Creatinine rises by 60% after ramipril is started in a 70-year-old smoker with a renal bruit. The likely cause is:",
+"o": [
+"Polycystic kidneys",
+"Dehydration",
+"Analgesic nephropathy",
+"Glomerulonephritis",
+"Bilateral renal artery stenosis"
+],
+"a": 4,
+"e": "Kidney function worsens on ACE inhibitors in bilateral renal artery stenosis; atherosclerosis in older patients.",
+"k": "kidney function worsens on ACE inhibitors",
+"s": "new",
+"d": 2
+},
+{
+"q": "A pregnant woman at 24 weeks has BP 160/105. Which drug must NOT be used?",
+"o": [
+"Hydralazine",
+"Labetalol",
+"Methyldopa",
+"Lisinopril",
+"Nifedipine"
+],
+"a": 3,
+"e": "ACE inhibitors and ARBs damage the fetal kidney.",
+"k": "never ACE inhibitors or ARBs",
+"s": "new",
+"d": 1
+}
+]

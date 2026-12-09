@@ -1,0 +1,266 @@
+[
+[
+"Rhythm strip",
+"How is heart rate counted from a regular ECG?",
+"300 ÷ large squares between two R waves (or 1500 ÷ small squares).",
+1
+],
+[
+"Rhythm strip",
+"How is heart rate counted from an irregular rhythm?",
+"R waves in 30 large squares (6 seconds) × 10.",
+1
+],
+[
+"Rhythm strip",
+"What is the normal PR interval?",
+"0.12–0.20 s (3–5 small squares).",
+1
+],
+[
+"Rhythm strip",
+"What QRS width means a broad complex?",
+"0.12 s or more (3 small squares).",
+1
+],
+[
+"Rhythm strip",
+"How is left axis deviation recognised?",
+"Lead I positive, lead II negative.",
+2
+],
+[
+"Adverse features",
+"What are the four adverse features of an arrhythmia?",
+"Shock, syncope, myocardial ischaemia, heart failure.",
+1
+],
+[
+"Adverse features",
+"Why is cardioversion synchronised to the R wave?",
+"A shock on the T wave could start ventricular fibrillation.",
+2
+],
+[
+"Narrow-complex tachycardias",
+"What are the ECG features of atrial fibrillation?",
+"Irregularly irregular rhythm, no P waves, fibrillation waves.",
+1
+],
+[
+"Narrow-complex tachycardias",
+"What is a pulse deficit?",
+"The apex rate is faster than the radial rate (AF).",
+2
+],
+[
+"Narrow-complex tachycardias",
+"Why is the ventricular rate 150 in atrial flutter?",
+"Flutter waves at about 300 a minute with 2:1 block.",
+2
+],
+[
+"Narrow-complex tachycardias",
+"What are the resting ECG features of WPW syndrome?",
+"Short PR and a delta wave.",
+1
+],
+[
+"Supraventricular tachycardia",
+"What is the first treatment of stable SVT?",
+"Vagal manoeuvres (modified Valsalva, carotid sinus massage).",
+1
+],
+[
+"Supraventricular tachycardia",
+"What are the doses of adenosine in SVT?",
+"6 mg rapid IV bolus, then 12 mg, then 18 mg.",
+1
+],
+[
+"Supraventricular tachycardia",
+"In which patients is adenosine avoided?",
+"Asthma (bronchospasm).",
+1
+],
+[
+"Supraventricular tachycardia",
+"Which drug must not be combined with IV verapamil?",
+"A β-blocker.",
+2
+],
+[
+"Atrial fibrillation",
+"What is the commonest cause of atrial fibrillation?",
+"Hypertension.",
+1
+],
+[
+"Atrial fibrillation",
+"What is persistent AF?",
+"AF lasting over 7 days or needing cardioversion to stop.",
+2
+],
+[
+"Atrial fibrillation",
+"What are the 2-point items of CHA₂DS₂-VASc?",
+"Age 75 or more, and previous stroke, TIA or embolism.",
+1
+],
+[
+"Atrial fibrillation",
+"At what CHA₂DS₂-VASc score (without sex) is anticoagulation given?",
+"2 or more; advised at 1 (ESC 2024).",
+2
+],
+[
+"Atrial fibrillation",
+"Why are DOACs preferred to warfarin in AF?",
+"Fewer intracranial bleeds and no INR checks.",
+2
+],
+[
+"Atrial fibrillation",
+"When is warfarin required instead of a DOAC in AF?",
+"Moderate or severe mitral stenosis, or a mechanical valve.",
+2
+],
+[
+"Atrial fibrillation",
+"Does aspirin prevent stroke in AF?",
+"No; the choice is an anticoagulant or nothing.",
+2
+],
+[
+"Atrial fibrillation",
+"What is the target resting rate in rate control?",
+"Under 110 beats a minute.",
+2
+],
+[
+"Atrial fibrillation",
+"Which rhythm drug is used in AF with structural heart disease?",
+"Amiodarone (flecainide only with a structurally normal heart).",
+2
+],
+[
+"Atrial fibrillation",
+"How long is anticoagulation given before elective cardioversion of AF of unknown duration?",
+"3 weeks (or exclude a thrombus with TOE), and at least 4 weeks after.",
+2
+],
+[
+"Atrial fibrillation",
+"Which drugs are dangerous in AF with WPW and a broad irregular QRS?",
+"AV-node blockers: adenosine, verapamil, digoxin.",
+3
+],
+[
+"Ventricular tachycardia",
+"How is a regular broad-complex tachycardia treated until proven otherwise?",
+"As ventricular tachycardia.",
+1
+],
+[
+"Ventricular tachycardia",
+"What is the amiodarone dose for stable VT?",
+"300 mg IV over 20–60 minutes, then 900 mg over 24 hours.",
+2
+],
+[
+"Ventricular tachycardia",
+"When is an ICD indicated?",
+"After VT or VF without a reversible cause, or with ejection fraction 35% or less.",
+2
+],
+[
+"Torsades de pointes",
+"What is the treatment of torsades de pointes?",
+"IV magnesium sulphate 2 g, correct potassium, stop QT-prolonging drugs.",
+1
+],
+[
+"Torsades de pointes",
+"Name three electrolyte causes of a long QT.",
+"Low potassium, low magnesium, low calcium.",
+1
+],
+[
+"Torsades de pointes",
+"Which congenital long QT syndrome has deafness?",
+"Jervell–Lange-Nielsen syndrome.",
+2
+],
+[
+"Torsades de pointes",
+"Name four drug groups that prolong QT.",
+"Anti-arrhythmics, macrolides and quinolones, antipsychotics, tricyclics, antiemetics.",
+2
+],
+[
+"Cardiac arrest",
+"When are adrenaline and amiodarone given in shockable arrest?",
+"After the third shock: adrenaline 1 mg and amiodarone 300 mg.",
+1
+],
+[
+"Cardiac arrest",
+"When is adrenaline given in non-shockable arrest?",
+"As soon as possible, then every 3–5 minutes.",
+1
+],
+[
+"Cardiac arrest",
+"What are the 4 Hs?",
+"Hypoxia, hypovolaemia, hypo/hyperkalaemia, hypothermia.",
+1
+],
+[
+"Cardiac arrest",
+"What are the 4 Ts?",
+"Thrombosis, tension pneumothorax, tamponade, toxins.",
+1
+],
+[
+"Heart block",
+"What is Mobitz I (Wenckebach) block?",
+"Progressive PR lengthening until a P wave is not conducted; usually benign.",
+1
+],
+[
+"Heart block",
+"What is Mobitz II block, and why does it matter?",
+"Sudden dropped beats with a constant PR; it can progress to complete block, so it needs a pacemaker.",
+2
+],
+[
+"Heart block",
+"Which JVP sign occurs in complete heart block?",
+"Cannon a waves (with variable S1).",
+2
+],
+[
+"Bradycardia",
+"What is the atropine dose for symptomatic bradycardia?",
+"500 µg IV, repeated up to 3 mg.",
+1
+],
+[
+"Bradycardia",
+"When is pacing needed for bradycardia?",
+"Risk of asystole: Mobitz II, complete block with broad QRS, pause over 3 s, recent asystole.",
+2
+],
+[
+"Amiodarone",
+"Name four adverse effects of amiodarone.",
+"Thyroid dysfunction, pulmonary fibrosis, hepatitis, photosensitivity and slate-grey skin, corneal deposits, neuropathy.",
+1
+],
+[
+"Amiodarone",
+"Which drug levels does amiodarone raise?",
+"Warfarin and digoxin.",
+2
+]
+]
