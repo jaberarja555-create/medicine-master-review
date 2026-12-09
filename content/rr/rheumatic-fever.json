@@ -1,0 +1,32 @@
+{
+ "lead": "Acute rheumatic fever is an <b>immune reaction to a group A streptococcal sore throat</b> that inflames the heart, joints, skin and brain; repeated attacks leave rheumatic heart disease.",
+ "f": [
+  [
+   "Clinical features",
+   "Fever 2–4 weeks after a sore throat · <b>Migratory polyarthritis</b> of large joints, responding dramatically to aspirin · Carditis: new murmur (mitral regurgitation; Carey Coombs mid-diastolic murmur), pericarditis, heart failure"
+  ],
+  [
+   "Diagnosis: revised Jones criteria",
+   "Evidence of preceding streptococcal infection (raised ASO titre, positive throat culture) plus <b>2 major</b>, or <b>1 major and 2 minor</b> criteria · Major: <b>carditis</b> (including subclinical on echo), <b>arthritis</b>, <b>chorea</b>, <b>erythema marginatum</b>, <b>subcutaneous nodules</b> · Minor: fever, arthralgia, raised ESR or CRP, prolonged PR interval",
+   {
+    "tr": [
+     "Arthralgia is not counted as minor when arthritis is major; a long PR is not minor when carditis is major",
+     "Chorea alone is enough for the diagnosis, even with a normal ASO titre"
+    ]
+   }
+  ],
+  [
+   "Management",
+   "Eradicate streptococci: <b>benzathine penicillin</b> 1.2 million units IM once (or oral penicillin for 10 days) · Arthritis: <b>aspirin</b> or naproxen; carditis with heart failure: prednisolone, diuretics · Chorea: haloperidol or valproate",
+   {
+    "tr": [
+     "Bed rest until the ESR settles is local practice for active carditis"
+    ]
+   }
+  ],
+  [
+   "Secondary prophylaxis",
+   "<b>Benzathine penicillin 1.2 million units IM every 4 weeks</b> · Without carditis: 5 years or until 21 years old, whichever is longer · Carditis without residual valve disease: 10 years or until 21 · <b>Residual valve disease</b>: 10 years or until 40 years old, sometimes for life"
+  ]
+ ]
+}

@@ -2,7 +2,7 @@
  "lead": "Hypertension is <b>persistently raised arterial blood pressure</b>, usually without symptoms; it is the leading modifiable cause of stroke, heart failure, ischaemic heart disease and kidney failure.",
  "f": [
   [
-   "Measurement and diagnosis",
+   "Definition and diagnosis",
    "Clinic BP <b>140/90 mmHg or more</b> → confirm with <b>ambulatory (ABPM) or home monitoring</b> (135/85 or more) · Stage 1: clinic 140/90–159/99 · Stage 2: 160/100–179/119 · Severe: systolic 180 or diastolic 120 or more · White-coat hypertension: high in clinic, normal at home",
    {
     "tr": [
@@ -21,11 +21,11 @@
    }
   ],
   [
-   "Assessment of organ damage and risk",
+   "Investigations and target-organ damage",
    "Urine for protein (albumin–creatinine ratio) and blood, kidney function and electrolytes, glucose or HbA1c, lipids, <b>ECG</b> (left ventricular hypertrophy), <b>fundoscopy</b> · Cardiovascular risk (QRISK3 or WHO charts)"
   ],
   [
-   "Who to treat and targets",
+   "Indications for treatment and targets",
    "Treat stage 2 at any age; stage 1 under 80 years with organ damage, diabetes, kidney or cardiovascular disease, or a 10-year risk of <b>10% or more</b> · Targets (clinic): under <b>140/90</b> below 80 years; under 150/90 at 80 or older; ESC aims for 120–129 systolic if tolerated",
    {
     "tr": [
@@ -34,7 +34,7 @@
    }
   ],
   [
-   "Drug treatment steps (NICE)",
+   "Drug treatment (NICE)",
    "Step 1: <b>ACE inhibitor or ARB</b> under 55 years (non-Black, or with diabetes); <b>calcium-channel blocker</b> at 55 or older, or of African or Caribbean origin · Step 2: ACE inhibitor or ARB + CCB (or thiazide-like diuretic) · Step 3: ACE inhibitor or ARB + CCB + <b>thiazide-like diuretic</b> (indapamide) · Step 4 (resistant): <b>spironolactone</b> if potassium is 4.5 mmol/L or less; otherwise α- or β-blocker",
    {
     "tr": [
@@ -43,11 +43,11 @@
    }
   ],
   [
-   "Choosing a drug for associated conditions",
+   "Choice of drug in associated conditions",
    "Diabetes or proteinuric kidney disease: <b>ACE inhibitor or ARB</b> · Heart failure or after MI: ACE inhibitor and β-blocker · Pregnancy: <b>labetalol</b>, nifedipine, methyldopa; never ACE inhibitors or ARBs · Benign prostatic hyperplasia: α-blocker · Gout: avoid thiazides; losartan lowers urate"
   ],
   [
-   "Side effects of antihypertensives",
+   "Adverse effects of antihypertensive drugs",
    "ACE inhibitor: dry <b>cough</b>, angio-oedema, hyperkalaemia, rise in creatinine (renal artery stenosis) · CCB: <b>ankle oedema</b>, flushing, headache; verapamil constipation · Thiazide: <b>hypokalaemia</b>, hyponatraemia, hyperuricaemia (gout), hyperglycaemia · β-blocker: bronchospasm, fatigue, cold peripheries, hides hypoglycaemia"
   ],
   [
@@ -60,7 +60,7 @@
    }
   ],
   [
-   "Monitoring the response",
+   "Monitoring the response to treatment",
    "Review monthly until at target, then every 6–12 months; kidney function and potassium 1–2 weeks after starting an ACE inhibitor or diuretic · Rise in creatinine over 30% after an ACE inhibitor: stop it and look for renal artery stenosis · Resistant hypertension: check adherence and technique, then secondary causes"
   ]
  ]

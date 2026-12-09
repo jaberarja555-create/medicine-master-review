@@ -2,15 +2,15 @@
  "lead": "Infective endocarditis is <b>infection of the endocardium, usually a heart valve</b>, with vegetations of platelets, fibrin and organisms; it causes fever, a changing murmur and emboli.",
  "f": [
   [
-   "Acute and subacute endocarditis",
+   "Classification",
    "<b>Acute</b>: virulent organisms (<b>Staphylococcus aureus</b>) on normal valves; days; valve destruction · <b>Subacute</b>: less virulent organisms (viridans streptococci) on damaged valves; weeks to months"
   ],
   [
-   "Risk factors",
+   "Predisposing factors",
    "Rheumatic and other valve disease, <b>prosthetic valves</b>, previous endocarditis, congenital heart disease, <b>IV drug use</b>, indwelling lines, haemodialysis, poor dental hygiene"
   ],
   [
-   "Organisms",
+   "Microbiology",
    "<b>S. aureus</b>: commonest overall, acute, IV drug users (tricuspid valve) · <b>Viridans streptococci</b>: subacute, after dental procedures · Coagulase-negative staphylococci: <b>early prosthetic valve</b> endocarditis (within 1 year) · Enterococci: after urinary or bowel procedures",
    {
     "sc": [
@@ -35,7 +35,7 @@
    "<b>Three sets of blood cultures</b> from separate sites before antibiotics · <b>Echocardiography</b>: transthoracic first; <b>transoesophageal</b> for prosthetic valves, abscess or a negative transthoracic study with high suspicion · Raised ESR and CRP, normocytic anaemia, microscopic haematuria"
   ],
   [
-   "Duke criteria",
+   "Diagnosis: modified Duke criteria",
    "Major: <b>typical organisms in two separate blood cultures</b>; <b>evidence of endocardial involvement</b> on echo (vegetation, abscess, new regurgitation) · Minor: predisposition, fever 38 °C or more, vascular phenomena, immunological phenomena, blood cultures not meeting the major criterion · Definite: <b>2 major</b>, or <b>1 major and 3 minor</b>, or <b>5 minor</b>",
    {
     "tr": [
@@ -57,7 +57,7 @@
    }
   ],
   [
-   "Monitoring the response",
+   "Monitoring the response to treatment",
    "Fever settles within <b>5–7 days</b>; CRP falls; repeat blood cultures become negative · Persistent fever: abscess, resistant organism, drug fever or emboli: repeat echo and cultures"
   ],
   [
@@ -65,7 +65,7 @@
    "<b>Heart failure</b> from valve destruction (commonest indication) · Uncontrolled infection: <b>abscess</b>, persistent positive cultures, fungal or resistant organisms · Prevention of emboli: large vegetation (over 10 mm) with embolism"
   ],
   [
-   "Prevention",
+   "Prophylaxis",
    "Antibiotic prophylaxis only for <b>high-risk patients</b> (prosthetic valve, previous endocarditis, some congenital disease) before dental procedures that manipulate the gums (ESC) · Not given for gastroscopy, colonoscopy or urinary procedures; good dental hygiene for all",
    {
     "tr": [

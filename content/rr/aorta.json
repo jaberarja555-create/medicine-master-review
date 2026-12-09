@@ -2,15 +2,15 @@
  "lead": "Diseases of the aorta are <b>aneurysms</b> (a permanent dilatation of 1.5 times the normal diameter) and <b>aortic dissection</b> (a tear in the intima with blood splitting the wall); both can rupture and kill quickly.",
  "f": [
   [
-   "Abdominal and thoracic aneurysms",
+   "Aortic aneurysm: types and clinical features",
    "<b>AAA</b>: infrarenal aorta <b>3 cm or more</b>; risk factors: smoking, male sex, age, hypertension, family history · Usually found by chance: pulsatile, expansile mass above the umbilicus · Thoracic aneurysms: atheroma, Marfan syndrome, syphilis"
   ],
   [
-   "Management of AAA",
+   "Management of abdominal aortic aneurysm",
    "Surveillance: 3.0–4.4 cm yearly ultrasound; 4.5–5.4 cm every 3 months · Repair (open or <b>EVAR</b>): diameter <b>5.5 cm or more</b>, growth over 1 cm a year, or symptoms (tenderness, pain) · Stop smoking, control BP, statin and aspirin"
   ],
   [
-   "Ruptured aneurysm",
+   "Ruptured abdominal aortic aneurysm",
    "Sudden <b>abdominal or back pain</b>, collapse and a pulsatile mass · Can mimic renal colic in an older man",
    {
     "sc": [
@@ -23,7 +23,7 @@
    "Causes: <b>hypertension</b> (commonest), Marfan and Ehlers–Danlos syndromes, bicuspid aortic valve, pregnancy, cocaine, trauma · <b>Stanford A</b>: involves the ascending aorta (surgery); <b>Stanford B</b>: descending aorta only (medical treatment)"
   ],
   [
-   "Clinical features",
+   "Aortic dissection: clinical features",
    "Sudden <b>tearing chest pain radiating to the back</b> · <b>Unequal arm pulses or BP</b> (difference over 20 mmHg), new <b>aortic regurgitation</b> murmur, stroke, paraplegia, inferior STEMI (right coronary involved), tamponade",
    {
     "tr": [
@@ -32,7 +32,7 @@
    }
   ],
   [
-   "Investigations and treatment",
+   "Aortic dissection: investigations and management",
    "<b>CT angiography</b> (stable); <b>transoesophageal echo</b> if unstable; chest X-ray: wide mediastinum · IV <b>labetalol</b> or esmolol: heart rate under 60/min and systolic BP <b>100–120 mmHg</b>; analgesia · Type A: <b>emergency surgery</b>; type B: medical, with endovascular stenting for complications (malperfusion, rupture)"
   ],
   [

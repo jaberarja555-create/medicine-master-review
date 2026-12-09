@@ -1414,8 +1414,8 @@ TM.gl.forEach(function(r,i){r[0].forEach(function(f){TGL[gnorm(f)]=i;var k=knorm
 function alts(keys,fn){return keys.sort(function(a,b){return b.length-a.length}).map(fn).join('|')}
 var AB_RE=Object.keys(TAB).length?new RegExp('(^|[^A-Za-z0-9])('+alts(Object.keys(TAB),rx)+')(s?)(?![A-Za-z0-9₀-₉⁺⁻])','g'):null;
 var GL_RE=Object.keys(TGL).length?new RegExp('(^|[^A-Za-z])('+alts(Object.keys(TGL),function(f){var q=rx(f).replace(/-/g,'[-–]').replace(/ /g,'\\s+');if(/'s\b/.test(q))q=q.replace(/'s\b/g,'\u0001');else q=q.replace(/^([a-z0-9]{3,})\\s\+/i,'$1\u0001\\s+');return q.replace(/'/g,"['’]").replace(/\u0001/g,"(?:['’]s)?")})+')((?:e?s)?)(?![A-Za-z])','gi'):null;
-var TSKIP='svg,script,style,.gt,.ftr,h1,.kicker,.toc-h,.mzh,.chcov,a,input,textarea,.dgb';
-var TSKIP_AB='script,style,.gt,.ftr,h1,.kicker,.toc-h,.mzh,.chcov,a,input,textarea,svg .nogt,.dgb';
+var TSKIP='svg,script,style,.gt,.ftr,h1,.kicker,.toc-h,.mzh,.chcov,.toc,a,input,textarea,.dgb';
+var TSKIP_AB='script,style,.gt,.ftr,h1,.kicker,.toc-h,.mzh,.chcov,.toc,a,input,textarea,svg .nogt,.dgb';
 function termText(root,skip){var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){return n.parentNode.closest(skip)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}}),a=[];while(w.nextNode())a.push(w.currentNode);return a}
 /* a glossary word is explained once in every paragraph, list item, table cell, caption or callout where it appears (owner, 14 Nov 2026: words repeated lower on a page had no meaning), not once per page */
 var TBK=new WeakMap(),TBN=0;function termBlock(n){var e=n.parentNode&&n.parentNode.closest&&n.parentNode.closest('li,td,th,p,figcaption,dd,h4,.nbflow>div,.nbx>div,.formula,.r,.q,.a,.tx');if(!e)return '0:';var v=TBK.get(e);if(!v){v=(++TBN)+':';TBK.set(e,v)}return v}

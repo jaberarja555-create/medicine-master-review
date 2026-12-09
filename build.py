@@ -906,13 +906,17 @@ def chapter_cover(book, ch, pno):
     tops = [t for t in ch['topics'] if t.get('p')]
     rows = ''.join(f'<div class="cvr" data-p="{t["p"]}"><i>{t["no"]}</i><div><b>{t["title"]}</b><span>{t.get("sub", "")}</span></div><em>{t["p"]}</em></div>' for t in tops)
     many = ' many' if len(tops) > 5 else ''   # long chapters (OSCE): two-column topic list, shorter picture
+    if not (CONTENT / 'img' / f'chcover_{ch["no"]}.jpg').exists():
+        many = ' chop'   # typographic opening page: full topic list with descriptions
     return (f'<section class="page chcov{many} c{ch["no"]}" id="p{pno}" data-id="p{pno}">'
             f'<div class="cvtop"><div class="cvlogo"><span>Student Master Note Series</span></div>'
             f'<div class="cvbook"><b>{book["subject"].upper()}</b><span>Master Review</span></div>'
             f'<div class="cvtag">A concise revision guide for medical students · {book["edition"]}</div></div>'
             f'<div class="cvhead"><div class="cvno"><span>Part {PARTS[part_no - 1]} · {part}</span><b>Chapter {ch["no"]}</b></div>'
             f'<h1 class="cvt">{ch["title"]}</h1></div>'
-            f'<img class="cvseal" src="img/logo3.webp" alt=""><div class="cvimg"><img src="img/chcover_{ch["no"]}.jpg" alt=""></div>'
+            + (f'<img class="cvseal" src="img/logo3.webp" alt=""><div class="cvimg"><img src="img/chcover_{ch["no"]}.jpg" alt=""></div>'
+               if (CONTENT / 'img' / f'chcover_{ch["no"]}.jpg').exists() else
+               f'<img class="cvseal" src="img/logo3.webp" alt=""><div class="cvintro"><b>{ch["no"]:02d}</b><p>{ch.get("intro", "")}</p></div>') +
             f'<div class="cvin"><h3>In this chapter</h3>{rows}</div>'
             f'<div class="cvbot"><span>Medicine Master Review</span><i></i><span>{book["edition"]}</span></div></section>\n')
 
@@ -1353,7 +1357,7 @@ def build():
             ch['_cover'] = pno
             paged.append(('poster', ch, pno))
             pno += 1
-        elif key.startswith('ch') and (CONTENT / 'img' / f'chcover_{ch["no"]}.jpg').exists():  # owner (Nov 2026): chapter opening cover
+        elif key.startswith('ch') and ((CONTENT / 'img' / f'chcover_{ch["no"]}.jpg').exists() or ch.get('intro')):  # owner (Nov 2026): chapter opening cover; Medicine (Dec 2026): a typographic opening page when there is no picture
             ch['_cover'] = pno
             paged.append(('cover', ch, pno))
             pno += 1

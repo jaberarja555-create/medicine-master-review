@@ -74,3 +74,12 @@ Best next step · Mnemonic · Distinguishing features · Local practice; callout
   ran over the footer); no build-time `vj` spacing on new-design pages. Book 660 → 576 topic pages; after the fill the median page ends 34 px
   above the footer. Contents on 2 pages (N_CONTENTS 2, packed from the top, maroon header); authors photo copied from Surgery. Topic links:
   numbers after "−", "activity", "score" or before "or less / =" are no longer turned into topic links (the T-score −2.5 had become a link to 2.5).
+- **Textbook titles and structure, chapter 1 (owner, 9 Dec 2026: "titles are bad … real book is not like this; work on the beginning of the
+  book and chapter one"):** one disease per topic with the title a textbook uses (1.1 Stable Angina, 1.2 Acute Coronary Syndromes, 1.3 Heart
+  Failure, 1.4 Acute Rheumatic Fever, 1.5 Valvular Heart Disease, 1.6 Infective Endocarditis, 1.7 Cardiac Arrhythmias, 1.8 Hypertension,
+  1.9 Cardiomyopathies, 1.10 Pericardial Disease, 1.11 Diseases of the Aorta); sections in textbook order (Definition → Causes → Clinical features →
+  Investigations → Management → Complications) under part bands. Done with `tools/restructure.py` (load / pick / write blocks of a topic) and
+  `tools/ch1_structure.py` (already run; old ihd / myo-peri files removed). Rapid Review cards follow (`tools/rr/ch1_split.py`, called from ch1.py).
+  Every chapter in book.json has an `intro`: a chapter without a chcover picture opens with a typographic page (build.py `chapter_cover`, class
+  `chop`: big chapter number, intro, "In this chapter" with each topic's sub line; CSS "Medicine chapter opening page"). Contents shows no
+  tap-meaning marks (`.toc` in TSKIP). Other chapters: same treatment after the owner approves chapter 1.

@@ -2,7 +2,7 @@
  "lead": "Heart failure is a <b>clinical syndrome</b> in which the heart cannot pump enough blood for the body's needs, or does so only at high filling pressures, causing breathlessness, fatigue and fluid retention.",
  "f": [
   [
-   "Classification",
+   "Definition and classification",
    "By ejection fraction: <b>HFrEF</b> (40% or less), HFmrEF (41–49%), <b>HFpEF</b> (50% or more with raised natriuretic peptides and structural or diastolic abnormality) · Left failure is a \"disease of symptoms\" (lungs); right failure a \"disease of signs\" (JVP, liver, ascites, oedema) · <b>NYHA classes</b>: I no limitation · II ordinary activity · III less than ordinary activity · IV symptoms at rest"
   ],
   [
@@ -23,15 +23,11 @@
    }
   ],
   [
-   "Chest X-ray in pulmonary oedema (ABCDE)",
+   "Chest X-ray in pulmonary oedema",
    "<b>A</b>lveolar oedema (bat's wings) · Kerley <b>B</b> lines · <b>C</b>ardiomegaly · <b>D</b>ilated upper lobe vessels · pleural <b>E</b>ffusion"
   ],
   [
-   "Complications and poor prognosis",
-   "Arrhythmias and <b>sudden death</b>, thromboembolism, kidney impairment, electrolyte disturbance, cardiac cachexia · Poor prognosis: NYHA IV, low ejection fraction, low sodium, kidney failure, high BNP, ventricular arrhythmias"
-  ],
-  [
-   "Acute heart failure (pulmonary oedema)",
+   "Management of acute pulmonary oedema",
    "Sit up; oxygen if saturation is <b>below 90%</b>; <b>CPAP</b> (non-invasive ventilation) for respiratory distress · <b>IV furosemide</b> 40–80 mg (or 2.5 times the usual oral dose) · <b>IV nitrate</b> if systolic BP is over 110 mmHg; inotropes or vasopressors for shock · Treat the cause: ACS, arrhythmia, hypertensive crisis, valve lesion",
    {
     "tr": [
@@ -41,11 +37,11 @@
    }
   ],
   [
-   "Monitoring the response in acute heart failure",
+   "Monitoring the response to treatment",
    "First signs of improvement: <b>less breathlessness</b> and a fall in respiratory rate, rising saturation, urine output · Targets: urine output over <b>100–150 mL/hour</b> in the first 6 hours, daily weight loss, no rise in creatinine above 0.3 mg/dL · Failure: falling BP, rising lactate, worsening kidney function, persisting hypoxia: consider inotropes and ventilation"
   ],
   [
-   "Drug treatment of HFrEF",
+   "Drug treatment of heart failure with reduced ejection fraction",
    "Four drugs that reduce mortality, started early: <b>ACE inhibitor (or ARNI sacubitril–valsartan)</b>, <b>β-blocker</b> (bisoprolol, carvedilol), <b>mineralocorticoid antagonist</b> (spironolactone), <b>SGLT2 inhibitor</b> (dapagliflozin, empagliflozin) · <b>Loop diuretics</b> for fluid overload: relieve symptoms, no survival benefit · Others: ivabradine (sinus rhythm over 70/min), hydralazine with isosorbide dinitrate, digoxin · Devices: <b>ICD</b> and <b>cardiac resynchronisation</b> (ejection fraction 35% or less, wide QRS)",
    {
     "tr": [
@@ -54,17 +50,21 @@
    }
   ],
   [
-   "HFpEF",
+   "Heart failure with preserved ejection fraction",
    "Treat congestion with diuretics, control BP and AF; an <b>SGLT2 inhibitor</b> reduces hospital admissions"
   ],
   [
-   "Side effects and digoxin toxicity",
+   "Adverse effects and digoxin toxicity",
    "ACE inhibitors: cough, angio-oedema, hyperkalaemia, kidney impairment · Spironolactone: <b>hyperkalaemia</b>, gynaecomastia · SGLT2 inhibitors: genital infections, euglycaemic ketoacidosis · Digoxin toxicity: nausea, <b>yellow-green vision</b>, confusion, any arrhythmia (classically <b>atrial tachycardia with block</b>, bidirectional VT) · Made worse by <b>hypokalaemia</b>, hypercalcaemia, kidney failure, amiodarone, verapamil · Treatment: stop digoxin, correct potassium, <b>digoxin-specific antibody (Fab)</b> for life-threatening toxicity",
    {
     "sc": [
      "Elderly patient on digoxin and furosemide with vomiting and yellow vision → <b>digoxin toxicity</b> worsened by hypokalaemia"
     ]
    }
+  ],
+  [
+   "Complications and prognosis",
+   "Arrhythmias and <b>sudden death</b>, thromboembolism, kidney impairment, electrolyte disturbance, cardiac cachexia · Poor prognosis: NYHA IV, low ejection fraction, low sodium, kidney failure, high BNP, ventricular arrhythmias"
   ]
  ]
 }

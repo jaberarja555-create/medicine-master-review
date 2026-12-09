@@ -24,71 +24,96 @@
    "color": "#b3261e",
    "topics": [
     {
-     "id": "ihd",
-     "title": "Ischaemic Heart Disease & Acute Coronary Syndromes",
-     "sub": "Stable angina · ACS · STEMI · complications of MI",
-     "short": "IHD & ACS",
+     "id": "angina",
+     "title": "Stable Angina",
+     "sub": "Causes · risk factors · investigation · drug treatment · revascularisation",
+     "short": "Stable angina",
      "no": "1.1",
+     "nb": true
+    },
+    {
+     "id": "acs",
+     "title": "Acute Coronary Syndromes",
+     "sub": "Classification · diagnosis · reperfusion · secondary prevention · complications",
+     "short": "ACS",
+     "no": "1.2",
      "nb": true
     },
     {
      "id": "heart-failure",
      "title": "Heart Failure",
-     "sub": "Causes · classification · acute and chronic treatment",
+     "sub": "Classification · causes · clinical features · acute and chronic management",
      "short": "Heart failure",
-     "no": "1.2",
+     "no": "1.3",
+     "nb": true
+    },
+    {
+     "id": "rheumatic-fever",
+     "title": "Acute Rheumatic Fever",
+     "sub": "Pathogenesis · clinical features · Jones criteria · treatment · secondary prophylaxis",
+     "short": "Rheumatic fever",
+     "no": "1.4",
      "nb": true
     },
     {
      "id": "valvular",
-     "title": "Rheumatic Fever & Valvular Heart Disease",
-     "sub": "Rheumatic fever · MS · MR · AS · AR",
+     "title": "Valvular Heart Disease",
+     "sub": "Clinical assessment · mitral and aortic valve disease · prosthetic valves",
      "short": "Valves",
-     "no": "1.3",
+     "no": "1.5",
      "nb": true
     },
     {
      "id": "endocarditis",
      "title": "Infective Endocarditis",
-     "sub": "Duke criteria · organisms · antibiotics",
+     "sub": "Organisms · clinical features · Duke criteria · antibiotics · surgery",
      "short": "Endocarditis",
-     "no": "1.4",
+     "no": "1.6",
      "nb": true
     },
     {
      "id": "arrhythmias",
-     "title": "Arrhythmias",
-     "sub": "AF · SVT · VT · heart block · ECG",
+     "title": "Cardiac Arrhythmias",
+     "sub": "Rhythm strip · atrial fibrillation · SVT · ventricular arrhythmias · heart block",
      "short": "Arrhythmias",
-     "no": "1.5",
+     "no": "1.7",
      "nb": true
     },
     {
      "id": "hypertension",
      "title": "Hypertension",
-     "sub": "Diagnosis · treatment steps · emergencies",
+     "sub": "Diagnosis · secondary causes · drug treatment · hypertensive emergencies",
      "short": "Hypertension",
-     "no": "1.6",
+     "no": "1.8",
      "nb": true
     },
     {
-     "id": "myo-peri",
-     "title": "Cardiomyopathy & Pericardial Disease",
-     "sub": "HOCM · DCM · pericarditis · tamponade",
-     "short": "Myo & peri",
-     "no": "1.7",
+     "id": "cardiomyopathy",
+     "title": "Cardiomyopathies",
+     "sub": "Dilated · hypertrophic · restrictive · myocarditis",
+     "short": "Cardiomyopathy",
+     "no": "1.9",
+     "nb": true
+    },
+    {
+     "id": "pericardial",
+     "title": "Pericardial Disease",
+     "sub": "Acute pericarditis · effusion and tamponade · constrictive pericarditis",
+     "short": "Pericardium",
+     "no": "1.10",
      "nb": true
     },
     {
      "id": "aorta",
      "title": "Diseases of the Aorta",
-     "sub": "Aortic aneurysm · dissection · Marfan",
+     "sub": "Aortic aneurysm · aortic dissection · Marfan syndrome",
      "short": "Aorta",
-     "no": "1.8",
+     "no": "1.11",
      "nb": true
     }
    ],
-   "part": "Systems"
+   "part": "Systems",
+   "intro": "Cardiology deals with diseases of the heart and great vessels. Ischaemic heart disease, heart failure, rheumatic valve disease and hypertension are the commonest cardiac conditions in adult medical wards, and they provide many of the long cases and OSCE stations in the final examination."
   },
   {
    "no": 2,
@@ -152,7 +177,8 @@
      "no": "2.7",
      "nb": true
     }
-   ]
+   ],
+   "intro": "Respiratory medicine covers diseases of the airways, lung tissue, pleura and pulmonary circulation. Asthma, chronic obstructive pulmonary disease, pneumonia and tuberculosis account for most admissions, and breathlessness is one of the commonest presenting complaints in medicine."
   },
   {
    "no": 3,
@@ -208,7 +234,8 @@
      "no": "3.6",
      "nb": true
     }
-   ]
+   ],
+   "intro": "Endocrinology deals with disorders of the hormone-producing glands. Diabetes mellitus is by far the commonest and is a major cause of heart, kidney, eye and foot disease; thyroid, pituitary, adrenal and calcium disorders are less common but frequently examined."
   },
   {
    "no": 4,
@@ -248,7 +275,8 @@
      "no": "4.4",
      "nb": true
     }
-   ]
+   ],
+   "intro": "Gastroenterology and hepatology cover diseases of the digestive tract, liver and pancreas. Upper gastrointestinal bleeding, viral hepatitis, chronic liver disease and its complications are common causes of admission and of examination cases."
   },
   {
    "no": 5,
@@ -288,7 +316,8 @@
      "no": "5.4",
      "nb": true
     }
-   ]
+   ],
+   "intro": "Nephrology deals with diseases of the kidney and with disorders of fluid, electrolytes and acid–base balance. Acute kidney injury and chronic kidney disease are common complications of other illnesses, so their recognition is a core skill in every medical specialty."
   },
   {
    "no": 6,
@@ -344,7 +373,8 @@
      "no": "6.6",
      "nb": true
     }
-   ]
+   ],
+   "intro": "Neurology covers diseases of the brain, spinal cord, peripheral nerves and muscles. Stroke is the commonest serious neurological disease in adults; epilepsy, central nervous system infections and spinal cord compression are emergencies that every doctor must recognise."
   },
   {
    "no": 7,
@@ -384,7 +414,8 @@
      "no": "7.4",
      "nb": true
     }
-   ]
+   ],
+   "intro": "Haematology deals with diseases of the blood and blood-forming organs. Anaemia is one of the commonest problems in medical practice; sickle cell disease, bleeding disorders and haematological malignancies are important causes of examination cases."
   },
   {
    "no": 8,
@@ -440,7 +471,8 @@
      "no": "8.6",
      "nb": true
     }
-   ]
+   ],
+   "intro": "Infectious and tropical diseases remain a leading cause of illness and death in Sudan. Malaria, tuberculosis, HIV infection, visceral leishmaniasis, schistosomiasis and enteric fever are presented with their local patterns and current treatment guidelines."
   },
   {
    "no": 9,
@@ -480,7 +512,8 @@
      "no": "9.4",
      "nb": true
     }
-   ]
+   ],
+   "intro": "Rheumatology covers inflammatory and degenerative diseases of the joints, connective tissues and blood vessels. Rheumatoid arthritis, systemic lupus erythematosus, the spondyloarthropathies and the vasculitides are the conditions most often examined."
   },
   {
    "no": 10,
@@ -505,7 +538,8 @@
      "nb": true
     }
    ],
-   "part": "Acute Medicine"
+   "part": "Acute Medicine",
+   "intro": "Medical emergencies require rapid assessment and treatment before a full diagnosis is made. Poisoning, shock, sepsis and anaphylaxis are managed by structured protocols, and the first hour of treatment often decides the outcome."
   },
   {
    "no": 11,
@@ -554,12 +588,13 @@
      "nb": true
     }
    ],
-   "part": "Clinical Skills"
+   "part": "Clinical Skills",
+   "intro": "Clinical examination and the OSCE test the skills of history taking and physical examination. Each station is presented in the order the examiners expect, with the common findings, their interpretation and the questions that usually follow."
   }
  ],
  "access": {
   "free_topics": [
-   "ihd",
+   "angina",
    "airways",
    "diabetes",
    "upper-gi",

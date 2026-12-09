@@ -3372,6 +3372,20 @@ html .page.mz.nb td .nbcg>.nbcl{break-inside:avoid;margin-top:0;margin-bottom:ca
 /* Medicine contents (owner, Dec 2026: "distortion from the beginning of the book"): chapters packed from the top, maroon header */
 html .toc.tcv{justify-content:flex-start;gap:14px}
 html .toc-h{background:linear-gradient(100deg,#4A0D1E 0,#8E1B3A 100%);border-bottom-color:#c99a3b}
+/* Medicine chapter opening page (Dec 2026): maroon bands; without a picture, a large chapter number with a short introduction, then the
+   chapter's topics with their descriptions and pages (build.py chapter_cover, class chop) */
+html .chcov .cvtop{background:radial-gradient(120% 140% at 50% 0,#8E1B3A 0,#4A0D1E 62%,#2e0812 100%);box-shadow:0 5px 0 #c99a3b,0 10px 24px rgba(74,13,30,.25)}
+html .chcov .cvno b,html .chcov .cvin h3,html .chcov .cvbot{background:#4A0D1E}
+html .chcov .cvr b{color:#2e0812}
+html .page.chcov{background:linear-gradient(180deg,#fbf3f4 0,#fff 55%)}
+html .chcov.chop .cvintro{position:absolute;top:426px;left:56px;right:56px;display:flex;align-items:center;gap:26px;padding:4px 0 18px;border-bottom:1.5px solid var(--ch-line)}
+html .chcov.chop .cvintro b{flex:none;font:900 80pt/0.9 'NB Serif',Georgia,serif;color:transparent;-webkit-text-stroke:2.5px var(--ch);letter-spacing:-2px}
+html .chcov.chop .cvintro p{margin:0;font:400 12pt/1.5 Inter,sans-serif;color:#2a2a2a}
+html .chcov.chop .cvin{top:604px;padding:15px 18px 4px}
+html .chcov.chop .cvr{padding:3px 4px;gap:12px}
+html .chcov.chop .cvr b{font-size:11.5pt}
+html .chcov.chop .cvr span{font-size:9pt;color:#5b5552}
+html .chcov.chop .cvr i{width:42px;font-size:10pt}
 /* fp:start — front pages in the poster design (tools/frontpages.py; do not edit by hand) */
 .fp{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;justify-content:space-between;padding:28px 42px 54px;box-sizing:border-box;direction:rtl;text-align:right;font-family:'Cairo','Inter',sans-serif;color:#1d2622;
   --fpd:#4A0D1E;--fpp:#8E1B3A;--fps:#F4DCE2;--fpb:#FBF3F4;--fpbd:#EBD5DB;--fpg:#C9A24A;

@@ -1,0 +1,36 @@
+{
+ "lead": "Pericardial disease is <b>inflammation, fluid or a rigid scar</b> in the sac around the heart: acute pericarditis, effusion with tamponade, constrictive pericarditis.",
+ "f": [
+  [
+   "Acute pericarditis",
+   "Causes: <b>viral</b> (commonest), <b>tuberculosis</b> (common locally), uraemia, after MI (Dressler), autoimmune, malignancy · Sharp chest pain <b>relieved by sitting forward</b>, worse lying flat; <b>pericardial friction rub</b> · ECG: <b>saddle-shaped ST elevation</b> in many leads, <b>PR depression</b>, no reciprocal changes",
+   {
+    "tr": [
+     "STEMI has convex ST elevation in one artery's territory with reciprocal depression"
+    ]
+   }
+  ],
+  [
+   "Management of acute pericarditis",
+   "<b>NSAID</b> (ibuprofen) or aspirin for 1–2 weeks plus <b>colchicine for 3 months</b> (reduces recurrence) · Steroids only if NSAIDs are contraindicated (they increase recurrence) · Tuberculous pericarditis: anti-TB drugs"
+  ],
+  [
+   "Pericardial effusion and cardiac tamponade",
+   "<b>Beck's triad</b>: hypotension, raised JVP, muffled heart sounds · <b>Pulsus paradoxus</b> (fall in systolic BP over 10 mmHg on inspiration), Kussmaul's sign may be absent, tachycardia · ECG: low voltage, <b>electrical alternans</b>; X-ray: globular heart; <b>echo</b> diagnostic · Treatment: urgent <b>pericardiocentesis</b>",
+   {
+    "sc": [
+     "Hypotension, raised JVP and muffled heart sounds with a globular heart on X-ray → <b>cardiac tamponade</b>: pericardiocentesis"
+    ]
+   }
+  ],
+  [
+   "Constrictive pericarditis",
+   "Causes: <b>tuberculosis</b> (commonest locally), after cardiac surgery or radiotherapy · Raised JVP with <b>Kussmaul's sign</b> and a rapid y descent, <b>pericardial knock</b>, ascites and hepatomegaly out of proportion to oedema · Pericardial calcification on X-ray or CT; treatment: <b>pericardiectomy</b>",
+   {
+    "sc": [
+     "Ascites, raised JVP and a normal-sized heart after TB → <b>constrictive pericarditis</b>, not cirrhosis"
+    ]
+   }
+  ]
+ ]
+}

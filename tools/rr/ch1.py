@@ -321,3 +321,6 @@ card('aorta', 'Diseases of the aorta are <b>aneurysms</b> (a permanent dilatatio
    'β-blocker or ARB; yearly echo; surgery when the root reaches about 5 cm']),
 ])
 print('ch1 done')
+
+import ch1_split
+ch1_split.run()

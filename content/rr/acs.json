@@ -1,62 +1,12 @@
 {
- "lead": "Ischaemic heart disease is <b>myocardial ischaemia from narrowing of the coronary arteries</b>, almost always by atherosclerosis; it presents as stable angina or as an acute coronary syndrome.",
+ "lead": "An acute coronary syndrome is <b>sudden myocardial ischaemia from rupture of a coronary plaque with thrombus</b>: unstable angina, NSTEMI or STEMI.",
  "f": [
   [
-   "Causes and risk factors",
-   "Atheroma is the usual cause; symptoms appear when a plaque narrows the artery by about <b>70–75%</b> · Other causes of angina: <b>aortic stenosis</b>, hypertrophic cardiomyopathy, anaemia, tachyarrhythmia, thyrotoxicosis, coronary spasm · Modifiable risk factors: smoking, hypertension, diabetes, dyslipidaemia, obesity, inactivity · <b>Diabetes and chronic kidney disease</b> carry the same risk as known coronary disease: give a statin and control blood pressure strictly"
-  ],
-  [
-   "Cardiac chest pain",
-   "Typical angina: constricting central chest pain, brought on by exertion, relieved by rest or nitrate within minutes · Exclude three emergencies first: <b>acute coronary syndrome</b>, <b>aortic dissection</b> (tearing pain to the back, unequal arm pulses), <b>pulmonary embolism</b> · <b>Silent ischaemia</b> is common in diabetes, the elderly and women",
-   {
-    "sc": [
-     "Central chest pain on walking uphill, relieved by rest within 5 minutes → <b>stable angina</b>"
-    ]
-   }
-  ],
-  [
-   "Types of ischaemic heart disease",
+   "Classification of ischaemic heart disease",
    "Stable angina: a fixed plaque that limits flow on exertion · Acute coronary syndromes share one cause: <b>plaque rupture with thrombus</b> · The <b>ECG</b> separates STEMI from the other two; the <b>troponin</b> separates NSTEMI (raised) from unstable angina (normal)"
   ],
   [
-   "Investigations in stable angina",
-   "Resting ECG, blood count, glucose or HbA1c, lipids, kidney and thyroid function · First test for suspected angina: <b>CT coronary angiography</b> (NICE); functional imaging when the anatomy is known · An exercise ECG is no longer used to diagnose angina · <b>Invasive coronary angiography</b> when revascularisation is being considered",
-   {
-    "tr": [
-     "A negative stress test does not exclude a future infarction: a plaque that does not limit flow can still rupture"
-    ]
-   }
-  ],
-  [
-   "Treatment of stable angina",
-   "<b>Sublingual GTN</b> for attacks; repeat after 5 minutes; call for help if pain persists after the second dose · First-line anti-anginal: a <b>β-blocker or a calcium-channel blocker</b>; both if needed · Add-on: long-acting nitrate, ivabradine, nicorandil or ranolazine · Secondary prevention for all: <b>aspirin 75 mg</b> and a <b>high-intensity statin</b> (atorvastatin 80 mg), with LDL target under 55 mg/dL (1.4 mmol/L) · Nitrates need an 8–12 hour nitrate-free interval each day to avoid tolerance; never with sildenafil",
-   {
-    "tr": [
-     "Nifedipine alone causes reflex tachycardia: give it with a β-blocker",
-     "Verapamil with a β-blocker can cause heart block and heart failure"
-    ]
-   }
-  ],
-  [
-   "Revascularisation: PCI and CABG",
-   "In stable angina medicines reduce deaths; PCI relieves symptoms but does not improve survival · <b>CABG</b> is preferred for <b>left main</b> disease and <b>multivessel disease</b>, especially with diabetes or a weak ventricle · In an acute coronary syndrome early revascularisation saves lives",
-   {
-    "tr": [
-     "\"CABG can be done only once\" is not true: a repeat operation is possible with a higher risk"
-    ]
-   }
-  ],
-  [
-   "Vasospastic and microvascular angina",
-   "Vasospastic (Prinzmetal) angina: pain at rest, often at night, with <b>transient ST elevation</b> · Treatment: <b>calcium-channel blockers and nitrates</b>",
-   {
-    "tr": [
-     "<b>β-blockers are avoided</b> in vasospastic angina: unopposed α-receptors worsen the spasm"
-    ]
-   }
-  ],
-  [
-   "Definition of myocardial infarction",
+   "Universal definition of myocardial infarction",
    "A <b>rise and fall of troponin</b> with at least one value above the 99th percentile, plus evidence of ischaemia (symptoms, ECG changes, imaging or thrombus)",
    {
     "tr": [
@@ -65,7 +15,7 @@
    }
   ],
   [
-   "ECG in STEMI",
+   "Electrocardiography",
    "ST elevation of at least 1 mm in two contiguous limb leads, or 2 mm (men) in V2–V3 · Territories: <b>II, III, aVF inferior</b> (right coronary); <b>V1–V4 anterior</b> (left anterior descending); <b>I, aVL, V5–V6 lateral</b> (circumflex) · STEMI equivalents: <b>new left bundle branch block</b> with pain, <b>posterior infarction</b> (ST depression V1–V3, tall R), left main occlusion (ST elevation in aVR) · Wellens pattern (deep T inversion V2–V3): critical proximal LAD stenosis",
    {
     "sc": [
@@ -83,7 +33,7 @@
    }
   ],
   [
-   "Immediate management of every ACS",
+   "Initial management",
    "<b>Aspirin 300 mg</b> chewed, then a second antiplatelet (ticagrelor or prasugrel; clopidogrel if these are unavailable) · Oxygen only if saturation is <b>below 90%</b>; GTN unless hypotensive; IV morphine for severe pain · Anticoagulation: heparin (unfractionated heparin during PCI, enoxaparin or fondaparinux otherwise)",
    {
     "tr": [
@@ -92,7 +42,7 @@
    }
   ],
   [
-   "STEMI: reperfusion",
+   "Reperfusion in STEMI",
    "<b>Primary PCI</b> if it can be done within <b>120 minutes</b> of diagnosis and within 12 hours of symptom onset · Otherwise <b>fibrinolysis within 10 minutes</b> of diagnosis, then transfer for angiography within 2–24 hours · Failed fibrinolysis (ST fall under 50% at 60–90 minutes): <b>rescue PCI</b> · Absolute contraindications: previous haemorrhagic stroke, ischaemic stroke within 6 months, active bleeding, aortic dissection, recent major trauma or surgery",
    {
     "tr": [
@@ -102,7 +52,7 @@
    }
   ],
   [
-   "NSTEMI and unstable angina",
+   "Management of NSTEMI and unstable angina",
    "Risk scoring with <b>GRACE</b> · Very high risk (shock, ongoing pain, arrhythmia, acute heart failure): angiography within <b>2 hours</b> · High risk (confirmed NSTEMI, dynamic ST changes, GRACE over 140): angiography within <b>24 hours</b> · No fibrinolysis in NSTEMI",
    {
     "tr": [
@@ -111,7 +61,7 @@
    }
   ],
   [
-   "Secondary prevention after ACS",
+   "Secondary prevention",
    "<b>Dual antiplatelet therapy for 12 months</b> after any ACS, then aspirin for life · <b>High-intensity statin</b>, β-blocker (especially with a weak ventricle), <b>ACE inhibitor</b>, cardiac rehabilitation, stop smoking · Eplerenone or spironolactone if the ejection fraction is 40% or less with heart failure or diabetes · With dual antiplatelets and a high bleeding risk give a PPI: <b>pantoprazole</b>, because omeprazole reduces the effect of clopidogrel",
    {
     "tr": [

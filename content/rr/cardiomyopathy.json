@@ -1,0 +1,26 @@
+{
+ "lead": "A cardiomyopathy is a <b>disease of the heart muscle itself</b>, not explained by coronary, hypertensive or valve disease: dilated, hypertrophic or restrictive.",
+ "f": [
+  [
+   "Classification",
+   "<b>Dilated</b> (commonest): dilated weak ventricle · <b>Hypertrophic</b>: thick ventricle, diastolic dysfunction · <b>Restrictive</b>: stiff ventricle (amyloidosis, sarcoidosis, haemochromatosis, endomyocardial fibrosis)"
+  ],
+  [
+   "Hypertrophic cardiomyopathy",
+   "<b>Autosomal dominant</b> (β-myosin heavy chain); commonest cause of <b>sudden cardiac death in young athletes</b> · Ejection systolic murmur that <b>increases with Valsalva and standing</b>, jerky pulse, double apical impulse · ECG: left ventricular hypertrophy, deep Q waves; echo: asymmetrical septal hypertrophy, systolic anterior motion of the mitral valve · Treatment: <b>β-blockers</b> or verapamil, mavacamten, septal reduction; <b>ICD</b> for high risk; screen first-degree relatives",
+   {
+    "tr": [
+     "Avoid nitrates, vasodilators, high-dose diuretics and digoxin in obstructive HCM"
+    ]
+   }
+  ],
+  [
+   "Dilated cardiomyopathy",
+   "Causes: idiopathic or familial, <b>alcohol</b>, viral myocarditis, <b>peripartum</b>, anthracyclines, thyroid disease, Chagas disease · Treated as heart failure with reduced ejection fraction; stop alcohol · Peripartum cardiomyopathy: last month of pregnancy to 5 months after delivery; bromocriptine may help"
+  ],
+  [
+   "Myocarditis",
+   "Causes: viruses (Coxsackie B), diphtheria, Chagas disease, drugs, autoimmune disease · Chest pain, breathlessness, arrhythmias after a viral illness; raised troponin with normal coronary arteries; <b>cardiac MRI</b> · Supportive treatment; avoid sport for 3–6 months"
+  ]
+ ]
+}
