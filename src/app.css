@@ -3437,6 +3437,22 @@ html .page.chcov.cop{background:linear-gradient(180deg,#eef5f9 0,#f7fafc 40%,#ee
 .cop .c2hero .ecg{stroke:color-mix(in srgb,var(--ch) 45%,#fff)}
 .cop .c2bg .acc{stroke:var(--ch);stroke-opacity:.85}
 .cop .c2hero g{stroke:#fff}
+
+/* Medicine textbook tables (owner, 9 Dec 2026: "not like textbook design … bad empty space and disorganized text"): columns keep the
+   widths the author set (label column) and share the rest equally, so a comparison table no longer gives one column a sliver and the other
+   a wide empty space; a split table lines up on both pages; text after a table and a titled table get clear space. */
+html .page.mz.nb table.nbtab{table-layout:fixed}
+html .page.mz.nb table.nbtab td,html .page.mz.nb table.nbtab th{overflow-wrap:break-word;hyphens:auto}
+html .page.mz.nb table.nbtab+p,html .page.mz.nb table.nbtab+ul,html .page.mz.nb table.nbtab+ol{margin-top:calc(12px + var(--ft,0)*1px)}
+html .page.mz.nb table.nbtab+h4{margin-top:calc(16px + var(--ft,0)*1.2px)}
+html .page.mz.nb h4+table.nbtab{margin-top:0}
+/* Medicine Rapid Review (owner, 9 Dec 2026): each topic starts on a new page and is shared evenly over its pages; the page fill
+   (app.js fillRq, --ft 0–10) opens up the lines, points and sections so a page reaches its foot instead of ending half empty */
+html .page.fill .rq.rq3 .rqsec{padding-top:calc(10px + var(--ft,0)*2.2px);padding-bottom:calc(9px + var(--ft,0)*2.2px)}
+html .page.fill .rq.rq3 li{margin-bottom:calc(2px + var(--ft,0)*1.1px)}
+html .page.fill .rq.rq3 .rqsb,html .page.fill .rq.rq3 .rqsb li,html .page.fill .rq.rq3 .rqlead{line-height:calc(1.55 + var(--ft,0)*.014)}
+html .page.fill .rq.rq3 .rqst{margin-bottom:calc(8px + var(--ft,0)*1px)}
+html .page.fill .rq.rq3 .rqc{margin-top:calc(8px + var(--ft,0)*.8px)}
 /* fp:start — front pages in the poster design (tools/frontpages.py; do not edit by hand) */
 .fp{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;justify-content:space-between;padding:28px 42px 54px;box-sizing:border-box;direction:rtl;text-align:right;font-family:'Cairo','Inter',sans-serif;color:#1d2622;
   --fpd:#032844;--fpp:#0E5E80;--fps:#D6ECF1;--fpb:#F2F7F9;--fpbd:#D5E3EA;--fpg:#C9A24A;
@@ -3600,19 +3616,3 @@ html:not([data-lang=en]) .fp[lang=en],html[data-lang=en] .fp[lang=ar]{display:no
 .fpimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .page:has(>.fp.fpimg) .ftr{display:none}
 /* fp:end */
-
-/* Medicine textbook tables (owner, 9 Dec 2026: "not like textbook design … bad empty space and disorganized text"): columns keep the
-   widths the author set (label column) and share the rest equally, so a comparison table no longer gives one column a sliver and the other
-   a wide empty space; a split table lines up on both pages; text after a table and a titled table get clear space. */
-html .page.mz.nb table.nbtab{table-layout:fixed}
-html .page.mz.nb table.nbtab td,html .page.mz.nb table.nbtab th{overflow-wrap:break-word;hyphens:auto}
-html .page.mz.nb table.nbtab+p,html .page.mz.nb table.nbtab+ul,html .page.mz.nb table.nbtab+ol{margin-top:calc(12px + var(--ft,0)*1px)}
-html .page.mz.nb table.nbtab+h4{margin-top:calc(16px + var(--ft,0)*1.2px)}
-html .page.mz.nb h4+table.nbtab{margin-top:0}
-/* Medicine Rapid Review (owner, 9 Dec 2026): each topic starts on a new page and is shared evenly over its pages; the page fill
-   (app.js fillRq, --ft 0–10) opens up the lines, points and sections so a page reaches its foot instead of ending half empty */
-html .page.fill .rq.rq3 .rqsec{padding-top:calc(10px + var(--ft,0)*2.2px);padding-bottom:calc(9px + var(--ft,0)*2.2px)}
-html .page.fill .rq.rq3 li{margin-bottom:calc(2px + var(--ft,0)*1.1px)}
-html .page.fill .rq.rq3 .rqsb,html .page.fill .rq.rq3 .rqsb li,html .page.fill .rq.rq3 .rqlead{line-height:calc(1.55 + var(--ft,0)*.014)}
-html .page.fill .rq.rq3 .rqst{margin-bottom:calc(8px + var(--ft,0)*1px)}
-html .page.fill .rq.rq3 .rqc{margin-top:calc(8px + var(--ft,0)*.8px)}
