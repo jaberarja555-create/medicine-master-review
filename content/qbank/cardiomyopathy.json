@@ -118,5 +118,117 @@
 "k": "systolic anterior motion of the mitral valve",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 19-year-old footballer collapses during a match and is resuscitated from VF. His father died suddenly at 40. ECG shows left ventricular hypertrophy with deep Q waves. What is the most likely diagnosis?",
+"o": [
+"Myocarditis",
+"Aortic stenosis",
+"Dilated cardiomyopathy",
+"Hypertrophic cardiomyopathy",
+"Brugada syndrome"
+],
+"a": 3,
+"e": "HCM is the commonest cause of sudden cardiac death in young athletes; it is autosomal dominant.",
+"k": "Hypertrophic cardiomyopathy",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with HCM has an ejection systolic murmur. Which manoeuvre makes it louder?",
+"o": [
+"Handgrip",
+"Leg raising",
+"Squatting",
+"Standing from squatting",
+"Lying flat"
+],
+"a": 3,
+"e": "Less filling of the ventricle (standing, Valsalva) increases outflow obstruction and the murmur.",
+"k": "Valsalva and standing",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Which drug should be avoided in obstructive HCM?",
+"o": [
+"Disopyramide",
+"Nitrates",
+"Mavacamten",
+"Bisoprolol",
+"Verapamil"
+],
+"a": 1,
+"e": "Vasodilators and nitrates reduce preload and worsen the outflow gradient.",
+"k": "β-blockers or verapamil",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A 30-year-old woman has breathlessness 2 months after delivery. Echo shows a dilated left ventricle with ejection fraction 30%. What is the diagnosis?",
+"o": [
+"Rheumatic mitral stenosis",
+"Pulmonary embolism",
+"Constrictive pericarditis",
+"Peripartum cardiomyopathy",
+"Hypertrophic cardiomyopathy"
+],
+"a": 3,
+"e": "Heart failure from the last month of pregnancy to 5 months after delivery with a weak ventricle is peripartum cardiomyopathy.",
+"k": "Peripartum",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A 25-year-old man has chest pain and palpitations a week after a flu-like illness. Troponin is raised; coronary angiography is normal; MRI shows patchy enhancement. What advice is correct?",
+"o": [
+"No follow-up needed",
+"Immediate pacemaker",
+"Avoid competitive sport for 3–6 months",
+"Fibrinolysis",
+"Start dual antiplatelets for 12 months"
+],
+"a": 2,
+"e": "Viral myocarditis is treated supportively; exercise is avoided for 3–6 months because of the risk of arrhythmia.",
+"k": "avoid sport",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 60-year-old man with heart failure has thick ventricular walls, a small cavity, low-voltage ECG and a \"sparkling\" myocardium on echo. He also has nephrotic syndrome. What is the most likely cause?",
+"o": [
+"Alcoholic cardiomyopathy",
+"Hypertrophic cardiomyopathy",
+"Hypertensive heart disease",
+"Constrictive pericarditis",
+"Amyloidosis"
+],
+"a": 4,
+"e": "Thick walls with LOW voltage suggest infiltration (amyloidosis), a cause of restrictive cardiomyopathy.",
+"k": "amyloidosis",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A 45-year-old man who drinks a bottle of spirits daily has heart failure with a dilated heart. What is the most important treatment?",
+"o": [
+"Complete abstinence from alcohol with standard heart-failure treatment",
+"Verapamil",
+"Steroids",
+"Heart transplant at once",
+"Thiamine only"
+],
+"a": 0,
+"e": "Alcoholic cardiomyopathy may improve markedly with abstinence.",
+"k": "alcohol",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

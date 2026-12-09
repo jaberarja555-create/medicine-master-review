@@ -148,5 +148,133 @@
 "k": "eplerenone does not cause it",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 68-year-old man has exertional breathlessness and ankle swelling. NT-proBNP is normal. What does this mean?",
+"o": [
+"He needs urgent echocardiography within 2 weeks",
+"He has HFpEF",
+"BNP is unreliable and should be ignored",
+"He has right heart failure only",
+"Heart failure is very unlikely"
+],
+"a": 4,
+"e": "A normal natriuretic peptide virtually excludes heart failure; look for another cause.",
+"k": "normal value virtually excludes",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with HFrEF (ejection fraction 30%) takes ramipril, bisoprolol and furosemide. He is still breathless on mild exertion. Potassium is 4.2 mmol/L, eGFR 60. Which drug should be added next?",
+"o": [
+"Digoxin only",
+"Amlodipine",
+"Spironolactone and an SGLT2 inhibitor",
+"Verapamil",
+"Increase furosemide only"
+],
+"a": 2,
+"e": "All four mortality-reducing drugs are used: ACE inhibitor or ARNI, β-blocker, mineralocorticoid antagonist and SGLT2 inhibitor.",
+"k": "Four drugs that reduce mortality",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman with heart failure takes digoxin and furosemide. She complains of nausea and yellow vision; ECG shows atrial tachycardia with 2:1 block. Potassium is 2.9 mmol/L. What is the most important first step?",
+"o": [
+"Give IV amiodarone",
+"Stop digoxin and correct the potassium",
+"Give IV calcium gluconate",
+"DC cardioversion",
+"Increase furosemide"
+],
+"a": 1,
+"e": "Digoxin toxicity is worsened by hypokalaemia; stop digoxin and correct potassium; digoxin-specific antibody for life-threatening toxicity. Calcium worsens toxicity.",
+"k": "Digoxin toxicity",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient in acute pulmonary oedema has BP 82/50 mmHg, cold peripheries and rising lactate. Which treatment is wrong?",
+"o": [
+"Non-invasive ventilation for distress",
+"IV nitrate infusion",
+"Look for and treat acute coronary syndrome",
+"Oxygen for saturation below 90%",
+"Inotropic support"
+],
+"a": 1,
+"e": "IV nitrates are given only when systolic BP is over 110 mmHg; with shock inotropes or vasopressors are needed.",
+"k": "IV nitrate",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Which drug reduces symptoms in heart failure but does NOT improve survival?",
+"o": [
+"Sacubitril–valsartan",
+"Dapagliflozin",
+"Furosemide",
+"Bisoprolol",
+"Spironolactone"
+],
+"a": 2,
+"e": "Loop diuretics relieve congestion only; the other four reduce mortality.",
+"k": "no survival benefit",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A patient with HFrEF in sinus rhythm has a heart rate of 82/min on the maximum tolerated bisoprolol. Which drug lowers the rate further and reduces admissions?",
+"o": [
+"Diltiazem",
+"Flecainide",
+"Verapamil",
+"Ivabradine",
+"Amlodipine"
+],
+"a": 3,
+"e": "Ivabradine is used in sinus rhythm with a rate over 70/min; rate-limiting calcium-channel blockers are harmful in HFrEF.",
+"k": "ivabradine",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man with heart failure started on dapagliflozin presents with vomiting, abdominal pain and deep breathing. Glucose is 160 mg/dL (8.9 mmol/L) and pH 7.18. What is the diagnosis?",
+"o": [
+"Hyperosmolar state",
+"Euglycaemic diabetic ketoacidosis",
+"Uraemic acidosis",
+"Acute pancreatitis",
+"Lactic acidosis from metformin"
+],
+"a": 1,
+"e": "SGLT2 inhibitors can cause ketoacidosis with a near-normal glucose.",
+"k": "euglycaemic ketoacidosis",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man with heart failure on ramipril and spironolactone takes ibuprofen for knee pain. A week later potassium is 6.8 mmol/L and creatinine has doubled. Which statement is correct?",
+"o": [
+"NSAIDs precipitate heart failure and kidney injury and should be avoided",
+"Ramipril should be doubled",
+"Spironolactone protects the kidney",
+"Hyperkalaemia is unrelated to his drugs",
+"Ibuprofen is safe with ACE inhibitors"
+],
+"a": 0,
+"e": "NSAIDs cause salt retention and kidney injury; with an ACE inhibitor and spironolactone they cause dangerous hyperkalaemia.",
+"k": "NSAIDs",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

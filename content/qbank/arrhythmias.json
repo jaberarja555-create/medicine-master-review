@@ -148,5 +148,149 @@
 "k": "anticoagulate for 3 weeks before",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 26-year-old woman has palpitations; ECG shows a regular narrow-complex tachycardia at 190/min. BP 115/70 mmHg. Modified Valsalva fails. What is next?",
+"o": [
+"DC cardioversion",
+"Digoxin IV",
+"Amiodarone 300 mg IV",
+"Adenosine 6 mg rapid IV bolus",
+"Atropine"
+],
+"a": 3,
+"e": "Stable SVT: vagal manoeuvres, then adenosine 6 mg, 12 mg, 18 mg.",
+"k": "adenosine 6 mg",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man with asthma has stable SVT. Which drug should be avoided?",
+"o": [
+"Synchronised cardioversion if unstable",
+"Adenosine",
+"Verapamil",
+"Amiodarone",
+"Diltiazem"
+],
+"a": 1,
+"e": "Adenosine causes bronchospasm in asthma; verapamil is the alternative.",
+"k": "verapamil",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A 70-year-old woman with AF has hypertension and diabetes. What is her CHA₂DS₂-VASc score and the best management?",
+"o": [
+"4; anticoagulation with a DOAC",
+"2; aspirin",
+"1; no treatment",
+"3; aspirin and clopidogrel",
+"4; aspirin only"
+],
+"a": 0,
+"e": "Hypertension 1, diabetes 1, age 65–74 1 and female sex 1 give 4; a woman with 3 or more needs anticoagulation, and a DOAC is preferred.",
+"k": "CHA₂DS₂-VASc",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man with fast AF (rate 150/min) has BP 75/40 mmHg and chest pain. What is the immediate treatment?",
+"o": [
+"Oral bisoprolol",
+"Start a DOAC and wait",
+"IV verapamil",
+"Synchronised DC cardioversion",
+"IV digoxin"
+],
+"a": 3,
+"e": "Tachycardia with adverse features needs synchronised cardioversion (up to 3 shocks), then amiodarone.",
+"k": "synchronised DC cardioversion",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A 30-year-old man has AF at 220/min with broad, varying QRS complexes. Resting ECG last year showed a short PR and delta wave. Which drug is contraindicated?",
+"o": [
+"DC cardioversion",
+"Flecainide",
+"Catheter ablation later",
+"Procainamide",
+"Verapamil"
+],
+"a": 4,
+"e": "In AF with WPW, AV-node blockers (verapamil, digoxin, adenosine) speed conduction down the accessory pathway and can cause VF.",
+"k": "WPW",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A woman takes clarithromycin and haloperidol. She has syncope; ECG shows polymorphic VT twisting around the baseline, with a long QT between runs. What is the first drug?",
+"o": [
+"Oral sotalol",
+"IV adenosine",
+"IV lidocaine",
+"IV amiodarone",
+"IV magnesium sulphate 2 g"
+],
+"a": 4,
+"e": "Torsades de pointes is treated with IV magnesium, correction of potassium and removal of QT-prolonging drugs; amiodarone prolongs QT.",
+"k": "magnesium sulphate",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man has an inferior MI. ECG: P waves at 80/min, QRS at 40/min, no relation between them. BP 85/50 mmHg. What is the first drug?",
+"o": [
+"Amiodarone 300 mg",
+"Adenosine 6 mg",
+"Metoprolol",
+"Digoxin",
+"Atropine 500 µg IV"
+],
+"a": 4,
+"e": "Bradycardia with adverse features: atropine 500 µg, repeated to 3 mg, then isoprenaline or adrenaline and pacing.",
+"k": "atropine 500 µg",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "During a cardiac arrest the monitor shows VF. After the third shock, which drugs are given?",
+"o": [
+"Adenosine 6 mg",
+"Atropine 3 mg",
+"Adrenaline 1 mg and amiodarone 300 mg",
+"Calcium chloride",
+"Lidocaine only"
+],
+"a": 2,
+"e": "In shockable rhythms adrenaline 1 mg and amiodarone 300 mg are given after the third shock.",
+"k": "after the third shock",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A patient on long-term amiodarone has weight gain, tiredness and a TSH of 25 mU/L. Which side effect is this?",
+"o": [
+"Hypothyroidism",
+"Pulmonary fibrosis",
+"Liver toxicity",
+"Corneal deposits",
+"Peripheral neuropathy"
+],
+"a": 0,
+"e": "Amiodarone contains iodine and can cause hypo- or hyperthyroidism; thyroid tests every 6 months.",
+"k": "Amiodarone",
+"s": "new",
+"d": 1,
+"x": 1
 }
 ]

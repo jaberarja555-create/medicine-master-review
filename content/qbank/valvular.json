@@ -148,5 +148,133 @@
 "k": "papillary muscle rupture after infarction",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 32-year-old woman has breathlessness and haemoptysis. She has a malar flush, a tapping apex, a loud first sound, an opening snap and a low-pitched mid-diastolic murmur at the apex. Which finding indicates more severe disease?",
+"o": [
+"A collapsing pulse",
+"A louder first heart sound",
+"A longer interval between the second sound and the opening snap",
+"A shorter interval between the second sound and the opening snap",
+"Presystolic accentuation"
+],
+"a": 3,
+"e": "In mitral stenosis a short A2–opening snap interval means a high left atrial pressure and severe stenosis.",
+"k": "opening snap",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A woman with mitral stenosis (valve area 1.0 cm²) has a pliable, non-calcified valve, trivial regurgitation and no left atrial thrombus on TOE. What is the best treatment?",
+"o": [
+"Diuretics only",
+"Percutaneous balloon mitral valvotomy",
+"Warfarin only",
+"Mitral valve replacement",
+"TAVI"
+],
+"a": 1,
+"e": "A pliable valve without significant regurgitation or thrombus is suitable for balloon valvotomy.",
+"k": "balloon valvotomy",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 75-year-old man has exertional syncope. BP 110/90 mmHg, slow-rising pulse, ejection systolic murmur and a soft second sound. Echo: mean gradient 52 mmHg. What is the definitive treatment?",
+"o": [
+"Pacemaker",
+"Nitrates",
+"β-blocker",
+"Balloon valvotomy as definitive treatment",
+"Aortic valve replacement (surgical or TAVI)"
+],
+"a": 4,
+"e": "Symptomatic severe aortic stenosis needs valve replacement; medicines do not change the outcome.",
+"k": "TAVI",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 28-year-old tall man with long fingers has a collapsing pulse and an early diastolic murmur at the left sternal edge. What is the cause of the murmur?",
+"o": [
+"Rheumatic mitral stenosis",
+"Aortic root dilatation from Marfan syndrome",
+"Hypertrophic cardiomyopathy",
+"Pulmonary regurgitation",
+"Ventricular septal defect"
+],
+"a": 1,
+"e": "Marfan syndrome dilates the aortic root and causes aortic regurgitation.",
+"k": "Marfan",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with severe aortic regurgitation has a mid-diastolic rumble at the apex. There is no mitral valve disease on echo. What is this murmur called?",
+"o": [
+"Graham Steell murmur",
+"Carey Coombs murmur",
+"Still murmur",
+"Gibson murmur",
+"Austin Flint murmur"
+],
+"a": 4,
+"e": "The regurgitant jet hits the anterior mitral leaflet and causes a functional mid-diastolic murmur.",
+"k": "Austin Flint",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A young woman has a mid-systolic click and a late systolic murmur that becomes longer and louder when she stands. What is the diagnosis?",
+"o": [
+"Aortic stenosis",
+"Mitral stenosis",
+"Tricuspid regurgitation",
+"Atrial septal defect",
+"Mitral valve prolapse"
+],
+"a": 4,
+"e": "Standing and Valsalva reduce the left ventricular volume, so the prolapse occurs earlier and the murmur lengthens.",
+"k": "Mitral valve prolapse",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman with a mechanical mitral valve and atrial fibrillation needs anticoagulation. Which is correct?",
+"o": [
+"Warfarin lifelong; DOACs are contraindicated",
+"Anticoagulation for 3 months only",
+"Dabigatran with aspirin",
+"Apixaban is preferred",
+"Aspirin alone is enough"
+],
+"a": 0,
+"e": "DOACs are contraindicated with mechanical valves (and moderate or severe mitral stenosis); warfarin is used.",
+"k": "Mechanical valves",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 30-year-old woman with mitral stenosis becomes hoarse. What is the cause?",
+"o": [
+"Laryngeal oedema from heart failure",
+"Compression of the left recurrent laryngeal nerve by a large left atrium (Ortner syndrome)",
+"Vocal cord nodules",
+"Side effect of digoxin",
+"Embolic stroke"
+],
+"a": 1,
+"e": "A large left atrium or pulmonary artery compresses the left recurrent laryngeal nerve.",
+"k": "Ortner",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

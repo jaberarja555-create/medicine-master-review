@@ -103,5 +103,117 @@
 "k": "halves the risk of recurrence",
 "s": "new",
 "d": 1
+},
+{
+"q": "A 30-year-old man has sharp chest pain eased by sitting forward. ECG: widespread saddle-shaped ST elevation and PR depression. What is the treatment?",
+"o": [
+"Aspirin, clopidogrel and fibrinolysis",
+"Warfarin",
+"Ibuprofen and colchicine",
+"Prednisolone first",
+"Primary PCI"
+],
+"a": 2,
+"e": "Acute pericarditis: NSAID for 1–2 weeks plus colchicine for 3 months, which reduces recurrence.",
+"k": "colchicine",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Why are steroids not first-line in viral pericarditis?",
+"o": [
+"They increase recurrence",
+"They interact with colchicine",
+"They cause heart block",
+"They are ineffective for pain",
+"They cause tamponade"
+],
+"a": 0,
+"e": "Steroids are kept for patients who cannot take NSAIDs, because they increase recurrence.",
+"k": "increase recurrence",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with a stab wound to the chest has BP 70/40 mmHg, distended neck veins and quiet heart sounds. What is the diagnosis and treatment?",
+"o": [
+"Hypovolaemia; blood transfusion only",
+"Tension pneumothorax; chest drain",
+"Myocardial infarction; PCI",
+"Cardiac tamponade; urgent pericardiocentesis or surgery",
+"Aortic dissection; labetalol"
+],
+"a": 3,
+"e": "Beck's triad (hypotension, raised JVP, muffled sounds) means tamponade.",
+"k": "Beck's triad",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "In a patient with tamponade, the systolic BP falls by 18 mmHg on inspiration. What is this sign called?",
+"o": [
+"Collapsing pulse",
+"Kussmaul's sign",
+"Pulsus paradoxus",
+"Pulsus bisferiens",
+"Pulsus alternans"
+],
+"a": 2,
+"e": "A fall over 10 mmHg on inspiration is pulsus paradoxus.",
+"k": "Pulsus paradoxus",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A 40-year-old man treated for pulmonary TB a year ago has ascites, a large liver, mild ankle oedema, a raised JVP that rises on inspiration and an early diastolic sound. What is the diagnosis?",
+"o": [
+"Constrictive pericarditis",
+"Cirrhosis",
+"Dilated cardiomyopathy",
+"Cardiac tamponade",
+"Nephrotic syndrome"
+],
+"a": 0,
+"e": "Kussmaul's sign, a pericardial knock and ascites out of proportion to oedema suggest constriction; TB is the commonest local cause.",
+"k": "Constrictive pericarditis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "What is the definitive treatment of chronic constrictive pericarditis?",
+"o": [
+"Pericardiocentesis",
+"Colchicine",
+"Pericardiectomy",
+"Diuretics only",
+"Heart transplant"
+],
+"a": 2,
+"e": "The thickened pericardium must be removed surgically.",
+"k": "pericardiectomy",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Which ECG finding suggests a large pericardial effusion?",
+"o": [
+"Delta waves",
+"Q waves in V1–V4",
+"Tall tented T waves",
+"Saddle-shaped ST elevation",
+"Low voltage with electrical alternans"
+],
+"a": 4,
+"e": "Fluid lowers the voltage; the heart swings in the fluid, giving electrical alternans.",
+"k": "electrical alternans",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

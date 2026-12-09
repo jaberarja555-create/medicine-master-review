@@ -30,3 +30,9 @@ if(!META.dr&&typeof SPLACES!=='undefined'&&SPLACES.filter)SPLACES=SPLACES.filter
 var _vpo=R.v2poster;R.v2poster=function(){_vpo();var w=document.querySelector('#v2posterW .abp');if(!w)return;var im=w.querySelector('img'),en=document.documentElement.getAttribute('data-lang')==='en';
   if(!im)return;var k=(im.getAttribute('src').match(/ab_(\w+)\.jpg/)||[])[1];if(!k)return;var s=en?'_en':'';im.src='img/ab_'+k+s+'.jpg';
   if(k==='refs'){var i2=document.createElement('img');i2.src='img/ab_refs2'+s+'.jpg';i2.alt='';i2.style.marginTop='12px';w.appendChild(i2)}};
+
+/* Home reading card on a page that is not in a topic (a chapter opening page, owner 9 Dec 2026: the card showed no picture): the picture of
+   that page's chapter is shown */
+var _vhm=R.v2home;R.v2home=function(){_vhm.apply(this,arguments);try{var ph=document.querySelector('#v2homeW .hc3 .ph');if(!ph||ph.style.backgroundImage)return;
+  var lp=lastPage(),p=PAGES[lp],ch=p&&(p.ch||(topicAt(lp)||{}).ch);if(ch)ph.style.backgroundImage='url('+chImg(ch)+')'}catch(e){}};
+setTimeout(function(){try{if(CURV==='v2home')R.v2home()}catch(e){}},0);

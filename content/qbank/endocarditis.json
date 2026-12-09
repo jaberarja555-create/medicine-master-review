@@ -133,5 +133,133 @@
 "k": "Antibiotic prophylaxis (ESC) only for high-risk patients",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 25-year-old man who injects drugs has fever, cough and a pansystolic murmur louder on inspiration. Chest X-ray shows multiple cavitating lung nodules. What is the most likely organism and valve?",
+"o": [
+"Enterococcus, aortic valve",
+"Viridans streptococci, mitral valve",
+"Coagulase-negative staphylococci, prosthetic valve",
+"Candida, mitral valve",
+"Staphylococcus aureus, tricuspid valve"
+],
+"a": 4,
+"e": "Right-sided endocarditis in IV drug users is usually S. aureus; septic emboli go to the lungs.",
+"k": "IV drug users",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with fever has a new murmur, splinter haemorrhages and microscopic haematuria. What should be done before antibiotics?",
+"o": [
+"CT of the chest",
+"Transoesophageal echo first",
+"Urine culture only",
+"Three sets of blood cultures from separate sites",
+"One blood culture and start antibiotics"
+],
+"a": 3,
+"e": "Three sets of cultures from separate sites before antibiotics give the best chance of identifying the organism.",
+"k": "Three sets of blood cultures",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Three months after aortic valve replacement, a woman has fever. Which organism is most likely?",
+"o": [
+"Coxiella",
+"Coagulase-negative staphylococci",
+"Viridans streptococci",
+"HACEK organisms",
+"Streptococcus bovis"
+],
+"a": 1,
+"e": "Early prosthetic valve endocarditis (within a year) is usually due to coagulase-negative staphylococci.",
+"k": "Coagulase-negative",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 65-year-old man has Streptococcus gallolyticus (bovis) endocarditis. Which investigation must follow?",
+"o": [
+"Dental X-ray",
+"Colonoscopy",
+"Cystoscopy",
+"Bone marrow biopsy",
+"Bronchoscopy"
+],
+"a": 1,
+"e": "S. gallolyticus endocarditis is associated with colorectal cancer.",
+"k": "colonoscopy",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man with native valve endocarditis is on correct antibiotics. On day 10 he still has fever and a new first-degree AV block. What is the most likely cause?",
+"o": [
+"Drug fever",
+"Viral infection",
+"Normal course",
+"Aortic root abscess",
+"Pulmonary embolism"
+],
+"a": 3,
+"e": "New conduction block in aortic valve endocarditis suggests an abscess near the conduction system; urgent TOE and surgery.",
+"k": "abscess",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A woman has fever, a murmur and negative blood cultures; she received oral amoxicillin from a pharmacy for 5 days before admission. What is the commonest cause of culture-negative endocarditis?",
+"o": [
+"Antibiotics given before cultures",
+"Coxiella",
+"Brucella",
+"Bartonella",
+"Fungi"
+],
+"a": 0,
+"e": "Prior antibiotics are the commonest cause; Brucella, Coxiella and HACEK are less common.",
+"k": "antibiotics given before cultures",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Which patient should receive antibiotic prophylaxis before a dental extraction?",
+"o": [
+"A man after CABG",
+"A woman with a pacemaker",
+"A woman with mitral valve prolapse without regurgitation",
+"A man with a prosthetic aortic valve",
+"A man with a coronary stent"
+],
+"a": 3,
+"e": "Prophylaxis is only for high-risk patients: prosthetic valves, previous endocarditis and some congenital heart disease.",
+"k": "prosthetic valve",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with mitral valve endocarditis develops acute pulmonary oedema from a ruptured chorda. What is the management?",
+"o": [
+"Urgent valve surgery",
+"Add gentamicin",
+"Anticoagulation",
+"Diuretics and discharge",
+"Continue antibiotics for 6 weeks before surgery"
+],
+"a": 0,
+"e": "Heart failure from valve destruction is the commonest indication for surgery and should not wait.",
+"k": "Heart failure from valve destruction",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

@@ -118,5 +118,101 @@
 "k": "Carey Coombs murmur",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 14-year-old girl has fever and painful swelling of the knees and then the ankles over a week, 3 weeks after a sore throat. ASO titre is raised, ESR 80 mm/h and PR interval 0.24 s. How many Jones criteria are present?",
+"o": [
+"2 major and 1 minor",
+"1 major (arthritis) and 2 minor (fever, raised ESR) plus a prolonged PR",
+"None, as ASO alone is diagnostic",
+"3 major",
+"Only minor criteria"
+],
+"a": 1,
+"e": "Migratory polyarthritis is major; fever, raised ESR and prolonged PR are minor (PR is not counted as minor when carditis is a major criterion). With streptococcal evidence the diagnosis is made.",
+"k": "prolonged PR interval",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 16-year-old with rheumatic fever has carditis with moderate mitral regurgitation that persists on echo. How long should secondary prophylaxis continue?",
+"o": [
+"10 years or until 21",
+"Until the ASO titre is normal",
+"10 years or until 40 years old, whichever is longer",
+"1 year",
+"5 years or until 21"
+],
+"a": 2,
+"e": "Residual valve disease needs prophylaxis for 10 years or until 40 years (sometimes for life).",
+"k": "until 40 years",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Which is the drug of choice for secondary prophylaxis of rheumatic fever?",
+"o": [
+"Ceftriaxone monthly",
+"Azithromycin weekly",
+"Benzathine penicillin 1.2 million units IM every 4 weeks",
+"Doxycycline daily",
+"Oral amoxicillin daily for 10 days"
+],
+"a": 2,
+"e": "Monthly benzathine penicillin is the most effective prophylaxis.",
+"k": "every 4 weeks",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A 10-year-old girl develops jerky, purposeless movements of the face and hands and emotional lability. ASO titre is normal. Two months ago she had a sore throat. Which statement is correct?",
+"o": [
+"A normal ASO titre excludes rheumatic fever",
+"She needs no prophylaxis",
+"Steroids are the first treatment",
+"Chorea is a minor criterion",
+"Sydenham chorea can appear months after the infection, when the ASO titre has fallen"
+],
+"a": 4,
+"e": "Chorea is a late major criterion; it may be the only feature, and streptococcal evidence may no longer be present.",
+"k": "Chorea",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Which joint feature is typical of rheumatic fever?",
+"o": [
+"Symmetrical small-joint arthritis with erosions",
+"Migratory polyarthritis of large joints with a dramatic response to aspirin",
+"Monoarthritis of the first toe",
+"Sacroiliitis with back pain",
+"Deforming arthritis of the hands"
+],
+"a": 1,
+"e": "The arthritis moves from joint to joint, affects large joints, leaves no deformity and responds quickly to aspirin.",
+"k": "responding dramatically to aspirin",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A 12-year-old with acute rheumatic fever has carditis and heart failure. Which treatment is added to diuretics?",
+"o": [
+"Warfarin",
+"Digoxin as first line",
+"Haloperidol",
+"Valve replacement at once",
+"Prednisolone"
+],
+"a": 4,
+"e": "Severe carditis with heart failure is treated with prednisolone plus heart-failure treatment.",
+"k": "prednisolone",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

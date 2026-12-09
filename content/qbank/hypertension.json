@@ -133,5 +133,133 @@
 "k": "never ACE inhibitors or ARBs",
 "s": "new",
 "d": 1
+},
+{
+"q": "A 45-year-old man has clinic BP 150/95 mmHg on two visits. Home readings average 128/80 mmHg. What is the diagnosis?",
+"o": [
+"Masked hypertension",
+"Stage 2 hypertension",
+"White-coat hypertension",
+"Resistant hypertension",
+"Stage 1 hypertension"
+],
+"a": 2,
+"e": "High in clinic and normal at home is white-coat hypertension; the home threshold is 135/85.",
+"k": "White-coat hypertension",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A 28-year-old woman has BP 170/105 mmHg and an abdominal bruit. Potassium is normal. What is the most likely cause?",
+"o": [
+"Atheromatous renal artery stenosis",
+"Essential hypertension",
+"Coarctation of the aorta",
+"Phaeochromocytoma",
+"Fibromuscular dysplasia of the renal artery"
+],
+"a": 4,
+"e": "In young women renal artery stenosis is usually from fibromuscular dysplasia.",
+"k": "fibromuscular dysplasia",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 50-year-old man has hypertension with potassium 3.1 mmol/L, not on diuretics. What is the first screening test?",
+"o": [
+"Renal artery Doppler",
+"Aldosterone–renin ratio",
+"Urinary metanephrines",
+"Thyroid function",
+"Dexamethasone suppression test"
+],
+"a": 1,
+"e": "Hypertension with low potassium suggests primary hyperaldosteronism; screen with the aldosterone–renin ratio.",
+"k": "Conn's",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 67-year-old man was started on ramipril. Two weeks later creatinine rose from 1.1 to 2.0 mg/dL. What is the next step?",
+"o": [
+"Stop ramipril and look for renal artery stenosis",
+"Continue and recheck in 6 months",
+"Double the dose",
+"Add a thiazide",
+"Add spironolactone"
+],
+"a": 0,
+"e": "A rise in creatinine over 30% after an ACE inhibitor suggests bilateral renal artery stenosis; stop the drug and investigate.",
+"k": "over 30%",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 60-year-old Sudanese man with hypertension is on amlodipine 10 mg and lisinopril 20 mg; BP is still 160/95 mmHg. What is added next (NICE)?",
+"o": [
+"Spironolactone",
+"Methyldopa",
+"A thiazide-like diuretic (indapamide)",
+"Doxazosin",
+"Atenolol"
+],
+"a": 2,
+"e": "Step 3 is ACE inhibitor or ARB + CCB + thiazide-like diuretic; spironolactone is step 4.",
+"k": "indapamide",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with hypertension has gout attacks. Which drug is best avoided?",
+"o": [
+"Ramipril",
+"Doxazosin",
+"Amlodipine",
+"Losartan",
+"Bendroflumethiazide"
+],
+"a": 4,
+"e": "Thiazides raise urate and cause gout; losartan lowers urate.",
+"k": "losartan lowers urate",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 52-year-old man has BP 230/140 mmHg, headache, confusion and papilloedema. What is the correct aim of treatment?",
+"o": [
+"Lower systolic BP to under 120 within 20 minutes",
+"Give sublingual nifedipine",
+"Lower the mean arterial pressure by no more than 25% in the first hour with IV drugs",
+"Oral drugs and review next week",
+"Normalise BP within 1 hour"
+],
+"a": 2,
+"e": "Hypertensive emergency: IV labetalol or nitroprusside in intensive care, lowering MAP by up to 25% in the first hour to avoid cerebral ischaemia. The rapid target applies only to aortic dissection.",
+"k": "no more than 25%",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A 34-year-old man has hypertension, headaches, sweating attacks and palpitations. Which test is best?",
+"o": [
+"Renal Doppler",
+"Aldosterone–renin ratio",
+"Serum cortisol",
+"Echocardiography",
+"Plasma or urinary metanephrines"
+],
+"a": 4,
+"e": "Episodic headache, sweating and palpitations suggest phaeochromocytoma.",
+"k": "phaeochromocytoma",
+"s": "new",
+"d": 1,
+"x": 1
 }
 ]

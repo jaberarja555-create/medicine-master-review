@@ -133,5 +133,133 @@
 "k": "reproduced by pressing the chest wall",
 "s": "new",
 "d": 1
+},
+{
+"q": "A 58-year-old man has central chest tightness when he walks uphill, relieved by rest within 3 minutes. His resting ECG is normal. Which is the first investigation recommended to confirm coronary disease?",
+"o": [
+"Serum troponin",
+"Invasive coronary angiography",
+"Exercise ECG",
+"CT coronary angiography",
+"Chest X-ray"
+],
+"a": 3,
+"e": "Stable-sounding angina is confirmed first with CT coronary angiography (NICE); an exercise ECG is no longer used for diagnosis.",
+"k": "CT coronary angiography",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 62-year-old woman with stable angina takes bisoprolol 10 mg daily but still has attacks. Her heart rate is 56/min and BP 150/90 mmHg. What is the best drug to add?",
+"o": [
+"Nifedipine short-acting",
+"Ivabradine",
+"Verapamil",
+"Amlodipine",
+"Digoxin"
+],
+"a": 3,
+"e": "A dihydropyridine calcium-channel blocker is added to a β-blocker; verapamil with a β-blocker causes heart block, and ivabradine needs a faster heart rate.",
+"k": "amlodipine",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A 34-year-old woman who smokes wakes at 4 am with chest pain lasting 15 minutes. An ECG during the pain shows ST elevation in II, III and aVF that returns to normal afterwards. Coronary arteries are normal. Which drug should be avoided?",
+"o": [
+"Diltiazem",
+"Amlodipine",
+"Sublingual GTN",
+"Propranolol",
+"Isosorbide mononitrate"
+],
+"a": 3,
+"e": "Vasospastic angina is treated with calcium-channel blockers and nitrates; non-selective β-blockers leave α-receptors unopposed and worsen spasm.",
+"k": "Vasospastic",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A 66-year-old man with diabetes has angina despite two anti-anginal drugs. Angiography shows severe stenosis of the left main stem and the right coronary artery. Ejection fraction is 35%. What is the best management?",
+"o": [
+"Thrombolysis",
+"Coronary artery bypass grafting",
+"Add a third anti-anginal drug",
+"Continue medical treatment only",
+"PCI to the left main stem only"
+],
+"a": 1,
+"e": "Left main or multivessel disease with diabetes or a weak ventricle is best treated by CABG.",
+"k": "CABG",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with stable angina asks whether a coronary stent will make him live longer. Which statement is correct?",
+"o": [
+"PCI removes the need for a statin",
+"PCI relieves symptoms but aspirin and a statin reduce deaths",
+"PCI is the first treatment for every patient",
+"PCI prevents all future myocardial infarctions",
+"PCI reduces deaths more than medicines"
+],
+"a": 1,
+"e": "In stable angina medicines (aspirin, statin) reduce deaths; PCI improves symptoms only.",
+"k": "PCI relieves symptoms",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 70-year-old man with angina uses GTN spray. He asks about sildenafil for erectile dysfunction. What is the danger of combining them?",
+"o": [
+"Hyperkalaemia",
+"Bronchospasm",
+"Ventricular tachycardia",
+"Severe hypotension",
+"Heart block"
+],
+"a": 3,
+"e": "Nitrates with a phosphodiesterase-5 inhibitor cause profound vasodilatation and hypotension.",
+"k": "sildenafil",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A 59-year-old man takes isosorbide mononitrate 20 mg three times a day, but his angina has slowly returned over a few weeks. What is the most likely cause?",
+"o": [
+"Drug allergy",
+"Hypothyroidism",
+"Anaemia",
+"Nitrate tolerance from no nitrate-free interval",
+"Coronary spasm"
+],
+"a": 3,
+"e": "Continuous nitrate exposure causes tolerance; an 8–12 hour nitrate-free interval each day is needed.",
+"k": "nitrate-free",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A 72-year-old woman has exertional chest pain and syncope. There is an ejection systolic murmur radiating to the carotids. Which drug may cause dangerous hypotension in her?",
+"o": [
+"Sublingual GTN in large doses",
+"Aspirin",
+"Omeprazole",
+"Atorvastatin",
+"Paracetamol"
+],
+"a": 0,
+"e": "Aortic stenosis causes angina; vasodilators such as nitrates can drop the pressure sharply because cardiac output is fixed.",
+"k": "aortic stenosis",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

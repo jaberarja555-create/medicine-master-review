@@ -103,5 +103,101 @@
 "k": "Thrombolysis is contraindicated",
 "s": "new",
 "d": 3
+},
+{
+"q": "A 68-year-old smoker has an abdominal aortic aneurysm of 4.8 cm on ultrasound. He has no symptoms. What is the management?",
+"o": [
+"Ultrasound every 3 months and risk-factor control",
+"Urgent open repair",
+"No follow-up",
+"Yearly ultrasound",
+"Discharge with aspirin only"
+],
+"a": 0,
+"e": "Aneurysms of 4.5–5.4 cm are scanned every 3 months; repair at 5.5 cm, growth over 1 cm a year or symptoms.",
+"k": "4.5–5.4 cm",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 72-year-old man collapses with left loin pain radiating to the groin. BP is 80/50 mmHg. Urine shows a trace of blood. What must be excluded first?",
+"o": [
+"Ruptured abdominal aortic aneurysm",
+"Diverticulitis",
+"Biliary colic",
+"Pyelonephritis",
+"Renal colic"
+],
+"a": 0,
+"e": "A ruptured aneurysm can mimic renal colic in an older man; shock makes it likely.",
+"k": "mimic renal colic",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 55-year-old hypertensive man has sudden tearing chest pain to the back. BP is 180/100 in the right arm and 140/80 in the left. Which drug is given first?",
+"o": [
+"Aspirin 300 mg",
+"IV labetalol",
+"IV GTN alone",
+"Streptokinase",
+"IV hydralazine alone"
+],
+"a": 1,
+"e": "In aortic dissection a β-blocker lowers heart rate under 60/min and systolic BP to 100–120 mmHg; vasodilators alone cause reflex tachycardia.",
+"k": "labetalol",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "CT shows a dissection involving the ascending aorta. What is the management?",
+"o": [
+"Anticoagulation",
+"Emergency surgery",
+"Fibrinolysis",
+"Endovascular stent after 6 weeks",
+"Medical treatment only"
+],
+"a": 1,
+"e": "Stanford type A (ascending aorta) needs emergency surgery; type B is treated medically.",
+"k": "Stanford A",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man with \"inferior STEMI\" also has tearing back pain and a new early diastolic murmur. Which drug could be fatal?",
+"o": [
+"Morphine",
+"Oxygen",
+"IV fluids",
+"Fibrinolytic therapy",
+"IV labetalol"
+],
+"a": 3,
+"e": "Dissection can involve the right coronary artery and mimic inferior MI; fibrinolysis is an absolute contraindication.",
+"k": "inferior STEMI",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A tall 22-year-old man with upward lens dislocation has an aortic root of 5.1 cm. What is the best management?",
+"o": [
+"No treatment until symptoms",
+"Endovascular stent",
+"Elective aortic root surgery",
+"Start verapamil",
+"Yearly echo only"
+],
+"a": 2,
+"e": "In Marfan syndrome the root is repaired at about 5 cm to prevent dissection.",
+"k": "about 5 cm",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

@@ -163,5 +163,165 @@
 "k": "AV block with an anterior infarction is a bad sign",
 "s": "new",
 "d": 3
+},
+{
+"q": "A 55-year-old man has 40 minutes of central chest pain. ECG: ST depression of 2 mm in V1–V3 with tall R waves in V1–V2. What is the most likely diagnosis?",
+"o": [
+"Right ventricular infarction",
+"Posterior myocardial infarction",
+"Pericarditis",
+"Wellens pattern",
+"Anterior NSTEMI"
+],
+"a": 1,
+"e": "ST depression with tall R waves in V1–V3 is the mirror image of posterior infarction, a STEMI equivalent; posterior leads V7–V9 confirm it.",
+"k": "posterior infarction",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A 60-year-old man with an inferior STEMI has BP 80/50 mmHg, a raised JVP and clear lung fields. What is the next step?",
+"o": [
+"IV furosemide",
+"IV fluid bolus",
+"Sublingual GTN",
+"IV morphine 10 mg",
+"IV metoprolol"
+],
+"a": 1,
+"e": "Right ventricular infarction is preload-dependent: give IV fluids and avoid nitrates and diuretics.",
+"k": "Right ventricular infarction",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man has anterior STEMI 1 hour after onset at a district hospital; the nearest PCI centre is 4 hours away. There are no contraindications. What is the best reperfusion?",
+"o": [
+"Fibrinolysis after troponin result",
+"Fibrinolysis within 10 minutes, then transfer for angiography",
+"CABG",
+"Transfer for primary PCI",
+"Heparin only and wait for troponin"
+],
+"a": 1,
+"e": "Primary PCI is preferred only if it can be done within 120 minutes of diagnosis; otherwise fibrinolysis is given at once and the patient is transferred.",
+"k": "fibrinolysis within 10 minutes",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Ninety minutes after streptokinase for an anterior STEMI, the patient still has pain and the ST elevation has fallen by only 20%. What is the next step?",
+"o": [
+"Observe for 24 hours",
+"Start IV amiodarone",
+"Repeat streptokinase",
+"Give tenecteplase",
+"Rescue PCI"
+],
+"a": 4,
+"e": "Failed fibrinolysis (ST fall under 50% at 60–90 minutes) needs rescue PCI; streptokinase is not repeated because of antibodies.",
+"k": "rescue PCI",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Five days after an anterior myocardial infarction, a man becomes acutely breathless with a new loud pansystolic murmur at the left sternal edge. Right heart catheter shows an oxygen step-up in the right ventricle. What is the diagnosis?",
+"o": [
+"Free-wall rupture",
+"Dressler syndrome",
+"Left ventricular aneurysm",
+"Papillary muscle rupture",
+"Ventricular septal rupture"
+],
+"a": 4,
+"e": "A step-up in oxygen saturation from right atrium to right ventricle shows a left-to-right shunt through a ruptured septum.",
+"k": "ventricular septal rupture",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Six weeks after a myocardial infarction, a man has persistent ST elevation in V1–V4 and no chest pain. What is the most likely cause?",
+"o": [
+"Pericarditis",
+"Dressler syndrome",
+"Re-infarction",
+"Hyperkalaemia",
+"Left ventricular aneurysm"
+],
+"a": 4,
+"e": "Persistent ST elevation weeks after an anterior infarction suggests a ventricular aneurysm; echo confirms it.",
+"k": "left ventricular aneurysm",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 65-year-old woman has chest pain at rest for 2 hours. ECG shows T inversion in V4–V6; troponin is raised. GRACE score is 150. She is now pain-free and stable. When should she have coronary angiography?",
+"o": [
+"Within 2 hours",
+"Immediately with fibrinolysis",
+"Only if pain returns",
+"After 6 weeks",
+"Within 24 hours"
+],
+"a": 4,
+"e": "A confirmed NSTEMI or GRACE over 140 is high risk: angiography within 24 hours. Fibrinolysis is never used in NSTEMI.",
+"k": "within <b>24 hours",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with NSTEMI develops ventricular tachycardia and cardiogenic shock in the emergency department. When should angiography be done?",
+"o": [
+"Within 24 hours",
+"Within 72 hours",
+"Never in NSTEMI",
+"Within 2 hours",
+"After stabilisation for 1 week"
+],
+"a": 3,
+"e": "Very high-risk NSTEMI (shock, arrhythmia, ongoing pain, acute heart failure) needs immediate angiography within 2 hours.",
+"k": "within <b>2 hours",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man on aspirin and clopidogrel after a stent has dyspepsia. Which proton-pump inhibitor is preferred?",
+"o": [
+"Esomeprazole",
+"Cimetidine",
+"No acid suppression is allowed",
+"Pantoprazole",
+"Omeprazole"
+],
+"a": 3,
+"e": "Omeprazole and esomeprazole reduce the activation of clopidogrel; pantoprazole is preferred.",
+"k": "pantoprazole",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 48-year-old man presents 18 hours after the start of chest pain. He is now pain-free; ECG shows Q waves and ST elevation in V2–V5. He is stable. Which statement is correct?",
+"o": [
+"He needs CABG at once",
+"Routine reperfusion is not given after 12 hours in a stable pain-free patient",
+"Primary PCI must be done within 10 minutes",
+"Troponin will be normal",
+"Fibrinolysis is mandatory"
+],
+"a": 1,
+"e": "Reperfusion is given within 12 hours of symptom onset (or later with ongoing ischaemia); a stable pain-free patient beyond that is managed medically with angiography before discharge.",
+"k": "within 12 hours",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]
