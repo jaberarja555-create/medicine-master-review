@@ -27,9 +27,9 @@ Read `/home/user/surgery-rapid-review/CLAUDE.md` (or the surgery repo) for every
   ESC 2023 ACS, ESC 2024 chronic coronary syndromes, NICE, WHO (malaria, TB, HIV), KDIGO, GOLD, GINA, ADA, ESC HF 2021/2023.
 
 ## Book plan
-`content/book.json`: 11 chapters, 56 topics (draft by Claude, 9 Dec 2026, owner to approve): 1 Cardiology · 2 Respiratory · 3 Endocrinology &
-Diabetes · 4 Gastroenterology & Hepatology · 5 Nephrology · 6 Neurology · 7 Haematology · 8 Infectious & Tropical · 9 Rheumatology ·
-10 Medical Emergencies · 11 Clinical Examination & OSCE. Every written topic is `"nb": true` (new design). A topic without a file shows "Coming soon".
+`content/book.json`: 11 chapters, 90 topics. **Order (owner, 9 Dec 2026):** 1 Cardiology · 2 Respiratory Medicine · 3 Nephrology · 4 Gastroenterology ·
+5 Neurology · 6 Infectious & Tropical Diseases · 7 Endocrinology · 8 Haematology · 9 Rheumatology · 10 Medical Emergencies ·
+11 Clinical Examination & OSCE. Every written topic is `"nb": true` (new design). A topic without a file shows "Coming soon".
 
 ## Build (same as Surgery)
 `python3 build.py` → `docs/` (`SRR_OUT=build/prev` for a private build). After content changes:
@@ -132,3 +132,17 @@ in everything": no "exam", "MCQ" or "expected answer" in the text; Rapid Review 
   the end of ch2.py … ch10.py). Free topics = first topic of each chapter. 67 cross-references renumbered; figure captions renumbered;
   `tools/addfigs.py` rows point at the new topics (do not run addfigs without the extracted source folder). "N times" is never a topic
   link (XR_UNIT). Mid-topic pages may now open to --ft 12 and --fgap 56 (fillNb) so pages end near the footer.
+- **New order, names, colours, logo and chapter pages (owner, 9 Dec 2026, with his ChatGPT mock-ups: "Cardiology is chapter 1, respiratory 2,
+  Nephrology 3, Gastroenterology 4 (no need to say hepatology), Neurology 5, infectious 6, Endocrinology 7 (no need to say diabetes),
+  Hematology 8, Rheumatology 9 … use the perfect design made by ChatGPT even the cardiology one, and the new chapter colours"):**
+  `tools/chorder.py` (already run, do not run again) reordered book.json and renumbered topic numbers, cross-references ("see 3.1") and figure
+  numbers in topics and Rapid Review cards; layout.json chapter keys and paginate.js ROOMY were re-keyed. **The generator scripts keep their OLD
+  file numbers** (tools/rr/chN.py and tools/qc/chN.py: ch3 = Endocrinology, ch5 = Nephrology, ch6 = Neurology, ch7 = Haematology, ch8 =
+  Infectious). Colours: 1 #C62828 · 2 #0F7C86 · 3 #1E7B34 · 4 #A8741A · 5 #1556B5 · 6 #D35400 · 7 #7B1FA2 · 8 #A3144F · 9 #9C6B30 ·
+  10 #455A64 · 11 #3949AB; header shades in build.py `CHHD`. **Logo:** the owner's new emblem (stethoscope over lungs, liver and kidneys with an
+  ECG, navy/teal rings) is `content/img/med_logo_master.png`; `python3 tools/logo.py` makes every logo and icon file from it (the old heart
+  emblem is kept as med_heart_logo.png). **Chapter opening pages** (build.py `chapter_open`, CSS "Medicine chapter opening page in the owner's
+  mock-ups"): header in the chapter shade with the emblem and "MEDICINE / Master Review", the chapter picture `content/img/chart_<no>.jpg`
+  faded in on the right (2–9 cut from his mock-ups; 1 = the heart of his earlier emblem on a red glow; 10–11 drawn), gold waves, part pill,
+  chapter band, "In this chapter" with an icon tile per topic, series band. The same pictures are the app's chapter pictures (v2.book.js
+  `chImg`, build.py `chimg`) and the faded pictures of the Contents bands (`CH_IMG`).

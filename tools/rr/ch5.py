@@ -88,7 +88,7 @@ card('electrolytes', 'Electrolyte and acid–base disorders are common in every 
    'Treatment: oral water or <b>5% glucose</b>; lower by no more than <b>10 mmol/L in 24 hours</b> in chronic hypernatraemia (cerebral oedema)']),
  S('Hypokalaemia and hyperkalaemia', ['Hypokalaemia causes: diuretics, vomiting, diarrhoea, Conn\'s syndrome, insulin, salbutamol; features: weakness, ileus, arrhythmias, <b>U waves</b>, flat T',
    'Replacement: oral; IV no faster than <b>10 mmol/hour</b> on a ward (maximum 40 mmol per litre)',
-   'Hyperkalaemia causes: kidney failure, ACE inhibitors, spironolactone, Addison\'s, rhabdomyolysis, haemolysed sample; treatment as in AKI (see 5.1)'],
+   'Hyperkalaemia causes: kidney failure, ACE inhibitors, spironolactone, Addison\'s, rhabdomyolysis, haemolysed sample; treatment as in AKI (see 3.1)'],
    tr=['Hypokalaemia that does not correct: check and correct <b>magnesium</b>', 'Never give potassium as an IV push']),
  S('Reading an arterial blood gas', ['Step 1 pH (acidaemia or alkalaemia) · Step 2 PaCO2 (respiratory) and bicarbonate (metabolic) · Step 3 compensation · Step 4 anion gap in metabolic acidosis',
    'Expected PaCO2 in metabolic acidosis (Winter\'s formula) = 1.5 × bicarbonate + 8 (± 2) mmHg']),

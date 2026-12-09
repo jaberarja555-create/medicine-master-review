@@ -963,10 +963,7 @@ def topic_page(book, ch, t, sub, main, side, pno, pid):
             f'{tabs(book, ch, pno)}{footer(book)}</section>\n')
 
 
-CH_IMG = {1: 'fluids_bottles', 2: 'preop_ted', 3: 'inf_healing_phases', 4: 'head_edh_sdh_ct', 5: 'burns_rule_of_nines',
-          6: 'ch6_pneumoperitoneum', 7: 'lichtenstein_mesh', 8: 'gallstone_ultrasound', 9: 'gastric_ulcer', 10: 'uc_granularity',
-          11: 'colon_polyp', 12: 'chronic_pancreatitis_ct', 13: 'achalasia_barium', 14: 'hcc_triphasic_ct', 15: 'breast_mammogram',
-          16: 'goitre', 17: 'skin_lipoma'}  # faded picture at the right end of each chapter band in the contents
+CH_IMG = {n: f'chart_{n}' for n in range(1, 12)}   # chapter art (owner's mock-ups, 9 Dec 2026)  # faded picture at the right end of each chapter band in the contents
 N_CONTENTS = 2  # Medicine (Dec 2026): 11 chapters fit on two pages; three pages spread them with big gaps
 LOGO = ('<svg viewBox="0 0 64 46" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round">'
         '<path d="M31 41C24 35 14 33 5 34V9C14 8 24 10 31 16" stroke="#fff" stroke-width="3.6"/><path d="M33 41C40 35 50 33 59 34V9C50 8 40 10 33 16" stroke="#fff" stroke-width="3.6"/>'
@@ -1021,7 +1018,7 @@ TICO = {'angina': 'heart', 'acs': 'heartpulse', 'heart-failure': 'heart', 'rheum
         'joint-approach': 'joint', 'ra': 'joint', 'osteoarthritis': 'bone', 'sle': 'shield', 'ctd': 'shield', 'spa': 'bone', 'gout': 'joint',
         'vasculitis': 'drop', 'poisoning': 'poison', 'envenomation': 'poison', 'shock': 'siren', 'sepsis': 'virus', 'anaphylaxis': 'siren',
         'osce-history': 'clip'}
-CHICO = {1: 'heartpulse', 2: 'lungs', 3: 'thyroid', 4: 'liver', 5: 'kidney', 6: 'brain', 7: 'drop', 8: 'virus', 9: 'joint', 10: 'siren', 11: 'steth'}
+CHICO = {1: 'heartpulse', 2: 'lungs', 3: 'kidney', 4: 'liver', 5: 'brain', 6: 'virus', 7: 'thyroid', 8: 'drop', 9: 'joint', 10: 'siren', 11: 'steth'}
 
 
 def ico(name, cls=''):
@@ -1029,33 +1026,49 @@ def ico(name, cls=''):
             f'stroke-linejoin="round" aria-hidden="true">{ICO.get(name, ICO["steth"])}</svg>')
 
 
+CHHD = {1: ('#3a0508', '#8e1b1b'), 2: ('#012949', '#0b5a72'), 3: ('#03301b', '#0e5f30'), 4: ('#0b1e2e', '#173d5a'), 5: ('#04265a', '#0b4ea0'),
+        6: ('#5a1800', '#b84a00'), 7: ('#36063f', '#64168a'), 8: ('#4a0120', '#8f0a3e'), 9: ('#18293d', '#2c4560'), 10: ('#1f2a33', '#3b4b58'),
+        11: ('#141c5e', '#2f3d9c')}   # header and band shades of each chapter (owner's mock-ups, 9 Dec 2026)
+
+
 def chapter_open(book, ch, pno, part_no, part, tops):
-    """Chapter opening page in the owner's mock-up (Medicine, 9 Dec 2026: "be creative about the chapter page like this, match the colour and
-    logo"): a navy header with the heart emblem and the book title in gold, a glowing chapter drawing over an ECG line, the part label,
-    the chapter band, "In this chapter" with a line icon, title, description and page for every topic, and a navy series band."""
-    hero = (f'<svg class="c2hero" viewBox="0 0 340 230" aria-hidden="true"><defs><filter id="c2g{ch["no"]}" x="-30%" y="-30%" width="160%" height="160%">'
-            f'<feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
-            f'<pattern id="c2p{ch["no"]}" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M17 0H0V17" fill="none" stroke="#5fd6e0" stroke-opacity=".13"/></pattern></defs>'
-            f'<rect x="0" y="0" width="340" height="230" fill="url(#c2p{ch["no"]})"/>'
-            f'<path d="M0 132h70l12-26 16 58 18-92 16 76 10-16h30M198 132h30l10-22 14 44 14-58 12 36h62" class="ecg" fill="none" stroke="#7fe6ef" stroke-width="2.4" filter="url(#c2g{ch["no"]})"/>'
-            f'<g transform="translate(108 30) scale(5.3)" fill="none" stroke="#fff" stroke-width=".55" stroke-linecap="round" stroke-linejoin="round" filter="url(#c2g{ch["no"]})">{ICO[CHICO.get(ch["no"], "steth")]}</g></svg>')
-    rows = ''.join(f'<div class="cvr" data-p="{t["p"]}"><i>{t["no"]}</i><s></s>{ico(TICO.get(t["id"], CHICO.get(ch["no"], "steth")), "c2i")}'
+    """Chapter opening page in the owner's mock-ups (Medicine, 9 Dec 2026: "be creative and make like these cover pages … use the perfect
+    design made by ChatGPT even the cardiology one, and the new chapter colours"): a header in the chapter's own dark shade with the emblem and
+    the book title, the chapter's glowing organ picture (content/img/chart_<no>.jpg, cut from his mock-ups; Cardiology from his heart emblem) or a
+    glowing line drawing, gold waves, the part pill, the chapter band, "In this chapter" with a line icon, title, description and page for every
+    topic, and a series band in the chapter shade."""
+    n = ch['no']; h1, h2 = CHHD.get(n, ('#021c33', '#0a4f7a'))
+    art = CONTENT / 'img' / f'chart_{n}.jpg'
+    if art.exists():
+        hero = f'<img class="c2art" src="img/chart_{n}.jpg" alt="">'
+    else:
+        hero = (f'<svg class="c2hero" viewBox="0 0 340 230" aria-hidden="true"><defs><filter id="c2g{n}" x="-30%" y="-30%" width="160%" height="160%">'
+                f'<feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
+                f'<pattern id="c2p{n}" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M17 0H0V17" fill="none" stroke="#fff" stroke-opacity=".10"/></pattern></defs>'
+                f'<rect x="0" y="0" width="340" height="230" fill="url(#c2p{n})"/>'
+                f'<path d="M0 132h70l12-26 16 58 18-92 16 76 10-16h30M198 132h30l10-22 14 44 14-58 12 36h62" class="ecg" fill="none" stroke-width="2.4" filter="url(#c2g{n})"/>'
+                f'<g transform="translate(108 30) scale(5.3)" fill="none" stroke="#fff" stroke-width=".55" stroke-linecap="round" stroke-linejoin="round" filter="url(#c2g{n})">{ICO[CHICO.get(n, "steth")]}</g></svg>')
+    rows = ''.join(f'<div class="cvr" data-p="{t["p"]}"><i>{t["no"]}</i><s></s><u>{ico(TICO.get(t["id"], CHICO.get(n, "steth")), "c2i")}</u>'
                    f'<div><b>{t["title"]}</b><span>{t.get("sub", "")}</span></div><em>{t["p"]}</em></div>' for t in tops)
     intro = f'<p class="c2intro">{ch.get("intro", "")}</p>' if len(tops) <= 5 and ch.get('intro') else ''
-    k = (' few' if len(tops) <= 5 else '') + (' long' if len(ch['title']) > 22 else '')
-    return (f'<section class="page chcov cop{k} c{ch["no"]}" id="p{pno}" data-id="p{pno}">'
+    k = (' few' if len(tops) <= 5 else '') + (' long' if len(ch['title']) > 22 else '') + (' lots' if len(tops) > 9 else '')
+    wave = 'M0 262C150 300 270 250 410 232 560 214 690 300 816 236'
+    foot = 'M0 1062C170 1022 320 1078 470 1054 610 1032 720 1006 816 1030'
+    return (f'<section class="page chcov cop{k} c{n}" id="p{pno}" data-id="p{pno}" style="--hd1:{h1};--hd2:{h2}">'
             f'<svg class="c2bg" viewBox="0 0 816 1152" preserveAspectRatio="none" aria-hidden="true">'
-            f'<defs><linearGradient id="c2n{ch["no"]}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#021c33"/><stop offset=".55" stop-color="#05325a"/><stop offset="1" stop-color="#0a4f7a"/></linearGradient>'
-            f'<linearGradient id="c2o{ch["no"]}" x1="0" x2="1"><stop offset="0" stop-color="#b8892e"/><stop offset=".5" stop-color="#f3d27a"/><stop offset="1" stop-color="#b8892e"/></linearGradient></defs>'
-            f'<path d="M0 0H816V236C690 300 560 214 410 232 270 250 150 300 0 262Z" fill="url(#c2n{ch["no"]})"/>'
-            f'<path d="M0 262C150 300 270 250 410 232 560 214 690 300 816 236" fill="none" stroke="url(#c2o{ch["no"]})" stroke-width="5"/>'
-            f'<path class="acc" d="M520 222C640 214 720 262 816 206" fill="none" stroke="#25c2cf" stroke-width="7" stroke-opacity=".75"/>'
-            f'<path d="M0 1062C170 1022 320 1078 470 1054 610 1032 720 1006 816 1030V1152H0Z" fill="url(#c2n{ch["no"]})"/>'
-            f'<path d="M0 1062C170 1022 320 1078 470 1054 610 1032 720 1006 816 1030" fill="none" stroke="url(#c2o{ch["no"]})" stroke-width="4"/>'
-            f'<path class="acc" d="M0 1046C140 1016 250 1050 360 1044" fill="none" stroke="#25c2cf" stroke-width="5" stroke-opacity=".7"/></svg>'
-            f'{hero}<div class="c2brand"><img src="img/logo3.webp" alt=""><i></i><div><b>{book["subject"].upper()}</b><span>Master Review</span></div></div>'
+            f'<defs><linearGradient id="c2n{n}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--hd1)"/><stop offset="1" style="stop-color:var(--hd2)"/></linearGradient></defs>'
+            f'<path d="M0 0H816V236C690 300 560 214 410 232 270 250 150 300 0 262Z" fill="url(#c2n{n})"/>'
+            f'<path d="{foot}V1152H0Z" fill="url(#c2n{n})"/></svg>{hero}'
+            f'<svg class="c2wv" viewBox="0 0 816 1152" preserveAspectRatio="none" aria-hidden="true">'
+            f'<defs><linearGradient id="c2o{n}" x1="0" x2="1"><stop offset="0" stop-color="#b8892e"/><stop offset=".5" stop-color="#f3d27a"/><stop offset="1" stop-color="#b8892e"/></linearGradient></defs>'
+            f'<path d="M0 262C150 300 270 250 410 232 560 214 690 300 816 236V300H0Z" fill="#f4f7f9" class="lip"/>'
+            f'<path d="{wave}" fill="none" stroke="url(#c2o{n})" stroke-width="5"/>'
+            f'<path class="acc" d="M0 244C130 276 250 236 380 222" fill="none" stroke-width="6"/>'
+            f'<path d="{foot}" fill="none" stroke="url(#c2o{n})" stroke-width="4"/>'
+            f'<path class="acc" d="M0 1046C140 1016 250 1050 360 1044" fill="none" stroke-width="5"/></svg>'
+            f'<div class="c2brand"><img src="img/logo3.webp" alt=""><i></i><div><b>{book["subject"].upper()}</b><span>Master Review</span></div></div>'
             f'<div class="c2body"><div class="c2part">Part {PARTS[part_no - 1]}: {part}</div>'
-            f'<div class="c2band"><span class="c2no">Chapter {ch["no"]}</span>{ico(CHICO.get(ch["no"], "steth"), "c2bi")}<i></i><h1 class="cvt">{ch["title"]}</h1></div>'
+            f'<div class="c2band"><span class="c2no">Chapter {n}</span>{ico(CHICO.get(n, "steth"), "c2bi")}<i></i><h1 class="cvt">{ch["title"]}</h1></div>'
             f'{intro}<div class="c2in"><span>{ico("clip")}In this chapter</span></div><div class="c2list">{rows}</div></div>'
             f'<div class="c2foot">{book["subject"].upper()} MASTER REVIEW<i></i>{book["edition"].upper().replace(" · ", "<i></i>")}</div></section>\n')
 
@@ -1346,7 +1359,7 @@ def v2_layer(page, app_js, decks, qbank, meta, html_pages, access):
     page = page[:j] + nav + page[j:]
     bkset = json.loads((ROOT / 'tools' / 'v2book.json').read_text())
     access.update({k: v for k, v in bkset.get('access', {}).items() if k != '_' and v != ''})   # shared subscription settings
-    chimg = sorted(int(m.group(1)) for f in (CONTENT / 'img').glob('chcover_*.jpg') for m in [re.match(r'chcover_(\d+)\.jpg', f.name)] if m)
+    chimg = sorted(int(m.group(1)) for f in (CONTENT / 'img').glob('chart_*.jpg') for m in [re.match(r'chart_(\d+)\.jpg', f.name)] if m)
     free = set(access.get('free_topics') or [])
     order = [t['id'] for t in meta['topics']]
     tt = {t['id']: t['title'] for t in meta['topics']}

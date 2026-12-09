@@ -2,7 +2,7 @@
    tools/port_v2.py; this part runs first inside the same closure and gives this book's data the names that code expects. Names that the
    old app uses with another meaning (pct, pc) are declared here, so they stay local to the new code. ===== */
 var BKI=window.BOOK_INFO||{},BK=BKI.bk||{};
-BK.chImg=function(n){var f=BK.chFallback||[];return (BKI.chimg||[]).indexOf(n)>=0?'img/chcover_'+n+'.jpg':(f[n%f.length]||'img/part1.jpg')};
+BK.chImg=function(n){var f=BK.chFallback||[];return (BKI.chimg||[]).indexOf(n)>=0?'img/chart_'+n+'.jpg':(f[n%f.length]||'img/part1.jpg')};
 var sp=st,spj=stj;
 function pc(a,b){return b?Math.round(a/b*100):0}
 /* the Obstetrics code knows a page by its topic (p.t) and its file name (p.f: a00_cover, k<n>_cover, x9… Rapid Review, y0… drugs) */

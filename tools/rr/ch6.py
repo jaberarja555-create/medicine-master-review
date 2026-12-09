@@ -140,7 +140,7 @@ card('movement', 'Parkinsonism is <b>bradykinesia with rest tremor, rigidity or 
    'Symptoms: baclofen for spasticity, gabapentin, bladder care'],
    tr=['Neuromyelitis optica (aquaporin-4 antibodies, long myelitis): MS drugs can worsen it']),
  S('Other common neurological conditions', ['<b>Bell\'s palsy</b>: LMN facial palsy; <b>prednisolone within 72 hours</b>; eye protection',
-   'Myasthenia, Guillain–Barré: see 6.5'],
+   'Myasthenia, Guillain–Barré: see 5.5'],
    tr=['UMN facial palsy spares the forehead; LMN palsy affects the whole half of the face']),
 ])
 print('ch6 done')

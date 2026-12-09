@@ -21,7 +21,7 @@
    "no": 1,
    "title": "Cardiology",
    "short": "Cardio",
-   "color": "#b3261e",
+   "color": "#C62828",
    "topics": [
     {
      "id": "angina",
@@ -119,7 +119,7 @@
    "no": 2,
    "title": "Respiratory Medicine",
    "short": "Chest",
-   "color": "#0e6e8c",
+   "color": "#0F7C86",
    "topics": [
     {
      "id": "asthma",
@@ -214,98 +214,66 @@
   },
   {
    "no": 3,
-   "title": "Endocrinology & Diabetes",
-   "short": "Endocrine",
-   "color": "#6a3d9a",
+   "title": "Nephrology",
+   "short": "Renal",
+   "color": "#1E7B34",
    "topics": [
     {
-     "id": "diabetes",
-     "title": "Diabetes Mellitus",
-     "sub": "Classification · diagnosis · targets · drugs · insulin · chronic complications",
-     "short": "Diabetes",
+     "id": "aki",
+     "title": "Acute Kidney Injury",
+     "sub": "KDIGO staging · causes · assessment · management · hyperkalaemia · dialysis",
+     "short": "AKI",
      "no": "3.1",
      "nb": true
     },
     {
-     "id": "dm-emergencies",
-     "title": "Hyperglycaemic Emergencies",
-     "sub": "Diabetic ketoacidosis · hyperosmolar hyperglycaemic state",
-     "short": "DKA and HHS",
+     "id": "ckd",
+     "title": "Chronic Kidney Disease",
+     "sub": "KDIGO staging · causes · features · slowing progression · complications · dialysis",
+     "short": "CKD",
      "no": "3.2",
      "nb": true
     },
     {
-     "id": "hypoglycaemia",
-     "title": "Hypoglycaemia",
-     "sub": "Definition · causes · features · treatment",
-     "short": "Hypoglycaemia",
+     "id": "nephrotic",
+     "title": "Nephrotic Syndrome",
+     "sub": "Nephrotic and nephritic syndromes · causes · complications · management",
+     "short": "Nephrotic syndrome",
      "no": "3.3",
      "nb": true
     },
     {
-     "id": "thyrotoxicosis",
-     "title": "Thyrotoxicosis",
-     "sub": "Thyroid function tests · Graves' disease · treatment · eye disease · thyroid storm · thyroiditis",
-     "short": "Thyrotoxicosis",
+     "id": "glomerulonephritis",
+     "title": "Glomerulonephritis",
+     "sub": "Post-streptococcal GN · IgA nephropathy · RPGN · other types",
+     "short": "Glomerulonephritis",
      "no": "3.4",
      "nb": true
     },
     {
-     "id": "hypothyroidism",
-     "title": "Hypothyroidism",
-     "sub": "Causes · clinical features · thyroxine treatment · myxoedema coma",
-     "short": "Hypothyroidism",
+     "id": "electrolytes",
+     "title": "Disorders of Sodium and Potassium",
+     "sub": "Hyponatraemia · SIADH · hypernatraemia · hypokalaemia · hyperkalaemia",
+     "short": "Sodium and potassium",
      "no": "3.5",
      "nb": true
     },
     {
-     "id": "pituitary",
-     "title": "Pituitary Disease",
-     "sub": "Pituitary tumours · prolactinoma · acromegaly · hypopituitarism · SIADH · diabetes insipidus",
-     "short": "Pituitary",
+     "id": "acid-base",
+     "title": "Acid–Base Disorders",
+     "sub": "Reading an arterial blood gas · anion gap · causes",
+     "short": "Acid–base",
      "no": "3.6",
-     "nb": true
-    },
-    {
-     "id": "cushing",
-     "title": "Cushing's Syndrome",
-     "sub": "Causes · clinical features · investigations · treatment",
-     "short": "Cushing's",
-     "no": "3.7",
-     "nb": true
-    },
-    {
-     "id": "adrenal-insufficiency",
-     "title": "Adrenal Insufficiency",
-     "sub": "Addison's disease · Synacthen test · replacement · adrenal crisis",
-     "short": "Adrenal insufficiency",
-     "no": "3.8",
-     "nb": true
-    },
-    {
-     "id": "endocrine-htn",
-     "title": "Endocrine Hypertension",
-     "sub": "Conn's syndrome · phaeochromocytoma · adrenal incidentaloma",
-     "short": "Endocrine hypertension",
-     "no": "3.9",
-     "nb": true
-    },
-    {
-     "id": "calcium",
-     "title": "Disorders of Calcium Metabolism",
-     "sub": "Hypercalcaemia · hypocalcaemia · hyperparathyroidism · osteoporosis · osteomalacia",
-     "short": "Calcium",
-     "no": "3.10",
      "nb": true
     }
    ],
-   "intro": "Endocrinology deals with disorders of the hormone-producing glands. Diabetes mellitus is by far the commonest and is a major cause of heart, kidney, eye and foot disease; thyroid, pituitary, adrenal and calcium disorders are less common but frequently examined."
+   "intro": "Nephrology deals with diseases of the kidney and with disorders of fluid, electrolytes and acid–base balance. Acute kidney injury and chronic kidney disease are common complications of other illnesses, so their recognition is a core skill in every medical specialty."
   },
   {
    "no": 4,
-   "title": "Gastroenterology & Hepatology",
-   "short": "GIT",
-   "color": "#8a5a00",
+   "title": "Gastroenterology",
+   "short": "Gastro",
+   "color": "#A8741A",
    "topics": [
     {
      "id": "peptic",
@@ -368,73 +336,16 @@
   },
   {
    "no": 5,
-   "title": "Nephrology",
-   "short": "Renal",
-   "color": "#1f6f3f",
-   "topics": [
-    {
-     "id": "aki",
-     "title": "Acute Kidney Injury",
-     "sub": "KDIGO staging · causes · assessment · management · hyperkalaemia · dialysis",
-     "short": "AKI",
-     "no": "5.1",
-     "nb": true
-    },
-    {
-     "id": "ckd",
-     "title": "Chronic Kidney Disease",
-     "sub": "KDIGO staging · causes · features · slowing progression · complications · dialysis",
-     "short": "CKD",
-     "no": "5.2",
-     "nb": true
-    },
-    {
-     "id": "nephrotic",
-     "title": "Nephrotic Syndrome",
-     "sub": "Nephrotic and nephritic syndromes · causes · complications · management",
-     "short": "Nephrotic syndrome",
-     "no": "5.3",
-     "nb": true
-    },
-    {
-     "id": "glomerulonephritis",
-     "title": "Glomerulonephritis",
-     "sub": "Post-streptococcal GN · IgA nephropathy · RPGN · other types",
-     "short": "Glomerulonephritis",
-     "no": "5.4",
-     "nb": true
-    },
-    {
-     "id": "electrolytes",
-     "title": "Disorders of Sodium and Potassium",
-     "sub": "Hyponatraemia · SIADH · hypernatraemia · hypokalaemia · hyperkalaemia",
-     "short": "Sodium and potassium",
-     "no": "5.5",
-     "nb": true
-    },
-    {
-     "id": "acid-base",
-     "title": "Acid–Base Disorders",
-     "sub": "Reading an arterial blood gas · anion gap · causes",
-     "short": "Acid–base",
-     "no": "5.6",
-     "nb": true
-    }
-   ],
-   "intro": "Nephrology deals with diseases of the kidney and with disorders of fluid, electrolytes and acid–base balance. Acute kidney injury and chronic kidney disease are common complications of other illnesses, so their recognition is a core skill in every medical specialty."
-  },
-  {
-   "no": 6,
    "title": "Neurology",
    "short": "Neuro",
-   "color": "#1f4e8c",
+   "color": "#1556B5",
    "topics": [
     {
      "id": "stroke",
      "title": "Stroke and Transient Ischaemic Attack",
      "sub": "Types · arterial syndromes · thrombolysis · secondary prevention · haemorrhage",
      "short": "Stroke",
-     "no": "6.1",
+     "no": "5.1",
      "nb": true
     },
     {
@@ -442,7 +353,7 @@
      "title": "Epilepsy",
      "sub": "Causes · ILAE classification · differential · drugs · status epilepticus",
      "short": "Epilepsy",
-     "no": "6.2",
+     "no": "5.2",
      "nb": true
     },
     {
@@ -450,7 +361,7 @@
      "title": "Headache",
      "sub": "Red flags · migraine · tension-type and cluster headache · idiopathic intracranial hypertension",
      "short": "Headache",
-     "no": "6.3",
+     "no": "5.3",
      "nb": true
     },
     {
@@ -458,7 +369,7 @@
      "title": "Infections of the Nervous System",
      "sub": "Bacterial meningitis · CSF findings · tuberculous meningitis · encephalitis · brain abscess",
      "short": "CNS infection",
-     "no": "6.4",
+     "no": "5.4",
      "nb": true
     },
     {
@@ -466,7 +377,7 @@
      "title": "Diseases of the Spinal Cord",
      "sub": "Localising a lesion · paraparesis · cord compression · myelopathies · motor neuron disease",
      "short": "Spinal cord",
-     "no": "6.5",
+     "no": "5.5",
      "nb": true
     },
     {
@@ -474,7 +385,7 @@
      "title": "Peripheral Neuropathy",
      "sub": "Locating weakness · causes of neuropathy · Guillain–Barré syndrome",
      "short": "Neuropathy",
-     "no": "6.6",
+     "no": "5.6",
      "nb": true
     },
     {
@@ -482,7 +393,7 @@
      "title": "Myasthenia Gravis and Myopathies",
      "sub": "Myasthenia gravis · crises · inflammatory and other myopathies",
      "short": "Myasthenia and myopathy",
-     "no": "6.7",
+     "no": "5.7",
      "nb": true
     },
     {
@@ -490,7 +401,7 @@
      "title": "Parkinson's Disease",
      "sub": "Parkinsonism · causes · treatment",
      "short": "Parkinson's",
-     "no": "6.8",
+     "no": "5.8",
      "nb": true
     },
     {
@@ -498,7 +409,7 @@
      "title": "Multiple Sclerosis",
      "sub": "Clinical features · courses · McDonald criteria · treatment",
      "short": "MS",
-     "no": "6.9",
+     "no": "5.9",
      "nb": true
     },
     {
@@ -506,89 +417,24 @@
      "title": "Other Neurological Disorders",
      "sub": "Bell's palsy · Wernicke's encephalopathy · cerebellar syndrome · dementia · subdural haematoma",
      "short": "Other disorders",
-     "no": "6.10",
+     "no": "5.10",
      "nb": true
     }
    ],
    "intro": "Neurology covers diseases of the brain, spinal cord, peripheral nerves and muscles. Stroke is the commonest serious neurological disease in adults; epilepsy, central nervous system infections and spinal cord compression are emergencies that every doctor must recognise."
   },
   {
-   "no": 7,
-   "title": "Haematology",
-   "short": "Haem",
-   "color": "#9b1c4f",
-   "topics": [
-    {
-     "id": "anaemia",
-     "title": "Anaemia",
-     "sub": "Approach by MCV · iron deficiency · megaloblastic anaemia · aplastic anaemia · transfusion",
-     "short": "Anaemia",
-     "no": "7.1",
-     "nb": true
-    },
-    {
-     "id": "haemolytic",
-     "title": "Haemolytic Anaemia",
-     "sub": "Recognition of haemolysis · inherited and acquired causes",
-     "short": "Haemolysis",
-     "no": "7.2",
-     "nb": true
-    },
-    {
-     "id": "sickle",
-     "title": "Sickle Cell Disease",
-     "sub": "Genetics · diagnosis · acute crises · chronic complications · long-term care",
-     "short": "Sickle cell",
-     "no": "7.3",
-     "nb": true
-    },
-    {
-     "id": "thalassaemia",
-     "title": "Thalassaemia",
-     "sub": "Types · diagnosis · transfusion and iron chelation",
-     "short": "Thalassaemia",
-     "no": "7.4",
-     "nb": true
-    },
-    {
-     "id": "bleeding",
-     "title": "Bleeding Disorders",
-     "sub": "Coagulation tests · thrombocytopenia · ITP · haemophilia · von Willebrand disease · DIC",
-     "short": "Bleeding",
-     "no": "7.5",
-     "nb": true
-    },
-    {
-     "id": "thrombosis",
-     "title": "Thrombophilia and Anticoagulant Therapy",
-     "sub": "Thrombophilia · antiphospholipid syndrome · heparin · warfarin · DOACs",
-     "short": "Thrombosis",
-     "no": "7.6",
-     "nb": true
-    },
-    {
-     "id": "haem-malignancy",
-     "title": "Haematological Malignancies",
-     "sub": "Leukaemia · lymphoma · myeloma · myeloproliferative neoplasms · emergencies",
-     "short": "Haematological cancer",
-     "no": "7.7",
-     "nb": true
-    }
-   ],
-   "intro": "Haematology deals with diseases of the blood and blood-forming organs. Anaemia is one of the commonest problems in medical practice; sickle cell disease, bleeding disorders and haematological malignancies are important causes of examination cases."
-  },
-  {
-   "no": 8,
+   "no": 6,
    "title": "Infectious & Tropical Diseases",
    "short": "Tropical",
-   "color": "#a34a10",
+   "color": "#D35400",
    "topics": [
     {
      "id": "malaria",
      "title": "Malaria",
      "sub": "Species · clinical features · diagnosis · severe malaria · treatment · prevention",
      "short": "Malaria",
-     "no": "8.1",
+     "no": "6.1",
      "nb": true
     },
     {
@@ -596,7 +442,7 @@
      "title": "Tuberculosis",
      "sub": "Pathogenesis · clinical features · investigations · treatment · prevention",
      "short": "TB",
-     "no": "8.2",
+     "no": "6.2",
      "nb": true
     },
     {
@@ -604,7 +450,7 @@
      "title": "HIV Infection",
      "sub": "Virology · WHO stages · diagnosis · opportunistic infections · ART · prevention",
      "short": "HIV",
-     "no": "8.3",
+     "no": "6.3",
      "nb": true
     },
     {
@@ -612,7 +458,7 @@
      "title": "Visceral Leishmaniasis",
      "sub": "Transmission · clinical features · diagnosis · treatment · PKDL",
      "short": "Kala-azar",
-     "no": "8.4",
+     "no": "6.4",
      "nb": true
     },
     {
@@ -620,7 +466,7 @@
      "title": "Schistosomiasis",
      "sub": "Life cycle · clinical stages · investigations · praziquantel",
      "short": "Schistosomiasis",
-     "no": "8.5",
+     "no": "6.5",
      "nb": true
     },
     {
@@ -628,7 +474,7 @@
      "title": "Dysentery and Intestinal Parasites",
      "sub": "Amoebic and bacillary dysentery · amoebic liver abscess · intestinal worms",
      "short": "Dysentery",
-     "no": "8.6",
+     "no": "6.6",
      "nb": true
     },
     {
@@ -636,7 +482,7 @@
      "title": "Enteric Fever",
      "sub": "Typhoid and paratyphoid fever · complications · diagnosis · treatment",
      "short": "Typhoid",
-     "no": "8.7",
+     "no": "6.7",
      "nb": true
     },
     {
@@ -644,7 +490,7 @@
      "title": "Brucellosis",
      "sub": "Transmission · clinical features · complications · diagnosis · treatment",
      "short": "Brucellosis",
-     "no": "8.8",
+     "no": "6.8",
      "nb": true
     },
     {
@@ -652,7 +498,7 @@
      "title": "Dengue and Viral Haemorrhagic Fevers",
      "sub": "Dengue (WHO classification) · yellow fever · other viral fevers",
      "short": "Viral fevers",
-     "no": "8.9",
+     "no": "6.9",
      "nb": true
     },
     {
@@ -660,17 +506,171 @@
      "title": "Pyrexia of Unknown Origin",
      "sub": "Definition · causes · stepwise assessment",
      "short": "PUO",
-     "no": "8.10",
+     "no": "6.10",
      "nb": true
     }
    ],
    "intro": "Infectious and tropical diseases remain a leading cause of illness and death in Sudan. Malaria, tuberculosis, HIV infection, visceral leishmaniasis, schistosomiasis and enteric fever are presented with their local patterns and current treatment guidelines."
   },
   {
+   "no": 7,
+   "title": "Endocrinology",
+   "short": "Endocrine",
+   "color": "#7B1FA2",
+   "topics": [
+    {
+     "id": "diabetes",
+     "title": "Diabetes Mellitus",
+     "sub": "Classification · diagnosis · targets · drugs · insulin · chronic complications",
+     "short": "Diabetes",
+     "no": "7.1",
+     "nb": true
+    },
+    {
+     "id": "dm-emergencies",
+     "title": "Hyperglycaemic Emergencies",
+     "sub": "Diabetic ketoacidosis · hyperosmolar hyperglycaemic state",
+     "short": "DKA and HHS",
+     "no": "7.2",
+     "nb": true
+    },
+    {
+     "id": "hypoglycaemia",
+     "title": "Hypoglycaemia",
+     "sub": "Definition · causes · features · treatment",
+     "short": "Hypoglycaemia",
+     "no": "7.3",
+     "nb": true
+    },
+    {
+     "id": "thyrotoxicosis",
+     "title": "Thyrotoxicosis",
+     "sub": "Thyroid function tests · Graves' disease · treatment · eye disease · thyroid storm · thyroiditis",
+     "short": "Thyrotoxicosis",
+     "no": "7.4",
+     "nb": true
+    },
+    {
+     "id": "hypothyroidism",
+     "title": "Hypothyroidism",
+     "sub": "Causes · clinical features · thyroxine treatment · myxoedema coma",
+     "short": "Hypothyroidism",
+     "no": "7.5",
+     "nb": true
+    },
+    {
+     "id": "pituitary",
+     "title": "Pituitary Disease",
+     "sub": "Pituitary tumours · prolactinoma · acromegaly · hypopituitarism · SIADH · diabetes insipidus",
+     "short": "Pituitary",
+     "no": "7.6",
+     "nb": true
+    },
+    {
+     "id": "cushing",
+     "title": "Cushing's Syndrome",
+     "sub": "Causes · clinical features · investigations · treatment",
+     "short": "Cushing's",
+     "no": "7.7",
+     "nb": true
+    },
+    {
+     "id": "adrenal-insufficiency",
+     "title": "Adrenal Insufficiency",
+     "sub": "Addison's disease · Synacthen test · replacement · adrenal crisis",
+     "short": "Adrenal insufficiency",
+     "no": "7.8",
+     "nb": true
+    },
+    {
+     "id": "endocrine-htn",
+     "title": "Endocrine Hypertension",
+     "sub": "Conn's syndrome · phaeochromocytoma · adrenal incidentaloma",
+     "short": "Endocrine hypertension",
+     "no": "7.9",
+     "nb": true
+    },
+    {
+     "id": "calcium",
+     "title": "Disorders of Calcium Metabolism",
+     "sub": "Hypercalcaemia · hypocalcaemia · hyperparathyroidism · osteoporosis · osteomalacia",
+     "short": "Calcium",
+     "no": "7.10",
+     "nb": true
+    }
+   ],
+   "intro": "Endocrinology deals with disorders of the hormone-producing glands. Diabetes mellitus is by far the commonest and is a major cause of heart, kidney, eye and foot disease; thyroid, pituitary, adrenal and calcium disorders are less common but frequently examined."
+  },
+  {
+   "no": 8,
+   "title": "Haematology",
+   "short": "Haem",
+   "color": "#A3144F",
+   "topics": [
+    {
+     "id": "anaemia",
+     "title": "Anaemia",
+     "sub": "Approach by MCV · iron deficiency · megaloblastic anaemia · aplastic anaemia · transfusion",
+     "short": "Anaemia",
+     "no": "8.1",
+     "nb": true
+    },
+    {
+     "id": "haemolytic",
+     "title": "Haemolytic Anaemia",
+     "sub": "Recognition of haemolysis · inherited and acquired causes",
+     "short": "Haemolysis",
+     "no": "8.2",
+     "nb": true
+    },
+    {
+     "id": "sickle",
+     "title": "Sickle Cell Disease",
+     "sub": "Genetics · diagnosis · acute crises · chronic complications · long-term care",
+     "short": "Sickle cell",
+     "no": "8.3",
+     "nb": true
+    },
+    {
+     "id": "thalassaemia",
+     "title": "Thalassaemia",
+     "sub": "Types · diagnosis · transfusion and iron chelation",
+     "short": "Thalassaemia",
+     "no": "8.4",
+     "nb": true
+    },
+    {
+     "id": "bleeding",
+     "title": "Bleeding Disorders",
+     "sub": "Coagulation tests · thrombocytopenia · ITP · haemophilia · von Willebrand disease · DIC",
+     "short": "Bleeding",
+     "no": "8.5",
+     "nb": true
+    },
+    {
+     "id": "thrombosis",
+     "title": "Thrombophilia and Anticoagulant Therapy",
+     "sub": "Thrombophilia · antiphospholipid syndrome · heparin · warfarin · DOACs",
+     "short": "Thrombosis",
+     "no": "8.6",
+     "nb": true
+    },
+    {
+     "id": "haem-malignancy",
+     "title": "Haematological Malignancies",
+     "sub": "Leukaemia · lymphoma · myeloma · myeloproliferative neoplasms · emergencies",
+     "short": "Haematological cancer",
+     "no": "8.7",
+     "nb": true
+    }
+   ],
+   "intro": "Haematology deals with diseases of the blood and blood-forming organs. Anaemia is one of the commonest problems in medical practice; sickle cell disease, bleeding disorders and haematological malignancies are important causes of examination cases."
+  },
+  {
    "no": 9,
    "title": "Rheumatology",
    "short": "Rheum",
-   "color": "#4b5320",
+   "color": "#9C6B30",
    "topics": [
     {
      "id": "joint-approach",
@@ -743,7 +743,7 @@
    "no": 10,
    "title": "Medical Emergencies",
    "short": "Emergency",
-   "color": "#c0392b",
+   "color": "#455A64",
    "topics": [
     {
      "id": "poisoning",
@@ -793,7 +793,7 @@
    "no": 11,
    "title": "Clinical Examination & OSCE",
    "short": "OSCE",
-   "color": "#37474f",
+   "color": "#3949AB",
    "topics": [
     {
      "id": "osce-history",

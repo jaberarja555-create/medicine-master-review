@@ -4,7 +4,7 @@
 // Writes content/layout.json and rebuilds the book.
 const path = require('path'), fs = require('fs'), os = require('os'), { execSync } = require('child_process');
 const pw = (() => { try { return require('playwright'); } catch (e) { return require('/opt/node-tools/node_modules/playwright'); } })();
-const ROOMY = {ch11: 70, ch7: 60, ch3: 55, ch4: 55, ch6: 55};   // owner, 13 Nov 2026 ("avoid crowding"): chapters rebuilt in the new design keep more room on every page, which fillPage turns into air between lines and sections
+const ROOMY = {ch11: 70, ch8: 60, ch7: 55, ch4: 55, ch5: 55};   // owner, 13 Nov 2026 ("avoid crowding"): chapters rebuilt in the new design keep more room on every page, which fillPage turns into air between lines and sections
 const MARGIN = 75, GAP = 10, CONT_TOP = 48, JOIN = 40;  // a box piece at the top of a page gets a 'continued' heading and its table header
 (async () => {
   let data;
