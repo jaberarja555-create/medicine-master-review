@@ -526,7 +526,8 @@
      "title": "Cardiovascular Examination",
      "sub": "Hands to heart · murmurs",
      "short": "CVS exam",
-     "no": "11.2"
+     "no": "11.2",
+     "nb": true
     },
     {
      "id": "osce-resp",
