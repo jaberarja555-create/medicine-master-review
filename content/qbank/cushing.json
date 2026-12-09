@@ -1,0 +1,92 @@
+[
+{
+"q": "A woman on long-term prednisolone for asthma has a moon face, purple striae and proximal weakness. Plasma ACTH is low. The cause is:",
+"o": [
+"Cushing's disease",
+"Exogenous corticosteroid",
+"Ectopic ACTH",
+"Pseudo-Cushing's",
+"Adrenal adenoma"
+],
+"a": 1,
+"e": "Exogenous steroids are the commonest cause and suppress ACTH.",
+"k": "Exogenous corticosteroids",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 60-year-old smoker has weight loss, pigmentation, weakness, potassium 2.6 mmol/L, alkalosis and a very high ACTH. The likely cause is:",
+"o": [
+"Conn's syndrome",
+"Exogenous steroids",
+"Cushing's disease",
+"Adrenal carcinoma",
+"Ectopic ACTH from small cell lung cancer"
+],
+"a": 4,
+"e": "Ectopic ACTH: very high ACTH, hypokalaemic alkalosis, pigmentation, often without the classic look.",
+"k": "Ectopic ACTH",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with suspected Cushing's has a 9 am cortisol of 9 µg/dL after 1 mg dexamethasone at 11 pm. The next step is:",
+"o": [
+"Start metyrapone",
+"Diagnosis confirmed: CT adrenals",
+"Normal result",
+"Second confirmatory test (24-hour urine free cortisol or late-night salivary cortisol)",
+"Pituitary MRI"
+],
+"a": 3,
+"e": "Failure to suppress is abnormal; two abnormal tests are needed before looking for the source.",
+"k": "Two abnormal tests are needed",
+"s": "new",
+"d": 2
+},
+{
+"q": "Cortisol excess is confirmed and plasma ACTH is undetectable. The next investigation is:",
+"o": [
+"Pituitary MRI",
+"CT chest",
+"CT of the adrenals",
+"CRH test",
+"Inferior petrosal sinus sampling"
+],
+"a": 2,
+"e": "Low ACTH points to an adrenal cause.",
+"k": "low = adrenal cause (CT adrenals)",
+"s": "new",
+"d": 1
+},
+{
+"q": "After bilateral adrenalectomy for Cushing's disease, a patient develops skin pigmentation and an enlarging pituitary tumour. This is:",
+"o": [
+"Addison's disease",
+"Pituitary apoplexy",
+"Sheehan's syndrome",
+"Ectopic ACTH",
+"Nelson's syndrome"
+],
+"a": 4,
+"e": "Nelson's syndrome follows bilateral adrenalectomy.",
+"k": "Nelson's syndrome",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which feature best distinguishes Cushing's syndrome from simple obesity?",
+"o": [
+"Hypertension",
+"Acne",
+"Diabetes",
+"Central obesity",
+"Proximal myopathy with easy bruising"
+],
+"a": 4,
+"e": "Proximal myopathy, easy bruising, wide purple striae and thin skin are the most specific features.",
+"k": "The most specific features are proximal myopathy",
+"s": "new",
+"d": 2
+}
+]

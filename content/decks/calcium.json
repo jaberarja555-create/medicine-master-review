@@ -1,0 +1,218 @@
+[
+[
+"Normal calcium",
+"What is the normal total serum calcium?",
+"8.5–10.5 mg/dL (2.2–2.6 mmol/L).",
+1
+],
+[
+"Normal calcium",
+"How is calcium corrected for albumin?",
+"Measured calcium + 0.8 × (4.0 − albumin in g/dL).",
+2
+],
+[
+"Normal calcium",
+"Why does hyperventilation cause tetany?",
+"Alkalosis increases calcium binding to albumin, lowering ionised calcium.",
+2
+],
+[
+"Hypercalcaemia",
+"What two causes account for 90% of hypercalcaemia?",
+"Primary hyperparathyroidism and malignancy.",
+1
+],
+[
+"Hypercalcaemia",
+"Which cancers cause hypercalcaemia through PTH-related peptide?",
+"Squamous cell cancers.",
+2
+],
+[
+"Hypercalcaemia",
+"Why do sarcoidosis and TB cause hypercalcaemia?",
+"Granulomas make active vitamin D.",
+2
+],
+[
+"Hypercalcaemia",
+"Name three drugs that raise calcium.",
+"Thiazides, lithium, vitamin D (and calcium supplements).",
+2
+],
+[
+"Hypercalcaemia",
+"Summarise the symptoms of hypercalcaemia.",
+"Bones, stones, abdominal groans and psychic moans; polyuria and thirst.",
+1
+],
+[
+"Hypercalcaemia",
+"What ECG change is seen in hypercalcaemia?",
+"Short QT.",
+1
+],
+[
+"Hypercalcaemia",
+"Which calcium level is severe hypercalcaemia?",
+"Over 14 mg/dL (3.5 mmol/L).",
+2
+],
+[
+"Hypercalcaemia",
+"A high calcium with a low PTH points to what?",
+"A non-parathyroid cause: cancer, myeloma, sarcoidosis, vitamin D.",
+2
+],
+[
+"Hypercalcaemia",
+"What is the first step in treating severe hypercalcaemia?",
+"IV 0.9% saline 3–4 L in the first 24 hours.",
+1
+],
+[
+"Hypercalcaemia",
+"Which bisphosphonate dose is used in hypercalcaemia?",
+"Zoledronic acid 4 mg IV over 15 minutes.",
+2
+],
+[
+"Hypercalcaemia",
+"When does a bisphosphonate start to work?",
+"After 2–3 days.",
+2
+],
+[
+"Hypercalcaemia",
+"When is prednisolone used for hypercalcaemia?",
+"Sarcoidosis, vitamin D toxicity, lymphoma, myeloma.",
+2
+],
+[
+"Hypercalcaemia",
+"Why is furosemide not given routinely with saline?",
+"It worsens dehydration; only for fluid overload.",
+2
+],
+[
+"Hypocalcaemia",
+"Name four causes of hypocalcaemia.",
+"Vitamin D deficiency, CKD, hypoparathyroidism, low magnesium (also pancreatitis).",
+1
+],
+[
+"Hypocalcaemia",
+"Why does low magnesium cause hypocalcaemia?",
+"PTH cannot be released or act.",
+2
+],
+[
+"Hypocalcaemia",
+"What is Trousseau's sign?",
+"Carpal spasm with a BP cuff above systolic for 3 minutes.",
+1
+],
+[
+"Hypocalcaemia",
+"What is Chvostek's sign?",
+"Facial twitch on tapping the facial nerve.",
+1
+],
+[
+"Hypocalcaemia",
+"What ECG change is seen in hypocalcaemia?",
+"Long QT.",
+1
+],
+[
+"Hypocalcaemia",
+"What is the emergency treatment of symptomatic hypocalcaemia?",
+"10% calcium gluconate 10–20 mL IV over 10 minutes with ECG monitoring, then an infusion.",
+1
+],
+[
+"Hypocalcaemia",
+"Which vitamin D is used in hypoparathyroidism and CKD?",
+"Active vitamin D (alfacalcidol or calcitriol).",
+2
+],
+[
+"Hyperparathyroidism",
+"What is the commonest cause of primary hyperparathyroidism?",
+"Parathyroid adenoma (85%).",
+1
+],
+[
+"Hyperparathyroidism",
+"What is the phosphate in primary hyperparathyroidism?",
+"Low.",
+1
+],
+[
+"Hyperparathyroidism",
+"What is secondary hyperparathyroidism?",
+"A normal PTH response to low calcium (vitamin D deficiency, CKD).",
+1
+],
+[
+"Hyperparathyroidism",
+"What is tertiary hyperparathyroidism?",
+"Autonomous glands with high calcium after long secondary disease.",
+2
+],
+[
+"Hyperparathyroidism",
+"Name four indications for parathyroidectomy.",
+"Calcium over 1 mg/dL above normal, osteoporosis, eGFR below 60, stones, age under 50.",
+2
+],
+[
+"Hyperparathyroidism",
+"Which scans locate a parathyroid adenoma?",
+"Ultrasound and sestamibi scan.",
+2
+],
+[
+"Bone disease",
+"What DEXA T-score defines osteoporosis?",
+"−2.5 or lower.",
+1
+],
+[
+"Bone disease",
+"What are calcium, phosphate and ALP in osteoporosis?",
+"All normal.",
+1
+],
+[
+"Bone disease",
+"What are Looser's zones?",
+"Pseudofractures of osteomalacia.",
+2
+],
+[
+"Bone disease",
+"What biochemistry is seen in osteomalacia?",
+"Low or normal calcium and phosphate, high ALP, low vitamin D, high PTH.",
+2
+],
+[
+"Bone disease",
+"Which bone disease has a very high ALP with normal calcium?",
+"Paget's disease.",
+1
+],
+[
+"Bone disease",
+"How is alendronate taken?",
+"70 mg weekly, upright, with water, on an empty stomach.",
+2
+],
+[
+"Bone disease",
+"Name three complications of Paget's disease.",
+"Deafness, high-output heart failure, osteosarcoma.",
+2
+]
+]

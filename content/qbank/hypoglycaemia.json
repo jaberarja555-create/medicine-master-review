@@ -1,0 +1,92 @@
+[
+{
+"q": "A man on insulin is found confused and sweating; glucose 40 mg/dL; he cannot swallow safely and has no IV access. The treatment is:",
+"o": [
+"50% glucose IV",
+"Oral juice",
+"Hydrocortisone IV",
+"Glucagon 1 mg IM",
+"Wait for an ambulance"
+],
+"a": 3,
+"e": "Unconscious or uncooperative without IV access: glucagon 1 mg IM.",
+"k": "glucagon 1 mg IM",
+"s": "new",
+"d": 1
+},
+{
+"q": "An alcoholic is found unconscious with glucose 35 mg/dL. Glucagon is given but fails. The reason is:",
+"o": [
+"Insulinoma",
+"Dose too low",
+"Glucagon resistance",
+"Wrong route",
+"No liver glycogen stores"
+],
+"a": 4,
+"e": "Glucagon releases liver glycogen, so it fails in starvation, liver disease and alcohol excess.",
+"k": "it fails in starvation, liver disease and alcohol excess",
+"s": "new",
+"d": 2
+},
+{
+"q": "An elderly man on glibenclamide with CKD has a hypoglycaemic coma that responds to IV glucose. The next step is:",
+"o": [
+"Stop all medication and discharge",
+"Give hydrocortisone",
+"Discharge with advice",
+"Give glucagon and discharge",
+"Admit with 10% glucose infusion and frequent checks"
+],
+"a": 4,
+"e": "Sulfonylurea hypoglycaemia lasts or returns for 24–72 hours.",
+"k": "hypoglycaemia lasts or returns for 24–72 hours",
+"s": "new",
+"d": 2
+},
+{
+"q": "A type 1 diabetic on propranolol has severe hypoglycaemia without warning symptoms. The likely reason is:",
+"o": [
+"Adrenal insufficiency",
+"Insulin overdose only",
+"Propranolol masks the adrenergic warning symptoms",
+"Gastroparesis",
+"Liver failure"
+],
+"a": 2,
+"e": "β-blockers and long-standing diabetes remove the warning symptoms.",
+"k": "β-blockers and long-standing diabetes",
+"s": "new",
+"d": 2
+},
+{
+"q": "A conscious patient with glucose 60 mg/dL should receive:",
+"o": [
+"A full meal only",
+"Insulin should be stopped permanently",
+"IV 50% glucose",
+"About 15–20 g of fast-acting carbohydrate, recheck in 15 minutes",
+"Glucagon IM"
+],
+"a": 3,
+"e": "Conscious and able to swallow: 15–20 g of fast-acting carbohydrate, repeated up to three times.",
+"k": "15–20 g of fast-acting carbohydrate",
+"s": "new",
+"d": 1
+},
+{
+"q": "A type 1 diabetic whose control seemed to improve has recurrent hypoglycaemia, weight loss, pigmentation and low sodium. The likely cause is:",
+"o": [
+"Adrenal insufficiency",
+"Cure of diabetes",
+"Excess exercise",
+"Hyperthyroidism",
+"Insulinoma"
+],
+"a": 0,
+"e": "Recurrent hypoglycaemia in \"improving\" diabetes suggests CKD or adrenal insufficiency (Addison's, autoimmune association).",
+"k": "adrenal insufficiency, not a cure",
+"s": "new",
+"d": 3
+}
+]

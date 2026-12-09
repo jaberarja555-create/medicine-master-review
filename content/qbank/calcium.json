@@ -1,0 +1,122 @@
+[
+{
+"q": "A 60-year-old woman has calcium 11.6 mg/dL, phosphate low and PTH high. Kidney stones on ultrasound. The diagnosis is:",
+"o": [
+"Sarcoidosis",
+"Primary hyperparathyroidism",
+"Malignant hypercalcaemia",
+"Secondary hyperparathyroidism",
+"Vitamin D toxicity"
+],
+"a": 1,
+"e": "High calcium with a high PTH and low phosphate is primary hyperparathyroidism.",
+"k": "Parathyroid adenoma (85%)",
+"s": "new",
+"d": 1
+},
+{
+"q": "A smoker with lung squamous cell cancer has calcium 15 mg/dL and confusion. The first treatment is:",
+"o": [
+"Furosemide",
+"IV 0.9% saline",
+"Calcitonin alone",
+"Zoledronic acid alone",
+"Prednisolone"
+],
+"a": 1,
+"e": "Rehydration with saline comes first; the bisphosphonate follows.",
+"k": "IV 0.9% sodium chloride 3–4 L",
+"s": "new",
+"d": 1
+},
+{
+"q": "Calcium 7.6 mg/dL, albumin 2.0 g/dL. The corrected calcium is:",
+"o": [
+"7.6 mg/dL",
+"6.0 mg/dL",
+"8.4 mg/dL",
+"10.0 mg/dL",
+"9.2 mg/dL"
+],
+"a": 4,
+"e": "7.6 + 0.8 × (4.0 − 2.0) = 9.2 mg/dL: normal.",
+"k": "Corrected calcium (mg/dL) = measured calcium",
+"s": "new",
+"d": 2
+},
+{
+"q": "After total thyroidectomy a woman has perioral tingling and carpal spasm with a BP cuff. The first treatment is:",
+"o": [
+"IV 10% calcium gluconate",
+"IV potassium",
+"IV magnesium alone",
+"Oral vitamin D",
+"Oral calcium carbonate"
+],
+"a": 0,
+"e": "Symptomatic hypocalcaemia: IV 10% calcium gluconate with ECG monitoring, then an infusion.",
+"k": "10% calcium gluconate 10–20 mL IV",
+"s": "new",
+"d": 1
+},
+{
+"q": "Hypocalcaemia does not correct despite IV calcium in a patient with chronic alcohol use. The next step is:",
+"o": [
+"Start cinacalcet",
+"Give bisphosphonate",
+"Give furosemide",
+"More calcium",
+"Check and correct magnesium"
+],
+"a": 4,
+"e": "Low magnesium stops PTH release and action; calcium will not correct until magnesium is replaced.",
+"k": "low magnesium (PTH cannot be released or act)",
+"s": "new",
+"d": 2
+},
+{
+"q": "A woman who is fully covered has diffuse bone pain, proximal weakness and a waddling gait. ALP is high. The diagnosis is:",
+"o": [
+"Myeloma",
+"Osteoporosis",
+"Polymyalgia rheumatica",
+"Paget's disease",
+"Osteomalacia"
+],
+"a": 4,
+"e": "Bone pain, proximal myopathy and high ALP with low vitamin D = osteomalacia.",
+"k": "proximal myopathy (waddling gait)",
+"s": "new",
+"d": 2
+},
+{
+"q": "An elderly man has a bowed tibia, deafness and an ALP of 900 U/L with normal calcium. The diagnosis is:",
+"o": [
+"Bone metastases",
+"Osteomalacia",
+"Osteoporosis",
+"Paget's disease",
+"Hyperparathyroidism"
+],
+"a": 3,
+"e": "Paget's disease: very high ALP, normal calcium and phosphate, deformity and deafness.",
+"k": "Paget's disease of bone",
+"s": "new",
+"d": 1
+},
+{
+"q": "In which condition is hypercalcaemia caused by granulomas making active vitamin D?",
+"o": [
+"Milk-alkali syndrome",
+"Myeloma",
+"Thiazide use",
+"Sarcoidosis",
+"Familial hypocalciuric hypercalcaemia"
+],
+"a": 3,
+"e": "Sarcoidosis and TB granulomas make 1,25-dihydroxy vitamin D.",
+"k": "sarcoidosis and tuberculosis",
+"s": "new",
+"d": 2
+}
+]

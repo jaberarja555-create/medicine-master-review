@@ -1,0 +1,92 @@
+[
+{
+"q": "A 45-year-old has hypertension on three drugs and potassium 3.0 mmol/L. The best screening test is:",
+"o": [
+"Aldosterone-to-renin ratio",
+"24-hour urine cortisol",
+"Serum ACE",
+"Plasma metanephrines",
+"Renal artery Doppler"
+],
+"a": 0,
+"e": "Resistant hypertension with hypokalaemia suggests primary hyperaldosteronism; screen with the aldosterone-to-renin ratio.",
+"k": "Aldosterone-to-renin ratio",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 30-year-old has paroxysms of headache, sweating and palpitations with BP 210/120 during attacks. The first test is:",
+"o": [
+"CT abdomen",
+"Aldosterone-to-renin ratio",
+"Plasma free metanephrines",
+"MIBG scan",
+"Serum calcitonin"
+],
+"a": 2,
+"e": "Biochemical diagnosis comes first; imaging follows a positive result.",
+"k": "Plasma free metanephrines",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with proven phaeochromocytoma is listed for adrenalectomy. The first drug is:",
+"o": [
+"Amlodipine alone",
+"Propranolol",
+"Furosemide",
+"Phenoxybenzamine",
+"Atenolol then phenoxybenzamine"
+],
+"a": 3,
+"e": "α-blockade for 10–14 days with salt and fluids, then a β-blocker if tachycardic.",
+"k": "α-blockade first",
+"s": "new",
+"d": 2
+},
+{
+"q": "A woman with phaeochromocytoma also has a thyroid mass with a raised calcitonin. The syndrome is:",
+"o": [
+"Carney complex",
+"MEN 2",
+"Neurofibromatosis type 1",
+"MEN 1",
+"Von Hippel–Lindau"
+],
+"a": 1,
+"e": "MEN 2: phaeochromocytoma, medullary thyroid cancer and hyperparathyroidism.",
+"k": "MEN 2",
+"s": "new",
+"d": 2
+},
+{
+"q": "Confirmed primary hyperaldosteronism; CT shows normal adrenals and adrenal vein sampling shows equal secretion from both sides. Treatment is:",
+"o": [
+"Spironolactone",
+"Dexamethasone",
+"Unilateral adrenalectomy",
+"Bilateral adrenalectomy",
+"Amlodipine alone"
+],
+"a": 0,
+"e": "Bilateral hyperplasia is treated medically with spironolactone.",
+"k": "Hyperplasia: spironolactone",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 2.5 cm adrenal mass is found on CT done for renal colic. Which test is NOT part of the routine work-up?",
+"o": [
+"Plasma metanephrines",
+"Aldosterone-to-renin ratio if hypertensive",
+"Adrenal biopsy",
+"Review of CT density",
+"1 mg dexamethasone suppression test"
+],
+"a": 2,
+"e": "Every incidentaloma is checked for cortisol, catecholamine and aldosterone excess; biopsy is not routine.",
+"k": "Every one is tested for hormone excess",
+"s": "new",
+"d": 3
+}
+]

@@ -1,0 +1,332 @@
+[
+[
+"Classification",
+"What causes type 1 diabetes?",
+"Autoimmune destruction of β cells: absolute insulin deficiency.",
+1
+],
+[
+"Classification",
+"What proportion of diabetes is type 2?",
+"About 90%.",
+1
+],
+[
+"Classification",
+"What are the features of MODY?",
+"Autosomal dominant, young, non-obese, strong family history.",
+2
+],
+[
+"Classification",
+"Name three drugs that cause diabetes.",
+"Corticosteroids, thiazides, antipsychotics, protease inhibitors.",
+1
+],
+[
+"Classification",
+"Which C-peptide result suggests type 1 diabetes?",
+"Low or absent.",
+2
+],
+[
+"Classification",
+"Name three autoantibodies of type 1 diabetes.",
+"GAD, IA-2, ZnT8.",
+2
+],
+[
+"Classification",
+"Which emergency is type 2 diabetes prone to?",
+"Hyperosmolar hyperglycaemic state.",
+1
+],
+[
+"Clinical features",
+"Which skin sign indicates insulin resistance?",
+"Acanthosis nigricans.",
+1
+],
+[
+"Clinical features",
+"What is necrobiosis lipoidica?",
+"Shiny yellow-brown plaques on the shins.",
+2
+],
+[
+"Diagnosis",
+"What fasting glucose diagnoses diabetes?",
+"126 mg/dL (7.0 mmol/L) or more.",
+1
+],
+[
+"Diagnosis",
+"What 2-hour OGTT glucose diagnoses diabetes?",
+"200 mg/dL (11.1 mmol/L) or more.",
+1
+],
+[
+"Diagnosis",
+"What HbA1c diagnoses diabetes?",
+"6.5% (48 mmol/mol) or more.",
+1
+],
+[
+"Diagnosis",
+"What HbA1c defines prediabetes?",
+"5.7–6.4%.",
+1
+],
+[
+"Diagnosis",
+"What fasting glucose defines prediabetes?",
+"100–125 mg/dL (5.6–6.9 mmol/L).",
+2
+],
+[
+"Diagnosis",
+"How many abnormal results are needed without symptoms?",
+"Two.",
+1
+],
+[
+"Diagnosis",
+"When is HbA1c falsely low?",
+"Short red cell survival: haemolysis, sickle cell disease, blood loss, transfusion, pregnancy.",
+2
+],
+[
+"Diagnosis",
+"When is HbA1c falsely high?",
+"Iron deficiency.",
+2
+],
+[
+"Targets",
+"What is the HbA1c target for most adults?",
+"Below 7% (53 mmol/mol).",
+1
+],
+[
+"Targets",
+"What is the BP target in diabetes?",
+"Below 130/80 mmHg.",
+1
+],
+[
+"Targets",
+"What is the LDL target in diabetes with cardiovascular disease?",
+"Below 55 mg/dL (1.4 mmol/L).",
+2
+],
+[
+"Lifestyle",
+"How much weight loss can put type 2 diabetes into remission?",
+"5–15%.",
+2
+],
+[
+"Lifestyle",
+"How much exercise is advised in diabetes?",
+"At least 150 minutes a week of moderate activity.",
+1
+],
+[
+"Drugs",
+"How does metformin work?",
+"Reduces liver glucose output and improves insulin sensitivity.",
+1
+],
+[
+"Drugs",
+"At what eGFR is metformin stopped?",
+"Below 30 (reduce at 30–45).",
+1
+],
+[
+"Drugs",
+"Which vitamin deficiency does metformin cause?",
+"Vitamin B12.",
+1
+],
+[
+"Drugs",
+"What is the main adverse effect of sulfonylureas?",
+"Hypoglycaemia (and weight gain).",
+1
+],
+[
+"Drugs",
+"Why is glibenclamide avoided in the elderly?",
+"Long-acting: prolonged hypoglycaemia.",
+2
+],
+[
+"Drugs",
+"When are SGLT2 inhibitors stopped before surgery?",
+"3 days before (risk of euglycaemic DKA).",
+2
+],
+[
+"Drugs",
+"In which history is a GLP-1 agonist avoided?",
+"Medullary thyroid cancer.",
+2
+],
+[
+"Drugs",
+"Why is pioglitazone contraindicated in heart failure?",
+"It causes fluid retention.",
+1
+],
+[
+"Treatment plan",
+"What is added to metformin with heart failure or CKD regardless of HbA1c?",
+"An SGLT2 inhibitor and/or GLP-1 agonist with proven benefit.",
+2
+],
+[
+"Treatment plan",
+"When is insulin started from diagnosis in type 2 diabetes?",
+"HbA1c over 10%, glucose 300 mg/dL or more, weight loss or ketosis.",
+2
+],
+[
+"Insulin",
+"Which insulin is the only one given IV?",
+"Short-acting (soluble) insulin.",
+1
+],
+[
+"Insulin",
+"What is premixed 70/30 insulin?",
+"30% soluble + 70% isophane.",
+1
+],
+[
+"Insulin",
+"How is premixed insulin divided?",
+"Two-thirds before breakfast, one-third before supper.",
+2
+],
+[
+"Insulin",
+"What is the starting total insulin dose in type 1 diabetes?",
+"About 0.5 units/kg/day.",
+2
+],
+[
+"Insulin",
+"How is bedtime basal insulin started in type 2?",
+"10 units, increased by 2 units every 3 days to fasting target.",
+2
+],
+[
+"Insulin",
+"What is lipohypertrophy and how is it avoided?",
+"Fatty lumps at repeated injection sites; rotate sites.",
+1
+],
+[
+"Sick days",
+"Should insulin be stopped during illness?",
+"Never: the body needs more insulin.",
+1
+],
+[
+"Monitoring",
+"Name four checks at the annual diabetes review.",
+"Lipids, eGFR, urine ACR, retinal examination, foot examination.",
+1
+],
+[
+"Retinopathy",
+"What are the features of background retinopathy?",
+"Microaneurysms, dot and blot haemorrhages, hard exudates.",
+1
+],
+[
+"Retinopathy",
+"What defines proliferative retinopathy?",
+"New vessels on the disc or elsewhere.",
+1
+],
+[
+"Retinopathy",
+"What is the commonest cause of visual loss in type 2 diabetes?",
+"Maculopathy.",
+2
+],
+[
+"Retinopathy",
+"How is proliferative retinopathy treated?",
+"Panretinal laser photocoagulation or anti-VEGF injections.",
+2
+],
+[
+"Nephropathy",
+"What is the first sign of diabetic kidney disease?",
+"Albuminuria: ACR 30–300 mg/g (3–30 mg/mmol).",
+1
+],
+[
+"Nephropathy",
+"What rise in creatinine is acceptable after an ACE inhibitor?",
+"Under 30%.",
+3
+],
+[
+"Nephropathy",
+"Down to which eGFR is an SGLT2 inhibitor used for kidney protection?",
+"20.",
+3
+],
+[
+"Neuropathy",
+"What is the commonest diabetic neuropathy?",
+"Distal symmetrical polyneuropathy.",
+1
+],
+[
+"Neuropathy",
+"What is diabetic amyotrophy?",
+"Painful asymmetrical proximal weakness and wasting of the quadriceps.",
+2
+],
+[
+"Neuropathy",
+"Which third nerve palsy is typical of diabetes?",
+"Pupil-sparing.",
+1
+],
+[
+"Neuropathy",
+"Name four first-line drugs for painful neuropathy.",
+"Amitriptyline, duloxetine, pregabalin, gabapentin.",
+1
+],
+[
+"Neuropathy",
+"Name four features of autonomic neuropathy.",
+"Postural hypotension, gastroparesis, nocturnal diarrhoea, erectile dysfunction, hypoglycaemia unawareness.",
+2
+],
+[
+"Macrovascular",
+"What is the commonest cause of death in diabetes?",
+"Cardiovascular disease.",
+1
+],
+[
+"Macrovascular",
+"Who receives a statin in diabetes?",
+"All diabetic adults aged 40–75.",
+1
+],
+[
+"Macrovascular",
+"Is aspirin given routinely for primary prevention in diabetes?",
+"No: only for established cardiovascular disease.",
+2
+]
+]

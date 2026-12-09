@@ -1,0 +1,92 @@
+[
+{
+"q": "A 40-year-old has fatigue, weight loss, postural hypotension and pigmented palmar creases. Sodium 126, potassium 5.9 mmol/L. The diagnostic test is:",
+"o": [
+"Random cortisol",
+"Short Synacthen test",
+"ACTH alone",
+"CT adrenals",
+"Dexamethasone suppression test"
+],
+"a": 1,
+"e": "The short Synacthen test is the diagnostic test for adrenal insufficiency.",
+"k": "Short Synacthen test (the diagnostic test)",
+"s": "new",
+"d": 1
+},
+{
+"q": "A known Addison's patient presents with vomiting, BP 70/40, confusion and glucose 50 mg/dL. The first drug is:",
+"o": [
+"Insulin",
+"Hydrocortisone 100 mg IV",
+"Fludrocortisone orally",
+"Dexamethasone 4 mg",
+"Noradrenaline"
+],
+"a": 1,
+"e": "Adrenal crisis: hydrocortisone 100 mg IV immediately, saline and glucose.",
+"k": "Hydrocortisone 100 mg IV or IM immediately",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient stopped prednisolone suddenly after 2 years and now has fatigue and hypotension without pigmentation or hyperkalaemia. The diagnosis is:",
+"o": [
+"Sheehan's syndrome",
+"Secondary adrenal insufficiency",
+"Addison's disease",
+"Hypothyroidism",
+"Conn's syndrome"
+],
+"a": 1,
+"e": "Secondary insufficiency has no pigmentation (low ACTH) and no hyperkalaemia (aldosterone preserved).",
+"k": "Secondary adrenal insufficiency has no pigmentation",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with tuberculous Addison's disease starts rifampicin. The hydrocortisone dose should be:",
+"o": [
+"Unchanged",
+"Stopped",
+"Halved",
+"Doubled",
+"Replaced with fludrocortisone"
+],
+"a": 3,
+"e": "Rifampicin speeds cortisol breakdown: double the hydrocortisone.",
+"k": "double the hydrocortisone dose",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient on hydrocortisone replacement has a febrile illness with no vomiting. The advice is:",
+"o": [
+"Keep the same dose",
+"Switch to dexamethasone",
+"Add fludrocortisone",
+"Stop hydrocortisone",
+"Double the hydrocortisone dose"
+],
+"a": 4,
+"e": "Sick-day rules: double the dose in fever or illness; injection if vomiting.",
+"k": "Double the hydrocortisone during fever or illness",
+"s": "new",
+"d": 1
+},
+{
+"q": "A young man with meningococcal sepsis has refractory shock and purpura. CT shows bilateral adrenal haemorrhage. The syndrome is:",
+"o": [
+"Addison's due to TB",
+"Waterhouse–Friderichsen",
+"Nelson's",
+"Sheehan's",
+"Conn's"
+],
+"a": 1,
+"e": "Waterhouse–Friderichsen syndrome: adrenal haemorrhage in meningococcal sepsis.",
+"k": "Waterhouse–Friderichsen syndrome",
+"s": "new",
+"d": 1
+}
+]

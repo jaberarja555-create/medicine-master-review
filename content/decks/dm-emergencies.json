@@ -1,0 +1,206 @@
+[
+[
+"DKA",
+"What causes DKA?",
+"Absolute insulin deficiency, usually in type 1 diabetes.",
+1
+],
+[
+"DKA",
+"Which two ketone bodies cause the acidosis in DKA?",
+"β-hydroxybutyrate and acetoacetate.",
+1
+],
+[
+"DKA",
+"What is the typical fluid deficit in DKA?",
+"About 100 mL/kg.",
+2
+],
+[
+"DKA",
+"What is the commonest precipitant of DKA?",
+"Infection.",
+1
+],
+[
+"DKA",
+"Which drug class can cause DKA with a near-normal glucose?",
+"SGLT2 inhibitors.",
+2
+],
+[
+"DKA",
+"What is Kussmaul breathing?",
+"Deep sighing respiration to blow off CO2 in metabolic acidosis.",
+1
+],
+[
+"DKA",
+"Which abdominal presentation may DKA mimic?",
+"An acute abdomen.",
+1
+],
+[
+"DKA criteria",
+"What ketone level diagnoses DKA?",
+"Blood β-hydroxybutyrate 3.0 mmol/L or more (urine 2+ or more).",
+1
+],
+[
+"DKA criteria",
+"What pH and bicarbonate diagnose DKA?",
+"Venous pH below 7.3 and/or bicarbonate below 18 mmol/L.",
+1
+],
+[
+"DKA criteria",
+"Name four features of severe DKA.",
+"pH below 7.0, bicarbonate below 5, ketones over 6, K below 3.5, GCS below 12, systolic BP below 90.",
+2
+],
+[
+"Investigations",
+"How is sodium corrected for hyperglycaemia?",
+"Add 1.6 mmol/L for every 100 mg/dL of glucose above 100 mg/dL.",
+3
+],
+[
+"Investigations",
+"Why is potassium often high on admission despite a low total body potassium?",
+"Acidosis and lack of insulin move potassium out of cells.",
+2
+],
+[
+"Management",
+"What fluid is used in DKA?",
+"0.9% sodium chloride.",
+1
+],
+[
+"Management",
+"What is the fixed-rate insulin dose in DKA?",
+"0.1 units/kg/hour of soluble insulin IV.",
+1
+],
+[
+"Management",
+"Is the long-acting basal insulin stopped in DKA?",
+"No: it is continued under the skin.",
+2
+],
+[
+"Management",
+"How much potassium is added when K is 3.5–5.5 mmol/L?",
+"40 mmol per litre.",
+1
+],
+[
+"Management",
+"Below which potassium is insulin not started (ADA)?",
+"3.3 mmol/L.",
+2
+],
+[
+"Management",
+"When is 10% glucose added in DKA?",
+"When glucose falls below 250 mg/dL (14 mmol/L).",
+2
+],
+[
+"Management",
+"Is bicarbonate given routinely in DKA?",
+"No; only consider if pH below 7.0 with shock.",
+2
+],
+[
+"Monitoring",
+"What rate of ketone fall is the target?",
+"0.5 mmol/L/hour or more.",
+2
+],
+[
+"Monitoring",
+"What is done if the targets are not met?",
+"Check the pump, then increase insulin by 1 unit/hour.",
+2
+],
+[
+"Monitoring",
+"What defines resolution of DKA?",
+"pH over 7.3 and ketones below 0.6 mmol/L.",
+1
+],
+[
+"Monitoring",
+"When is IV insulin stopped after starting injections?",
+"30–60 minutes after the subcutaneous dose with a meal.",
+2
+],
+[
+"Complications",
+"What is the commonest cause of death during DKA treatment?",
+"Hypokalaemia.",
+2
+],
+[
+"Complications",
+"In whom is cerebral oedema a risk in DKA?",
+"Children and young adults.",
+2
+],
+[
+"HHS",
+"Who typically develops HHS?",
+"Older patients with type 2 diabetes.",
+1
+],
+[
+"HHS",
+"Why is there little ketosis in HHS?",
+"Enough insulin remains to stop ketosis.",
+2
+],
+[
+"HHS",
+"What glucose and osmolality define HHS?",
+"Glucose 600 mg/dL (33.3 mmol/L) or more; osmolality over 320 mOsm/kg.",
+1
+],
+[
+"HHS",
+"How is serum osmolality calculated?",
+"2 × sodium + glucose + urea (mmol/L).",
+1
+],
+[
+"HHS",
+"What is the mortality of HHS?",
+"5–20%.",
+2
+],
+[
+"HHS",
+"Is insulin started immediately in HHS?",
+"No: fluids first; insulin 0.05 units/kg/hour when glucose stops falling (at once if ketones over 1).",
+2
+],
+[
+"HHS",
+"Why is LMWH given to all HHS patients?",
+"High risk of venous and arterial thrombosis.",
+2
+],
+[
+"HHS",
+"What is the maximum fall in sodium in 24 hours in HHS?",
+"10 mmol/L.",
+3
+],
+[
+"HHS",
+"What is the maximum hourly fall in glucose in HHS?",
+"90 mg/dL (5 mmol/L).",
+3
+]
+]

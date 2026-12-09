@@ -177,7 +177,7 @@ put('pneumonia', [
 ], [
  ('A 72-year-old man with pneumonia is confused, urea 9 mmol/L, RR 26/min, BP 110/70. His CURB-65 score is:',
   ['1', '2', '3', '4', '5'], 2,
-  'Confusion 1, urea over 7 mmol/L 1, age 65 or more 1; respiratory rate and BP do not score: total 3 (high severity).', 'Respiratory rate 30/min or more', 2),
+  'Confusion 1, urea over 7 mmol/L 1, age 65 or more 1; respiratory rate and BP do not score: total 3 (high severity).', '30/min or more', 2),
  ('A 20-year-old student has a dry cough, headache and bilateral patchy shadowing; he looks well. Haemolysis is found. The organism is:',
   ['Pneumococcus', 'Mycoplasma pneumoniae', 'Legionella', 'Klebsiella', 'Staph. aureus'], 1,
   'Mycoplasma: young adults, X-ray worse than the patient looks, cold agglutinin haemolytic anaemia.', 'cold agglutinin haemolytic anaemia', 1),

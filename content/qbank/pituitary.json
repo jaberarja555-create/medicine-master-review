@@ -1,0 +1,137 @@
+[
+{
+"q": "A 30-year-old woman has amenorrhoea, galactorrhoea and a 1.5 cm pituitary adenoma with a bitemporal field defect. Prolactin is 8000 mU/L. The first treatment is:",
+"o": [
+"Cabergoline",
+"Trans-sphenoidal surgery",
+"Radiotherapy",
+"Octreotide",
+"Observation"
+],
+"a": 0,
+"e": "Prolactinomas are treated medically first, even with a visual field defect.",
+"k": "Dopamine agonists are first line even for macroadenomas",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman on haloperidol has galactorrhoea and prolactin 1500 mU/L with a normal MRI. The cause is:",
+"o": [
+"Pregnancy",
+"Dopamine blockade by the drug",
+"Hypothyroidism",
+"Stalk compression",
+"Prolactinoma"
+],
+"a": 1,
+"e": "Antipsychotics block dopamine and raise prolactin.",
+"k": "drugs that block dopamine",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man reports his rings no longer fit, his jaw is larger and he sweats a lot. The best screening test is:",
+"o": [
+"Glucose",
+"MRI first",
+"Prolactin",
+"IGF-1",
+"Random GH"
+],
+"a": 3,
+"e": "IGF-1 is the screening test; OGTT confirms (GH fails to suppress).",
+"k": "IGF-1 is the screening test",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman failed to breastfeed and has had amenorrhoea since a massive postpartum haemorrhage. The diagnosis is:",
+"o": [
+"Premature ovarian failure",
+"Pituitary apoplexy",
+"Asherman's syndrome",
+"Sheehan's syndrome",
+"Prolactinoma"
+],
+"a": 3,
+"e": "Sheehan's syndrome is pituitary infarction after postpartum haemorrhage.",
+"k": "Sheehan's syndrome",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with a known pituitary macroadenoma has sudden severe headache, vomiting and loss of vision. The first step is:",
+"o": [
+"Oral levothyroxine",
+"Thrombolysis",
+"Cabergoline",
+"Lumbar puncture",
+"IV hydrocortisone"
+],
+"a": 4,
+"e": "Pituitary apoplexy: IV hydrocortisone at once, then MRI and neurosurgical review.",
+"k": "Give IV hydrocortisone at once",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with sodium 116 mmol/L for weeks has the sodium corrected to 132 within 24 hours, then becomes quadriparetic and dysarthric. The cause is:",
+"o": [
+"Osmotic demyelination",
+"Hypokalaemia",
+"Cerebral oedema",
+"Guillain–Barré",
+"Stroke"
+],
+"a": 0,
+"e": "Correction over 8–10 mmol/L in 24 hours causes central pontine myelinolysis.",
+"k": "osmotic demyelination",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient on lithium has polyuria of 6 L a day. Urine stays dilute after water deprivation and after desmopressin. The diagnosis is:",
+"o": [
+"Primary polydipsia",
+"Cranial DI",
+"Diabetes mellitus",
+"SIADH",
+"Nephrogenic DI"
+],
+"a": 4,
+"e": "Nephrogenic DI: urine stays dilute even after desmopressin; lithium is a cause.",
+"k": "Urine stays dilute even after desmopressin",
+"s": "new",
+"d": 2
+},
+{
+"q": "In a patient with hypopituitarism, which hormone should be replaced first?",
+"o": [
+"Growth hormone",
+"Desmopressin",
+"Hydrocortisone",
+"Levothyroxine",
+"Testosterone"
+],
+"a": 2,
+"e": "Thyroxine first can precipitate an adrenal crisis.",
+"k": "Hydrocortisone first, then levothyroxine",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which finding is required for the diagnosis of SIADH?",
+"o": [
+"Euvolaemia with concentrated urine",
+"Diuretic use",
+"High plasma osmolality",
+"Hypovolaemia",
+"Urine sodium below 20 mmol/L"
+],
+"a": 0,
+"e": "SIADH: low plasma osmolality, urine osmolality over 100, urine sodium over 30, euvolaemia, normal thyroid and adrenal function.",
+"k": "Euvolaemic (no oedema, no dehydration)",
+"s": "new",
+"d": 2
+}
+]

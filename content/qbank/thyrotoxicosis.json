@@ -1,0 +1,137 @@
+[
+{
+"q": "A 28-year-old woman has weight loss, tremor, a diffuse goitre with a bruit and proptosis. The underlying mechanism is:",
+"o": [
+"TSH receptor-stimulating antibodies",
+"Iodine excess",
+"Thyroid peroxidase antibodies destroying the gland",
+"Release of stored hormone",
+"TSH-secreting adenoma"
+],
+"a": 0,
+"e": "Graves' disease is caused by TSH receptor-stimulating antibodies; proptosis is specific to it.",
+"k": "TSH receptor-stimulating antibodies",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient on carbimazole for 6 weeks develops fever and a sore throat. The next step is:",
+"o": [
+"Continue and give antibiotics",
+"Throat swab only",
+"Reduce the dose",
+"Switch to propylthiouracil",
+"Stop carbimazole and check a full blood count at once"
+],
+"a": 4,
+"e": "Possible agranulocytosis: stop the drug and do an urgent full blood count.",
+"k": "stop the drug and have a full blood count at once",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman has a painful tender goitre 2 weeks after a flu-like illness, high ESR, high free T4 and low uptake on scan. The treatment is:",
+"o": [
+"Thyroidectomy",
+"NSAIDs and a β-blocker",
+"Propylthiouracil",
+"Radioiodine",
+"Carbimazole"
+],
+"a": 1,
+"e": "Subacute (de Quervain's) thyroiditis: NSAIDs or prednisolone and a β-blocker; antithyroid drugs are useless.",
+"k": "Antithyroid drugs are useless in thyroiditis",
+"s": "new",
+"d": 2
+},
+{
+"q": "A woman with Graves' disease is 8 weeks pregnant. The antithyroid drug of choice is:",
+"o": [
+"Carbimazole",
+"Propylthiouracil",
+"Radioiodine",
+"Methimazole",
+"Lugol's iodine alone"
+],
+"a": 1,
+"e": "Propylthiouracil in the first trimester; carbimazole is teratogenic in early pregnancy.",
+"k": "Propylthiouracil in the first trimester",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 75-year-old has new atrial fibrillation, weight loss and heart failure but no tremor or anxiety. The key test is:",
+"o": [
+"Holter",
+"Chest X-ray",
+"Echo",
+"TSH",
+"Troponin"
+],
+"a": 3,
+"e": "Apathetic thyrotoxicosis in the elderly; every new AF needs a TSH.",
+"k": "Every patient with new atrial fibrillation needs a TSH",
+"s": "new",
+"d": 1
+},
+{
+"q": "In thyroid storm, Lugol's iodine should be given:",
+"o": [
+"At least 1 hour after propylthiouracil",
+"Instead of propylthiouracil",
+"Only after surgery",
+"Never",
+"Before propylthiouracil"
+],
+"a": 0,
+"e": "Iodine is given after the antithyroid drug so it is not used to make more hormone.",
+"k": "at least 1 hour after the antithyroid drug",
+"s": "new",
+"d": 2
+},
+{
+"q": "A Graves' patient has reduced colour vision and severe proptosis. The management is:",
+"o": [
+"Selenium",
+"Observation",
+"Radioiodine",
+"High-dose IV steroids and urgent orbital decompression",
+"Lubricant drops"
+],
+"a": 3,
+"e": "Optic neuropathy is sight-threatening: IV steroids and urgent decompression.",
+"k": "Sight-threatening (optic neuropathy)",
+"s": "new",
+"d": 2
+},
+{
+"q": "In an ICU patient with septic shock, free T3 is low and T4 and TSH are low-normal. The management is:",
+"o": [
+"Carbimazole",
+"Liothyronine",
+"Hydrocortisone",
+"Thyroxine",
+"No thyroid treatment; recheck after recovery"
+],
+"a": 4,
+"e": "Sick euthyroid syndrome: do not treat; recheck after recovery.",
+"k": "do not treat, recheck after recovery",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which treatment of Graves' disease may worsen active eye disease?",
+"o": [
+"Radioactive iodine",
+"Carbimazole",
+"Thyroidectomy",
+"Propranolol",
+"Selenium"
+],
+"a": 0,
+"e": "Radioiodine may worsen active eye disease; prednisolone cover is given.",
+"k": "may worsen active eye disease",
+"s": "new",
+"d": 2
+}
+]

@@ -1,0 +1,236 @@
+[
+[
+"Thyroid function",
+"What TSH and free T4 show primary hyperthyroidism?",
+"Low TSH, high free T4.",
+1
+],
+[
+"Thyroid function",
+"What is subclinical hyperthyroidism?",
+"Low TSH with normal free T4 and T3.",
+1
+],
+[
+"Thyroid function",
+"What TSH and T4 suggest a TSH-secreting pituitary tumour?",
+"Normal or high TSH with high T4.",
+2
+],
+[
+"Thyroid function",
+"Which antibodies are specific for Graves' disease?",
+"TSH receptor antibodies.",
+1
+],
+[
+"Causes",
+"What is the commonest cause of hyperthyroidism?",
+"Graves' disease (about 75%).",
+1
+],
+[
+"Causes",
+"What features are specific to Graves' disease?",
+"Eye disease (proptosis), pretibial myxoedema, acropachy, diffuse goitre with bruit.",
+1
+],
+[
+"Causes",
+"What does the uptake scan show in Graves' disease?",
+"Diffuse high uptake.",
+1
+],
+[
+"Causes",
+"How does toxic multinodular goitre often present in the elderly?",
+"Atrial fibrillation.",
+1
+],
+[
+"Causes",
+"What does the uptake scan show in thyroiditis?",
+"Low uptake.",
+1
+],
+[
+"Causes",
+"What test separates factitious thyrotoxicosis from thyroiditis?",
+"Thyroglobulin (low in factitious).",
+3
+],
+[
+"Causes",
+"Which pregnancy conditions cause thyrotoxicosis via hCG?",
+"Molar pregnancy and hyperemesis.",
+2
+],
+[
+"Clinical features",
+"Name four features of thyrotoxicosis.",
+"Weight loss with good appetite, heat intolerance, palpitations, fine tremor, loose stools.",
+1
+],
+[
+"Clinical features",
+"Which eye signs occur with any cause of thyrotoxicosis?",
+"Lid retraction and lid lag.",
+2
+],
+[
+"Clinical features",
+"Which eye sign suggests optic nerve compression?",
+"Loss of colour vision.",
+2
+],
+[
+"Clinical features",
+"What is apathetic thyrotoxicosis?",
+"Elderly patient with weight loss, AF and heart failure without typical symptoms.",
+2
+],
+[
+"Clinical features",
+"Which test does every patient with new AF need?",
+"TSH.",
+1
+],
+[
+"Treatment",
+"Which β-blocker is used for symptom control?",
+"Propranolol 40 mg 6–8-hourly.",
+1
+],
+[
+"Treatment",
+"What is the starting dose of carbimazole?",
+"20–40 mg daily.",
+1
+],
+[
+"Treatment",
+"How long is an antithyroid drug course?",
+"12–18 months.",
+1
+],
+[
+"Treatment",
+"When is propylthiouracil preferred?",
+"First trimester of pregnancy and thyroid storm.",
+1
+],
+[
+"Treatment",
+"What is the dangerous side effect of antithyroid drugs?",
+"Agranulocytosis (about 1 in 300).",
+1
+],
+[
+"Treatment",
+"What must a patient on carbimazole do with a sore throat?",
+"Stop the drug and have a full blood count at once.",
+1
+],
+[
+"Treatment",
+"Which antithyroid drug can cause severe liver failure?",
+"Propylthiouracil.",
+2
+],
+[
+"Treatment",
+"What is the commonest long-term effect of radioiodine?",
+"Hypothyroidism.",
+1
+],
+[
+"Treatment",
+"What are the contraindications to radioiodine?",
+"Pregnancy and breastfeeding; active severe eye disease (relative).",
+1
+],
+[
+"Treatment",
+"Name three indications for thyroidectomy.",
+"Large goitre with pressure, suspected cancer, severe eye disease, failure of other treatment.",
+1
+],
+[
+"Monitoring",
+"Why is TSH not used early to monitor treatment?",
+"It may stay suppressed for months.",
+2
+],
+[
+"Monitoring",
+"What proportion relapse after antithyroid drugs?",
+"About half.",
+2
+],
+[
+"Eye disease",
+"What is the biggest modifiable risk factor for thyroid eye disease?",
+"Smoking.",
+1
+],
+[
+"Eye disease",
+"What is given for mild thyroid eye disease?",
+"Selenium.",
+2
+],
+[
+"Eye disease",
+"What is the treatment of sight-threatening eye disease?",
+"High-dose IV steroids and urgent orbital decompression.",
+2
+],
+[
+"Thyroid storm",
+"Name three triggers of thyroid storm.",
+"Infection, surgery, radioiodine, stopping antithyroid drugs, childbirth.",
+1
+],
+[
+"Thyroid storm",
+"Why is aspirin avoided in thyroid storm?",
+"It displaces T4 from its binding protein.",
+2
+],
+[
+"Thyroid storm",
+"Why is iodine given at least 1 hour after the antithyroid drug?",
+"So it is not used to make more hormone.",
+3
+],
+[
+"Thyroid storm",
+"Why is hydrocortisone given in thyroid storm?",
+"It reduces T4-to-T3 conversion.",
+2
+],
+[
+"Thyroiditis",
+"What are the features of de Quervain's thyroiditis?",
+"Painful tender goitre after a viral illness, fever, high ESR, low uptake.",
+1
+],
+[
+"Thyroiditis",
+"Are antithyroid drugs useful in thyroiditis?",
+"No: stored hormone is leaking, not being made.",
+2
+],
+[
+"Thyroiditis",
+"How is type 2 amiodarone thyrotoxicosis treated?",
+"Prednisolone (destructive thyroiditis).",
+3
+],
+[
+"Sick euthyroid",
+"What are the thyroid tests in sick euthyroid syndrome?",
+"Low T3, low or normal T4 and TSH; do not treat.",
+2
+]
+]

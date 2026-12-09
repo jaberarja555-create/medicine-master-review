@@ -1,0 +1,152 @@
+[
+{
+"q": "A 45-year-old asymptomatic man has fasting glucose 132 mg/dL (7.3 mmol/L). The next step is:",
+"o": [
+"Reassure",
+"Start insulin",
+"Do an OGTT only after 1 year",
+"Diagnose diabetes and start metformin",
+"Repeat the test (or HbA1c) to confirm"
+],
+"a": 4,
+"e": "Without symptoms the diagnosis needs two abnormal results.",
+"k": "needs two abnormal results",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient with sickle cell disease has HbA1c 5.2% but fasting glucose 160 mg/dL. The best explanation is:",
+"o": [
+"Stress hyperglycaemia",
+"Short red cell survival lowers HbA1c",
+"Prediabetes",
+"Iron deficiency",
+"Laboratory error"
+],
+"a": 1,
+"e": "HbA1c is falsely low when red cells live a short time; use glucose tests.",
+"k": "falsely low when red cells live a short time",
+"s": "new",
+"d": 2
+},
+{
+"q": "A 58-year-old with type 2 diabetes on metformin has heart failure with reduced ejection fraction. HbA1c is 7.1%. The best drug to add is:",
+"o": [
+"Sitagliptin",
+"Glibenclamide",
+"Empagliflozin",
+"Pioglitazone",
+"No change"
+],
+"a": 2,
+"e": "SGLT2 inhibitors are added for heart failure or CKD whatever the HbA1c; pioglitazone worsens heart failure.",
+"k": "whatever the HbA1c (organ protection)",
+"s": "new",
+"d": 2
+},
+{
+"q": "Metformin should be stopped when eGFR falls below:",
+"o": [
+"45",
+"60",
+"15",
+"10",
+"30"
+],
+"a": 4,
+"e": "Reduce the dose at eGFR 30–45, stop below 30 (lactic acidosis).",
+"k": "stop if below 30",
+"s": "new",
+"d": 1
+},
+{
+"q": "A newly diagnosed type 2 diabetic has HbA1c 11.5%, weight loss and ketonuria. The best initial treatment is:",
+"o": [
+"Diet alone",
+"DPP-4 inhibitor",
+"Sulfonylurea alone",
+"Insulin",
+"Metformin alone"
+],
+"a": 3,
+"e": "Insulin from the start when HbA1c is over 10%, glucose 300 or more, or there is weight loss or ketosis.",
+"k": "Insulin from the start",
+"s": "new",
+"d": 2
+},
+{
+"q": "Fundoscopy in a diabetic shows new vessels on the optic disc. The treatment is:",
+"o": [
+"Better glucose control alone",
+"Steroid drops",
+"Cataract surgery",
+"Panretinal laser photocoagulation or anti-VEGF",
+"Yearly review"
+],
+"a": 3,
+"e": "Proliferative retinopathy: panretinal laser or anti-VEGF injections.",
+"k": "Panretinal laser photocoagulation",
+"s": "new",
+"d": 1
+},
+{
+"q": "The earliest sign of diabetic kidney disease is:",
+"o": [
+"Rising creatinine",
+"Albuminuria (ACR 30–300 mg/g)",
+"Oedema",
+"Hypertension",
+"Haematuria"
+],
+"a": 1,
+"e": "Albuminuria on two of three samples is the first sign.",
+"k": "The first sign is albuminuria",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 65-year-old type 2 diabetic has asymmetrical painful thigh weakness and wasting and cannot rise from a chair. The diagnosis is:",
+"o": [
+"Peripheral polyneuropathy",
+"Polymyositis",
+"Statin myopathy",
+"L4 radiculopathy only",
+"Diabetic amyotrophy"
+],
+"a": 4,
+"e": "Diabetic amyotrophy: painful proximal weakness and quadriceps wasting.",
+"k": "Diabetic amyotrophy",
+"s": "new",
+"d": 2
+},
+{
+"q": "A diabetic with burning foot pain at night asks for treatment. The first-line drug is:",
+"o": [
+"Duloxetine",
+"Multivitamin tablets",
+"Carbamazepine",
+"Morphine",
+"Ibuprofen"
+],
+"a": 0,
+"e": "Amitriptyline, duloxetine, pregabalin or gabapentin are first line; multivitamins are not.",
+"k": "one of the four drugs above is used instead",
+"s": "new",
+"d": 2
+},
+{
+"q": "A type 1 diabetic has gastroenteritis and is not eating. The correct advice about insulin is:",
+"o": [
+"Halve and stop the next day",
+"Only use long-acting insulin at double dose",
+"Never stop insulin; check glucose and ketones often",
+"Switch to metformin",
+"Stop insulin until eating"
+],
+"a": 2,
+"e": "Sick-day rules: never stop insulin during illness.",
+"k": "never stop insulin during illness",
+"s": "new",
+"d": 1
+}
+]

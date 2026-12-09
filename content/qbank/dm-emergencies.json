@@ -1,0 +1,137 @@
+[
+{
+"q": "A 19-year-old type 1 diabetic has vomiting, deep sighing breaths, glucose 450 mg/dL, ketones 5.2 mmol/L and pH 7.12. The first step is:",
+"o": [
+"IV bicarbonate",
+"IV potassium alone",
+"IV insulin bolus",
+"0.9% sodium chloride IV",
+"Subcutaneous insulin"
+],
+"a": 3,
+"e": "Fluids first; the fixed-rate insulin infusion starts after the first litre is running.",
+"k": "started after the first litre of fluid is running",
+"s": "new",
+"d": 2
+},
+{
+"q": "In DKA, potassium on admission is 6.0 mmol/L. The correct statement is:",
+"o": [
+"Withhold insulin",
+"Give no potassium in the first litre and recheck: it will fall fast with insulin",
+"Total body potassium is high",
+"Give 40 mmol in the first litre",
+"Give calcium gluconate"
+],
+"a": 1,
+"e": "Potassium is often high at first but total body potassium is low; no potassium if over 5.5, add 40 mmol/L when 3.5–5.5.",
+"k": "it falls fast once insulin starts",
+"s": "new",
+"d": 3
+},
+{
+"q": "During DKA treatment glucose falls to 220 mg/dL but ketones are 3.1 mmol/L. The next step is:",
+"o": [
+"Stop the insulin",
+"Change to subcutaneous insulin",
+"Give bicarbonate",
+"Halve the insulin rate",
+"Add 10% glucose and continue insulin"
+],
+"a": 4,
+"e": "Below 250 mg/dL add 10% glucose so insulin can continue until the ketones clear.",
+"k": "so that insulin can continue until the ketones are cleared",
+"s": "new",
+"d": 2
+},
+{
+"q": "An 80-year-old type 2 diabetic is drowsy with glucose 900 mg/dL, sodium 150, ketones 0.8 mmol/L and pH 7.36. The diagnosis is:",
+"o": [
+"Hyperosmolar hyperglycaemic state",
+"Lactic acidosis",
+"Stroke",
+"Hypoglycaemia",
+"DKA"
+],
+"a": 0,
+"e": "Glucose 600 or more, ketones below 3, pH over 7.3 and high osmolality define HHS.",
+"k": "Hyperosmolar hyperglycaemic state",
+"s": "new",
+"d": 1
+},
+{
+"q": "In HHS without ketosis, IV insulin should be started:",
+"o": [
+"Only when the glucose stops falling with fluids",
+"After 24 hours",
+"As a bolus",
+"At once at 0.1 units/kg/hour",
+"Never"
+],
+"a": 0,
+"e": "Fluids alone lower the glucose; start low-rate insulin (0.05 units/kg/hour) when glucose stops falling.",
+"k": "Not at the start",
+"s": "new",
+"d": 2
+},
+{
+"q": "The commonest cause of death during treatment of DKA is:",
+"o": [
+"Cerebral oedema",
+"Fluid overload",
+"Aspiration",
+"Hypokalaemia",
+"Hypoglycaemia"
+],
+"a": 3,
+"e": "Hypokalaemia is the commonest cause of death during treatment.",
+"k": "hypokalaemia (the commonest cause of death during treatment)",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient on empagliflozin has vomiting, ketones 4.5 mmol/L, pH 7.15 and glucose 180 mg/dL. The diagnosis is:",
+"o": [
+"Gastroenteritis",
+"HHS",
+"Starvation ketosis",
+"Lactic acidosis",
+"Euglycaemic DKA"
+],
+"a": 4,
+"e": "SGLT2 inhibitors can cause DKA with a near-normal glucose.",
+"k": "may cause DKA with a near-normal glucose",
+"s": "new",
+"d": 2
+},
+{
+"q": "DKA has resolved and the patient is eating. Subcutaneous insulin is given with lunch. The IV insulin should be stopped:",
+"o": [
+"24 hours later",
+"Before the injection",
+"When ketones are zero",
+"30–60 minutes after the injection",
+"Immediately after the injection"
+],
+"a": 3,
+"e": "Stopping the IV insulin before the injection works causes rebound DKA.",
+"k": "stop the IV insulin 30–60 minutes later",
+"s": "new",
+"d": 2
+},
+{
+"q": "Glucose 720 mg/dL (40 mmol/L), sodium 140, urea 10 mmol/L. The calculated osmolality is:",
+"o": [
+"290",
+"350",
+"330",
+"310",
+"370"
+],
+"a": 2,
+"e": "2 × 140 + 40 + 10 = 330 mOsm/kg (normal 275–295); HHS is over 320.",
+"k": "Osmolality (calculated)",
+"s": "new",
+"d": 2
+}
+]

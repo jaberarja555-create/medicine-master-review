@@ -1,0 +1,107 @@
+[
+{
+"q": "A 45-year-old woman has tiredness, weight gain and constipation. TSH 25 mU/L, free T4 low, anti-TPO strongly positive. The diagnosis is:",
+"o": [
+"Iodine deficiency",
+"Secondary hypothyroidism",
+"Graves' disease",
+"Sick euthyroid",
+"Hashimoto's thyroiditis"
+],
+"a": 4,
+"e": "Hashimoto's thyroiditis: autoimmune, anti-TPO positive.",
+"k": "Hashimoto's thyroiditis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 78-year-old with angina is diagnosed with hypothyroidism. The best starting dose of levothyroxine is:",
+"o": [
+"25 µg daily",
+"100 µg daily",
+"Liothyronine 20 µg",
+"200 µg daily",
+"1.6 µg/kg daily"
+],
+"a": 0,
+"e": "Start low (25 µg) in the elderly or IHD and increase every 4–6 weeks.",
+"k": "Start low: 25 µg daily",
+"s": "new",
+"d": 1
+},
+{
+"q": "A woman on levothyroxine 100 µg finds she is pregnant. The correct action is:",
+"o": [
+"Increase the dose by about 25–30% now",
+"Wait for the next TSH",
+"No change",
+"Reduce the dose",
+"Stop thyroxine"
+],
+"a": 0,
+"e": "Increase by about 25–30% as soon as pregnancy is confirmed; TSH each trimester.",
+"k": "Increase the dose by about 25–30%",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with pituitary macroadenoma has low free T4 and low TSH. Before starting thyroxine you must:",
+"o": [
+"Do an MRI",
+"Give radioiodine",
+"Measure anti-TPO",
+"Check prolactin",
+"Check and replace cortisol"
+],
+"a": 4,
+"e": "In secondary hypothyroidism replace cortisol first; thyroxine may precipitate an adrenal crisis.",
+"k": "Check and replace cortisol first",
+"s": "new",
+"d": 2
+},
+{
+"q": "After a dose change of levothyroxine, TSH should be rechecked after:",
+"o": [
+"6–8 weeks",
+"6 months",
+"1 year",
+"1 week",
+"2 weeks"
+],
+"a": 0,
+"e": "Thyroxine has a half-life of 7 days; check TSH 6–8 weeks later.",
+"k": "TSH 6–8 weeks after",
+"s": "new",
+"d": 1
+},
+{
+"q": "An elderly woman is brought in winter, hypothermic, bradycardic, drowsy, with sodium 120 mmol/L and a history of stopping thyroxine. The first drug is:",
+"o": [
+"Hypertonic saline",
+"IV levothyroxine",
+"Active warming with a heater",
+"IV hydrocortisone",
+"IV antibiotics only"
+],
+"a": 3,
+"e": "Myxoedema coma: hydrocortisone first until adrenal insufficiency is excluded, then IV thyroid hormone.",
+"k": "Hydrocortisone 100 mg IV 8-hourly",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient has TSH 6.5 mU/L and normal free T4 on two occasions with no symptoms and no pregnancy plans. The management is:",
+"o": [
+"Thyroid scan",
+"Carbimazole",
+"Levothyroxine",
+"Recheck yearly",
+"Radioiodine"
+],
+"a": 3,
+"e": "Subclinical hypothyroidism is treated if TSH is 10 or more, in pregnancy, or with symptoms; otherwise recheck yearly.",
+"k": "otherwise recheck yearly",
+"s": "new",
+"d": 2
+}
+]

@@ -1,0 +1,230 @@
+[
+[
+"Anatomy",
+"Name the six anterior pituitary hormones.",
+"GH, prolactin, ACTH, TSH, LH, FSH.",
+1
+],
+[
+"Tumours",
+"What size defines a macroadenoma?",
+"1 cm or more.",
+1
+],
+[
+"Tumours",
+"What is the commonest functioning pituitary tumour?",
+"Prolactinoma.",
+1
+],
+[
+"Tumours",
+"Which visual field defect does a pituitary tumour cause?",
+"Bitemporal hemianopia, upper quadrants first.",
+1
+],
+[
+"Tumours",
+"Which cranial nerves are affected by cavernous sinus invasion?",
+"III, IV and VI.",
+2
+],
+[
+"Prolactin",
+"What are the features of prolactinoma in women?",
+"Galactorrhoea, amenorrhoea, infertility.",
+1
+],
+[
+"Prolactin",
+"Name four drugs that raise prolactin.",
+"Metoclopramide, domperidone, haloperidol, risperidone, methyldopa.",
+1
+],
+[
+"Prolactin",
+"Why does hypothyroidism raise prolactin?",
+"High TRH stimulates prolactin.",
+2
+],
+[
+"Prolactin",
+"Why does a non-functioning tumour raise prolactin?",
+"Stalk compression removes dopamine inhibition.",
+2
+],
+[
+"Prolactin",
+"What prolactin level suggests a macroprolactinoma?",
+"Over 5000 mU/L.",
+2
+],
+[
+"Prolactin",
+"What is the first-line treatment of prolactinoma, even with visual loss?",
+"A dopamine agonist (cabergoline).",
+1
+],
+[
+"Prolactin",
+"Which dopamine agonist is preferred if pregnancy is planned?",
+"Bromocriptine.",
+2
+],
+[
+"Acromegaly",
+"What is the difference between acromegaly and gigantism?",
+"GH excess after growth plates close causes acromegaly; before closure, gigantism.",
+1
+],
+[
+"Acromegaly",
+"Name four features of acromegaly.",
+"Enlarging hands and feet, coarse face, prognathism, large tongue, sweating, carpal tunnel.",
+1
+],
+[
+"Acromegaly",
+"What is the main cause of death in acromegaly?",
+"Cardiomyopathy and heart failure.",
+2
+],
+[
+"Acromegaly",
+"Which cancer is screened for in acromegaly?",
+"Colonic cancer (colonoscopy).",
+2
+],
+[
+"Acromegaly",
+"What is the screening test for acromegaly?",
+"IGF-1.",
+1
+],
+[
+"Acromegaly",
+"What test confirms acromegaly?",
+"OGTT: GH fails to suppress below 1 µg/L.",
+1
+],
+[
+"Acromegaly",
+"What is the first-line treatment of acromegaly?",
+"Trans-sphenoidal surgery.",
+1
+],
+[
+"Acromegaly",
+"What is pegvisomant?",
+"A GH receptor antagonist.",
+2
+],
+[
+"Hypopituitarism",
+"What is Sheehan's syndrome?",
+"Pituitary infarction after postpartum haemorrhage: failure to lactate, amenorrhoea.",
+1
+],
+[
+"Hypopituitarism",
+"In what order are pituitary hormones usually lost?",
+"GH, then LH/FSH, then TSH, then ACTH.",
+2
+],
+[
+"Hypopituitarism",
+"Why is the skin pale in hypopituitarism but pigmented in Addison's?",
+"ACTH is low in hypopituitarism.",
+2
+],
+[
+"Hypopituitarism",
+"Which hormone is replaced first in hypopituitarism?",
+"Hydrocortisone, before levothyroxine.",
+1
+],
+[
+"Apoplexy",
+"What are the features of pituitary apoplexy?",
+"Sudden severe headache, vomiting, visual loss, ophthalmoplegia, drowsiness.",
+1
+],
+[
+"Apoplexy",
+"What is the first treatment of pituitary apoplexy?",
+"IV hydrocortisone at once.",
+1
+],
+[
+"SIADH",
+"Name four drugs that cause SIADH.",
+"Carbamazepine, SSRIs, tricyclics, antipsychotics, vincristine, cyclophosphamide.",
+1
+],
+[
+"SIADH",
+"Which lung tumour causes SIADH?",
+"Small cell carcinoma.",
+1
+],
+[
+"SIADH",
+"What urine values support SIADH?",
+"Urine osmolality over 100 mOsm/kg, urine sodium over 30 mmol/L.",
+2
+],
+[
+"SIADH",
+"Which conditions must be excluded before diagnosing SIADH?",
+"Hypothyroidism and cortisol deficiency.",
+2
+],
+[
+"SIADH",
+"What fluid restriction is used in SIADH?",
+"500–1000 mL/day.",
+1
+],
+[
+"SIADH",
+"What is given for hyponatraemia with seizures?",
+"3% saline 150 mL over 20 minutes, repeated.",
+2
+],
+[
+"SIADH",
+"What is the maximum correction of chronic hyponatraemia in 24 hours?",
+"8–10 mmol/L.",
+1
+],
+[
+"SIADH",
+"What complication follows too-rapid correction?",
+"Osmotic demyelination (central pontine myelinolysis).",
+1
+],
+[
+"Diabetes insipidus",
+"What urine volume defines polyuria in DI?",
+"Over 3 L a day.",
+1
+],
+[
+"Diabetes insipidus",
+"Name three causes of nephrogenic DI.",
+"Lithium, hypercalcaemia, hypokalaemia.",
+1
+],
+[
+"Diabetes insipidus",
+"How does the water deprivation test separate cranial from nephrogenic DI?",
+"Urine concentrates after desmopressin in cranial DI, not in nephrogenic.",
+2
+],
+[
+"Diabetes insipidus",
+"What is the treatment of cranial DI?",
+"Desmopressin.",
+1
+]
+]
