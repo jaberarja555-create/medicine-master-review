@@ -1,0 +1,2474 @@
+Arja
+Cardiology
+EMQ
+El-zohry MRCP Questions Bank (Part 1) – 2013                                          (For my personal use)
+
+
+          [ Q: 1287 ] MRCPass - Cardiology                 1- Restrictive cardiomyopathy
+           A 60 year man who is type 2 diabetic            2- Dilated cardiomyopathy
+is admitted with chest pain. His ECGs show                 3- Constrictive pericarditis
+inferior ST elevation of 1 mm in 2 leads. He is
+                                                           4- Ischaemic cardiomyopathy
+thrombolysed with steptokinase. His BM
+measurement is 15, and has missed his                      5- Pulmonary embolus
+gliclazide dose today.
+What is the best management?                                              Answer & Comments
+
+1- Continue with gliclazide                                Answer: 1- Restrictive cardiomyopathy
+2- PRN actrapid to keep the BMs controlled                 In this scenario, the symptoms can be caused
+3- Iv sliding scale insulin                                by any form of cardiomyopathy. The rise in
+                                                           JVP with inspiration suggests either
+4- Commence metformin
+                                                           constrictive or restrictive cardiomyopathy.
+5- Ignore the BMs and focus on his cardiac
+   side                                                    Echocardiography showing no pericardial
+                                                           effusion and stiffness suggests restrictive
+                                                           rather than constrictive cardiomyopathy. The
+              Answer & Comments
+                                                           transmitral dopplers on the echo may show
+Answer: 3- Iv sliding scale insulin                        E/A wave reversal and high velocities which
+                                                           may suggest restrictive picture.
+The DIGAMI study compared "conventional"
+anti-diabetic therapy to intensive insulin                 This may be due to infiltration due to
+therapy consisting of acute insulin infusion               haemochromatosis, endomyocardial fibrosis,
+during the early hours of MI and thrice-daily              sarcoidosis,    myeloma,   lymphoma    or
+subcutaneous insulin injection for the                     connective tissue disease.
+remainder of the hospital stay and a minimum
+of 3 months thereafter. For patients with                              [ Q: 1289 ] MRCPass - Cardiology
+insulin and better glycaemic control, mortality
+of patients were decreased at one year.                             A 40 year old patient had a mitral
+                                                           valve replacement for mitral stenosis 1 month
+                                                           ago. She presents with fevers, lethargy and
+          [ Q: 1288 ] MRCPass - Cardiology
+                                                           rigor.
+          A 55 year old patient presented with             Her blood tests reveal Hb 9.5 g/dl, WCC 13 x
+breathlessness and ankle oedema. The blood                 109/L, platelets 500 x 109/L, sodium 136
+pressure is 135/80 mmHg. On examination,                   mmol/l, potassium 4.2 mmol/l, ESR 90 mm/hr,
+her JVP rises with inspiration. She has a soft             CRP 180 mg/l.
+systolic murmur and a third heart sound.
+                                                           She also has 2 splinter haemorrhages and 2+
+Blood tests reveal a Hb 10.5 g/dl, WCC 7.5 x               of blood on urine dipstick. 3 sets of blood
+109/L, Platelets 150 x 109/L, sodium 136                   cultures are taken.
+mmol/l, potassium 3.5 mmol/l, creatinine 140
+                                                           Which of the following organisms is most likely
+μmol/l, urea 6 μmol/l.
+                                                           to be grown in the blood cultures?
+ECG shows poor R wave progression. An
+                                                           1- E coli
+echocardiogram shows no pericardial effusion,
+the ventricles are stiff and systolic function is          2- Listeria monocytogenes
+mildly impaired.                                           3-β haemolytic Group A streptococcus
+Which of the following is the likely diagnosis?
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref    MRCPass     OE   OE 2012   PasTest 2009    PassMedicine 2009    PasTest Exam    ReviseMRCP         529
+El-zohry MRCP Questions Bank (Part 1) – 2013                                        (For my personal use)
+
+
+4- Klebsiella                                             The two best options are carvedilol and
+5- Staphylococcus epidermidis                             spironolactone. Both B blocker trials (CIBIS II,
+                                                          Merit HF, Copernicus) and spironolactone
+                                                          trials (RALES) have shown symptomatic
+                Answer & Comments
+                                                          improvement and decreased mortality.
+Answer: 5- Staphylococcus epidermidis
+                                                          In this patient with little signs of fluid
+In a patient with prosthetic valve, causes can            overload, a beta blocker can be started first,
+be divided into early (within 60 days of                  and then spironolactone added as well.
+surgery) and late stages.
+                                                                     [ Q: 1291 ] MRCPass - Cardiology
+Early prosthetic valve endocarditis is usually
+the result of perioperative contamination.                         A 55 year old man has progressive
+Causative organisms include Staphylococcus                shortness of breath and ankle oedema. He has
+epidermidis (30%), Staphylococcus aureus                  come from Africa originally and gives a history
+(20%), and gram-negative aerobes (20%).                   of probably tuberculosis many years ago.
+Late prosthetic valve endocarditis is usually             On examination, he has a blood pressure of
+the result of bacteremia from dental or                   105/55 mmHg, raised JVP +6 cm with a rapid y
+genitourinary sources, GI surgery, or                     descent and significant ankle oedema.
+intravenous drug abuse. The causative                     What is the likely diagnosis?
+organisms are similar to those causing native
+                                                          1- Cardiac tamponade
+valve     endocarditis.    These      include
+Streptococcus viridans (30%), S epidermidis               2- Aortic regurgitation
+(30%) and S aureus (12%).                                 3- Restrictive cardiomyopathy
+                                                          4- Pericardial constriction
+          [ Q: 1290 ] MRCPass - Cardiology
+                                                          5- Left ventricular impairment causing heart
+         A 65 year old lady has ischaemic                    failure
+cardiomyopathy       and    symptoms        of
+breathlessness walking up one flight of steps.
+                                                                        Answer & Comments
+Her breath sounds are clear. Chest X ray
+shows cardiomegaly and clear lung fields. She             Answer: 4- Pericardial constriction
+is currently on frusemide 40mg bd and
+                                                          The signs of pericardial constriction /
+perindopril 4 mg at night.
+                                                          constrictive pericarditis are rapid y descent,
+What medication should be added?                          raised JVP and Kussmaul's sign.
+1- Spironolactone                                         The y descent is often blunted in cardiac
+2- Carvedilol                                             tamponade. A further clue is the history of
+3- Digoxin                                                tuberculosis which predisposes to constrictive
+                                                          pericarditis.
+4- Amiodarone
+5- Diltiazem                                                         [ Q: 1292 ] MRCPass - Cardiology
+                                                                   A 75 year old man has become
+                Answer & Comments
+                                                          progressively   more      breathless.    On
+Answer: 2- Carvedilol                                     examination he has a displaced cardiac apex
+                                                          and a third heart sound. Chest XR confirms
+                                                          cardiomegaly. An echocardiogram shows Left
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref    MRCPass     OE   OE 2012   PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP         530
+El-zohry MRCP Questions Bank (Part 1) – 2013                                        (For my personal use)
+
+
+ventricle size of 6.5 cm (<6cm) and LV ejection           A patient should be fit to fly 14 days after an
+fraction of 25%.He is on Frusemide,                       uncomplicated myocardial infarct, after
+Perindopril and spironolactone.                           normal activities have been resumed. For
+Which of the following drugs should be added              complicated MIs, the patient has to w ait until
+to his current therapy?                                   symptoms stabilise. Coronary artery bypass
+                                                          graft and other chest surgery - recommended
+1- Diltiazem                                              wait about 2 weeks so that any air introduced
+2- Verapamil                                              into chest will have become absorbed.
+3- Atorvastatin
+                                                                     [ Q: 1294 ] MRCPass - Cardiology
+4- Ezetemide
+5- Bisoprolol                                                       A 65 year old man has an angioplasty
+                                                          to the left anterior descending artery.
+
+                Answer & Comments                         In considering medical therapy, which of the
+                                                          following reduces restenosis rates following
+Answer: 5- Bisoprolol                                     angioplasty?
+The CIBIS trial showed that bisoprolol showed             1- Angiotensin converting enzyme inhibitors
+improvement in functional status and reduced
+                                                          2- Abciximab
+hospitalisation. Mortality however, was not
+decreased on bisoprolol in this trial. There are          3- Beta blockers
+other trials which have shown a small                     4- Low-molecular weight heparin
+mortality benefit for beta blockers in heart
+                                                          5- Pravastatin
+failure. Other B blockers which can be used
+are metoprolol (MERIT HF study) and
+carvedilol.                                                             Answer & Comments
+                                                          Answer: 2- Abciximab
+            [ Q: 1293 ] MRCPass - Cardiology
+                                                          There is some data to suggest that the use of
+          A 50 year old man has suffered an               the anti-platelet glycoprotein IIb/IIIa receptor
+uncomplicated myocardial infarct 3 days ago               blocker (abciximab) may reduce the risk or re-
+and at the moment he has no problems. He is               stenosis in both diabetic and non-diabetic
+a tourist and wishes to travel back home as               patients.
+soon as possible.
+How soon after an uncomplicated myocardial                           [ Q: 1295 ] MRCPass - Cardiology
+infarct may a patient travel by flight safely?
+                                                                    A 50 year old man presents with
+1- 3 days                                                 palpitations. His ECG shows AV dissociation.
+2- 14 days                                                Which of the following conditions is most likely
+3- 4 weeks                                                to cause AV dissociation on an ECG?
+
+4- 2 months                                               1- 1st degree AV block
+
+5- 3 months                                               2- Atrial flutter
+                                                          3- Mobitz type II block
+                Answer & Comments                         4- Wenkebach
+Answer: 2- 14 days                                        5- Complete heart block
+
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass      OE   OE 2012   PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP         531
+El-zohry MRCP Questions Bank (Part 1) – 2013                                         (For my personal use)
+
+
+               Answer & Comments                                        Answer & Comments
+Answer: 5- Complete heart block                          Answer: 2- Troponin T
+
+Complete (3rd degree) heart block and                    The high risk factors are positive troponin and
+ventricular tachycardia are most likely to               dynamic ST depression on ECG with angina.
+cause AV dissociation on an ECG.
+                                                         Those in the high risk group should be
+                                                         referred for urgent coronary angiography.
+          [ Q: 1296 ] MRCPass - Cardiology
+        A 60 year old man has palpitations.                          [ Q: 1298 ] MRCPass - Cardiology
+An admission ECG shows QTc prolongation of
+                                                                   A 65 year old man has palpitations.
+0.48 s.
+                                                         He has a broad complex tachycardia on the
+Which of the following conditions might be               ECG. In a broad complex tachycardia.
+associated?
+                                                         Which of the following would be the strongest
+1- Digitalis                                             indication towards a diagnosis of VT?
+2- Hyponatraemia                                         1- Discordant QRS complexes in the chest
+3- Hyperthermia                                             leads
+4- Hypocalcaemia                                         2- Extreme right axis deviation
+5- Hyperkalaemia                                         3- Hemodynamic instability
+                                                         4- Trifascicular block on ECG
+               Answer & Comments                         5- Cannon a waves
+Answer: 4- Hypocalcaemia
+                                                                        Answer & Comments
+Hypokalaemia,          hypocalcaemia       ,
+hypomagnesaemia and hypothermia can                      Answer: 5- Cannon a waves
+cause prolonged QT interval on the ECG.
+                                                         Any evidence of AV dissociation such as
+Prolonged QT is classified as a QTc interval
+                                                         cannon a waves effectively rules out a
+(corrected) of more than 0.44 seconds.
+                                                         supraventricular     tachycardia.    Features
+                                                         suggestive of VT, rather than SVT with bundle
+          [ Q: 1297 ] MRCPass - Cardiology               branch block are:
+         A 45 year old man has chest pain                          cannon a waves on JVP
+walking up hills.
+                                                                   fusion and/or capture beats
+Which of the following investigations is the
+best for risk stratification of angina?                            Left axis deviation
+
+1- ECG                                                             QRS duration > 140 msec
+2- Troponin T                                                      concordance of the QRS complexes in
+3- Echocardiogram                                                   the chest leads
+4- Coronary angiogram                                              history of ischaemic heart disease
+5- Thallium myocardial perfusion scan
+
+
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref    MRCPass    OE   OE 2012   PasTest 2009   PassMedicine 2009     PasTest Exam    ReviseMRCP         532
+El-zohry MRCP Questions Bank (Part 1) – 2013                                         (For my personal use)
+
+
+         [ Q: 1299 ] MRCPass - Cardiology                2- Aspirin
+          A 20 year old university student               3- Warfarin
+complains of palpitations which last 10                  4- DC cardioversion
+minutes and are irregular. He has had three
+                                                         5- Atenolol
+episodes over the past year and has come to
+outpatients to be assessed. He is aware of the
+palpitations but does not feel unwell. His ECG                          Answer & Comments
+shows delta waves.                                       Answer: 3- Warfarin
+What should be the next course of action?
+                                                         The patient's heart rate is not fast. She scores
+1- Discharge and no further investigation                2 on the CHADS -65 score (she is above age 65
+2- Routine referral to a cardiologist                    and she has hypertension) there is a
+                                                         significant benefit in formal anticoagulation
+3- He is high risk and needs admission into
+                                                         with w arfarin in view of the risk of
+   hospital
+                                                         thromboembolism
+4- Routine DC cardioversion
+5- Anticoagulation                                                  [ Q: 1301 ] MRCPass - Cardiology
+                                                                   A 30 year old patient complains of
+             Answer & Comments                           dizzy spells. Upon admission, he has an ECG
+Answer: 2- Routine referral to a cardiologist            which shows a PR interval of 0.6s and QT
+                                                         interval of 0.5s.
+He is in sinus rhythm at the moment. The
+                                                         Which one of the following medications could
+delta waves and short PR interval suggests
+                                                         be responsible?
+Wolff Parkinson White syndrome. He needs a
+referral to a cardiologist to discuss ablation of        1- Aspirin
+accessory pathway, and should have a 24 hour             2- Amoxycillin
+tape and echocardiogram.
+                                                         3- Terfenadine
+                                                         4- Digoxin
+                                                         5- Acetazolamide
+
+                                                                        Answer & Comments
+                                                         Answer: 3- Terfenadine
+      Short PR interval and delta waves                  A QT interval of >0.45 is prolonged. Common
+                                                         drugs are tricyclic antidepressants (eg.
+         [ Q: 1300 ] MRCPass - Cardiology                amitryptiline),   quinidine,      erythromycin,
+                                                         amiodarone,                     phenothiazines
+           A 75 lady was found to have Atrial
+                                                         (chlorpropramide),               antihistamines
+Fibrillation on her ECG. She has a history of
+                                                         (terfenadine) and grapefruit juice.
+hypertension. The rate was 85 min and BP was
+140/85 mmHg.
+                                                                    [ Q: 1302 ] MRCPass - Cardiology
+What management should be considered
+next?                                                             A 65 year old man with diabetes
+                                                         mellitus has a blood pressure of 190/90
+1- Digoxin
+                                                         mmHg. Clinical examination was normal.
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass     OE   OE 2012   PasTest 2009   PassMedicine 2009     PasTest Exam    ReviseMRCP       533
+El-zohry MRCP Questions Bank (Part 1) – 2013                                       (For my personal use)
+
+
+An ECG reveals evidence of left ventricular              be embolic causes of CVA or TIA. The murmur
+hypertrophy.                                             could be a diastolic 'plop' or there may be
+Which one of the following drugs appropriate             clinical signs similar to mitral stenosis.
+treatment for hypertension?
+1- Sodium nitroprusside
+2- Labetalol
+3- Atenolol
+4- Doxazosin
+5- Bendrofluazide
+
+               Answer & Comments
+Answer: 5- Bendrofluazide
+
+The British Hypertensive Society guidelines                               Atrial Myxoma
+would suggest either a Diuretic or Calcium
+channel blocker [C or D for older or black                          [ Q: 1304 ] MRCPass - Cardiology
+patient].    Although  ACE    inhibitor     is
+                                                                   A 35 year old woman presented with
+recommended for diabetic patients, this is not
+                                                         a history of intermittent light-headedness.
+among the options, hence the best choice is
+                                                         Clinical examination and 12-lead ECG were
+the diuretic (D).
+                                                         normal.
+                                                         Which of the following, if present on a 24 hour
+         [ Q: 1303 ] MRCPass - Cardiology
+                                                         Holter ECG tracing, would be the most
+          A 40 year old lady noticed transient           clinically important?
+loss of vision and presented for assessment.             1- Atrial premature beats
+She has had fevers for 3 months,
+breathlessness and orthopnoea. Her CRP and               2- Profound sleep-associated bradycardia
+ESR are elevated. On examination, she is                 3- Supraventricular tachycardia
+clubbed. She has a loud first heart sound and a
+                                                         4- Transient Mobitz type 1 atrioventricular
+mid diastolic murmur.
+                                                            block
+What is the diagnosis?
+                                                         5- Ventricular premature beats
+1- Mitral stenosis
+2- ASD                                                                 Answer & Comments
+3- Left ventricular aneurysm                             Answer: 3- Supraventricular tachycardia
+4- Left atrial appendage thrombus                        Mobitz type 1 is Wenkebach and does not
+5- Atrial myxoma                                         usually cause symptoms. The most likely
+                                                         arrhythmia which needs treating e.g. with a
+               Answer & Comments                         beta blocker, is SVT.
+
+Answer: 5- Atrial myxoma
+
+An atrial myxoma can present with fevers,
+raised     inflammatory     markers    and
+breathlessness worst lying down. There may
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass     OE   OE 2012   PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP         534
+El-zohry MRCP Questions Bank (Part 1) – 2013                                        (For my personal use)
+
+
+                                                          Which of the following is the most likely
+                                                          diagnosis?
+                                                          1- Myocardial infarction
+                                                          2- Pericarditis
+                                                          3- Myocarditis
+                                                          4- Pulmonary emboli
+                      SVT                                 5- Pericardial effusion
+
+         [ Q: 1305 ] MRCPass - Cardiology                               Answer & Comments
+          A 50 year old woman with previous               Answer: 3- Myocarditis
+rheumatic heart disease has been lost to
+follow up for some time. She now has                      Pyrexia, chest pain (pleuritic), raised troponin,
+symptoms of breathlessness. On examination,               T wave changes on the ECG would be
+she has a tapping apex beat, diastolic murmur             suggestive of myocarditis.
+and a large V wave in the JVP.                            Pericarditis usually causes saddle shaped ST
+What is the likely diagnosis?                             elevation on ECG. Coxsackie B is the
+1- Isolated mitral stenosis                               commonest cause. Other causes are HIV,
+                                                          diphtheria, Chagas disease, Lyme disease, SLE
+2- Mixed mitral valve disease                             and arsenic poisoning.
+3- Mitral stenosis and tricuspid regurgitation
+4- Cardiac tamponade                                                 [ Q: 1307 ] MRCPass - Cardiology
+5- Aortic regurgitation                                             A 20 year old lady is short in stature
+                                                          for her age. She has a webbed neck and
+             Answer & Comments                            oligomenorrhoea. On physical examination,
+                                                          she a continuous murmur heard over both
+Answer: 3- Mitral stenosis and tricuspid                  front of the chest as well as her back. A chest
+regurgitation                                             radiograph reveals a prominent left heart
+Rheumatic fever has predisposed the patient               border and rib notching.
+tow ards mitral stenosis, which would                     Which of the following lesions best explains
+manifest as signs of a low rumbling diastolic             these findings?
+murmur and a tapping apex beat. The large V
+                                                          1- Thoracic aortic aneurysm
+wave in the JVP suggests tricuspid
+regurgitation which is secondary to pulmonary             2- Single large atrioventricular valve
+hypertension (also may have a loud second                 3- Supravalvular narrowing in aortic root
+heart sound and a right ventricular heave).
+                                                          4- Coarctation of the aorta
+                                                          5- Shortening and thickening of chordae
+         [ Q: 1306 ] MRCPass - Cardiology
+                                                             tendineae of mitral valve
+         A 33 year old man presents with
+chest pains and fatigue for several days.                               Answer & Comments
+His observations show a temperature of 38°C,
+                                                          Answer: 4- Coarctation of the aorta
+pulse 100 bpm, BP 100/70 mmHg. ECG shows
+T wave inversion in the anterior and inferior             Coarctation of the aorta is the most likely
+leads. The troponin I is 3 ng/mL (<0.04).                 diagnosis in this patient with Turner's
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass    OE    OE 2012   PasTest 2009    PassMedicine 2009   PasTest Exam    ReviseMRCP         535
+El-zohry MRCP Questions Bank (Part 1) – 2013                                         (For my personal use)
+
+
+syndrome. Rib notching on the chest X ray is a             echocardiogram, and beyond that genetic
+big clue. The underlying abnormality is a                  testing may be helpful.
+deformity of the aortic media that causes
+eccentric narrow ing of the lumen.                                    [ Q: 1309 ] MRCPass - Cardiology
+                                                                     A 42 year woman who has received
+                                                           radioactive iodine many years ago has routine
+                                                           blood tests. She does not have any symptoms
+                                                           suggestive of angina.
+                                                           Her results reveal:
+                                                           Free Thyroxine 10.2 pmol/l (9.8-23)
+                                                           TSH 13 mU/l (0.5-4.5 mU/l)
+                                                           Total cholesterol 7.8 mmol/l (<5 mmol/l)
+                                                           Plasma triglycerides 2.5 mmol/l (<2 mmol/l)
+                                                           What is the appropriate treatment for the
+                                                           elevated lipid status?
+                                                           1- Diet control
+                                                           2- Simvastatin
+Rib Notching in Coarctation of the aorta (ribs             3- Thyroxine replacement
+4-8 bilaterally). This occurs due to collateral
+                                                           4- Cholestyramine
+              vessel formation.
+                                                           5- Clofibrate
+         [ Q: 1308 ] MRCPass - Cardiology
+                                                                           Answer & Comments
+        A 40 year old man presented
+because he is concerned about his family                   Answer: 3- Thyroxine replacement
+history    of   hypertrophic      obstructive
+                                                           Medical       conditions    associated     with
+cardiomyopathy. His brother has recently
+                                                           hypothyroidism include anemia, dilutional
+deceased from due to the condition.
+                                                           hyponatremia, and hyperlipidemia. Subclinical
+What investigation should be offered?                      hypothyroidism (as demonstrated in this case)
+1- Transthoracic echocardiogram                            is usually indicated by a serum TSH level betw
+                                                           een the upper limit of normal (about 5 mU/L)
+2- Transoesophageal echocardiogram
+                                                           and 15 mU/L; occasionally the level may be
+3- Electrophysiological study                              higher. The serum free T4 level is, by
+4- Coronary angiogram                                      definition, within the normal range.
+                                                           Treatment of choice is T4 replacement with
+5- Cardiac thallium scan
+                                                           levothyroxine sodium.
+
+             Answer & Comments
+                                                                      [ Q: 1310 ] MRCPass - Cardiology
+Answer: 1- Transthoracic echocardiogram
+                                                                     A 65 year old man has symptoms of
+Relatives of patients with HOCM should be                  breathlessness and chest pains. He has cardiac
+offered screening especially in the context of a           risk factors of smoking and elevated
+fatality. The best form is transthoracic                   cholesterol. On examination, he has a harsh
+                                                           systolic murmur and quiet second heart sound
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass    OE   OE 2012   PasTest 2009      PassMedicine 2009   PasTest Exam    ReviseMRCP         536
+El-zohry MRCP Questions Bank (Part 1) – 2013                                        (For my personal use)
+
+
+consistent    with       aortic   stenosis.               Post MI VT is most commonly due ventricular
+Echocardiography reveals a gradient of 75                 scar tissue. This patient has had coronary
+mmHg across the aortic valve.                             revascularisation and still has significant runs
+Which of the following is the most useful                 of VT. Hence an electrophysiological study to
+investigation?                                            attempt to stimulate VT is necessary. If the
+                                                          study demonstrated VT, then the patient
+1- Transoesophageal echocardiography                      should have an defibrillator (ICD) inserted
+2- Coronary angiography                                   [MADIT trial, AmJCardiol 1997;79:167].
+3- Right heart cardiac catheter
+                                                                     [ Q: 1312 ] MRCPass - Cardiology
+4- Cardiac electrophysiological study
+5- CT pulmonary angiogram                                         A 55 year old man has palpitations
+                                                          and broad complex tachycardia on the ECG.
+
+             Answer & Comments                            In a broad complex tachycardia, which of the
+                                                          following suggests a diagnosis of supra-
+Answer: 2- Coronary angiography                           ventricular tachycardia (SVT)?
+The diagnosis is severe aortic stenosis with              1- Cannon a waves
+significant clinical symptoms. The patient is
+                                                          2- Termination with adenosine
+likely to require surgical aortic valve
+replacement. Along with the risk factors, there           3- QRS duration >140msec
+is high risk of coronary artery disease.                  4- Fusion beats
+Coronary angiography should be the next
+                                                          5- Concordance of V leads
+investigation to investigate w hether coronary
+bypass grafts are necessary as well.
+                                                                        Answer & Comments
+
+         [ Q: 1311 ] MRCPass - Cardiology                 Answer: 2- Termination with adenosine
+
+          A 65 year old man had a myocardial              Features which favour of VT include:
+infarction 2 months ago. He has had a stent
+                                                          evidence of AV dissociation (cannon a waves
+placed in the LAD artery following angioplasy.
+                                                          on JVP)
+During a routine follow up Exercise Test he
+has a 15 beat run of nonsustained VT. The                 fusion and/or capture beats
+nonsustained VT occurred halfway through
+Stage 2.                                                  left axis deviation (betw een 90 and 180
+                                                          degree)
+What is the next definitive investigation?
+                                                          QRS duration > 140 msec
+1- Thallium scan
+2- Cardiac electrophysiological study                     concordance of V leads (monophasic QRS)
+
+3- Echocardiogram                                         Features which favor of SVT:
+4- 24 hour tape recording                                 Long-short cycle sequence
+5- Repeat coronary angiography                            Slow ing or termination by increasing vagal
+                                                          tone or with adenosine
+             Answer & Comments
+                                                          Trileafed QRS in V1
+Answer: 2- Cardiac electrophysiological study
+                                                          RP interval < 100 msec
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass      OE   OE 2012   PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP         537
+El-zohry MRCP Questions Bank (Part 1) – 2013                                          (For my personal use)
+
+
+          [ Q: 1313 ] MRCPass - Cardiology                 3- Wenkebach
+          A 70 year old man has a history of               4- Ventricular extrasystole
+progressive tiredness and breathlessness. On               5- First degree heart block
+examination there is pallor, his pulse rate is 65
+beats per minute, and is slow rising in nature.
+                                                                          Answer & Comments
+The JVP is not elevated.
+                                                           Answer: 2- Supraventricular tachycardia
+His apex beat is at the 5th left intercostal
+space mid-clavicular line and it is heaving in             Out of the following options, the most likely
+nature. There is a systolic thrill in the right            rhythm which may cause symptoms are
+sternal edge and there is a systolic murmur in             supraventricular tachycardia. The other
+the aortic area radiating to the neck.                     rhythms may cause palpitations but would be
+Investigations reveal:                                     unusual to cause light headedness /
+                                                           presyncope.
+Hb 8.0 g/dl
+MCV 70 fL.
+Upon further investigation of this patient's
+anaemia the most useful test would be:
+1- Capsule endoscopy
+2- Barium swallow
+3- Colonoscopy
+                                                                      Supraventricular tachycardia
+4- CT pneumocolon
+5- Flexible sigmoidoscopy                                             [ Q: 1315 ] MRCPass - Cardiology
+                                                                     A 50 year old man presents with
+              Answer & Comments
+                                                           broad complex tachycardia. He has a BP of
+Answer: 3- Colonoscopy                                     100/70 and a pulse rate of 170. The duty
+                                                           medical registrar is considering administration
+The patient has features of aortic stenosis and
+                                                           of antiarrhythmics.
+iron deficiency anaemia. Aortic stenosis may
+be associated with angiodysplasia of the colon             Which one of the following medications is
+and the best test to elucidate this is                     contraindicated in this patient?
+colonoscopy.                                               1- Magnesium
+                                                           2- Amiodarone
+          [ Q: 1314 ] MRCPass - Cardiology
+                                                           3- Verapamil
+          A 25 year man presents with
+                                                           4- Procainamide
+episodes lightheadedness. He has no
+significant past medical history. Cardiac                  5- Lignocaine
+examination reveals no heart murmurs, chest
+X-ray and ECG are normal. A 24 hour tape is                               Answer & Comments
+requested.
+                                                           Answer: 3- Verapamil
+Which arrhythmia might cause his symptoms?
+                                                           The patient is likely to have ventricular
+1- Atrial extrasystole
+                                                           tachycardia in view of the very fast rate and
+2- Supraventricular tachycardia                            broad complexes. All are useful agents which
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass     OE     OE 2012   PasTest 2009   PassMedicine 2009    PasTest Exam    ReviseMRCP        538
+El-zohry MRCP Questions Bank (Part 1) – 2013                                          (For my personal use)
+
+
+can be used in conjunction cautiously for VT                2- ACE inhibitor, β blockers, aldosterone
+except for Verapamil.                                          antagonist
+
+Verapamil is contraindicated in VT because it               3- ACE inhibitor, loop diuretic
+can cause the blood pressure to drop                        4- β blockers, angiotensin II blocker
+drastically due to negative ionotropic action.
+                                                            5- ACE inhibitor, β blockers, statin
+
+           [ Q: 1316 ] MRCPass - Cardiology
+                                                                            Answer & Comments
+        A 65 year old man has a systolic
+                                                            Answer: 2- ACE inhibitor,           β   blockers,
+murmur in the aortic area.
+                                                            aldosterone antagonist
+In assessing him, which of the following is a
+clinical feature of severe aortic stenosis?                 Of all the combinations, ACE inhibitor /
+                                                            angiotensin II blocker with β blockers and
+1- Loud murmur                                              aldosterone     antagonist    (spironolactone,
+2- Slow rising pulse                                        eplerenone) is the most appropriate given the
+3- Enlarged left atrium                                     fact that this patient has symptomatic heart
+                                                            failure. Trials have shown that these
+4- Palpable apex beat                                       medications have a mortality and also
+5- Early diastolic murmur                                   symptomatic benefit.
+
+                  Answer & Comments                                    [ Q: 1318 ] MRCPass - Cardiology
+
+Answer: 2- Slow rising pulse                                           A 45 year old Caucasian man has
+                                                            hypertension. He has a blood pressure
+The clinical signs consistent with severe aortic
+                                                            consistently above 160/90 mmHg. He does
+stenosis are:
+                                                            not have signs of malignant hypertension or
+Slow rising pulse character                                 renal failure.
+
+4th heart sound                                             Which of the following is the most appropriate
+                                                            antihypertensive?
+Soft aortic 2nd heart sound
+                                                            1- Diltiazem
+Systolic thrill                                             2- Methyldopa
+Extended length of murmur in systole                        3- Sodium nitroprusside
+                                                            4- Lisinopril
+           [ Q: 1317 ] MRCPass - Cardiology
+                                                            5- Bendrofluazide
+          A 60 year old man has had previous
+myocardial infarction. He has symptoms of                                   Answer & Comments
+breathlessness consistent with NYHA class III
+heart failure. Echocardiography shows an LV                 Answer: 4- Lisinopril
+ejection fraction of 35%.                                   According to the British Hypertension Society
+Which of the following combinations of                      guidelines, a patient who is non-black and
+medication is most appropriate?                             under 55 years of age should be considered
+                                                            for an ACE inhibitor or Beta blocker. In this
+1- ACE inhibitor, β blockers, angiotensin II
+                                                            case the ACE-I lisinopril is the best choice.
+   blocker
+
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref    MRCPass       OE   OE 2012   PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP         539
+El-zohry MRCP Questions Bank (Part 1) – 2013                                         (For my personal use)
+
+
+            [ Q: 1319 ] MRCPass - Cardiology               A patient with ischaemic heart disease and
+                                                           ventricular aneurysm is at high risk of
+         A 32 year old lady complains of
+                                                           developing ventricular arrhythmias. This can
+periodic episodes of palpitations and light-
+                                                           certainly lead to the loss of consciousness.
+headedness for about 20-30 minutes. It
+occurred once a week for the last few weeks.
+An ECG showed normal sinus rhythm.                                    [ Q: 1321 ] MRCPass - Cardiology
+
+What is the investigation of choice?                                 A 50 year old man has reversed
+                                                           splitting of the second heart sound on
+1- 24 hr holter monitoring
+                                                           examination.
+2- Echo
+                                                           Which of the following conditions is this seen
+3- Exercise tests                                          in?
+4- Patient controlled Loop recorder                        1- Atrial septal defect
+5- Electrophysiological study                              2- Pulmonary regurgitatoin
+                                                           3- Mild aortic stenosis
+               Answer & Comments
+                                                           4- Left bundle branch block
+Answer: 4- Patient controlled Loop recorder
+                                                           5- Ventricular septal defect
+The frequency of the symptoms is low , hence
+a 24 hour tape may not capture an                                        Answer & Comments
+arrhythmia. A patient controlled loop recorder
+allows recording of rhythms around the time                Answer: 4- Left bundle branch block
+of the event, hence a much higher likelihood               Reversed splitting occurs with reversal of the
+of recording an abnormal rhythm.                           normal A2 - P2 pattern. Thus A2 may be
+                                                           delayed as with severe aortic stenosis, and left
+            [ Q: 1320 ] MRCPass - Cardiology               bundle branch block (LBBB). P2 may also be
+                                                           early with Wolff-Parkinson-White type B and
+          A 61 year old man with a previous
+                                                           Persistent ductus arteriosus. Atrial septal
+history of myocardial infarction, presents with
+                                                           defects show wide fixed splitting, and right
+recurrent loss of consciousness. On
+                                                           bundle branch block (RBBB) has wide splitting.
+examination there were signs of left
+ventricular aneurysm. BP was 110/70 mmHg
+and pulse rate was 90/min. CT head was                                [ Q: 1322 ] MRCPass - Cardiology
+normal.                                                               With regard to the conducting
+What is the cause of loss of consciousness?                system of the heart, where are the Purkinje
+                                                           fibres situated?
+1- Vasovagal syncope
+                                                           1- At the superior portion of the myocardium
+2- Pulmonary embolism
+                                                           2- In the middle of the myocardium
+3- Stroke
+                                                           3- Subendocardial
+4- Ventricular tachycardia
+                                                           4- Transmural
+5- Hypersensitive carotid syndrome
+                                                           5- Subepicardial
+               Answer & Comments
+                                                                         Answer & Comments
+Answer: 4- Ventricular tachycardia
+                                                           Answer: 3- Subendocardial
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass       OE   OE 2012   PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP         540
+El-zohry MRCP Questions Bank (Part 1) – 2013                                          (For my personal use)
+
+
+The Purkinje fibres run in a subendocardial                            [ Q: 1324 ] MRCPass - Cardiology
+position. This results in depolarisation of the
+                                                                       A 25 year old man presents with a
+heart from the endocardium to the
+                                                            collapse w hilst running for the bus. He has no
+epicardium.
+                                                            previous known past medical history. An ECG
+                                                            done on admission to the hospital fulfils the
+          [ Q: 1323 ] MRCPass - Cardiology                  criteria for LVH. On examination, he has a
+          A 40 year old lady has a pulmonary                jerky pulse and prominent apex beat. There is
+systolic murmur which is louder on                          a systolic murmur heard in the aortic area.
+inspiration. She also has a right ventricular               What is the likely diagnosis?
+heave. The second heart sound is wide and
+                                                            1- Dilated cardiomyopathy
+fixed with splitting.
+                                                            2- Hypertrophic cardiomyopathy
+What is the most likely diagnosis?
+                                                            3- Ischaemic cardiomyopathy
+1- Tricuspid atresia
+                                                            4- Restrictive cardiomyopathy
+2- Patent ductus arteriosus
+                                                            5- Haemochromatosis
+3- Atrial septal defect
+4- Aortic stenosis                                                        Answer & Comments
+5- Mitral stenosis
+                                                            Answer: 2- Hypertrophic cardiomyopathy
+
+             Answer & Comments                              Hypertrophic cardiomyopathy which is
+                                                            familial, can present with presyncopal
+Answer: 3- Atrial septal defect                             episodes as described above. Over a hundred
+With atrial septal defect (ASD), a Primum                   different mutations in at least nine different
+defect causes RBBB and LAD, w hilst                         genes, all encoding sarcomeric polypeptides,
+Secundum causes RBBB and RAD on the ECG.                    have been associated with hypertrophic
+Secundum ASD is associated with Holt-Oram                   cardiomyopathy (HCM). LVH changes with
+syndrome (tri-phalangeal thumb and radial                   strain pattern and prominent q waves are
+abnormalities). A systolic murmur is heard in               common on the ECG. A prominent, jerky pulse
+the pulmonary area because of increased                     is a clue.
+pulmonary valve flow due to pulmonary
+hypertension. Similarly, a left parasternal
+heave is present due to RVH.
+
+
+
+
+                                                                 LVH in Hypertrophic cardiomyopathy
+
+                                                                       [ Q: 1325 ] MRCPass - Cardiology
+                                                                     A 50 year old man who had an
+                                                            angioplasty asks about Clopidogrel.
+                                                            What is Clopidogrel's mode of action?
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref    MRCPass    OE      OE 2012   PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP         541
+El-zohry MRCP Questions Bank (Part 1) – 2013                                           (For my personal use)
+
+
+1- ADP receptor antagonist                                   What is the ECG likely to show now ?
+2- Affects APTT                                              1- Prominent p waves
+3- Inhibits cyclooxygenase                                   2- Delta waves
+4- Hydroxymethyl Coenzyme A inhibitor                        3- ST depression
+5- Glycoprotein IIb/IIIa inhibitor                           4- Prolonged PR interval
+                                                             5- LBBB
+             Answer & Comments
+Answer: 1- ADP receptor antagonist                                         Answer & Comments
+
+Clopidogrel prevents platelet aggregation                    Answer: 5- LBBB
+through antagonism of the ADP receptor on                    Permanent pacing can be single chamber
+platelets.                                                   atrial (e.g. AAI), single chamber ventricular
+                                                             (e.g. VVI) or dual chamber (e.g. DDD). A VVI
+          [ Q: 1326 ] MRCPass - Cardiology                   pacemaker would mean that the pacing lead is
+                                                             placed in the right ventricle, causing a LBBB
+           A 55 year old man with
+                                                             pattern.
+breathlessness presents to A&E. On
+examination, he has an inspiratory systolic fall
+in arterial pressure of 10mmHg.                                         [ Q: 1328 ] MRCPass - Cardiology
+Which one of the following is most likely to be                        A 27 year old man presents with
+associated?                                                  lethargy, poor exercise tolerance and weight
+1- Myocardial infarction                                     loss. On examination he looks very slim and
+                                                             has a pulse rate of 120 beats per minute
+2- Pulmonary stenosis                                        regular. The pulse volume decreases during
+3- Cardiac tamponade                                         inspiration.
+4- Pneumonia                                                 His JVP is elevated 5 cms and the level
+5- Myocarditis                                               increases during inspiration. On auscultation
+                                                             of the heart sounds an early diastolic sound is
+                                                             audible at the left sternal edge. On
+             Answer & Comments                               examination of the abdomen there is 4
+Answer: 3- Cardiac tamponade                                 fingerbreadths of hepatomegaly and ascites.
+
+Pulsus paradoxus is most commonly related to                 What is the diagnosis?
+cardiac tamponade. The y descent (diastolic)                 1- Mitral valve prolapse
+phase is absent in tamponade. Pulsus                         2- Mitral stenosis
+paradoxus is defined as an inspiratory systolic
+fall in arterial pressure of 10mmHg. It not only             3- Constrictive pericarditis
+occurs in cardiac tamponade, but also in                     4- Myocardial infarction
+massive        PE,     severe    COPD       and
+                                                             5- Aortic regurgitation
+hypotension/shock.
+
+                                                                           Answer & Comments
+          [ Q: 1327 ] MRCPass - Cardiology
+                                                             Answer: 3- Constrictive pericarditis
+        A 70 year old man with complete
+heart block has had a VVI permanent                          The patient has the clinical features of
+pacemaker implanted a week ago.                              constrictive pericarditis. In constrictive
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref    MRCPass    OE   OE 2012       PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP         542
+El-zohry MRCP Questions Bank (Part 1) – 2013                                          (For my personal use)
+
+
+pericarditis, an early diastolic sound is heard             fibrillation cardiac arrest whilst at a railway
+(pericardial knock). This sound is due to                   station. He was successfully resuscitated by a
+turbulence caused by the arrest of rapid                    passerby. Coronary angiography showed no
+ventricular filling into a non-distensible                  stenotic lesions in the coronary arteries.
+pericardial sac.                                            Which is the next management step?
+                                                            1- Lifelong amiodarone
+         [ Q: 1329 ] MRCPass - Cardiology
+                                                            2- Implantable cardiac defibrillator
+          A 70 year old man has a nine month
+history of worsening breathlessness. His blood              3- Procainamide
+pressure is 120/90 mmHg, O2 sats 89% on air,                4- Permanent pacemaker
+temperature is 36.5°C, there is a systolic                  5- No further action necessary
+murmur heard throughout the precordium.
+Blood tests show                                                          Answer & Comments
+Hb 14 g/dl                                                  Answer: 2- Implantable cardiac defibrillator
+WCC 5 x 109/L
+                                                            A cardiac electrophysiological study would be
+Platelets 280 x 109/L                                       necessary to help confirm w hether this
+urea 7 μmol/l                                               patient has inducible ventricular tachycardia,
+                                                            and ablation of the pathways if so. However in
+creatinine 75 μmol/l
+                                                            a young patient with no coronary artery
+sodium 142 mmol/l                                           disease demonstrable to revascularise, ICD is
+potassium 4.2 mmol/l                                        necessary to treat a possible further cardiac
+                                                            arrest.
+cholesterol 6.2 mmol/l
+triglyceride 2.1 mmol/l
+Which of the following is most likely?
+1- Dilated cardiomyopathy
+2- Aortic regurgitation
+3- Aortic stenosis
+4- Pericardial effusion
+5- Coarctation of the aorta
+
+             Answer & Comments
+Answer: 3- Aortic stenosis
+
+There is evidence of left sided heart failure                          [ Q: 1331 ] MRCPass - Cardiology
+clinically. The murmur throughout the
+praecordium and narrow pulse pressure                                 A 25 year old biology student
+suggest aortic stenosis. The patient is also                presents with palpitations and has the ECG
+predisposed to this by a high cholesterol.                  (above) recorded. Adenosine is given at 6mg
+                                                            and 12mg intravenously. He felt nauseous for
+                                                            a few seconds and there is a rhythm change to
+         [ Q: 1330 ] MRCPass - Cardiology
+                                                            sinus rhythm.
+         A 50 year old man had a ventricular                How does adenosine work?
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass      OE     OE 2012   PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP         543
+El-zohry MRCP Questions Bank (Part 1) – 2013                                           (For my personal use)
+
+
+1- Decrease sensitivity of conduction bundle                 and systolic BP is 120 mmHg in the left arm,
+   to electrolytes                                           80 mmHg systolic in the right arm.
+2- Altering Purkinje fiber response                          Which one of the following is a feature of
+3- Blocking an accessory pathway                             severity requiring immediate (surgical) action?
+
+4- Blocking AV node conduction                               1- Persistent vomiting
+
+5- QT prolongation                                           2- Headache
+                                                             3- Pulmonary oedema on the CXR
+              Answer & Comments                              4- Hypertension
+Answer: 4- Blocking AV node conduction                       5- Loud diastolic murmur in the aortic area
+
+Adenosine w orks by slow ing atrioventricular
+(AV) conduction, hence breaking the re-entry                               Answer & Comments
+circuit which can be a AVNRT or AVRT in supra                Answer: 5- Loud diastolic murmur in the aortic
+ventricular tachycardia.                                     area
+
+                                                             In aortic dissection, hypertension should be
+          [ Q: 1332 ] MRCPass - Cardiology
+                                                             treated with an infusion such as labetalol. A
+          A 10 year old patient has Down's                   loud diastolic murmur in the aortic area
+syndrome. He has over the past year become                   suggests      aortic    regurgitation.    Aortic
+progressively more breathless, is losing weight              regurgitation and pericardial effusion
+and feeling lethargic. He is also becoming blue              (haemopericardium) suggest dissection down
+when running with the dog during walks.                      to the aortic root. These features, or persisting
+                                                             chest pain suggest that the patient requires
+Which of the following cardiac lesions might
+                                                             prompt surgery.
+be responsible?
+1- Atrial septal defect
+                                                                        [ Q: 1334 ] MRCPass - Cardiology
+2- Aortic regurgitation
+                                                                       A 66 year old man presents with
+3- Tetralogy of fallot's                                     tearing chest pain radiating to the back. The
+4- Mitral stenosis                                           pain started 5 hours ago and is continuous. He
+5- Ventricular septal defect                                 has a past medical history of previous stroke,
+                                                             hypertension and osteoarthritis. His blood
+                                                             pressure is 180/95 mmHg. There is an early
+              Answer & Comments                              diastolic murmur in the aortic area and the
+Answer: 5- Ventricular septal defect                         chest X ray showed a widened mediastinum.
+                                                             An urgent CT of his chest with contrast shows
+An endocardial cushion defect (betw een the                  a dissection flap.
+atrial and ventricular septum) can lead to ASD
+or VSD. With rapid deterioration a VSD is most               What is the best treatment at present?
+likely to cause breathlessness and cyanosis.                 1- Iv amlodipine
+                                                             2- Iv labetalol
+          [ Q: 1333 ] MRCPass - Cardiology
+                                                             3- Iv tirofibran
+         A 60 year old man presents with                     4- Oral sodium nitroprusside
+central crushing chest pain radiating to the
+back. He has a w eak pulse in the right arm                  5- Clopidogrel
+
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref    MRCPass    OE       OE 2012   PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP         544
+El-zohry MRCP Questions Bank (Part 1) – 2013                                        (For my personal use)
+
+
+               Answer & Comments                                         Answer & Comments
+Answer: 2- Iv labetalol                                   Answer: 2- Anticoagulation with warfarin
+
+The history and CT scan findings confirm aortic           The patient has thrombotic events related to
+dissection in this case. Blood pressure control           atrial fibrillation, hence formal anticoagulation
+is vital in the early management of aortic                is recommended.
+dissection, prior to considering cardiac
+                                                          The Age and stroke gives her a CHADS-65
+surgery. The best initial treatments are iv
+                                                          score of 3. A CHADS-65 score of 2 or above
+labetalol or iv sodium nitroprusside.
+                                                          suggests the need for warfarinisation.
+
+                                                                     [ Q: 1336 ] MRCPass - Cardiology
+                                                                    A 13 year boy had a syncopal
+                                                          episode followed by generalised jerking of all
+                                                          his limbs, whilst having dental filling.
+                                                          He was particularly nervous about the
+                                                          procedure. When he was assessed in casualty,
+                                                          his BP was 145/80, O2 sats were 99% and ECG
+                                                          showed normal sinus rhythm.
+                                                          What is the likely diagnosis?
+                                                          1- Generalised tonic clonic seizures
+  Aortic dissection - arrow points to the flap            2- Vasovagal syncope
+                                                          3- Carotid sinus hypersensitivity
+         [ Q: 1335 ] MRCPass - Cardiology
+                                                          4- VF arrest
+          A 70 year old woman has a history of
+palpitations for 4 months. An ECG at that time            5- Meningitis
+showed atrial fibrillation. She was given
+digoxin, diuretics and aspirin. She now                                  Answer & Comments
+presents with two short-lived episodes of
+                                                          Answer: 2- Vasovagal syncope
+altered sensation in the left face, left arm and
+leg. She also had intermittent dysphasia.                 Vasovagal syncope is not uncommon during a
+There is poor coordination of the left hand.              procedure which a patient is frightened of.
+                                                          There may be transient brain hypoxia which
+An echocardiogram was normal as was a CT
+                                                          may caused generalised seizure like activity.
+head scan.
+What is the most appropriate next step in
+                                                                     [ Q: 1337 ] MRCPass - Cardiology
+management?
+1- Carotid endarterectomy                                           A 60 year male diabetic presents to
+                                                          the clinic. He takes metformin 850 mg tds,
+2- Anticoagulation with warfarin                          bendrofluazide 2.5 mg and asprin 75 mg daily.
+3- Clopidogrel                                            He has had a previous myocardial infarction
+4- Corticosteroid treatment                               but is currentl asymptomatic. His body mass
+                                                          index was 33.5 kg/m2, he has a pulse of 90
+5- No action                                              beats per minute and a blood pressure of
+
+
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass     OE   OE 2012   PasTest 2009    PassMedicine 2009   PasTest Exam    ReviseMRCP         545
+El-zohry MRCP Questions Bank (Part 1) – 2013                                          (For my personal use)
+
+
+160/9 mmHg. His cholesterol concentration is
+3.8 mmol/l (< 5.5).
+What is the most appropriate therapy for this
+patient?
+1- Ramipril
+2- Clopidogrel
+3- Nicorandil
+4- Orlistat                                                  ECG in WPW showing short PR interval and
+                                                                      rapid upstroke in WPW
+5- Simvastatin
+
+                                                                       [ Q: 1339 ] MRCPass - Cardiology
+              Answer & Comments
+                                                                     A 55 year old man presented with
+Answer: 1- Ramipril                                        chest pain, facial flushing and elevated jugular
+This patient has vascular disease and several              venous pressure but no leg oedema. He had
+vascular risk factors. An ACE inhibitor would              been exposed to tuberculosis in childhood,
+reduce cardiovascular risk as suggested by the             had a strongly positive tuberculin test and had
+HOPE study.                                                been followed up in the tuberculosis
+                                                           surveillance program with regular chest x-rays,
+                                                           but had never been diagnosed with
+          [ Q: 1338 ] MRCPass - Cardiology
+                                                           tuberculosis. Chest x-ray on presentation
+          A 21 year-old woman has a history of             showed calcified plaques and masses in the
+palpitations and light headedness. ECG shows               pericardium and mediastinum.
+short PR interval and inferior Q waves. Her                Coronary angiography showed 70% stenosis in
+symptoms improve with atenolol 25 mg/day                   the left anterior descending artery. Cardiac
+but she has had two short episodes of similar              catheterization showed equalisation of
+symptoms in the previous 24 hours.                         diastolic pressures in all four chambers, with a
+What is the long-term management of choice?                positive square root sign.
+1- Anticoagulation                                         What is the likely diagnosis?
+2- Oral amiodarone                                         1- Pericardial effusion
+3- Oral digoxin                                            2- Cardiac tamponade
+4- Increase the dose of atenolol                           3- Constrictive pericarditis
+5- Radiofrequency ablation                                 4- Sarcoidosis
+                                                           5- Angina
+              Answer & Comments
+Answer: 5- Radiofrequency ablation                                        Answer & Comments
+
+The diagnosis is w olff Parkinson white                    Answer: 3- Constrictive pericarditis
+syndrome and the patient has atrial                        The cardiac catheter data shows a pattern of
+tachycardias which are not controlled by                   ventricular diastolic pressure characteristic of
+medical therapy. She should be referred to a               constrictive      pericarditis.    Tuberculous
+cardiac physiologist for radiofrequency                    pericarditis is seen in 1%-2% of all cases of
+ablation of the accessory pathway.                         pulmonary tuberculosis and can lead to
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref    MRCPass    OE   OE 2012     PasTest 2009   PassMedicine 2009    PasTest Exam    ReviseMRCP         546
+El-zohry MRCP Questions Bank (Part 1) – 2013                                         (For my personal use)
+
+
+constriction. Treatment is with corticosteroids            systolic murmur heard at the base of the
+and anti TB therapy.                                       heart.
+
+The atrial waveform manifests:                             The inheritance of this condition is most likely:
+                                                           1- Mitochondrial inheritance
+-augmented "a" wave, reflecting enhanced
+atrial contraction into a stiff ventricle                  2- X-linked dominant
+
+-a rapid "x" descent attributable                to        3- X-linked recessive
+subsequent accelerated atrial relaxation                   4- Autosomal recessive
+-a steep "y" descent reflecting             rapid,         5- Autosomal dominant
+resistance-free early diastolic filling.
+                                                                         Answer & Comments
+Right and left heart chamber filling pressures
+are typically increased and equalized (LVEDP =             Answer: 5- Autosomal dominant
+RVEDP), reflecting the common constraining
+effects of the pericardium.                                Hypertrophic obstructive cardiomyopathy is
+                                                           most commonly of Autosomal dominant
+                                                           inheritance. It occurs in at least on in 1,000 to
+                                                           one in 500 of the general population.
+
+                                                                      [ Q: 1341 ] MRCPass - Cardiology
+                                                                    A 30 year old man is seen annually in
+                                                           the cardiac clinic. During auscultation of his
+                                                           heart there is wide fixed splitting of the
+                                                           second heart sound.
+                                                           In which of following conditions does this
+                                                           occur?
+                                                           1- Atrial septal defect
+                                                           2- Aortic regurgitation
+                                                           3- Constrictive pericarditis
+                                                           4- Ebstein's anomaly
+                                                           5- Right Bundle Branch Block
+
+                                                                         Answer & Comments
+      Traces showing equalisation of diastolic             Answer: 1- Atrial septal defect
+        pressures in constrictive pericarditis
+                                                           Wide fixed splitting is seen in ASD. In RBBB
+                                                           there is wide splitting of S2 but it not fixed.
+           [ Q: 1340 ] MRCPass - Cardiology
+          An 30 year old man presents with a                          [ Q: 1342 ] MRCPass - Cardiology
+history of syncope related to exercise. There is
+                                                                     A 65 year old lady has recently had a
+a family history of sudden cardiac death. On
+                                                           cholecystectomy 2 days ago. She is now very
+examination, the carotid pulse is jerky, there is
+                                                           breathless, has central pleuritic chest pain and
+a double apical pulsation. On auscultation
+                                                           feels dizzy. She is only able to say a few words
+there is a fourth heart sound, an ejection
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref      MRCPass   OE   OE 2012   PasTest 2009    PassMedicine 2009   PasTest Exam    ReviseMRCP         547
+El-zohry MRCP Questions Bank (Part 1) – 2013                                         (For my personal use)
+
+
+and looks pale. Examination reveals a sinus                increasingly used as a marker of congestive
+tachycardia and flow murmur across the aortic              heart failure. It has high specificity for the
+area. Her blood pressure is is 85 / 50 mmHg,               condition. It is released by ventricular
+O2 saturations are 85% on 6 litres of O2. ECG              cardiomyocytes due to stretch as part of the
+shows non specific T wave abnormalities.                   pathophysiology of cardiac failure.
+What should be the next management step?
+                                                                      [ Q: 1344 ] MRCPass - Cardiology
+1- CT pulmonary angiogram
+2- Intravenous heparin                                                A 55 year old man complains of
+                                                           dyspnoea on exertion. He recently returned
+3- Coronary angiogram                                      from Africa on a long holiday. He has distant
+4- Thrombolysis with tenecteplase                          heart sounds on auscultation of the chest. A
+5- Transthoracic echocardiography                          chest radiograph reveals a thin rim of
+                                                           calcification surrounding the cardiac outline.
+
+             Answer & Comments                             Which of the following is likely?
+
+Answer: 4- Thrombolysis with tenecteplase                  1- Myocarditis
+                                                           2- Silent myocardial infarction
+This patient has recently had surgery, and her
+presentation would be consistent with life                 3- Subacute bacterial endocarditis
+threatening massive pulmonary embolus. She                 4- Small pneumothorax
+is medically too unstable to wait for a
+                                                           5- Constrictive pericarditis
+diagnostic test in radiology, thus thrombolysis
+should be done immediately. If this does not
+work then the patient may need ventilation,                              Answer & Comments
+CT to confirm the diagnosis and surgical                   Answer: 5- Constrictive pericarditis
+embolectomy.
+                                                           The likely diagnosis is constrictive pericarditis.
+                                                           The is probably related to previous
+         [ Q: 1343 ] MRCPass - Cardiology
+                                                           tuberculous infection because of the
+          A 75 year old man is admitted with               calcification. Acute pericarditis is less likely to
+sudden onset shortness of breath, poor                     cause calcification.
+exercise tolerance and ankle oedema.
+Which of the following laboratory test would
+identify the reason for his presentation?
+1- Alpha 1 antitrypsin levels
+2- Serum electrophoresis
+3- Serum triglycerides
+4- Brain natriuretic peptide
+5- Urea and electrolytes
+
+             Answer & Comments
+Answer: 4- Brain natriuretic peptide
+                                                                 Rim of calcification seen on the CXR
+The clinical scenario fits with acute pulmonary
+oedema. Brain or B type natriuretic peptide is
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass    OE      OE 2012   PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP         548
+El-zohry MRCP Questions Bank (Part 1) – 2013                                        (For my personal use)
+
+
+         [ Q: 1345 ] MRCPass - Cardiology                 This patient isolated systolic hypertension
+                                                          (systolic BP >160 mmHg). Based upon studies
+          A 45 year old lady has previous
+                                                          such as the Systolic Hypertension in the
+history of rheumatic fever. She has a loud first
+                                                          Elderly Program (SHEP) the BHS guidelines
+heart sound and a diastolic murmur
+                                                          suggest treatment with either Calcium
+suggestive of mitral stenosis.
+                                                          antagonists or Diuretics (C or D).
+Which of these is the best indicator of severe
+mitral stenosis?                                                     [ Q: 1347 ] MRCPass - Cardiology
+1- Increased pulse pressure
+                                                                    A 65 year old man experiences
+2- Clubbing                                               substernal chest pain upon exertion for 6
+3- Loud second heart sound and right                      months. An electrocardiogram shows T wave
+   parasternal heave                                      inversion in the anterolateral leads at rest. He
+                                                          has a total serum cholesterol of 8 mmol/l. On
+4- Tapping apex beat
+                                                          angiography, he has a 95% narrow ing of the
+5- Rumbling mid diastolic murmur                          left anterior descending artery.
+                                                          Which of following events is likely occur in this
+              Answer & Comments                           patient?
+Answer: 3- Loud second heart sound and right              1- Pulmonary embolism from a left ventricular
+parasternal heave                                            mural thrombus
+A loud P2 and features of right heart strain is           2- Pulmonary embolism from thrombosis in a
+suggestive of pulmonary hypertension, hence                  internal jugular vein
+severe mitral stenosis.                                   3- A systemic artery embolus from thrombosis
+                                                             in a the hepatic vein
+         [ Q: 1346 ] MRCPass - Cardiology                 4- A systemic artery embolus from a left
+         A 80 year old woman is referred by                  ventricular mural thrombus
+her GP for high blood pressure. Over the last             5- A systemic artery embolus from a left atrial
+three months her pressure has been recorded                  appendage thrombus
+at around 175/80 mmHg for 3 occasions. She
+has a body mass index of 26 kg/m2 and is a
+                                                                        Answer & Comments
+nonsmoker.
+                                                          Answer: 4- A systemic artery embolus from a
+Which of the following is the most appropriate
+                                                          left ventricular mural thrombus
+treatment for her blood pressure?
+1- Calcium channel blocker                                A significant stenosis of the left anterior
+                                                          descending artery may lead to infarction of
+2- Beta blocker
+                                                          anterior region of the left ventricle. Thrombus
+3- Alpha Blocker                                          may form on an area of the dyskinetic
+4- Angiotensin Receptor Blocker                           ventricle (mural thrombus). Therefore he at
+                                                          risk of arterial embolus of thrombus from the
+5- Angiotensin Converting Enzyme (ACE)
+                                                          LV.
+   Inhibitor
+
+                                                                     [ Q: 1348 ] MRCPass - Cardiology
+              Answer & Comments
+                                                                   A 60 year old man presents with
+Answer: 1- Calcium channel blocker
+                                                          sharp chest pain radiating to the epigastrium.
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass      OE   OE 2012   PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP         549
+El-zohry MRCP Questions Bank (Part 1) – 2013                                        (For my personal use)
+
+
+He has ST elevation in the anterior leads on his          In this patient the blood pressure is too high
+ECG and is thrombolysed. The chest pain                   to safely administer thrombolysis. GTN should
+persists despite thrombolysis. He develops a              be given to lower the blood pressure in the
+raised JVP up to the ear lobes and BP drops to            first instance and to vasodilate the coronary
+95/60. There are signs of pulsus paradoxus.               arteries.
+What is the likely diagnosis?
+                                                                     [ Q: 1350 ] MRCPass - Cardiology
+1- Aortic dissection
+2- Pericarditis                                                    A 72 year old man is reviewed at
+                                                          medical outpatient clinic complaining of
+3- Pulmonary embolism                                     tiredness. He takes amiodarone, aspirin,
+4- Anterior MI with myocardial rupture                    atenolol and atorvastatin. His heart rate on
+5- Patent ductus arteriosus                               examination is 85 bpm. Recent 24-hr ECG
+                                                          shows sinus rhythm throughout with
+                                                          occasional ventricular ectopics.
+               Answer & Comments
+                                                          Investigations reveal:
+Answer: 1- Aortic dissection
+                                                          Free T4 32 nmol/l (9-22)
+Aortic dissection can present with pain
+                                                          TSH < 0.02 mU/l (0.4-4)
+radiating to the epigastric region or back. If
+the dissection flap involves close to the aortic          What is the best management strategy for this
+root, then the coronary flow can be affected,             patient?
+causing either inferior MI in right coronary              1- Stop amiodarone only
+artery or anterior MI in left anterior
+                                                          2- Stop amiodarone and start carbimazole
+descending artery involvement. Cardiac
+tamponade can also be caused by dissection                3- Stop amiodarone and start prednisolone
+(blood flow ing into pericardial space) and               4- Check antithyroid antibodies
+leading to a raised JVP and pulsus paradoxus.
+                                                          5- Prednisolone only
+
+            [ Q: 1349 ] MRCPass - Cardiology
+                                                                        Answer & Comments
+         A 60 year old man was admitted with
+                                                          Answer: 2- Stop amiodarone and start
+severe chest pain. On examination his Blood
+                                                          carbimazole
+Pressure was 205/115mm Hg.
+ECG showed >2mm ST elevation in Leads V2-4.               This patient has probable           amiodarone-
+He was given morphine and aspirin.                        induced hyperthyroidism.
+
+What is the next appropriate management?                  The amiodarone was used to maintain sinus
+                                                          rhythm in this patient who was admitted with
+1- Iv tPA
+                                                          ischaemic       heart    disease   and    atrial
+2- Iv streptokinase                                       fibrillation/flutter that spontaneously settled.
+3- Iv GTN                                                 The amiodarone should be discontinued, and
+                                                          carbimazole started. When the patient is
+4- Clopidogrel
+                                                          euthyroid, the dose of carbimazole may be
+5- Tirofiban                                              reduced (amiodarone can stay in the system
+                                                                     for several weeks).
+               Answer & Comments
+Answer: 3- Iv GTN                                                    [ Q: 1351 ] MRCPass - Cardiology
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref    MRCPass     OE   OE 2012   PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP         550
+El-zohry MRCP Questions Bank (Part 1) – 2013                                         (For my personal use)
+
+
+A 60 year old man who was previously                     1- Ramipril
+asymptomatic suddenly develops severe                    2- Frusemide
+anterior chest pain radiating to the back.
+Within minutes, he becomes unconscious. He               3- Digoxin
+has a history of hypertension.                           4- Diltiazem
+On examination, he has a blood pressure of               5- Spironolactone
+120 / 60 mmHg in the right arm and 105 / 55
+mmHg in the left arm. An early diastolic                                Answer & Comments
+murmur was audible in the lower left sternal
+edge.                                                    Answer: 3- Digoxin
+
+Which of the following is the most likely                Digoxin toxicity can occur especially with renal
+diagnosis?                                               impairment. It typically causes nausea &
+1- Malignant hypertension                                vomiting. ST depression occurs along with
+                                                         bradycardia on the ECG. The patient may also
+2- Internal carotid artery dissection                    get xanthopsia (yellow vision).
+3- Acute myocardial infarction
+4- Aortic dissection
+5- Pulmonary embolus
+
+             Answer & Comments
+                                                                            Digoxin Effect
+Answer: 4- Aortic dissection
+
+The acute history of sharp pain radiating to                        [ Q: 1353 ] MRCPass - Cardiology
+the back is suggestive of aortic dissection. In                   A 60 year old man has had a
+addition, there is predisposing risk factor of           myocardial infarction. His pulse rate is 45 and
+hypertension and he collapses (suggesting                he is feeling lightheaded. Blood pressure is
+that the dissection flap may have involved               90/65.
+large vessels leading tow ards vascular
+insufficiency) and hence the neurological                In which one of the following conditions is
+symptoms.                                                temporary pacing indicated when symptoms
+                                                         are present?
+When the flap dissects down to the aortic
+                                                         1- First degree heart block
+root, aortic regurgitation may also be found
+(early diastolic murmur).                                2- Wenkebach
+                                                         3- 2:1 Mobitz type II heart block
+         [ Q: 1352 ] MRCPass - Cardiology                4- Left bundle branch block
+           A 62 year old man has atrial                  5- Bifascicular block
+fibrillation and was found to be in pulmonary
+oedema clinically. He improves clinically in 3                          Answer & Comments
+days, but then begins to feel nauseous. His
+creatinine has risen from 120 to 210 μmol/l.             Answer: 3- 2:1 Mobitz type II heart block
+He has ST changes on his ECG and complains
+                                                         The first form of second degree heart block,
+of altered vision.
+                                                         Mobitz type I (Wenkebach) is due to
+Which of these drugs is the most likely cause            progressive prolongation of PR interval and
+of the effects?                                          then missing a beat. Mobitz type II second
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass    OE    OE 2012   PasTest 2009   PassMedicine 2009     PasTest Exam    ReviseMRCP       551
+El-zohry MRCP Questions Bank (Part 1) – 2013                                         (For my personal use)
+
+
+degree heart block can occur with 2:1 (only 1            currently taking Ramipril 10 mg od and
+QRS is conducted for 2 p waves) or 3:1. In a             Frusemide 80 mg OD.
+patient who is compromised with symptoms                 What is the best treatment option?
+and hypotension, temporary pacing is
+indicated.                                               1- Losartan
+                                                         2- Amiodarone
+          [ Q: 1354 ] MRCPass - Cardiology               3- Bisoprolol
+           A 60 year old woman has atrial                4- Digoxin
+fibrillation controlled with digoxin and beta            5- Spironolactone
+blocker. She has a previous history of
+hypothyroidism but her last thyroid function
+                                                                         Answer & Comments
+tests were normal. She feels lightheaded and
+is brought to hospital.                                  Answer: 3- Bisoprolol
+Her renal function is abnormal and she has a             Beta blockers improve mortality quality of life
+pulse rate of 35.                                        in chronic heart failure (COPERNICUS,
+What is the likely diagnosis?                            MERITHF, CIBIS trials). They should be
+                                                         initiated once patients are stable (rather than
+1- Myxedema crisis
+                                                         in the acute setting) and can be used in all
+2- Addisonian crisis                                     classes of heart failure.
+3- Hypercalcaemia
+4- Sick sinus syndrome                                              [ Q: 1356 ] MRCPass - Cardiology
+
+5- Digoxin toxicity                                               A 50 year old lady has palpitations.
+                                                         Her ECG shows a broad complex tachycardia.
+             Answer & Comments                           Which of these features suggests that the
+                                                         tachycardia is more likely to be of ventricular
+Answer: 5- Digoxin toxicity
+                                                         origin?
+Factors which predispose to digoxin toxicity             1- QRS of 180 ms
+are    renal    impairment,     hypokalaemia,
+hypomagnesaemia and hypercalcaemia. It can               2- Left bundle branch block and left axis
+lead to bradyarrhythmias - first degree heart               deviation
+block and Wenkebach (Mobitz type II second               3- P wave for every QRS complex
+degree heart block is rare), and complete
+                                                         4- History of atrial fibrillation
+heart block. Other features of digoxin toxicity
+are xanthopsia (yellow vision), nausea &                 5- Heart rate of 150
+vomiting and dyspnoea. The reversed tick sign
+on the ECG is not a feature of toxicity but is                           Answer & Comments
+associated with digoxin use.
+                                                         Answer: 1- QRS of 180 ms
+
+          [ Q: 1355 ] MRCPass - Cardiology               Features that favour VT :
+
+         A 75 year old man with dilated                  QRS of > 140ms
+cardiomyopathy remains symptomatic in                    dissociated p waves
+NYHA class 2 group. He has chronic heart
+failure. On examination his BP 150/95. He is             history of ischaemic heart disease
+
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass     OE   OE 2012   PasTest 2009   PassMedicine 2009     PasTest Exam    ReviseMRCP       552
+El-zohry MRCP Questions Bank (Part 1) – 2013                                        (For my personal use)
+
+
+right bundle branch block with left axis                                Answer & Comments
+deviation
+                                                          Answer: 4- Posterior MI
+HR > 170 beats per minute
+                                                          The changes of posterior myocardial infarction
+                                                          are seen indirectly in the anterior precordial
+         [ Q: 1357 ] MRCPass - Cardiology                 leads. Leads V1 to V3 face the endocardial
+           A 50 year old woman has new                    surface of the posterior wall of the left
+symptoms of palpitations. She has no previous             ventricle. As these leads record from the
+cardiac history. An ECG reveals atrial                    opposite side of the heart instead of directly
+fibrillation.                                             over the infarct, the changes of posterior
+                                                          infarction are reversed in these leads. The R
+Which one of the following drugs is most likely
+                                                          waves increase in size, becoming broader and
+to restore sinus rhythm?
+                                                          dominant, and are associated with ST
+1- Diltiazem                                              depression and upright T waves.
+2- Digoxin
+3- Atenolol                                                          [ Q: 1359 ] MRCPass - Cardiology
+
+4- Flecainide                                                       A 29 year old lady complained of
+                                                          transient blurred vision following a long flight.
+5- Labetalol
+                                                          She has no other past medical history and is
+                                                          on no regular medications. On examination,
+                Answer & Comments                         there were no audible heart murmurs. CT scan
+Answer: 4- Flecainide                                     of her head revealed no abnormality.
+                                                          What is the most likely underlying cause of her
+Flecainide is a class Ic antiarrhythmic drug. It
+                                                          presentation?
+helps restoration of sinus rhythm and prevent
+recurrence of AF. Flecainide may prolong QT               1- Antithrombin III deficiency
+interval. The drug was used in the Cardiac                2- Atrial septal defect
+Arrhythmia Suppression Trial (CAST) trial, and
+                                                          3- Brain tumour
+was associated with increased mortality in
+patients with ischaemic heart disease.                    4- Patent foramen ovale
+                                                          5- Vestibulitis
+         [ Q: 1358 ] MRCPass - Cardiology
+         A 53 year old man presents with                                Answer & Comments
+severe crushing chest pains. His ECG showed               Answer: 4- Patent foramen ovale
+dominant R waves in V1 and V2 leads. The T
+waves were also tall.                                     The clinical scenario is one in which a
+                                                          thrombus has developed probably in the leg,
+What is the most likely cause?
+                                                          and embolised via a patent foramen ovale,
+1- Lateral MI                                             causing a transient ischaemic attack.
+2- Anterior MI
+3- Inferior MI
+4- Posterior MI
+5- Pulmonary embolism
+
+
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass      OE   OE 2012   PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP         553
+El-zohry MRCP Questions Bank (Part 1) – 2013                                       (For my personal use)
+
+
+                                                                    [ Q: 1361 ] MRCPass - Cardiology
+                                                                   A 23 year old lady has a 6 month
+                                                         history of fever and pains in her elbows, wrist
+                                                         and knee joints. There is a soft systolic
+                                                         murmur and a pericardial rub on auscultation.
+                                                         Her bloods reveal:
+                                                         Hb 12.0 g/dl, WCC 10 x 109/L, platelets 280 x
+                                                         109/L, urea 5 μmol/l, creatinine 70 μmol/l,
+                                                         sodium 138 mmol/l, potassium 3.8 mmol/l,
+                                                         bilirubin 18 μmol/l, AST 18 U/l, ALP 180 U/l,
+            Patent Foramen Ovale                         albumin 35 g/l, ESR 100 mm/hr, CRP 140 mg/l.
+                                                         Which of the following is the likely diagnosis?
+         [ Q: 1360 ] MRCPass - Cardiology
+                                                         1- Viral pericarditis
+          A 60 year old man is acutely short of
+                                                         2- Rheumatic fever
+breath. ECG shows atrial fibrillation. His HR is
+170 and BP is 110/70. There are no cardiac               3- Subacute bacterial endocarditis
+murmurs but he has a raised JVP and few                  4- Atrial myxoma
+basal crackles in the lungs.
+                                                         5- Polyarteritis nodosa
+Which of these is the best management
+strategy?
+                                                                       Answer & Comments
+1- Atenolol, frusemide, low molecular weight
+   heparin                                               Answer: 2- Rheumatic fever
+
+2- Digoxin and low molecular weight heparin              This patient has polyarthritis, carditis (2 major
+                                                         criteria), fever and raised inflammatory
+3- Iv amiodarone, iv frusemide
+                                                         markers (2 minor criteria). The history is
+4- Digoxin, frusemide, low molecular weight              consistent with rheumatic fever (β haemolytic
+   heparin                                               strep Group A) infection.
+5- Frusemide and DC cardioversion
+
+             Answer & Comments
+Answer: 4- Digoxin, frusemide, low molecular
+weight heparin
+
+The patient has evidence of pulmonary
+oedema related to tachycardia and AF. She
+needs anticoagulation, rate control and
+diuresis to relieve pulmonary oedema. In
+addition, if her blood pressure allows, a
+nitrate (GTN) infusion would be helpful. DC
+cardioversion should be considered if rate                          [ Q: 1362 ] MRCPass - Cardiology
+control is poor but is associated with high risk
+of thromboembolism if the AF is not new.                          A 55 year old Afro-Caribbean man in
+                                                         the outpatient clinic has uncomplicated
+                                                         essential hypertension. His blood pressure
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass    OE   OE 2012    PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP         554
+El-zohry MRCP Questions Bank (Part 1) – 2013                                           (For my personal use)
+
+
+today is 160/100 mmHg despite optimization                 3- LDH
+of non-pharmacological therapy.                            4- CK-MB
+Which one of the following drugs should be                 5- CK
+used?
+1- Atenolol 50mg od                                                        Answer & Comments
+2- Amlodipine 5mg od
+                                                           Answer: 4- CK-MB
+3- Enalapril 5mg bd
+                                                           Troponins tend to be elevated for up to 14
+4- Nifedipine 10mg tds                                     days. CK-MB comes down to normal level
+5- Lisinopril 2.5mg od                                     within 48-72 hours, and is the most specific of
+                                                           the CK enzymes. Within 4 days of the first MI,
+             Answer & Comments                             the CK-MB fraction should not be raised, and
+                                                           if so, indicates a possible second MI.
+Answer: 2- Amlodipine 5mg od
+
+Studies indicate that drugs such as ACE                               [ Q: 1364 ] MRCPass - Cardiology
+(angiotensin-converting enzyme) inhibitors                           A 65 year old patient has had a
+and Beta-receptor antagonists are less                     previous myocardial infarction 5 years ago
+effective in Afro-Caribbeans. The reason
+                                                           followed by coronary artery bypass grafting.
+appears to be related to the finding that the              She is on aspirin, ramipril and furosemide.
+renin-angiotensin-aldosterone (RAA) system is              During review , she is well. Blood pressure is
+commonly suppressed in the majority of Afro-               140/70 mmHg, pulse is 80 and regular, JVP is
+Caribbeans. As such, drugs that suppress the               not raised. Her breath sounds are clear.
+RAA system are less likely to be effective.
+                                                           Which drug should be considered ?
+Calcium-channel blockers (CCBs) and diuretics
+                                                           1- Digoxin
+appear to be more effective in this subgroup.
+Short-acting CCBs do not provide prolonged                 2- Lisinopril
+BP control, can cause reflex tachycardia and               3- Carvedilol
+may be associated with higher mortality.
+                                                           4- Clopidogrel
+Therefore, long-acting CCB should be the first-            5- Tirofibran
+line drug of choice. Ideally, a once-daily agent
+with that provides a smooth 24-hour BP
+                                                                           Answer & Comments
+control (e.g. Nifedipine LA 30mg od or
+Amlodipine 5 mg od).                                       Answer: 3- Carvedilol
+
+                                                           The Carvedilol Prospective Randomized
+         [ Q: 1363 ] MRCPass - Cardiology
+                                                           Cumulative Survival Study in patient with
+          A 65 year old patient diagnosed as               severe chronic heart failure was stopped early
+having myocardial infarction on admission to               because of a significant beneficial effect of
+hospital. 4 days later he suffered an attack of            carvedilol on survival.
+prolonged chest pain while still in the hospital.
+Which of the enzymes would best help in                               [ Q: 1365 ] MRCPass - Cardiology
+diagnosing a possible second MI?                                      A 70 year old man presents with an
+1- Troponin I
+2- Troponin T
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass    OE      OE 2012   PasTest 2009   PassMedicine 2009     PasTest Exam    ReviseMRCP       555
+El-zohry MRCP Questions Bank (Part 1) – 2013                                         (For my personal use)
+
+
+episode of collapse. He has had 3 similar                have spontaneously reverted to sinus rhythm.
+episodes recently. 2 years ago he suffered an            An echocardiogram is normal.
+anterior myocardial infarction.                          What is the appropriate management?
+On examination he was orientated and                     1- Advice to stop drinking
+symptom-free with a regular pulse rate of 100
+bpm, BP 140/80 mmHg and the apex beat was                2- Amiodarone
+displaced to the left. There was an apical               3- Sotalol
+systolic murmur. There were no focal                     4- Aspirin 3 months
+neurological signs.
+                                                         5- Warfarin for one month
+ECG showed sinus rhythm, Q waves and ST
+segment      elevation anteriorly without
+reciprocal depression. CXR suggests left                                 Answer & Comments
+ventricular aneurysm.                                    Answer: 1- Advice to stop drinking
+What is the likely cause of the collapses?               Excessive Alcohol is a well recognized cause of
+1- Acute anterior myocardial infarction                  atrial fibirillation, likely to be the cause in this
+2- Cerebrovascular accident                              case. Ischaemic heart disease is unlikely, as is
+                                                         structural heart disease in view of a normal
+3- Epileptic seizure                                     echocardiogram. Therefore, advice to stop
+4- Left ventricular aneurysm                             drinking is most likely to help maintain sinus
+5- Ventricular tachycardia                               rhythm.
+
+
+             Answer & Comments                                        [ Q: 1367 ] MRCPass - Cardiology
+                                                                   A 60 year old security guard presents
+Answer: 5- Ventricular tachycardia
+                                                         with sudden onset of severe crushing central
+A patient with anterior MI, likely ventricular           chest pain. The E.C.G shows sinus bradycardia
+scarring with a collapse is likely to have               with ST segment elevation in leads II, III, aVF.
+ventricular arrhythmias. The fact that there
+                                                         Where is the likely lesion?
+are no focal neurological signs makes
+thromboembolism or stroke unlikely.                      1- Diagonal artery
+                                                         2- Left anterior descending
+                                                         3- Right coronary artery
+                                                         4- Circumflex artery
+                                                         5- Obtuse marginal artery
+
+                                                                         Answer & Comments
+
+            Ventricular Tachycardia                      Answer: 3- Right coronary artery
+
+                                                         The patient has an inferior myocardial
+          [ Q: 1366 ] MRCPass - Cardiology               infarction. This area of the myocardium is
+            A 25 year old man is brought into            supplied by the right coronary artery. The sino
+hospital with symptoms of alcohol                        atrial node is also supplied by an artery which
+intoxication. An initial ECG reveals atrial              arises from the right coronary artery and
+fibirillation. The next morning he was found to          hence there may be bradycardia or heart
+                                                         block.
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass     OE   OE 2012   PasTest 2009   PassMedicine 2009     PasTest Exam    ReviseMRCP         556
+El-zohry MRCP Questions Bank (Part 1) – 2013                                        (For my personal use)
+
+
+         [ Q: 1368 ] MRCPass - Cardiology                 2-    Regular outpatient       follow   up    with
+                                                               echocardiography
+           A 65 year old man has presented
+with chest pain and has anterior ST elevation             3- Anticoagulation with warfarin
+on the ECG which is thrombolysed with                     4- Transoesphageal echocardiography
+tenecteplase. He becomes very breathless. On
+                                                          5- Refer for cardiac surgery
+examination, he has a loud pansystolic
+murmur in the lower left sternal edge and
+bilateral coarse crepitations in the lung bases.                        Answer & Comments
+
+Which of the following investigations is most             Answer: 2- Regular outpatient follow up with
+important to confirm the diagnosis?                       echocardiography
+1- Chest X ray                                            The normal left ventricular function and
+2- Transthoracic echocardiogram                           dimensions, as well as moderate mitral
+                                                          regurgitation suggests that cardiac surgery can
+3- CT pulmonary angiogram
+                                                          be held off. She is in sinus rhythm and does
+4- Repeat ECG                                             not require anticoagulation (left atrium is only
+5- Arterial blood gas                                     mildly enlarged - < 4cm is normal). Antibiotic
+                                                          prophylaxis is necessary. Transoesophageal
+                                                          echocardiography is not necessary unless she
+             Answer & Comments
+                                                          is being considered for surgery, or there is
+Answer: 2- Transthoracic echocardiogram                   suspicion of endocarditis.
+
+Although he is likely to have pulmonary
+oedema, a CXR will not confirm the diagnosis.                        [ Q: 1370 ] MRCPass - Cardiology
+With a large antero-septal MI, he could have                        A 40 year old patient has a
+either have mitral regurgitation (function or             transthoracic echocardiogram as a follow up.
+papillary muscle damage) or a VSD causing the             He has a diagnosis of hypertrophic obstructive
+systolic murmur. As this is in the lower left             cardiomyopathy. Clinically he has a systolic
+sternal edge, it would be important to get an             murmur heard loudest in the right upper
+urgent echocardiogram to confirm and refer                sternal edge. His ECG shows grossly large QRS
+for cardiothoracic surgery.                               complexes with LVH strain pattern.
+                                                          Which of the following suggests highest risk
+         [ Q: 1369 ] MRCPass - Cardiology                 for sudden death?
+           A 55 year old woman has a systolic             1- A left ventricular outflow tract gradient of
+murmur which is discovered by the GP who                     20 mmHg
+referred the patient for a cardiac opinion. She
+                                                          2- Tricuspid regurgitation
+has a transthoracic echocardiogram which
+shows normal left ventricular function. There             3- Systolic anterior motion of mitral valve
+is no significant cardiac enlargement and she             4- ECG showing ventricular ectopics
+has a mitral valve prolapse with moderate
+                                                          5- Interventricular septal thickness of 4 cm
+mitral regurgitation. The left atrium diameter
+is 4.3 cm.
+                                                                        Answer & Comments
+What is the most appropriate course of
+action?                                                   Answer: 5- Interventricular septal thickness of
+                                                          4 cm
+1- No endocarditis prophylaxis necessary
+
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass    OE     OE 2012   PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP          557
+El-zohry MRCP Questions Bank (Part 1) – 2013                                         (For my personal use)
+
+
+The LV outflow tract gradient is not                     mitral stenosis has atrial fibrillation. She
+significantly high in this patient, however, this        presents unwell with fast AF and was DC
+may be variable with exercise. The large                 cardioverted successfully.
+interventricular septal thickness of 4 cm                Which of the following medications is most
+(normal <1.3 cm) suggests very hypertrophic              effective for maintenance of sinus rhythm?
+myocardium and high risk of outflow tract
+obstruction with exertion.                               1- Digoxin
+                                                         2- Amiodarone
+         [ Q: 1371 ] MRCPass - Cardiology                3- Atenolol
+         A 60 year old man presents with                 4- Diltiazem
+breathlessness, visual blurring and headaches            5- Labetalol
+to A&E. During examination, he has a
+generalised tonic clonic seizure. He has a
+                                                                        Answer & Comments
+blood pressure of 240/120. Fundoscopy
+reveals retinal haemorrhages and exudates.               Answer: 2- Amiodarone
+The optic disc margin is not visualised.
+                                                         Amiodarone is most effective for maintenance
+Which of the following medications is first              of sinus rhythm. However, because of its side
+line?                                                    effect profile, in a young patient, it is usually
+1- Sodium nitroprusside                                  worth trying a beta blocker or calcium blocker
+                                                         before treating with amiodarone.
+2- Labetalol
+3- Diltiazem
+                                                                    [ Q: 1373 ] MRCPass - Cardiology
+4- Atenolol
+                                                                   A 25 year old man is being
+5- Bendrofluazide                                        investigated for hypertension. The pressure
+                                                         data from cardiac catheterisation are as follow
+               Answer & Comments                         s: RA 2 mm Hg, RV 22/2 mm Hg, PA 25/14 mm
+                                                         Hg, LA 7 mm Hg, LV 210/0-8 mm Hg, Aorta
+Answer: 1- Sodium nitroprusside
+                                                         180/100 mm Hg, Femoral artery 95/60 mm
+Malignant hypertension can present with                  Hg.
+pulmonary oedema, chest pain, headache,                  What is the likely diagnosis?
+visual disturbance and also seizures. A
+fundoscopic examination may reveal flame-                1- Ascending aortic aneurysm
+shaped retinal hemorrhages, soft exudates, or            2- Aortic stenosis
+papilledema.                                             3- Coarctation of the aorta
+Sodium Nitroprusside has an immediate onset              4- Aortic dissection
+of action and short half-life. It acts by causing
+                                                         5- Aortic regurgitation
+relaxation of vascular smooth muscle,
+resulting in vasodilation and inotropy. The
+dose is 0.25-10 mcg/kg/min IV. IV hydralazine,                          Answer & Comments
+beta blockers and calcium channel blockers               Answer: 3- Coarctation of the aorta
+can also be used.
+                                                         The history of hypertension and the pressure
+                                                         data suggest a diagnosis of coarctation of the
+         [ Q: 1372 ] MRCPass - Cardiology
+                                                         aorta.
+         A 35 year old patient with mild
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass     OE   OE 2012   PasTest 2009   PassMedicine 2009     PasTest Exam    ReviseMRCP       558
+El-zohry MRCP Questions Bank (Part 1) – 2013                                        (For my personal use)
+
+
+                                                          2- Decreased activation of renin angiotensin
+                                                             aldosterone axis
+                                                          3- Reduced peripheral capillary pressure
+                                                          4- Reduced peripheral vascular resistance
+                                                          5- Decrease vascular release of nitric oxide
+
+                                                                        Answer & Comments
+                                                          Answer: 4- Reduced peripheral vascular
+                                                          resistance
+
+                                                          Nifedipine is a dihydropyridine. The
+            Coarctation of the aorta                      mechanism of action is smooth muscle
+                                                          relaxation and reduction in peripheral vascular
+          [ Q: 1374 ] MRCPass - Cardiology                resistance. However, peripheral capillary
+                                                          pressure is increased (this causes oedema in
+         A 60 year old lady is known to have              the ankles), there is increased sympathetic
+severe mitral stenosis. She presents with                 activity and increased activation of the renin
+breathlessness.                                           angiotensin aldosterone axis. There is also
+On examination, which one of the following                increased vascular release of nitric oxide.
+features is expected?
+1- Clubbing                                                          [ Q: 1376 ] MRCPass - Cardiology
+
+2- Loud first heart sound                                            A 70 year man has been short of
+                                                          breath for 1 year. An electrocardiogram shows
+3- Wide pulse pressure
+                                                          T wave inversion and q waves in the
+4- Ejection systolic murmur                               anterolateral leads at rest. He has
+5- Small left atrium                                      cardiomegaly on the chest X ray. Clinical
+                                                          examination shows a third heart sound, a soft
+                                                          systolic murmur in the mitral area and also
+              Answer & Comments
+                                                          bilateral inspiratory crepitations in his lungs.
+Answer: 2- Loud first heart sound
+                                                          Which of the following is he at risk of?
+A loud first heart sound and tapping apex beat            1- Deep vein thrombosis
+are common in significant mitral stenosis. A
+                                                          2- Pulmonary embolus
+narrow pulse pressure is expected in severe
+mitral stenosis. Left atrium is inevitably dilated        3- Systemic arterial embolus from mural
+on CXR and echocardiography.                                 thrombus
+                                                          4- Venous thrombosis due to mural thrombus
+          [ Q: 1375 ] MRCPass - Cardiology                5- Coronary artery thrombus due to mural
+       A 45 year old patient has been                        thrombus
+commenced on nifedipine for hypertension.
+Which of the following effect describes the                             Answer & Comments
+action of nifedipine?                                     Answer: 3- Systemic arterial embolus from
+1- Reduced sympathetic activity                           mural thrombus
+
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref    MRCPass    OE   OE 2012    PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP          559
+El-zohry MRCP Questions Bank (Part 1) – 2013                                          (For my personal use)
+
+
+This man has features indicating that he has              4- Pericarditis
+an enlarged left ventricle from previous                  5- Myocardial infarction
+anterior myocardial infarction in the LAD
+artery territory. Poor LV function also causes
+                                                                          Answer & Comments
+his symptoms of heart failure. He is at risk of
+developing mural thrombus with embolus to                 Answer: 3- Constrictive pericarditis
+the arterial circulation.
+                                                          Constrictive pericarditis leads to signs of right
+                                                          sided heart failure which are listed above.
+          [ Q: 1377 ] MRCPass - Cardiology
+                                                          There is also a prominent and rapid X and Y
+          A 45 year old man was referred by               descent of the waveform.
+the GP for evaluation of a murmur. On
+examination, he was found to have a slow                             [ Q: 1379 ] MRCPass - Cardiology
+rising pulse and ejection systolic murmur in
+the aortic area. Aortic stenosis was suspected.                     A 57 year old lady who had a past
+                                                          history of Myocardial Infarction and
+In a patient presenting with aortic stenosis,             subsequent CABG was known to have left
+which of following features would be helpful in           ventricular       dysfunction   on       the
+establishing a diagnosis of congenital bicuspid           echocardiogram. She has no symptoms at
+valve?                                                    present. She was on aspirin, ramipril and
+1- Calcified leaflets                                     diuretic. On examination there were no signs
+                                                          of heart failure.
+2- Old age
+3- A systolic ejection click                              What drug should be added next?
+                                                          1- Amlodipine
+4- Commissural fusion on the echocardiogram
+5- History of rheumatic fever                             2- Bisoprolol
+                                                          3- Clopidogrel
+              Answer & Comments                           4- Atorvastatin
+Answer: 3- A systolic ejection click                      5- Digoxin
+
+An aortic ejection sound (ejection click) soon
+                                                                          Answer & Comments
+after S1 is especially common if a bicuspid
+aortic valve is present.                                  Answer: 2- Bisoprolol
+
+                                                          In a patient with left ventricular dysfunction
+          [ Q: 1378 ] MRCPass - Cardiology
+                                                          and known history of ischaemic heart disease,
+         A 40 year old lady has presented                 a beta blocker should be added (CIBIS II
+with breathlessness. Her JVP is noted to be               Study).
+raised. Manometry reveals a rapid Y descent.
+On examination, she has hepatomegaly,                                [ Q: 1380 ] MRCPass - Cardiology
+ascites and ankle oedema.                                          A 35 year old lady has progressive
+What is the diagnosis?                                    shortness     of    breath.   Following    an
+1- Dilated cardiomyopathy                                 echocardiogram, she is found to have likely
+                                                          rheumatic mitral stenosis is now being
+2- Left ventricular failure                               considered      for    percutaneous     mitral
+3- Constrictive pericarditis                              valvuloplasty.
+
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref    MRCPass    OE    OE 2012   PasTest 2009   PassMedicine 2009     PasTest Exam    ReviseMRCP       560
+El-zohry MRCP Questions Bank (Part 1) – 2013                                         (For my personal use)
+
+
+Which of the following would contraindicate                           [ Q: 1382 ] MRCPass - Cardiology
+this procedure?
+                                                                     A 55 year old patient had myocardial
+1- Dilated left atrium                                     infarction 6 days ago. He suddenly develops
+2- Atrial fibrillation                                     dyspnoea, cough and frothy sputum. For the
+                                                           first time a harsh systolic murmur is heard
+3- Aortic regurgitation
+                                                           over the praecordium.
+4- Heavy calcification of the mitral valve
+                                                           This sequence of events might be caused by:
+5- Long history of mitral stenosis
+                                                           1- Pulmonary embolism
+                                                           2- Aortic dissection
+              Answer & Comments
+                                                           3- Tricuspid regurgitation
+Answer: 4- Heavy calcification of the mitral
+valve                                                      4- Ruptured papillary muscle
+                                                           5- Ruptured aortic cusp
+The contraindications tow ards valvuloplasty
+are heavy MV calcification, thrombus in the
+left atrial appendage on transoesophageal                                Answer & Comments
+echocardiography       and    severe     mitral            Answer: 4- Ruptured papillary muscle
+regurgitation. These patients are indicated for
+mitral valve surgery instead.                              Following an MI, ruptured papillary muscle or
+                                                           interventricular septum is most likely to cause
+           [ Q: 1381 ] MRCPass - Cardiology                the combination of pulmonary oedema and
+                                                           new murmur (either mitral regurgitation or
+         A 25 year old man whose brother                   due to VSD).
+had hypertrophic cardiomyopathy was
+referred for a cardiological assessment. His                          [ Q: 1383 ] MRCPass - Cardiology
+echocardiogram confirmed the condition.
+                                                                     A 30 year old man is brought to A &
+Which one of following echocardiographic
+                                                           E with severe acute chest pain radiating to the
+features is the most important risk factor for
+                                                           back. He is pale and anxious.
+sudden cardiac death?
+                                                           On examination the blood pressure is 150/90
+1- Thickness of septal wall
+                                                           mmHg and he was noted to have blue sclerae.
+2- Systolic anterior motion of the mitral valve
+                                                           Which of the following conditions has
+3- Severity of mitral regurgitation                        predisposed to this complication?
+4- Gradient across left ventricular outflow                1- Coarctation of the aorta
+   tract
+                                                           2- Ischaemic heart disease
+5- An enlarged left atrium
+                                                           3- Rheumatic fever
+
+              Answer & Comments                            4- Hypertrophic cardiomyopathy
+                                                           5- Marfan's syndrome
+Answer: 1- Thickness of septal wall
+
+The greater thickness of septum, the more                                Answer & Comments
+likelihood of left ventricular outflow tract
+obstruction. The next most important factor                Answer: 5- Marfan's syndrome
+would be the gradient across the outflow                   Marfan's syndrome is one of the causes of
+tract.                                                     blue sclerae. The clinical diagnosis is aortic
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref    MRCPass     OE    OE 2012   PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP         561
+El-zohry MRCP Questions Bank (Part 1) – 2013                                        (For my personal use)
+
+
+dissection. Other predisposing disorders to               in lead V1 on the ECG during routine
+aortic dissection are: essential hypertension,            examination.
+atherosclerosis , bicuspid aortic valve,                  Which one of the following is a recognised
+connective     tissue   disorders,   Marfan's             cause?
+syndrome, Ehlers-Danlos syndrome, adult
+polycystic kidney disease.                                1- Pericarditis
+                                                          2- Turner's syndrome
+          [ Q: 1384 ] MRCPass - Cardiology                3- Dextrocardia
+         A 68 year old man with severe aortic             4- Aortic stenosis
+stenosis presented with melaena. Upper GI                 5- Tricuspid regurgitation
+endoscopy was normal.
+What is the likely cause of GI bleeding?                                Answer & Comments
+1- Haemorrhoids                                           Answer: 3- Dextrocardia
+2- Caecal carcinoma
+                                                          A dominant R in lead V1 on the ECG is
+3- Duodenal ulcer                                         associated with :
+4- Angiodysplasia
+                                                          -primary pulmonary HT
+5- Ulcerative colitis
+                                                          -Right bundle branch block (RBBB) (including
+                                                          Ebstein's anomaly)
+              Answer & Comments
+                                                          -Wolf-Parkinson-White syndrome Type A
+Answer: 4- Angiodysplasia
+                                                          -Dextrocardia
+Angiodysplasia is the most common vascular
+abnormality of the GI tract. After                        -Posterior MI
+diverticulosis, it is the second leading cause of
+                                                          -Duchene muscular dystrophy
+lower GI bleeding in patients older than 60
+years. Angiodysplasia has been reported to be
+associated with aortic stenosis.
+
+
+
+
+                                                                            Dextrocardia ECG
+
+                                                                     [ Q: 1386 ] MRCPass - Cardiology
+                                                                    A 62 year old lady with known
+                                                          congestive heart failure and renal impairment.
+                                                          She presents with features of worsening heart
+                 Angiodysplasia                           failure, and also mentioned about recent
+                                                          decreased urine output.
+          [ Q: 1385 ] MRCPass - Cardiology                What is the most useful investigation for the
+                                                          current condition?
+          A 35 year old man has a dominant R
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref    MRCPass    OE    OE 2012   PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP         562
+El-zohry MRCP Questions Bank (Part 1) – 2013                                         (For my personal use)
+
+
+1- Electrolytes                                           echocardiogram and refers the patient to you
+2- Urea                                                   with a report.
+
+3- Creatinine                                             Which one of the following measures is
+                                                          essential for the calculation of ejection
+4- Echocardiogram                                         fraction?
+5- Chest x ray                                            1- Ventricular wall thickness
+                                                          2- Aortic valve diameter
+                Answer & Comments
+                                                          3- Left ventricular end diastolic diameter
+Answer: 4- Echocardiogram
+                                                          4- Stroke volume
+A patient with symptoms of congestive cardiac             5- Aortic valve velocity
+failure and renal impairment may have
+deteriorating left ventricular function. This
+may subsequently lead to cardiogenic shock,                             Answer & Comments
+the severity of LV function should be                     Answer: 3- Left ventricular end diastolic
+documented to guide further management.                   diameter
+
+                                                          Ejection fraction measurement requires
+          [ Q: 1387 ] MRCPass - Cardiology
+                                                          measurements during both the end systolic
+         A 28 year woman who is 20 weeks                  phase or end diastolic phases on the
+pregnant is seen in the outpatient clinic and             transthoracic echocardiogram. This could be in
+noted to have a sustained blood pressure of               the     form      of   ventricular      diameter
+180/95 mmHg.                                              measurement or area of the ventricle (in both
+                                                          cases volumes are estimated by the echo
+What is the most appropriate antihypertensive
+                                                          machine). The end systolic and end diastolic
+therapy for this patient?
+                                                          volumes are then subtracted to obtain an
+1- Methyldopa                                             ejection fraction. Stroke volume itself is not
+2- Hydralazine                                            sufficient to give the ejection 'fraction' hence
+                                                          needs comparison either systolic or diastolic
+3- Nifedipine
+                                                          measurements.
+4- Lisinopril
+5- Atenolol                                                          [ Q: 1389 ] MRCPass - Cardiology
+                                                                    A 55 year old man with angina has
+                Answer & Comments                         familial hypercholesterolaemia. His father and
+Answer: 1- Methyldopa                                     uncle both have coronary heart disease.
+
+Methyldopa is the safest agent to use in the              Which one of the following is a typical feature
+first and second trimester of pregnancy.                  for the condition?
+                                                          1- Plantar xanthomas
+Beta blockers may cause intrauterine growth
+retardation. ACE inhibitors have also been                2- Autosomal recessive
+suggested to have teratogenic effects.                    3- Increased LDL concentrations
+                                                          4- Hypertriglyceridaemia
+          [ Q: 1388 ] MRCPass - Cardiology
+                                                          5- Increased expression of LDL receptors
+          A cardiac technician has done an
+
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref    MRCPass     OE   OE 2012   PasTest 2009   PassMedicine 2009   PasTest Exam     ReviseMRCP        563
+El-zohry MRCP Questions Bank (Part 1) – 2013                                        (For my personal use)
+
+
+                Answer & Comments                         2- Hypothyroidism
+Answer: 3- Increased LDL concentrations                   3- Ramipril use
+                                                          4- Hyperkalaemia
+Familial    hypercholesterolaemia   is    an
+autosomal dominant condition. There are                   5- Hypokalaemia
+increased LDL concentrations due to reduced
+numbers         of       LDL      receptors.                            Answer & Comments
+Hypertriglyceridaemia does not usually occur
+and HDL concentrations are usually                        Answer: 5- Hypokalaemia
+decreased. Tendon xanthomas occur, not                    Hypomagnesaemia,    hypokalaemia, and
+plantar xanthomas.                                        hypercalcaemia are common metabolic
+                                                          disturbances which may w orsen digoxin
+          [ Q: 1390 ] MRCPass - Cardiology                toxicity.
+        A 48 year old male is referred with               Bradycardia, prolonged PR interval, shortened
+impotence. He has a history of angina,                    QT interval and various forms of heart block
+hypertension and type 2 diabetes.                         can occur in digoxin toxicity.
+Which one of the following drugs that he takes
+would present a contraindication towards him                         [ Q: 1392 ] MRCPass - Cardiology
+receiving Sildenafil?
+                                                                   A 70 year old man has a history of
+1- Aspirin                                                syncope. He is found to have runs of
+2- Bendrofluazide                                         nonsustained ventricular tachycardia on ECGs
+                                                          done in casualty. He has a past medical history
+3- Isosorbide Mononitrate
+                                                          of hypertension. Investigations show a serum
+4- Lisinopril                                             magnesium of 0.6 mmol/l (0.75-1).
+5- Metformin                                              Which one of the following is the most likely
+                                                          cause of hypomagnesaemia?
+                Answer & Comments                         1- Calcium channel blockers
+Answer: 3- Isosorbide Mononitrate                         2- Diuretic therapy
+There is a significant risk of hypotension when           3- Hyperphosphataemia
+sildenafil is used with nitrates. Hence it is             4- Diarrhoea and vomiting
+contraindicated in patients with a history of
+                                                          5- Hypercalcaemia
+angina or ischaemic heart disease.
+
+                                                                        Answer & Comments
+          [ Q: 1391 ] MRCPass - Cardiology
+                                                          Answer: 2- Diuretic therapy
+           A 65 year old woman who is on
+digoxin has symptoms of nausea and                        Magnesium       is    present     in    greatest
+dizziness. On examination, her heart rate is 35           concentration within the cell and is the second
+bpm and an ECG shows prolonged PR interval                most abundant intracellular cation after
+with first degree heart block.                            potassium. Most renal reabsorption of
+Digoxin toxicity is more likely with which of the         magnesium occurs in the proximal tubule and
+following conditions?                                     the thick ascending limb of the loop of Henle.
+
+1- Hypocalcaemia                                          Significant losses of magnesium that result in
+                                                          hypomagnesemia may result from chronic
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref    MRCPass     OE   OE 2012   PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP         564
+El-zohry MRCP Questions Bank (Part 1) – 2013                                            (For my personal use)
+
+
+diarrhea, laxative abuse, inflammatory bow el                               Answer & Comments
+disease, or neoplasm, diuretics (thiazide, loop
+                                                            Answer: 3- Atrial septal defect
+diuretics).
+                                                            The second heart sound typically occurs with
+          [ Q: 1393 ] MRCPass - Cardiology                  A2 (aortic) and P2 (pulmonary).
+
+          A 30 year old lady was diagnosed                  Wide splitting can occur with delayed
+with long QT syndrome on routine                            pulmonary closure (P2) as in right bundle
+investigation for her insurance scheme.                     branch block (RBBB), pulmonary stenosis and
+                                                            ventricular septal defect (VSD). However,
+Which one of the following drugs should be
+                                                            FIXED wide splitting only occurs in ASD.
+started?
+1- Atenolol
+                                                                         [ Q: 1395 ] MRCPass - Cardiology
+2- Digoxin
+                                                                      A 65 year old man with a history of
+3- Amiodarone                                               previous myocardial infarction presents with
+4- Verapamil                                                palpitations. The ECG shows a broad complex
+                                                            tachycardia at a rate of 150 beats/min and a
+5- Lignocaine
+                                                            blood pressure of 90/55 mmHg.
+
+              Answer & Comments                             The first line treatment should be:
+                                                            1- Sotalol
+Answer: 1- Atenolol
+                                                            2- Flecainide
+In the management of a case of congenital
+LQT syndrome, beta-blockade is usually                      3- Verapamil
+effective    in    preventing    ventricular                4- Amiodarone
+tachyarrhythmias in the        patient. If                  5- Lignocaine
+symptomatic or if there are ventricular
+arrhythmias documented, an intracardiac
+                                                                            Answer & Comments
+cardioverter    defibrillator should     be
+considered.                                                 Answer: 4- Amiodarone
+
+                                                            The likely diagnosis is ventricular tachycardia.
+          [ Q: 1394 ] MRCPass - Cardiology                  There are early signs of haemodynamic
+          A 23-year-old male presented with a               instability (blood pressure is low). In this case,
+2-year history of breathlessness on exertion.               amiodarone is the best agent as first line.
+                                                            Lignocaine and flecainide can also be used but
+On examination, there was a systolic murmur
+                                                            are not considered first line when patients are
+in the pulmonary area and wide fixed splitting
+                                                            unstable.
+of the second heart sound.
+In which of these conditions is fixed and wide
+                                                                         [ Q: 1396 ] MRCPass - Cardiology
+splitting of the second heart sound seen?
+                                                                      A 50 year old taxi driver is followed
+1- Fallot's tetralogy
+                                                            up 8 weeks after an anterior myocardial
+2- Ventricular septal defect                                infarction. He underwent rescue angioplasty
+3- Atrial septal defect                                     with stenting to the LAD vessel following
+                                                            failed thrombolysis. Since then he has had no
+4- Pulmonary stenosis
+                                                            further symptoms of angina.
+5- Aortic regurgitation
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref    MRCPass    OE      OE 2012   PasTest 2009   PassMedicine 2009     PasTest Exam    ReviseMRCP         565
+El-zohry MRCP Questions Bank (Part 1) – 2013                                         (For my personal use)
+
+
+Which should be the next investigation?                               [ Q: 1398 ] MRCPass - Cardiology
+1- Bruce protocol exercise test                                     A 50 year old lady is currently
+2- Modified Bruce protocol exercise test                            asymptomatic but undergoes a
+                                                           medical examination. Her ECG shows left
+3- Repeat coronary angiography to check stent
+                                                           bundle branch block.
+   patency
+                                                           During clinical examination, which one of
+4- Dobutamine stress echocardiography
+                                                           these signs is likely to be found?
+5- Cardiac thallium scan
+                                                           1- Tricuspid regurgitation
+                                                           2- Systolic murmur in the mitral area
+              Answer & Comments
+                                                           3- Third heart sound
+Answer: 1- Bruce protocol exercise test
+                                                           4- Reversed splitting of the second heart
+For public vehicle drivers and heavy goods                    sound
+vehicles drivers which are classed under
+                                                           5- Diastolic murmur in the pulmonary area
+Group 2 entitlement by the DVLA, driving is
+disqualified for 6 weeks for MI, CABG and
+angioplasty.                                                              Answer & Comments
+
+Following this, they have to undergo a Bruce               Answer: 4- Reversed splitting of the second
+protocol exercise test to stage III without                heart sound
+significant ST changes or anginal symptoms.                The second heart sound comprises of aortic
+                                                           (A2) and pulmonary (P2) component. In LBBB,
+           [ Q: 1397 ] MRCPass - Cardiology                the aortic closure is delayed because the left
+                                                           ventricle contracts later. This then causes
+          A 45 year old man has worsening
+                                                           reversed splitting (A2P2 ? P2A2) of the second
+breathlessness. On examination, he has a
+                                                           heart sound.
+systolic blood pressure of 115 mmHg which
+drops to 90mmHg during inspiration.
+                                                                      [ Q: 1399 ] MRCPass - Cardiology
+Which of the following conditions is most likely
+to be present?                                                       A 50 year man presents with
+1- Congestive cardiac failure                              lightheadness. He has frequent nonsustained
+                                                           ventricular tachycardia on the ECG and cardiac
+2- Cardiac tamponade                                       monitor. His bloods show a Hb 13.0 g/dl, WCC
+3- Atrial fibrillation                                     7 x 109/L, platelets 230 x 109/L, urea 11mol/l,
+                                                           creatinine 80μmol/l, sodium 134 mmol/l,
+4- Ventricular tachycardia
+                                                           potassium 3.2 mmol/l, serum magnesium of
+5- ICD implantation                                        0.6 mmol/l (0.75).
+                                                           Which one of the following is likely to be
+              Answer & Comments                            responsible for his arrhythmias?
+Answer: 2- Cardiac tamponade                               1- Poor diet
+The clinical feature is pulsus paradoxus. This is          2- Alcoholism
+defined as a drop in blood pressure by more                3- Frusemide
+than 20mmHg during inspiration. It is a
+definite sign of cardiac tamponade, but may                4- Diarrhoea
+occasionally occur with acute constrictive                 5- Hyperphosphataemia
+pericarditis and COPD.
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref    MRCPass     OE    OE 2012   PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP         566
+El-zohry MRCP Questions Bank (Part 1) – 2013                                          (For my personal use)
+
+
+               Answer & Comments                         valve replacement 8 months ago is admitted
+                                                         with fevers, positive blood cultures and
+Answer: 3- Frusemide
+                                                         suspected prosthetic valve endocarditis.
+The likely cause of the arrhythmias is                   Which one of the following features suggests
+hypomagnesaemia and hypokalaemia, which                  worsening of the condition?
+is most commonly associated with diuretic
+use.                                                     1- Paresthesiae
+                                                         2- Vitiligo
+         [ Q: 1400 ] MRCPass - Cardiology                3- Prosthetic valve click
+          A 35 year old man presents with                4- Systolic flow murmur
+chest pain to casualty following attendance at           5- Prolonged PR interval on the ECG
+a party. His friend reports that he has using
+large doses of crack cocaine. His ECG shows ST
+                                                                         Answer & Comments
+elevation of 4 mm in the anterior leads, and
+he is managed as having acute myocardial                 Answer: 5- Prolonged PR interval on the ECG
+infarction. There is no previous cardiac
+                                                         Infections of the prosthetic valve beyond 6
+history.
+                                                         months after surgery are most often due to
+Which of the following should be avoided?                Streptococcus viridans. Early infections are
+1- GTN                                                   usually due to Staphylococcus epidermidis
+2- Aspirin                                               (coagulase negative).
+3- Diltiazem                                             One of the major dangers with aortic valve
+4- Diamorphine                                           endocarditis is an aortic root abscess. This can
+                                                         lead to prolonging of the PR interval by
+5- Atenolol
+                                                         erosion into the adjacent AV node, hence daily
+                                                         ECGs are useful for monitoring.
+               Answer & Comments
+Answer: 5- Atenolol                                                  [ Q: 1402 ] MRCPass - Cardiology
+The main effect of cocaine is inhibition of                        A 60 year old man has had an
+noradrenaline and dopamine re-uptake in the              anterior infarct. He hates to take medications
+synaptic terminals. It is a potent                       and agrees to have only one drug a day.
+sympathomimetic agent, and causes a rise in              Which of the following drug classes has been
+heart rate and blood pressure. It also causes
+                                                         shown to have the maximal benefit in the peri-
+significant coronary artery spasm, and can               infarct period?
+precipitate myocardial infarction which is
+potentiated by the increase in myocardial                1- Alpha blockers
+oxygen demand. Beta blockers such as                     2- Nitrates
+atenolol can precipitate worsening of the
+                                                         3- Calcium Channel blockers
+coronary vasospasm and should be avoided.
+Treatment is with nitrates or calcium channel            4- Beta blockers
+blockers (which are vasodilators).                       5- Statin
+
+         [ Q: 1401 ] MRCPass - Cardiology                                Answer & Comments
+         A 50 year old man who had a aortic              Answer: 4- Beta blockers
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass     OE   OE 2012   PasTest 2009   PassMedicine 2009      PasTest Exam    ReviseMRCP       567
+El-zohry MRCP Questions Bank (Part 1) – 2013                                          (For my personal use)
+
+
+Beta blockade has been shown to be                         What is the likely diagnosis?
+beneficial when started as soon as possible.               1- Constrictive pericarditis
+This was demonstrated in the ISIS-1 trial
+where atenolol reduced mortality compared                  2- Cardiomyopathy
+to the control group at 1 year.                            3- Congestive cardiac failure
+                                                           4- Restrictive cardiomyopathy
+          [ Q: 1403 ] MRCPass - Cardiology
+                                                           5- Myocarditis
+         A 20 year old man attends A+E
+because of palpitations. Before they could do                            Answer & Comments
+an ECG his palpitations self terminated. The
+ECG which was done showed sinus rhythm                     Answer: 4- Restrictive cardiomyopathy
+with a PR interval of 70 ms.                               The clinical radiological and ECG features
+What is the mechanism of the patient's                     suggest the patient has a restrictive
+tachycardia?                                               cardiomyopathy.          The      characteristic
+                                                           auscultatory feature of this condition is a
+1- Atrial flutter
+                                                           fourth heart sound reflecting increased atrial
+2- Atrioventricular reentry tachycardia                    contraction in an effort to overcome the
+3- Atrioventricular nodal reentry tachycardia              reduced compliance of the ventricle. A
+                                                           pericardial knock would be a feature of
+4- Ventricular tachycardia
+                                                           constrictive pericarditis, which has been ruled
+5- Atrial tachycardia                                      out by the absence of Kussmaul's sign
+                                                           (inspiratory increase in JVP) and absence of
+              Answer & Comments                            pericardial calcification.
+
+Answer:     2-       Atrioventricular      reentry
+tachycardia                                                           [ Q: 1405 ] MRCPass - Cardiology
+
+The PR interval is short (<3 small squares or                       A 42 year old man presents with a
+<120 ms) suggesting wolff parkinson white                  regular narrow complex tachycardia of 160
+syndrome. There may be an accessory                        bpm. Adenosine is considered by the duty
+pathway which predisposes to AVRT rather                   medical registrar.
+than AVNRT.                                                Which of the following is a contraindication to
+                                                           using iv adenosine?
+          [ Q: 1404 ] MRCPass - Cardiology                 1- Wolff parkinson white syndrome
+          A 22 year old engineering student                2- Ventricular tachycardia
+presents with a history of breathlessness on               3- Asthma
+exertion and orthopnoea, fatigue and
+                                                           4- Ischaemic heart disease
+anorexia.
+On examination he has peripheral oedema, a                 5- Gastric ulcer
+low volume pulse, elevated JVP with a rapid y
+descent, no inspiratory increase in JVP, a quiet                         Answer & Comments
+praecordium and characteristic auscultatory                Answer: 3- Asthma
+features of his condition. He also has
+hepatomegaly and ascites.                                  Adenosine       can   produce      profound
+                                                           bronchospasm especially in asthmatics, and it
+ECG shows a widened QRS complex with
+                                                           is contraindicated.
+diffuse non-specific repolarisation changes.
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref    MRCPass      OE   OE 2012   PasTest 2009   PassMedicine 2009    PasTest Exam    ReviseMRCP        568
+El-zohry MRCP Questions Bank (Part 1) – 2013                                            (For my personal use)
+
+
+             [ Q: 1406 ] MRCPass - Cardiology               Echocardiography shows asymmetric left
+                                                            ventricular hypertrophy and systolic anterior
+         A 40 year old man is being assessed
+                                                            motion of the mitral valve.
+for endocarditis according to Duke's criteria.
+                                                            The patient's symptoms may be treated with:
+Which of the following is a major criteria for
+diagnosing infective endocarditis?                          1- Ramipril
+1- Roth's spots                                             2- Frusemide
+2- Vegetation seen on Echocardiogram                        3- Aspririn
+3- Splinter haemorrhages                                    4- Atenolol
+4- Fever                                                    5- Digoxin
+5- Glomerulonephritis
+                                                                           Answer & Comments
+
+                Answer & Comments                           Answer: 4- Atenolol
+Answer:     2-        Vegetation      seen        on        The diagnosis is hypertrophic obstructive
+Echocardiogram                                              cardiomyopathy as suggested by the signs of
+                                                            jerky pulse, ejection systolic murmur and
+A definite diagnosis of endocarditis (Duke's
+                                                            echodardiographic findings. In these patients,
+criteria) is achieved when 2 major criteria are
+                                                            symptoms such as breathlessness is best
+present, or 1 major and 3 minor criterias.
+                                                            treated with β-blockers and verapamil either
+Major criteria:                                             alone or in combination. Disopyramide is also
+                                                            used second line.
+blood culture positive for typical organisms
+
+persistent bacteremia                                                  [ Q: 1408 ] MRCPass - Cardiology
+positive ECHO for vegetations                                         A 50 year old man has a history of
+                                                            myocardial infarction 6 months ago. He has
+abscess or valve dehiscence
+                                                            had 2 episodes of collapses and a 24 hour tape
+Minor criteria:                                             shows episodes of non sustained VT. Coronary
+                                                            angiography shows a 99% LAD artery stenosis
+valvular heart disease or IV drug user                      and angioplasty was unsuccessful due to the
+fever greater than 38°C                                     tortuosity of the vessel. Echocardiography
+                                                            shows a dilated LV at 5.9cm with an ejection
+vasculitis                                                  fraction of 30%.
+skin lesions                                                Which is the most appropriate therapy?
+suggestive ECHO (but not definite)                          1- Amiodarone
+
+positive blood culture                                      2- Atenolol
+                                                            3- Permanent pacemaker
+             [ Q: 1407 ] MRCPass - Cardiology               4- Implantable cardiac defibrillator
+          A 40 year old man presents with a                 5- Stem cell therapy
+history of dyspnoea. On examination he has a
+jerky carotid pulse, an ejection systolic                                  Answer & Comments
+murmur is audible at the base of the heart and
+a pan systolic murmur at the apex.                          Answer: 4- Implantable cardiac defibrillator
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref    MRCPass      OE   OE 2012   PasTest 2009    PassMedicine 2009     PasTest Exam    ReviseMRCP       569
+El-zohry MRCP Questions Bank (Part 1) – 2013                                      (For my personal use)
+
+
+This patient satisfies two NICE guidelines for          The attending doctor decides to start digoxin.
+ICD insertion. The first is an ejection fraction        Which one of these factors is most important
+of <30% with syncopal VT. The second is                 in taking into account the appropriate loading
+syncopal VT following myocardial infarction.            dose of the drug?
+The MADIT II trial showed that in patients with         1- Volume of distribution
+a previous MI and reduced left ventricular
+                                                        2- Absorption
+ejection fraction (<30%), the prophylactic use
+of an ICD, in addition to medications,                  3- First pass metabolism
+significantly reduced the risk of death.                4- Creatinine clearance
+                                                        5- Patient weight
+         [ Q: 1409 ] MRCPass - Cardiology
+          A 50 year old patient has tearing                           Answer & Comments
+interscapular chest pain. His ECG shows no ST
+                                                        Answer: 4- Creatinine clearance
+changes, but a CT scan with contrast showed
+aortic dissection. His blood pressure is 140/70         Digoxin is renally excreted. The plasma level of
+mmHg.                                                   the drug and its half life is dependent on the
+Which is the most important management?                 volume of distribution and renal clearance. In
+                                                        this example, the more important factor is
+1- Intravenous labetalol
+                                                        renal clearance. A lower loading dose should
+2- Ramipril                                             be chosen in patients with renal impairment
+3- Refer for urgent cardiothoracic surgery              and 6 hour post dose digoxin levels should be
+                                                        measured.
+4- Echocardiography
+5- Coronary angiogram                                              [ Q: 1411 ] MRCPass - Cardiology
+                                                                  A 55 year old lady has dental phobia
+              Answer & Comments
+                                                        but has finally gone to the dentist following
+Answer: 1- Intravenous labetalol                        severe toothaches and is told she has dental
+                                                        abscesses. She is brought into A+E with high
+Immediate management of aortic dissection is
+                                                        fevers by a relative. She is found to have a
+aggressive blood pressure control.
+                                                        diastolic murmur in the aortic area.
+Intravenous labetalol or sodium nitroprusside
+                                                        Which one of these is a sign of endocarditis?
+can be used. Once this is done, the patient can
+be    further   assessed     with     coronary          1- Roslyn's Spot
+angiography or be referred for urgent surgery.          2- Hepatomegaly
+
+         [ Q: 1410 ] MRCPass - Cardiology               3- Loss of peripheral pulses
+
+          A 40 year old man with previous               4- Pulmonary fibrosis
+history of ischaemic heart disease and Type I           5- Blood on urine dipstick
+diabetes presents with heart rate of 150. His
+ECG shows atrial fibrillation.
+                                                                      Answer & Comments
+His blood tests show Hb 15 g/dl, WCC 10 x
+109/L, Platelets 280 x 109/L, urea 13 μmol/l,           Answer: 5- Blood on urine dipstick
+creatinine 160 μmol/l, sodium 138 mmol/l,               Blood on the urine dipstick indicates renal
+potassium 3.8 mmol/l.                                   vasculitis due to microemboli from
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass    OE   OE 2012   PasTest 2009   PassMedicine 2009   PasTest Exam    ReviseMRCP         570
+El-zohry MRCP Questions Bank (Part 1) – 2013                                      (For my personal use)
+
+
+vegetations in endocarditis. Osler's nodes are
+small reddish tender areas on the pulp of
+fingers or toes. Janew ay lesions are reddish
+spots on fingers or toes, but are painless.
+Splenomegaly occurs. Roth's spots are
+vasculitic lesions ont he retina. Bouchard's
+nodes occur in osteoarthritis.
+
+
+
+
+Dr. Khalid Yusuf El-Zohry – Sohag Teaching Hospital (01118391123)
+Ref   MRCPass   OE   OE 2012   PasTest 2009    PassMedicine 2009   PasTest Exam    ReviseMRCP       571
+

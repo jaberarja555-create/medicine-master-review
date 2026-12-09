@@ -1,0 +1,1628 @@
+# Short definitions shown when a student hovers (computer) or taps (phone) a word in the book.
+# term | definition   (alternative spellings / forms separated by " / "; plurals are matched automatically)
+abscess | A walled-off collection of pus
+acalculous | Without stones (e.g. acalculous cholecystitis)
+achalasia | Failure of the lower oesophageal sphincter to relax, with loss of oesophageal peristalsis
+achlorhydria | No acid in the stomach
+acropachy | Clubbing and swelling of fingers and toes in Graves' disease
+adenitis | Inflammation of a lymph node or gland
+adenocarcinoma | Cancer arising from gland-forming epithelium
+adenoma / adenomas | Benign tumour of glandular tissue
+adenosis | Increase in the number of glandular lobules (breast)
+adhesions | Bands of fibrous scar joining tissues or bowel loops, often after surgery
+adjuvant | Treatment given after the main operation to lower recurrence
+aflatoxin | Liver toxin from Aspergillus mould on stored grain and peanuts; causes HCC
+agranulocytosis | Severe fall in neutrophils (drug side effect, e.g. carbimazole)
+amelanotic | Without pigment (a melanoma that is not dark)
+amoebic | Caused by Entamoeba histolytica
+ampulla | Ampulla of Vater: where the bile duct and pancreatic duct open into the duodenum
+anaemia | Low haemoglobin
+anaphylaxis / anaphylactic | Severe, life-threatening allergic reaction
+anaplastic | Very poorly differentiated cancer cells (worst prognosis)
+anastomosis / anastomoses | A surgical join between two hollow structures (bowel, vessels, ducts)
+anechoic | Black on ultrasound: fluid that reflects no echoes (simple cyst)
+aneurysm | Abnormal permanent dilatation of an artery
+angiodysplasia | Small fragile dilated vessels in the bowel wall; bleed in the elderly
+anorexia | Loss of appetite
+antibioma | Hard sterile mass left when an abscess is treated with antibiotics without drainage
+antrum | The lower part of the stomach, before the pylorus
+apnoea | Stopping breathing
+appendicectomy | Removal of the appendix
+appendicular mass | Inflamed appendix wrapped in omentum and bowel, felt as a mass
+ascites | Free fluid in the peritoneal cavity
+aspiration | The word has two unrelated meanings; the sentence tells which: (1) pulmonary aspiration = inhaling stomach contents into the lungs (an anaesthetic risk); (2) needle aspiration = drawing out fluid or cells with a needle
+pulmonary aspiration / aspiration of gastric contents / aspiration pneumonia | Inhaling stomach contents into the lungs, causing pneumonitis or pneumonia; prevented by fasting before anaesthesia
+needle aspiration | Drawing out fluid, pus or cells through a needle (e.g. to drain a breast abscess or for cytology)
+atelectasis | Collapse of part of the lung
+atresia | Congenital absence or closure of a normal opening or tube
+atrophy / atrophic | Wasting and shrinking of a tissue
+atypia | Abnormal-looking cells, not yet cancer
+autoclave | Steam sterilisation under pressure
+autosomal dominant | Inherited from one affected parent; 50% chance for each child
+avulsed / avulsion | Torn away from its attachment
+barium | Contrast that shows the gut on X-ray (swallow, meal, enema)
+benign | Not cancer; does not invade or spread
+bilious | Containing bile (green vomit)
+bosselated | Knobby, with rounded bumps on the surface
+bougie | A smooth tube used to dilate a narrowing
+branchial | Arising from the embryonic branchial (pharyngeal) arches
+brawny | Hard, thick and swollen (oedema or cellulitis)
+cachexia | Severe weight and muscle loss from chronic illness or cancer
+caecum / caecal | First part of the large bowel, in the right iliac fossa
+calcification / calcified | Calcium deposits in a tissue, seen on X-ray or mammogram
+carbuncle | Group of linked boils draining through several openings
+carcinoid | Neuroendocrine tumour, often in the appendix or small bowel; secretes serotonin
+carcinoma | Cancer arising from epithelium
+caseating / caseous | Cheese-like necrosis, typical of tuberculosis
+cellulitis | Spreading infection of skin and subcutaneous tissue
+cholangiocarcinoma | Cancer of the bile ducts
+cholangiogram | X-ray picture of the bile ducts with contrast
+cholangitis | Infection of the obstructed bile ducts
+cholecystectomy | Removal of the gallbladder
+cholecystitis | Inflammation of the gallbladder
+choledochal cyst | Congenital dilatation of the bile duct
+choledochojejunostomy | Joining the bile duct to the jejunum
+cholestasis | Reduced or blocked flow of bile
+chemosis | Swelling of the conjunctiva
+chemoradiotherapy | Chemotherapy given together with radiotherapy
+cirrhosis | Scarring of the whole liver with regenerating nodules
+coagulopathy | Failure of blood to clot normally
+colectomy | Removal of all or part of the colon
+colicky | Pain that comes in waves (from a hollow tube contracting)
+colitis | Inflammation of the colon
+colloid | IV fluid with large molecules that stay in the vessels (albumin, gelatin)
+colonoscopy | Camera examination of the whole colon
+colostomy | The colon brought out onto the skin as a stoma
+compartment syndrome | Raised pressure inside a closed space that cuts off blood flow to its tissues
+concussion | Brief loss of brain function after a head injury, with a normal CT
+congenital | Present from birth
+contracture | Shortening of scar or muscle that limits movement
+contralateral | On the opposite side
+contusion | Bruise of a tissue or organ
+crepitus | Crackling felt under the skin (gas) or grating between bone ends
+cricothyroidotomy | Emergency opening through the cricothyroid membrane to secure the airway
+crystalloid / crystalloids | IV fluid of water with small dissolved molecules (salts, glucose) that pass freely out of the vessels: normal saline, Ringer's lactate, dextrose
+curative | Treatment aimed at cure
+curettage | Scraping out tissue with a curette
+cystgastrostomy | Draining a pancreatic pseudocyst into the stomach
+cytology | Study of single cells (from FNA, fluid or brushings)
+debridement / debride | Cutting away dead or infected tissue
+decompression | Relieving pressure (e.g. a drip-and-suck tube for a distended bowel)
+deceleration | Sudden slowing (RTA): tears fixed organs and vessels
+dehiscence | Wound or anastomosis coming apart
+dermoid | Cyst lined by skin, at lines of embryonic fusion
+diathermy | Electric current used to cut tissue and stop bleeding
+differentiated | How much a cancer still looks like its tissue of origin (well = less aggressive)
+diplopia | Double vision
+distal | Farther from the centre or origin
+diverticulitis | Inflammation of a colonic diverticulum
+diverticulosis | Presence of diverticula without inflammation
+diverticulum / diverticula | An out-pouching of the wall of a hollow organ
+dumping | Fast emptying of food into the small bowel after gastric surgery: faintness, sweating, diarrhoea
+dysentery | Bloody diarrhoea with mucus
+dyskinesia | Abnormal movement (e.g. of the gallbladder)
+dyspepsia | Upper abdominal pain or discomfort after meals
+dysphagia | Difficulty swallowing
+dysplasia / dysplastic | Abnormal cells and growth before cancer
+dyspnoea | Shortness of breath
+ectasia | Dilatation of a duct (duct ectasia of the breast)
+ectopic | In the wrong place (ectopic pregnancy outside the uterus)
+effusion | Fluid collecting in a body space (e.g. pleural effusion)
+embolisation / embolise | Blocking a vessel on purpose through a catheter to stop bleeding
+embolus | A clot or other material carried in the blood that blocks a vessel
+empyema | Pus inside a body cavity or hollow organ (pleura, gallbladder)
+encephalopathy | Brain dysfunction (confusion) from a systemic cause, e.g. liver failure
+endemic | Constantly present in a population or region
+endoscopy / endoscopic | Looking inside the body with a flexible camera
+enteral | Feeding into the gut (mouth, NG or feeding tube)
+enterocutaneous fistula | Abnormal track from the bowel to the skin
+enucleation / enucleate | Shelling out a lump whole, without a margin
+epidermoid | Cyst lined by epidermis (sebaceous cyst)
+epigastric / epigastrium | Upper middle abdomen, below the breastbone
+epithelium / epithelial | The cell layer lining surfaces and glands
+eradication | Complete killing of an organism (e.g. H. pylori)
+erysipelas | Superficial skin infection with a raised sharp edge (Streptococcus)
+erythema | Redness of the skin
+eschar | Hard dead skin of a full-thickness burn
+escharotomy | Cutting through a tight burn eschar to free breathing or blood flow
+euthyroid | Normal thyroid function
+everted | Turned outwards (an everted edge of a cancer ulcer)
+excision / excise | Cutting out completely
+exophthalmos | Forward bulging of the eyes
+extradural | Between the skull and the dura (extradural haematoma)
+exocrine | Secreting into a duct (pancreatic enzymes)
+faecolith | A hard stone of faeces (can block the appendix)
+fasciitis | Inflammation of fascia (necrotising fasciitis = spreading flesh-eating infection)
+fasciotomy | Cutting open the fascia to release raised compartment pressure
+fibroadenoma | Benign smooth mobile breast lump of young women
+fibrosis / fibrosed | Replacement of tissue by scar
+fissure | A split or tear in the skin lining (anal fissure)
+fistula / fistulae | Abnormal connection between two epithelial surfaces
+fistulogram | X-ray of a fistula track with contrast
+fistulotomy | Laying open a fistula track
+flatus | Gas passed from the bowel
+fluctuant / fluctuation | Feels like it contains fluid
+fundoplication | Wrapping the gastric fundus around the lower oesophagus to stop reflux
+fundus | The top part of an organ (gastric fundus, gallbladder fundus)
+fungating | A cancer growing out through the skin like a fungus
+galactocele | Milk-filled breast cyst during or after breastfeeding
+galactorrhoea | Milky nipple discharge when not breastfeeding
+gangrene / gangrenous | Death of tissue from loss of blood supply
+gastrectomy | Removal of all or part of the stomach
+gastrinoma | Gastrin-secreting tumour causing many peptic ulcers (Zollinger–Ellison)
+gastritis | Inflammation of the stomach lining
+gastrojejunostomy | Joining the stomach to the jejunum (bypass)
+gastrostomy | Opening into the stomach through the abdominal wall (feeding)
+goitre | Enlargement of the thyroid gland
+granulation tissue | New pink tissue with small vessels that fills a healing wound
+granuloma | Small collection of macrophages from chronic inflammation (TB, foreign body)
+gridiron incision | Muscle-splitting incision at McBurney's point for appendicectomy
+guarding | Abdominal muscles tightening when pressed (peritoneal irritation)
+gynaecomastia | Breast enlargement in a male
+haematemesis | Vomiting blood
+haematocrit | Fraction of the blood volume made of red cells
+haematoma | A collection of clotted blood in a tissue
+haemobilia | Bleeding into the bile ducts
+haemolysis / haemolytic | Destruction of red blood cells
+haemorrhoids | Enlarged anal vascular cushions that bleed or prolapse
+haemorrhoidectomy | Surgical removal of haemorrhoids
+haemostasis | Stopping bleeding
+haemothorax | Blood in the pleural cavity
+haustra | Sacculations of the colon wall, seen on X-ray
+hemicolectomy | Removal of the right or left half of the colon
+hepatomegaly | Enlarged liver
+hepaticojejunostomy | Joining the hepatic bile duct to the jejunum
+hepatorenal syndrome | Kidney failure caused by advanced liver disease
+hernia | Protrusion of an organ or tissue through a defect in the wall that contains it
+herniotomy | Removing the hernia sac only (children)
+hiatus hernia | Part of the stomach slides up through the diaphragm into the chest
+hidradenitis | Chronic infection of sweat glands in the axilla and groin
+hydatid | Cyst of the dog tapeworm Echinococcus (liver, lung)
+hydrocele | Fluid around the testis
+hygroma | Cystic lymphatic malformation (cystic hygroma) of the neck
+hyperplasia / hyperplastic | Increase in the number of cells
+hypersplenism | Overactive enlarged spleen destroying blood cells
+hypertrophic scar | Raised scar that stays within the wound edges
+hypovolaemic / hypovolaemia | Low blood volume
+hypoxia | Low oxygen in the tissues
+iatrogenic | Caused by medical treatment
+ileostomy | The ileum brought out onto the skin as a stoma
+ileus | Bowel that stops moving without a mechanical block (paralytic ileus)
+impalpable | Cannot be felt on examination
+incarcerated | A hernia stuck and irreducible
+incisional hernia | Hernia through an old surgical scar
+incontinence | Loss of control of urine or faeces
+indurated / induration | Hardened tissue
+infarcted / infarction | Tissue death from loss of its blood supply
+inguinoscrotal | Extending from the groin into the scrotum
+insulinoma | Insulin-secreting pancreatic tumour causing low blood sugar
+intersphincteric | Between the internal and external anal sphincters
+intussusception | One segment of bowel telescoping into the next
+ipsilateral | On the same side
+irreducible | A hernia that cannot be pushed back
+ischaemia / ischaemic | Too little blood supply to a tissue
+isthmus | Narrow band joining the two thyroid lobes
+jaundice | Yellow skin and eyes from raised bilirubin
+jejunostomy | Opening into the jejunum (feeding tube)
+keloid | Scar that grows beyond the wound edges
+keratoacanthoma | Fast-growing benign skin nodule with a keratin-filled centre; mimics SCC
+keratosis | Thickened scaly skin (actinic keratosis = sun damage, premalignant)
+laparoscopy / laparoscopic | Keyhole surgery of the abdomen with a camera
+laparotomy | Opening the abdomen through a large incision
+laryngoscopy | Looking at the larynx and vocal cords
+lavage | Washing out a body cavity
+lentigo maligna | Slow-growing in-situ melanoma on sun-damaged face
+leucocytosis | Raised white blood cell count
+leucopenia | Low white blood cell count
+lipoma | Benign tumour of fat: soft, lobulated, slips under the finger
+lithotomy | Lying on the back with hips and knees flexed and legs raised
+lobectomy | Removal of one lobe (thyroid, lung)
+lymphangitis | Red streaks of infection spreading along lymph vessels
+lymphadenectomy | Removal of lymph nodes
+lymphoma | Cancer of lymphocytes
+malabsorption | Poor absorption of nutrients from the gut
+malignant / malignancy | Cancer: invades and can spread
+malrotation | Abnormal rotation of the gut in the embryo (risk of midgut volvulus)
+mammography / mammogram | Low-dose X-ray of the breast
+manometry | Measuring pressure inside the gut (oesophageal manometry)
+marsupialisation | Opening a cyst and suturing its edges to the skin so it drains
+mastalgia | Breast pain
+mastectomy | Removal of the breast
+mastitis | Inflammation or infection of the breast
+mediastinum / mediastinal | The central chest space between the lungs
+megacolon | Very dilated colon
+melaena | Black tarry stool from upper GI bleeding
+mesentery / mesenteric | Fold of peritoneum carrying vessels to the bowel
+metaplasia | One mature cell type replaced by another (Barrett's oesophagus)
+metastasis / metastases / metastatic | Spread of cancer to a distant site
+microcalcification | Tiny calcium flecks on a mammogram (may mean DCIS)
+midgut | Embryonic gut from the duodenum to the distal transverse colon
+mucocele | Distended structure full of mucus (appendix, gallbladder)
+mucosa / mucosal | The inner lining of the gut
+multicentric | Cancer in more than one quadrant of the breast
+multifocal | More than one tumour focus in the same area
+mycetoma | Chronic fungal or bacterial infection of the foot with sinuses discharging grains (Sudan)
+myotomy | Cutting the muscle layer (Heller's myotomy for achalasia)
+myxoedema | Severe hypothyroidism with puffy skin
+naevus | Mole: benign collection of pigment cells
+necrosectomy | Removing dead pancreatic tissue
+necrosis / necrotic | Death of tissue
+necrotising | Causing tissue death
+neoadjuvant | Treatment (chemo or radiotherapy) given before the operation to shrink the tumour
+neoplasm | A new abnormal growth (benign or malignant)
+neuroendocrine tumour | Tumour of hormone-making cells (carcinoid, insulinoma)
+neurofibroma | Benign tumour of a nerve sheath
+nodule / nodular | A small rounded lump
+odynophagia | Pain on swallowing
+oedema | Swelling from fluid in the tissues
+oesophagectomy | Removal of the oesophagus
+oesophagitis | Inflammation of the oesophagus
+oliguria | Low urine output
+omentum / omental | Fatty apron of peritoneum hanging from the stomach
+ophthalmoplegia | Weakness of eye movements
+orchitis | Inflammation of the testis
+osteomyelitis | Infection of bone
+palliation / palliative | Treatment to relieve symptoms, not to cure
+pancreatectomy | Removal of all or part of the pancreas
+pancreaticoduodenectomy | Whipple's operation: removal of the pancreatic head and duodenum
+pancreatitis | Inflammation of the pancreas
+pancytopenia | Low red cells, white cells and platelets together
+papillary | Finger-like growth pattern (papillary thyroid cancer)
+papilloma | Benign finger-like growth (intraduct papilloma: bloody nipple discharge)
+paracentesis | Draining ascites with a needle
+paralytic ileus | Bowel paralysis with no mechanical obstruction
+parenteral | Given by vein, not through the gut
+peau d'orange | Breast skin dimpled like orange peel (lymph block by cancer)
+pedunculated | On a stalk
+percutaneous | Through the skin with a needle or tube
+perforation / perforated | A hole through the wall of a hollow organ
+pericardiocentesis | Needle drainage of fluid or blood around the heart
+perianal | Around the anus
+perineum | Area between the anus and the genitals
+peristalsis | Wave-like contractions that push gut content forward
+peritoneum / peritoneal | The membrane lining the abdominal cavity and its organs
+peritonism | Signs of peritoneal irritation (tenderness, guarding, rebound)
+peritonitis | Inflammation of the peritoneum
+phaeochromocytoma | Adrenaline-secreting tumour of the adrenal medulla
+phyllodes tumour | Fast-growing leaf-like breast tumour (can be malignant)
+pilonidal sinus | Hair-filled sinus in the natal cleft
+pleomorphic adenoma | Commonest benign parotid tumour (mixed tumour)
+pneumobilia | Air in the bile ducts
+pneumoperitoneum | Free gas in the peritoneal cavity (perforation)
+pneumothorax | Air in the pleural cavity
+polyp / polyps / polypoid | Growth projecting from a mucosal surface
+polyposis | Many polyps (familial adenomatous polyposis)
+portosystemic | Between the portal and systemic venous systems
+premalignant | Can turn into cancer
+proctitis | Inflammation of the rectum
+proctocolectomy | Removal of the colon and rectum
+proctoscopy | Looking into the anal canal with a short scope
+prognosis | The likely outcome of a disease
+prolapse | An organ slipping down or out of its normal place
+prophylaxis / prophylactic | Treatment given to prevent a disease
+proptosis | Forward displacement of the eye
+proximal | Nearer the centre or origin
+pruritus | Itching
+pseudoaneurysm | Leak from an artery contained by surrounding tissue (false aneurysm)
+pseudocyst | Fluid collection with a fibrous wall but no epithelial lining (pancreas)
+punctum | Small dark opening on a sebaceous (epidermoid) cyst
+pyelonephritis | Infection of the kidney
+pylephlebitis | Infected clot in the portal vein
+pyloroplasty | Widening the pylorus surgically
+pylorus / pyloric | The outlet of the stomach into the duodenum
+pyogenic | Pus-forming
+pyomyositis | Pus inside a skeletal muscle
+radioiodine | Radioactive iodine used to destroy thyroid tissue
+radiotherapy | Treatment with radiation
+rebound tenderness | Pain when the pressing hand is quickly released (peritonitis)
+reducible | A hernia that can be pushed back
+refeeding syndrome | Dangerous fall in phosphate, potassium and magnesium when a starved patient is fed
+reflux | Backward flow (stomach acid into the oesophagus)
+regurgitation | Effortless return of swallowed food into the mouth
+resection / resect / resectable | Surgical removal of part of an organ
+retrocaecal | Behind the caecum
+retroperitoneum / retroperitoneal | Space behind the peritoneum (kidneys, pancreas, aorta)
+retrosternal | Behind the breastbone
+rigidity | Board-like abdomen from generalised peritonitis
+rigors | Shaking chills with high fever (bacteraemia)
+sarcoma | Cancer of connective tissue (bone, muscle, fat)
+schistosomiasis / schistosomal | Infection with Schistosoma blood flukes (liver fibrosis, portal hypertension)
+sclerosing | Causing scarring
+sclerotherapy | Injecting a substance that scars and closes vessels (varices, haemorrhoids)
+sebaceous cyst | Epidermoid cyst of the skin with a punctum
+sentinel node | The first lymph node that drains a tumour
+seroma | Collection of serous fluid under a wound
+serosa | The outer peritoneal layer of the gut
+sessile | Flat, without a stalk
+sigmoidoscopy | Camera examination of the rectum and sigmoid colon
+sinus | A blind track from an epithelial surface into the tissues
+slough / sloughy | Yellow dead tissue in a wound
+sphincterotomy | Cutting a sphincter (anal sphincter, or the ampulla at ERCP)
+splenectomy | Removal of the spleen
+splenomegaly | Enlarged spleen
+spherocytosis | Inherited disorder with round fragile red cells destroyed in the spleen
+squamous | Flat surface cells (squamous cell carcinoma)
+steatorrhoea | Pale, greasy, foul stools that float (fat malabsorption)
+stenosis | Narrowing
+stoma | A surgical opening of the bowel onto the skin
+strangulation / strangulated | Blood supply of a hernia or bowel cut off
+stricture | Abnormal narrowing of a tube
+stricturoplasty | Widening a bowel stricture without removing bowel (Crohn's)
+subdural | Between the dura and the brain (subdural haematoma)
+subphrenic | Below the diaphragm
+succussion splash | Splash heard on shaking the abdomen (gastric outlet obstruction)
+supraclavicular | Above the clavicle
+surveillance | Regular follow-up tests to detect disease or recurrence early
+tachycardia | Fast heart rate (> 100/min)
+tamponade | Compression of the heart by blood or fluid in the pericardium
+tenesmus | Constant feeling of needing to open the bowels
+tetany | Muscle spasms from low calcium
+thoracotomy | Opening the chest
+thrombophlebitis | Inflammation of a vein with clot
+thrombosis / thrombosed | Clot forming inside a vessel
+thyroglossal cyst | Midline neck cyst that moves up when the tongue is protruded
+thyroidectomy | Removal of the thyroid gland
+thyroiditis | Inflammation of the thyroid
+thyrotoxicosis | Excess thyroid hormone in the blood
+torsion | Twisting of an organ on its blood supply (testis, ovary)
+tracheomalacia | Soft, collapsing trachea
+tracheostomy | Opening into the trachea through the neck
+transillumination / transilluminates | Shines through when a light is held behind it (fluid)
+trismus | Difficulty opening the mouth (jaw muscle spasm; tetanus)
+ulcer / ulcerated / ulceration | Break in the skin or mucosa
+umbilicus / umbilical | The navel
+uraemia | Raised urea in the blood (kidney failure)
+vagotomy | Cutting the vagus nerves to reduce stomach acid
+varices / variceal | Dilated veins (in the oesophagus in portal hypertension)
+viscus | A hollow internal organ
+volvulus | Twisting of a loop of bowel on its mesentery
+Alvarado score | Clinical score (symptoms, signs, WBC) for the likelihood of appendicitis
+Barrett's oesophagus | Columnar (intestinal) metaplasia of the lower oesophagus from reflux; premalignant
+Billroth I / Billroth II | Partial gastrectomy rejoined to the duodenum (I) or to a jejunal loop (II)
+Blatchford score / Blatchford | Glasgow–Blatchford score: bleeding risk before endoscopy in upper GI bleeding
+Boerhaave syndrome / Boerhaave | Full-thickness rupture of the oesophagus after forceful vomiting
+Breslow thickness | Depth of a melanoma in mm: the main prognostic factor
+Charcot's triad | Fever with rigors, jaundice and RUQ pain: cholangitis
+Chvostek's sign / Chvostek's | Tapping the facial nerve makes the face twitch (low calcium)
+Courvoisier's law | Painless palpable gallbladder with jaundice: probably not stones (think cancer of pancreas head)
+Cullen's sign / Cullen's | Bruising around the umbilicus (bleeding in the retroperitoneum, e.g. pancreatitis)
+Curling's ulcer | Stress ulcer of the stomach or duodenum after major burns
+Cushing's ulcer | Stress ulcer after head injury or raised intracranial pressure
+Forrest classification | Endoscopic grading of a peptic ulcer's bleeding risk
+Gardner's syndrome / Gardner's | FAP with osteomas, epidermoid cysts and desmoid tumours
+Grey Turner's sign / Grey Turner's | Bruising of the flanks (retroperitoneal bleeding, e.g. pancreatitis)
+Hartmann's procedure | Sigmoid resection with an end colostomy and a closed rectal stump
+Hassab's operation | Devascularisation of the upper stomach and oesophagus with splenectomy for bleeding varices
+Heller's myotomy | Cutting the muscle of the lower oesophageal sphincter for achalasia
+Hinchey classification / Hinchey | Grades of perforated diverticulitis (I abscess beside colon → IV faecal peritonitis)
+Hutchinson's sign | Pigment spreading into the nail fold: subungual melanoma
+Kehr's sign / Kehr's | Left shoulder-tip pain from blood under the diaphragm (ruptured spleen)
+Kocher's incision | Right subcostal incision (open cholecystectomy)
+Krukenberg tumour / Krukenberg | Ovarian metastasis from a stomach (signet ring) cancer
+Littre's hernia / Littre's | Hernia that contains a Meckel's diverticulum
+Mallory–Weiss tear | Mucosal tear at the oesophagogastric junction after retching
+Marjolin's ulcer / Marjolin's | Squamous cell carcinoma arising in an old scar or chronic ulcer
+McBurney's point | One-third of the way from the right ASIS to the umbilicus (appendix)
+Meckel's diverticulum / Meckel's | Remnant of the vitellointestinal duct on the ileum (rule of 2s)
+Mirizzi syndrome | Gallstone in the cystic duct or Hartmann's pouch pressing on the common hepatic duct
+Mondor's disease / Mondor's | Thrombophlebitis of a superficial vein of the breast wall
+Murphy's sign / Murphy's | Breath catches when the inflamed gallbladder meets the examining hand in the RUQ
+Nissen fundoplication | 360° wrap of the gastric fundus around the lower oesophagus for reflux
+Ogilvie's syndrome | Pseudo-obstruction: dilated colon with no mechanical block
+Paget's disease of the nipple | Eczema-like nipple change from an underlying breast cancer
+Parkland formula | Burns fluid: 4 mL × weight (kg) × % TBSA in 24 h, half in the first 8 h
+Pemberton's sign / Pemberton's | Raising both arms makes the face congested: retrosternal goitre
+Peutz–Jeghers syndrome / Peutz–Jeghers | Hamartomatous gut polyps with dark freckles of the lips and mouth
+Plummer–Vinson syndrome / Plummer–Vinson | Iron-deficiency anaemia with an oesophageal web and dysphagia
+Pringle manoeuvre / Pringle's manoeuvre | Squeezing the hepatoduodenal ligament (hepatic artery, portal vein and bile duct) between finger and thumb or with a soft clamp, to stop blood flowing into a bleeding liver; bleeding that continues comes from the hepatic veins or the IVC. Explained in 4.4, Pringle manoeuvre
+Ranson criteria / Ranson | Score of severity in acute pancreatitis (on admission and at 48 h)
+Reynolds' pentad | Charcot's triad + confusion + shock: severe cholangitis
+Richter's hernia / Richter's | Only part of the bowel wall is trapped: strangulation without obstruction
+Rockall score / Rockall | Risk of rebleeding and death in upper GI bleeding (after endoscopy)
+Rovsing's sign / Rovsing's | Pressing the left iliac fossa causes pain in the right iliac fossa (appendicitis)
+Sengstaken–Blakemore tube | Balloon tube that compresses bleeding oesophageal varices
+Sister Mary Joseph nodule | Metastatic nodule at the umbilicus from an abdominal cancer
+Sistrunk's operation / Sistrunk's | Excision of a thyroglossal cyst with the middle of the hyoid bone
+Tietze's syndrome / Tietze's | Painful swelling of the costal cartilages
+Trousseau's sign | Two different signs share this name: (1) in low calcium, spasm of the hand when a BP cuff is inflated above systolic for 3 minutes; (2) in cancer (e.g. pancreas), recurrent clots in superficial veins at changing sites (migratory thrombophlebitis)
+Virchow's node | Enlarged left supraclavicular node from an abdominal cancer (Troisier's sign)
+Whipple's operation | Pancreaticoduodenectomy for cancer of the pancreatic head or periampullary region
+Zollinger–Ellison syndrome | Gastrinoma causing severe, multiple peptic ulcers
+sepsis / septic | Life-threatening organ failure caused by the body's reaction to an infection
+stridor | Harsh noisy breathing on inspiration from a narrowed upper airway (larynx or trachea): an emergency
+distension / distended | Swelling of the abdomen (or a hollow organ) from gas, fluid or bowel content
+dilatation / dilated | Widening of a tube or hollow organ beyond its normal size
+sphincter | A ring of muscle that closes an opening (e.g. anal sphincter, lower oesophageal sphincter)
+ileocaecal | At the junction of the ileum (end of small bowel) and the caecum (start of large bowel)
+haemorrhage | Bleeding, usually heavy
+acidosis | Blood pH below 7.35 (too much acid or too little bicarbonate)
+alkalosis | Blood pH above 7.45 (too little acid or too much bicarbonate)
+hypotension | Low blood pressure (systolic below 90 mmHg)
+bradycardia | Slow heart rate (below 60 per minute)
+hyperkalaemia | High blood potassium
+hypokalaemia | Low blood potassium
+hyponatraemia | Low blood sodium
+hypernatraemia | High blood sodium
+hypocalcaemia | Low blood calcium (tingling, cramps, tetany)
+hypercalcaemia | High blood calcium ("bones, stones, groans and moans")
+hypoglycaemia | Low blood glucose
+hyperglycaemia | High blood glucose
+hypothermia | Body temperature below 35 °C
+hyperthermia | Body temperature dangerously above normal
+hypothyroidism / hypothyroid | Too little thyroid hormone (tiredness, weight gain, cold intolerance)
+hyperthyroidism / hyperthyroid | Too much thyroid hormone from an overactive gland
+hyperparathyroidism | Too much parathyroid hormone, raising blood calcium
+dehydration | Loss of body water (dry mouth, thirst, low urine output)
+malnutrition / malnourished | Poor nutritional state from too little intake or absorption
+anastomotic leak | Leak of bowel content through a surgical join (anastomosis): causes peritonitis or fistula
+parietal peritoneum | The peritoneum lining the abdominal wall; it has somatic nerves, so pain is sharp and well localised
+visceral peritoneum / visceral pain | The peritoneum covering the organs; its pain is dull and poorly localised (felt in the midline)
+fascia | A sheet of tough fibrous tissue around muscles and organs
+dermis / dermal | The deep layer of the skin, under the epidermis (has vessels, nerves, hair roots)
+epidermis | The outer layer of the skin
+submucosa / submucosal | The layer under the lining (mucosa) of the gut
+muscularis propria | The main muscle layer of the gut wall
+plexus | A network of nerves or vessels
+dentate line | Line in the anal canal: above it pain-free (internal haemorrhoids), below it painful (fissure, external piles)
+staging | Working out how far a cancer has spread (size, nodes, metastases) to plan treatment
+invasive / invasion | Cancer that has broken through the basement membrane into nearby tissue
+ductal carcinoma | Breast cancer arising from the milk ducts (the commonest type)
+lobular carcinoma | Breast cancer arising from the milk-making lobules; often bilateral and hard to see on mammogram
+follicular | Of thyroid follicles; follicular cancer spreads by blood (to bone and lung)
+medullary carcinoma | Thyroid cancer of the C cells; makes calcitonin; can be familial (MEN 2)
+villous adenoma | Polyp with finger-like fronds; highest cancer risk of the polyps; may cause low potassium
+adenomatous | Made of benign gland tissue (adenoma), with a risk of becoming cancer
+columnar | Tall cells; columnar lining in the oesophagus = Barrett's
+mucinous | Producing mucus (jelly-like)
+neuroendocrine | Of hormone-making cells spread through the gut (e.g. carcinoid tumour)
+hamartoma | Benign overgrowth of the normal tissue of that organ, disorganised
+haemangioma | Benign tumour of blood vessels
+involution | Normal shrinking of a tissue with age (e.g. breast after childbearing)
+fibrocystic change | Lumpy, tender breasts with small cysts, varying with the menstrual cycle; benign
+periductal mastitis | Inflammation around the ducts behind the nipple; linked to smoking
+subareolar | Under the areola (the dark skin around the nipple)
+tethering | Skin or nipple pulled in by a tumour beneath it
+fixity / fixed | The lump cannot be moved over deeper tissue (muscle or chest wall): sign of invasion
+retraction | Pulling in (of the nipple or skin) by a tumour or scarring
+matted nodes | Lymph nodes stuck together in one mass (TB or cancer)
+rubbery | Firm but elastic to feel (e.g. lymphoma nodes)
+expansile | Pushes the fingers apart (outwards) with each beat: true aneurysm
+pulsatile | Moves with the pulse
+compressible | Becomes smaller when pressed and refills on release
+cough impulse | A swelling that expands when the patient coughs (hernia)
+dullness | Flat sound on percussion over fluid or solid organ
+percussion | Tapping on the body to hear if it is gas-filled (resonant) or fluid/solid (dull)
+Berry's sign / Berry's | Absent carotid pulse on the side of a thyroid cancer (the tumour encases the artery)
+Billroth | Partial gastrectomy: Billroth I joins stomach to duodenum, Billroth II joins stomach to jejunum
+Roux-en-Y | A loop of jejunum brought up and joined to the stomach or bile duct, so that bile and food do not mix
+Lugol's iodine | Iodine drops given before thyroidectomy to make the gland firmer and less vascular
+Hassab operation / Hassab | Splenectomy with devascularisation of the upper stomach and lower oesophagus, for bleeding varices (schistosomiasis)
+Mikulicz | Exteriorisation of a bowel segment, resected outside the abdomen with the two ends brought out as stomas
+Fournier's gangrene | Necrotising fasciitis of the scrotum and perineum
+de Quervain's thyroiditis | Painful thyroid after a viral infection; short hyperthyroid phase, then recovery
+Hashimoto's thyroiditis | Autoimmune thyroiditis: the commonest cause of hypothyroidism with goitre
+Graves' disease / Graves / Graves' | Autoimmune hyperthyroidism: antibodies stimulate the TSH receptor (goitre, eye signs)
+Crohn's disease / Crohn's | Inflammatory bowel disease anywhere from mouth to anus, with skip lesions and full-thickness inflammation
+Zollinger-Ellison syndrome | Gastrin-making tumour (gastrinoma) causing very high acid and multiple, severe ulcers
+Peutz-Jeghers syndrome | Inherited gut hamartoma polyps with dark spots on the lips; raised cancer risk
+Bismuth classification / Bismuth | Grades bile duct injury or hilar tumour by how close it is to the junction of the hepatic ducts
+kala-azar | Visceral leishmaniasis (sandfly-borne): fever, huge spleen, wasting; common in eastern Sudan
+Ascaris | Roundworm; a ball of worms can block the bowel or bile duct
+Pseudomonas | Gram-negative bacterium; infects burns and hospital wounds (green pus)
+Bacteroides | Anaerobic bacterium of the colon; covered by metronidazole
+Clostridioides difficile / Clostridium difficile / C. difficile | Bacterium that causes antibiotic-associated diarrhoea and colitis
+Streptococcus pyogenes | Group A strep: cellulitis, erysipelas, necrotising fasciitis
+Staphylococcus aureus | The commonest cause of abscesses, boils and wound infection
+Helicobacter pylori / H. pylori | Stomach bacterium causing most peptic ulcers and raising gastric cancer risk
+octreotide | Somatostatin-like drug: lowers splanchnic blood flow (varices) and gut secretions (fistula)
+carbimazole | Antithyroid drug that blocks thyroid hormone production
+propranolol | Beta-blocker: controls tremor and fast pulse in hyperthyroidism; lowers portal pressure
+tamoxifen | Oral anti-oestrogen for hormone-receptor-positive breast cancer
+aromatase inhibitor | Anti-oestrogen drug for breast cancer after the menopause (e.g. letrozole, anastrozole)
+praziquantel | Drug that kills schistosomes and tapeworms
+infliximab | Anti-TNF antibody infusion for severe Crohn's disease or ulcerative colitis
+lactulose | Osmotic laxative; also lowers ammonia in hepatic encephalopathy
+alfacalcidol | Active vitamin D, used for low calcium after thyroid or parathyroid surgery
+spironolactone | Potassium-sparing diuretic; first choice for ascites in cirrhosis
+tranexamic acid | Drug that stops clots breaking down; reduces bleeding (trauma, within 3 hours)
+Gastrografin | Water-soluble contrast swallowed for X-ray; helps resolve adhesive obstruction
+silver sulfadiazine | Antibacterial cream for burn wounds
+metronidazole | Antibiotic against anaerobes and amoeba
+ceftriaxone | Third-generation cephalosporin antibiotic, given IV once daily
+ablation | Destroying tissue with heat, cold, alcohol or radioactive iodine instead of cutting it out
+ligation | Tying off a vessel or duct
+band ligation / banding | Placing a tight rubber band on a varix or haemorrhoid so it dies and falls off
+Z-plasty | Two triangular skin flaps swapped to lengthen and release a scar contracture
+split-skin graft | Thin graft of epidermis and part of the dermis; donor site heals by itself
+full-thickness | Involving all layers (of skin, burn, or bowel wall)
+tourniquet | Tight band around a limb to stop blood flow
+intubation / intubate | Passing a tube into the trachea to secure the airway and ventilate
+conservative treatment / conservative | Treatment without an operation (rest, fluids, drugs, observation)
+elective | Planned in advance, not an emergency
+stasis | Slowed or stopped flow (of blood, bile, urine or bowel content)
+opisthotonos | Severe spasm arching the back (tetanus)
+sickle cell disease | Inherited haemoglobin disease: red cells sickle, block vessels, cause pain crises and gallstones
+porcelain gallbladder | Calcified gallbladder wall; raised cancer risk, so it is removed
+periampullary | Around the ampulla of Vater (pancreas head, distal bile duct, ampulla, duodenum)
+pseudo-obstruction | Large bowel dilated like a blockage but with no mechanical cause (Ogilvie's syndrome)
+colonography | CT scan of the colon after gas insufflation ("virtual colonoscopy")
+isotope scan | Scan after a small dose of radioactive tracer that collects in a target tissue
+thyroglobulin | Protein made by thyroid cells; a tumour marker after total thyroidectomy for differentiated cancer
+calcitonin | Hormone of the thyroid C cells; tumour marker for medullary carcinoma
+gastrin | Hormone that drives stomach acid
+lipase | Pancreatic enzyme; more specific blood test for pancreatitis than amylase
+amylase | Enzyme from the pancreas and salivary glands; rises in acute pancreatitis
+lactate | Blood marker of poor tissue perfusion (shock, dead bowel)
+urobilinogen | Made from bilirubin in the gut; absent from urine in obstructive jaundice
+conjugated bilirubin | Bilirubin processed by the liver; rises in obstructive jaundice and gives dark urine
+C-peptide | Released with natural insulin; high in insulinoma, low if insulin is injected
+creatinine | Blood marker of kidney function
+albumin | Main blood protein made by the liver; low in malnutrition and liver disease
+haematochezia | Fresh red blood from the rectum
+thrombocytopenia | Low platelet count
+choledocholithiasis | Stones in the common bile duct
+obturator hernia | Hernia through the obturator canal, mostly thin elderly women; pain down the inner thigh
+femoral canal | Space medial to the femoral vein below the inguinal ligament; site of femoral hernia
+Hesselbach's triangle | Area bounded by the inferior epigastric vessels, rectus edge and inguinal ligament; direct hernias come through it
+deep inguinal ring | Opening in the transversalis fascia, lateral to the inferior epigastric vessels; indirect hernias enter here
+superficial inguinal ring | Opening in the external oblique above the pubic tubercle; the hernia comes out through it
+spermatic cord | Vas deferens, testicular vessels and nerves running through the inguinal canal to the testis
+cremaster | Muscle around the spermatic cord that lifts the testis
+varicocele | Dilated veins of the spermatic cord ("bag of worms"), usually on the left
+ganglion | Cystic swelling arising from a joint capsule or tendon sheath (wrist)
+melanoma | Cancer of the pigment cells (melanocytes); spreads early
+basal cell carcinoma / rodent ulcer | Slow, locally invasive skin cancer with rolled pearly edge; almost never spreads
+actinomycetoma | Mycetoma caused by bacteria (actinomycetes); treated with antibiotics
+eumycetoma | Mycetoma caused by fungi; black grains; antifungals and surgery
+intraductal papilloma | Small benign growth inside a breast duct; causes bloody nipple discharge
+multinodular goitre | Enlarged thyroid with several nodules
+thyroid storm | Life-threatening severe thyrotoxicosis (fever, fast AF, confusion), often after surgery or stress
+recurrent laryngeal nerve | Nerve to the vocal cord muscles, running close to the thyroid; injury gives a hoarse voice
+frozen section | Rapid histology of tissue during an operation
+Tru-cut biopsy / core biopsy | Needle biopsy taking a thin core of tissue, giving histology (not just cells)
+Doppler | Ultrasound that shows blood flow
+angiography | X-ray imaging of blood vessels after injecting contrast; can also treat (embolisation)
+contrast enema | X-ray of the colon after contrast is run in through the rectum
+T-tube | T-shaped drain left in the common bile duct after exploration
+lumpectomy / wide local excision | Removal of a breast lump with a rim of normal tissue, keeping the breast
+herniorrhaphy | Hernia repair by stitching the tissues
+hernioplasty | Hernia repair that reinforces the wall, usually with a mesh
+laparostomy | The abdomen is left open (covered by a dressing) after laparotomy
+Graham patch / omental patch | A piece of omentum stitched over a perforated ulcer to seal it
+total parenteral nutrition / parenteral nutrition | Feeding by vein, bypassing the gut
+nasogastric tube | Tube through the nose into the stomach, to drain it or to feed
+Ringer's lactate / Hartmann's solution | Balanced crystalloid IV fluid, close to plasma
+normal saline | 0.9% sodium chloride IV fluid
+anuria | No urine output
+cardiogenic shock | Shock from heart pump failure
+septic shock | Sepsis with low blood pressure that needs vasopressors despite fluids, and lactate above 2
+neurogenic shock | Low BP with slow pulse after spinal cord injury (loss of sympathetic tone)
+tension pneumothorax | Air trapped under pressure in the pleura, pushing the mediastinum across; kills fast
+flail chest | Two or more ribs broken in two or more places: a segment moves in on inspiration
+cardiac tamponade | Blood or fluid around the heart squeezing it (low BP, raised neck veins, muffled sounds)
+thoracostomy | Opening into the chest, usually to put in a chest drain
+lucid interval | Patient wakes up after a head injury and then deteriorates (extradural haematoma)
+Cushing's reflex | Rising BP, slow pulse and irregular breathing from raised intracranial pressure: late, dangerous sign
+mannitol | Osmotic diuretic that lowers raised intracranial pressure
+burr hole | Hole drilled in the skull to drain a haematoma
+rule of nines | Estimate of burn area: each arm 9%, each leg 18%, front and back of trunk 18% each, head 9%, perineum 1%
+inhalation injury | Airway or lung damage from hot gas or smoke in a burn
+carbon monoxide | Gas from fires that binds haemoglobin and blocks oxygen delivery; pulse oximetry reads falsely normal
+McKeown oesophagectomy / McKeown | Three-stage oesophagectomy (abdomen, right chest, neck) with the join in the neck
+McEvedy approach / McEvedy | High incision over the femoral canal to repair a strangulated femoral hernia and resect bowel if needed
+GeneXpert | Rapid PCR test that detects TB and rifampicin resistance in about 2 hours
+biphasic reaction | A second anaphylactic reaction hours after the first has settled, without new exposure to the trigger
+lactate clearance | The fall in blood lactate over time during resuscitation; a falling lactate shows tissue perfusion is being restored
+shock index | Heart rate divided by systolic blood pressure; above 1 suggests shock even when the blood pressure is still normal
+permissive hypotension | Deliberately accepting a low blood pressure (systolic about 80–90 mmHg) until bleeding is controlled, so clots are not dislodged
+capillary refill / capillary refill time | Time for colour to return to a nail bed after pressing it for 5 s; normal under 2 s
+pulse pressure | Systolic minus diastolic blood pressure; narrows early in hypovolaemic shock
+source control | Removing or draining the origin of an infection (abscess drainage, resection of dead tissue, closure of a perforation)
+angio-embolisation / angioembolisation | Blocking a bleeding artery from inside, through a catheter passed under X-ray guidance
+inotrope / inotropes | A drug that increases the force of heart contraction (e.g. dobutamine)
+base deficit | The amount of base needed to correct a metabolic acidosis; a large deficit reflects tissue hypoperfusion
+urticaria | Itchy raised red weals on the skin (hives), typical of an allergic reaction
+bacterial translocation / translocation | Passage of gut bacteria and toxins through an ischaemic bowel wall into the blood
+acute tubular necrosis | Death of kidney tubular cells from poor perfusion or toxins; the commonest cause of acute kidney injury after shock
+distributive shock / distributive | Shock from widespread vasodilatation (septic, anaphylactic, neurogenic), with warm skin and low SVR
+dysregulated | Out of normal control; in sepsis the body's response to infection itself damages the organs
+myofibroblast / myofibroblasts | A fibroblast with contractile fibres that pulls the edges of an open wound together (wound contraction)
+loculus / loculi | A separate pocket within an abscess cavity; each must be broken open at drainage
+cribriform | Having many small openings, like a sieve (e.g. the skin over a carbuncle)
+felon | An abscess of the pulp space of the fingertip
+pseudomembrane / pseudomembranes / pseudomembranous | Yellow plaques of fibrin, mucus and dead cells on the colonic lining in C. difficile colitis
+decolonise / decolonisation | Removing carried bacteria (e.g. MRSA) from the skin and nose with antiseptic washes and nasal ointment
+furuncle | A boil: staphylococcal infection of a single hair follicle
+risus sardonicus | The fixed grin of tetanus caused by spasm of the facial muscles
+opisthotonus | Severe arching of the back from spasm of the back and neck muscles (tetanus, meningitis)
+tetanospasmin | The neurotoxin of Clostridium tetani; it blocks inhibitory neurones and causes spasms
+autonomic storm / autonomic instability | Overactivity of the sympathetic nervous system: swinging blood pressure, tachycardia, sweating, fever
+toxoid | An inactivated toxin used as a vaccine; it stimulates antibodies without causing disease
+immunoglobulin / immunoglobulins | Ready-made antibodies given by injection for immediate (passive) protection
+myonecrosis | Death of muscle tissue
+lecithinase | An enzyme (the alpha-toxin of Clostridium perfringens) that destroys cell membranes
+collagenase | An enzyme that breaks down collagen, helping infection spread along tissue planes
+surgical emphysema / subcutaneous emphysema | Air in the subcutaneous tissues, felt as crackling (crepitus) under the skin
+delayed primary closure | Closing a contaminated wound 3–5 days after injury, once it is clean (healing by tertiary intention)
+subcuticular | Just beneath the skin surface; a subcuticular suture runs inside the skin and leaves no stitch marks
+dead space | A cavity left in a closed wound, where blood and serum collect and infection starts
+universal precautions | Treating the blood and body fluids of every patient as potentially infectious (gloves, eye protection, safe sharps)
+post-exposure prophylaxis | Drugs or vaccine given after exposure (e.g. needle-stick) to prevent infection
+toxaemia | Illness caused by bacterial toxins in the blood: tachycardia, shock, confusion
+devitalised | Dead or without a blood supply (of tissue)
+swinging fever | A fever that rises and falls widely during the day, typical of a collection of pus
+maintenance fluid / maintenance fluids / maintenance | Intravenous fluid that supplies the normal daily needs of water (about 25–30 mL/kg), sodium and potassium in a patient who cannot eat or drink; it does not replace losses or a deficit
+corrected calcium | Serum calcium adjusted for a low albumin, because about half of serum calcium is bound to albumin: measured Ca + 0.8 × (4 − albumin g/dL)
+potassium deficit | Estimated potassium to replace: (4 − serum K⁺) × weight × 0.4 mmol, plus the daily need of 1 mmol/kg; an underestimate, so the level is rechecked
+hyperosmolar | Containing more dissolved particles than plasma; such a solution draws water out of cells and irritates small veins
+malignant hyperthermia | An inherited reaction to volatile anaesthetic gases and suxamethonium: muscle rigidity, rising CO₂ and very high fever, treated with dantrolene; "malignant" here means dangerous, not cancer
+incubation period | The time from infection (or the wound) to the first symptom
+third-space loss | Fluid lost from the circulation into the bowel lumen, bowel wall or peritoneal cavity (obstruction, ileus, peritonitis); it is not seen on the fluid chart but must be replaced
+tensile strength | The force a healing wound can withstand before it breaks open
+anti-D | Antibody against the Rh(D) antigen, formed by an Rh-negative person exposed to Rh-positive blood
+Monro–Kellie doctrine / Monro-Kellie / Monro–Kellie | The skull is a closed box holding brain, blood and CSF; when one increases (e.g. a haematoma) another must decrease, otherwise the intracranial pressure rises
+flutter valve | A one-way valve: lets air out of the chest on expiration but not in on inspiration
+hepatoduodenal ligament | The free edge of the lesser omentum, carrying the hepatic artery, portal vein and common bile duct to the liver
+uncal herniation / tentorial herniation | The inner temporal lobe (uncus) is pushed down through the tentorial opening, compressing the 3rd cranial nerve and the brainstem
+coning | Herniation of the brainstem and cerebellar tonsils through the foramen magnum from very high intracranial pressure; usually fatal
+Cushing's triad | Hypertension (wide pulse pressure), bradycardia and irregular breathing: a late sign of raised intracranial pressure
+Beck's triad | Hypotension, raised jugular venous pressure and muffled heart sounds: the signs of cardiac tamponade
+pulsus paradoxus | A fall in systolic BP of more than 10 mmHg on inspiration; seen in cardiac tamponade and severe asthma
+haemotympanum | Blood behind the eardrum, seen with an otoscope; a sign of a middle cranial fossa fracture
+Battle's sign | Bruising over the mastoid process behind the ear, appearing 1–2 days after a posterior basal skull fracture
+raccoon eyes / panda eyes | Bruising around both eyes, limited to the orbital rim; a sign of an anterior basal skull fracture
+log roll | Turning an injured patient onto the side as one unit, with the head, neck and trunk kept in line, to examine the back without moving the spine
+damage control surgery | A short operation to stop bleeding and contamination only, followed by ICU resuscitation and a planned second operation for definitive repair
+lethal triad | Hypothermia, acidosis and coagulopathy in a bleeding patient; each worsens the others
+diffuse axonal injury | Widespread tearing of nerve fibres by rotational or deceleration forces; deep coma from impact with a nearly normal CT
+chronic subdural haematoma | A collection of old, liquefied blood under the dura that slowly enlarges over weeks after a minor injury, mainly in the elderly, alcoholics and patients on anticoagulants
+tertiary survey | A repeat full examination within 24 h of admission to find injuries missed in the first surveys
+evisceration | Protrusion of abdominal organs (bowel, omentum) through a wound
+splenorrhaphy | Repair of an injured spleen by suturing, to preserve it
+surgical elevation | An operation to lift a depressed skull fracture fragment back to its normal position
+papilloedema | Swelling of the optic disc from raised intracranial pressure, seen with an ophthalmoscope
+decorticate posture / decorticate | Abnormal flexion of the arms with extended legs in response to pain (GCS motor 3); damage above the brainstem
+decerebrate posture / decerebrate | Extension of arms and legs in response to pain (GCS motor 2); brainstem damage, worse than decorticate
+rhinorrhoea / CSF rhinorrhoea | Clear fluid (CSF) running from the nose, from an anterior basal skull fracture
+otorrhoea / CSF otorrhoea | CSF leaking from the ear, from a middle cranial fossa fracture
+paradoxical movement / paradoxical | Movement of a flail chest segment in the opposite direction to the rest of the chest wall: in on inspiration, out on expiration
+haemopneumothorax | Blood and air together in the pleural space
+retrograde urethrogram | X-ray of the urethra with contrast injected from the meatus, done before catheterising a patient with suspected urethral injury
+Chance fracture | A horizontal fracture through a lumbar vertebra caused by a lap seat belt in sudden deceleration
+cavitation | A temporary cavity created by a high-velocity bullet, which damages tissue far beyond the track
+triage | Sorting injured patients by urgency so that resources go first to those who need and can benefit from them
+jaw thrust | Lifting the angle of the mandible forward to open the airway without moving the neck
+Guedel airway / Guedel | Oropharyngeal airway: a curved plastic tube placed over the tongue to keep the airway open in an unconscious patient
+anosmia | Loss of the sense of smell
+craniotomy | Removal of a flap of skull bone to reach the brain (e.g. to evacuate a haematoma), replaced at the end
+craniectomy / decompressive craniectomy | Removal of part of the skull, left out, to give a swollen brain room and lower the ICP
+osmotherapy | Giving an osmotic agent (mannitol, hypertonic saline) to draw water out of the brain and lower the ICP
+pneumomediastinum | Air in the mediastinum, from a ruptured airway, lung or oesophagus
+Morison's pouch | The hepatorenal recess between the liver and the right kidney; the commonest site where free blood collects on FAST
+rectovesical pouch | The lowest part of the peritoneal cavity in men, between the rectum and bladder (pouch of Douglas in women)
+zone of stasis | The ring of poorly perfused but living tissue around the dead centre of a burn; it dies, and the burn deepens, with poor fluids, infection or over-cooling
+papillary dermis | The thin upper layer of the dermis, just under the epidermis
+reticular dermis | The thick deeper layer of the dermis, holding hair follicles and sweat glands
+Lund–Browder chart / Lund and Browder | Chart of body-part percentages by age, used to measure burn area in children
+vibrissae | The hairs inside the nostrils; singed vibrissae suggest inhalation injury
+carboxyhaemoglobin / COHb | Haemoglobin bound to carbon monoxide, which cannot carry oxygen
+hydroxocobalamin | A form of vitamin B12 given IV as the antidote to cyanide poisoning
+myoglobinuria | Myoglobin from damaged muscle in the urine (dark urine); it can block the renal tubules
+hypermetabolism / hypermetabolic | Greatly raised energy use and protein breakdown after major burns, trauma or sepsis
+liquefactive necrosis | Cell death in which the tissue softens and dissolves (alkali burns, abscesses), so the injury keeps spreading
+coagulative necrosis | Cell death in which the tissue keeps its shape as a firm dead layer (acid burns, infarcts)
+hydrofluoric acid | Acid used in glass etching and rust removal; its fluoride ions bind calcium and cause deep pain and hypocalcaemia
+kernicterus | Brain damage in a newborn from deposits of unconjugated bilirubin
+mafenide | Topical burn cream that penetrates eschar; painful, can cause metabolic acidosis
+tangential excision | Shaving a deep burn layer by layer until the bed bleeds, to remove dead tissue before grafting
+autograft | Tissue graft taken from the same patient; not rejected
+allograft | Graft from another person (for skin, usually cadaver skin); rejected after some weeks
+xenograft | Graft from an animal, such as pig skin used as a temporary dressing
+skin substitute / dermal substitute | Manufactured layer that replaces the dermis and is later covered with a thin skin graft
+Curreri formula | Daily energy need in burns: 25 kcal/kg + 40 kcal per % TBSA
+Baux score | Age + % TBSA burnt, an estimate of the percentage mortality of a burn
+toxic shock syndrome | Fever, rash, diarrhoea and shock from a staphylococcal (or streptococcal) toxin; in children after small scalds
+pressure garment | Tight elastic garment worn over a healing burn to flatten hypertrophic scars
+triamcinolone | Long-acting corticosteroid injected into keloids and hypertrophic scars
+skin graft | Skin moved without its own blood supply; it survives on new vessels from the bed
+full-thickness skin graft / FTSG | Graft of the epidermis and the whole dermis; best appearance, donor site closed directly
+graft take | Survival of a graft: it sticks to the bed and gains a new blood supply, normally by about day 5
+imbibition | First stage of graft take (days 0–2): the graft soaks up plasma from the bed
+inosculation | Second stage of graft take (days 2–3): graft vessels join those of the bed
+revascularisation | Growth of new blood vessels into tissue; the last stage of graft take
+meshing | Cutting rows of slits in a skin graft so it stretches like a net and lets fluid drain
+dermatome | 1. A surgical instrument that cuts split-skin grafts. 2. The skin area supplied by one spinal nerve
+adnexa | Skin appendages: hair follicles, sweat and sebaceous glands
+flap | 1. Tissue moved with its own blood supply (pedicle) to cover a defect. 2. A valve-like fold (flap valve)
+pedicle | 1. The stalk of a flap that carries its blood supply. 2. The bundle of vessels entering an organ (renal, splenic or haemorrhoidal pedicle)
+random flap | Flap supplied by the small vessels under the skin, not a named artery; must stay short
+axial flap | Flap built on a named artery, so it can be longer
+fasciocutaneous flap | Flap of skin with the deep fascia under it
+myocutaneous flap | Flap of muscle with the skin over it, supplied by the muscle's vessels
+free flap | Flap cut off completely and its vessels joined to new ones by microsurgery
+paratenon | The thin vascular tissue around a tendon; a graft takes on it but not on bare tendon
+perichondrium | The vascular membrane covering cartilage
+periosteum | The vascular membrane covering bone
+-plasty / plasty | Suffix meaning surgical reshaping or repair of a part (Z-plasty, pyloroplasty)
+hyalinised | Turned into glassy, uniform pink material under the microscope (thick collagen in keloids)
+bolster / tie-over dressing | Pad tied over a graft to press it onto its bed
+active observation | Planned repeated examination of a patient with abdominal pain, by the same doctor every few hours, to see whether the signs settle or worsen
+Chilaiditi's sign | Colon lying between the liver and the diaphragm on X-ray; its haustra show it is not free gas
+porphyria / acute intermittent porphyria | Inherited defect of haem synthesis causing attacks of abdominal pain, neuropathy and dark urine; laparotomy can be fatal
+Henoch–Schönlein purpura | Small-vessel vasculitis of children: purpuric rash on the buttocks and legs, joint pain, abdominal pain, kidney involvement
+thumbprinting | Thickened, oedematous bowel wall indenting the gas column on X-ray, seen in ischaemic or inflamed colon
+second-look laparotomy | A planned re-operation after 24–48 h to check bowel of doubtful viability
+short bowel syndrome / short bowel | Malabsorption after loss of most of the small bowel (usually less than about 2 m left)
+foetor oris | Bad-smelling breath
+psoas sign | Pain on extending the right hip, because an inflamed retrocaecal appendix lies on the psoas muscle
+obturator sign | Pain on flexion and internal rotation of the right hip, because an inflamed pelvic appendix lies on the obturator internus
+mesenteric adenitis | Inflamed mesenteric lymph nodes after a viral infection in children; imitates appendicitis
+Ochsner–Sherren regimen | Conservative treatment of an appendix mass: NPO, IV fluids, antibiotics, careful charting
+interval appendicectomy | Removal of the appendix weeks after an appendix mass has settled
+Graafian follicle | Mature ovarian follicle; its rupture at ovulation can cause mid-cycle pain
+faeculent / faeculent vomiting | Foul, brown vomit of bacterially overgrown small-bowel contents in late low small bowel obstruction
+valvulae conniventes | Circular mucosal folds of the small bowel that cross its whole width on X-ray
+closed-loop obstruction / closed loop | A segment of bowel blocked at both ends; it cannot decompress and strangulates or perforates early
+Laplace's law | Wall tension rises with the radius of a tube, so the widest part of the colon (caecum) bursts first
+neostigmine | Anticholinesterase drug that increases colonic contraction; used in pseudo-obstruction with ECG monitoring
+gallstone ileus | Small bowel obstruction by a large gallstone that entered the gut through a cholecystoduodenal fistula
+bezoar | Mass of swallowed hair or vegetable fibre that can block the stomach or bowel
+adhesiolysis | Surgical division of adhesions
+ileosigmoid knot | Ileum wrapped around the base of the sigmoid colon, obstructing both; gangrene follows quickly
+coffee-bean sign | Hugely dilated, bent loop of colon on X-ray in sigmoid volvulus
+whirl sign | Swirling, twisted mesentery and vessels on CT in volvulus
+bird's beak sign | Tapered narrowing of contrast at the twist in volvulus
+sigmoidopexy | Fixing the sigmoid colon to the abdominal wall to prevent volvulus (high recurrence)
+Paul–Mikulicz procedure | Resection with both bowel ends brought out side by side as a double-barrel stoma
+tertiary peritonitis | Peritonitis that persists or returns after adequate treatment of secondary peritonitis, with resistant organisms
+Hippocratic facies | Sunken eyes, pinched nose and grey sweating face of a patient dying of peritonitis
+Peyer's patches | Lymphoid follicles in the wall of the terminal ileum; site of typhoid ulcers
+Widal test / Widal | Antibody test for typhoid; unreliable in endemic areas
+relative bradycardia | Pulse slower than expected for the height of the fever (typhoid)
+exteriorise | Bring a damaged loop of bowel out onto the skin as a stoma instead of repairing it
+transition point | The point on CT where dilated bowel changes to collapsed bowel: the site of obstruction
+referred pain | Pain felt at a site away from its source, because both share the same spinal nerve segments
+omentocele | A hernia containing omentum
+enterocele | A hernia containing small bowel
+processus vaginalis | The pouch of peritoneum that goes down with the testis; if it stays open it causes an indirect inguinal hernia or a hydrocele
+conjoint tendon | The joined lower fibres of the internal oblique and transversus abdominis, inserting on the pubic crest; it reinforces the medial posterior wall of the inguinal canal
+transversalis fascia | The fascial layer deep to the transversus abdominis; it forms the posterior wall of the inguinal canal
+pampiniform plexus | The network of veins around the testicular artery in the spermatic cord
+node of Cloquet | The lymph node in the femoral canal
+lacunar ligament / Gimbernat's ligament | The medial boundary of the femoral ring, a curved extension of the inguinal ligament
+pectineal ligament / Cooper's ligament | Strong ligament along the pubic bone; the posterior boundary of the femoral ring
+taxis | Gentle manual pressure to reduce a hernia
+sliding hernia | A hernia in which a viscus (caecum, sigmoid colon or bladder) forms part of the wall of the sac
+Maydl's hernia / Maydl's | Two loops of bowel in the sac; the loop between them, inside the abdomen, strangulates
+pantaloon hernia | Direct and indirect inguinal hernias together, either side of the inferior epigastric vessels
+Amyand's hernia / Amyand's | An inguinal hernia whose sac contains the appendix
+de Garengeot's hernia | A femoral hernia whose sac contains the appendix
+reduction en masse | Forced reduction of a hernia sac together with its tight neck, so the contents stay strangulated inside the abdomen
+Bassini repair | Tissue repair of an inguinal hernia: the conjoint tendon is sutured to the inguinal ligament
+Shouldice repair | Tissue repair of an inguinal hernia by overlapping layers of transversalis fascia
+Lichtenstein repair | Tension-free open inguinal hernia repair with a mesh placed over the posterior wall
+truss | A pad and belt that holds a reducible hernia in place; it does not cure it
+ischaemic orchitis | Painful swelling of the testis after hernia repair, from thrombosis of its veins; may lead to atrophy
+saphena varix | Dilated end of the great saphenous vein at the saphenous opening; it disappears on lying down and gives a cough thrill
+canal of Nuck | The open processus vaginalis in a woman; it can form a hydrocele in the groin
+encysted hydrocele of the cord | A fluid cyst in a closed part of the processus vaginalis along the spermatic cord
+psoas abscess | Pus in the psoas sheath, often from spinal TB, presenting as a groin swelling lateral to the femoral artery
+cross-fluctuation | A fluid wave passed between two swellings connected by the same collection (psoas abscess above and below the inguinal ligament)
+divarication of recti | Widening of the linea alba between the recti; a midline ridge, not a hernia
+linea alba | The midline tendinous band between the two rectus muscles
+linea semilunaris | The curved line along the lateral edge of the rectus sheath
+Spigelian hernia / Spigelian | A hernia through the linea semilunaris, lying under the external oblique
+Howship–Romberg sign | Pain along the inner thigh to the knee from pressure of an obturator hernia on the obturator nerve
+Petit's triangle | Inferior lumbar triangle, a site of lumbar hernia
+Grynfeltt's triangle | Superior lumbar triangle, a site of lumbar hernia
+parastomal hernia | A hernia around a stoma
+component separation | Release of the abdominal wall muscle layers so that a large midline defect can be closed
+loss of domain | A giant hernia whose contents can no longer fit in the abdominal cavity
+sublay mesh | Mesh placed behind the rectus muscle, in front of its posterior sheath
+onlay mesh | Mesh placed on the front of the abdominal wall fascia
+Mayo repair | Old "vest over pants" overlapping repair of an umbilical hernia
+paraumbilical hernia | Acquired hernia through the linea alba just above or below the umbilicus in adults
+epigastric hernia | Hernia of extraperitoneal fat through the linea alba between the xiphoid and the umbilicus
+burst abdomen | Complete separation of the abdominal wound with protrusion of bowel, usually around day 7–10
+Lockwood approach | Low (infra-inguinal) approach to a femoral hernia, for elective repair
+Lotheissen approach | Inguinal approach to a femoral hernia through the floor of the inguinal canal
+ilioinguinal nerve | Nerve running in the inguinal canal; supplies the skin of the upper inner thigh and the root of the penis or labium
+genitofemoral nerve | Nerve whose genital branch runs in the spermatic cord to the cremaster and scrotum
+arcuate line | The lower edge of the posterior rectus sheath, below which only transversalis fascia lies behind the rectus
+gubernaculum | The fibrous cord that guides the descent of the testis into the scrotum
+Calot's triangle / hepatocystic triangle | Triangle between the cystic duct, the common hepatic duct and the liver edge, containing the cystic artery; cleared to see the critical view of safety
+Hartmann's pouch | The bulge at the neck of the gallbladder where stones often lodge
+cholecystokinin | Hormone released from the duodenum by fat; it contracts the gallbladder and relaxes the sphincter of Oddi
+lithogenic bile | Bile with too much cholesterol for its bile salts, so cholesterol crystals form stones
+pigment stones | Gallstones made of bilirubin: black (haemolysis, cirrhosis) or brown (infection and stasis in the ducts)
+faceted | Having flat surfaces where stones pressed against each other
+Boas' sign / Boas' | Hyperaesthesia below the right scapula in acute cholecystitis
+flatulent dyspepsia | Upper abdominal fullness, belching and fatty food intolerance, typical of chronic cholecystitis
+Zachary Cope sign | Early in cholecystitis, a distended, non-tender gallbladder felt as fullness in the RUQ (local teaching)
+emphysematous cholecystitis | Cholecystitis with gas-forming organisms and gas in the gallbladder wall, mostly in diabetic men
+Rigler's triad / Rigler's | Signs of gallstone ileus on X-ray: air in the bile ducts, dilated small bowel and an ectopic gallstone
+Bouveret's syndrome | Gastric outlet obstruction by a gallstone impacted in the duodenum
+subtotal cholecystectomy | Removal of most of the gallbladder, leaving its neck, when Calot's triangle is too inflamed to dissect safely
+biliary dyskinesia | Biliary-type pain with no stones and a poorly emptying gallbladder (low ejection fraction on HIDA)
+Dormia basket | Wire basket passed at ERCP to catch and remove bile duct stones
+critical view of safety | Calot's triangle cleared and the lower gallbladder off the liver, so only two structures enter the gallbladder before anything is clipped
+ursodeoxycholic acid | Bile acid tablet that can slowly dissolve small cholesterol gallstones
+acholuric jaundice | Jaundice without bilirubin in the urine, as in haemolysis (unconjugated bilirubin)
+sclerosing cholangitis / primary sclerosing cholangitis | Inflammatory scarring and narrowing of the bile ducts, often with ulcerative colitis; predisposes to cholangiocarcinoma
+biliary atresia | Obliteration of the bile ducts in a newborn; jaundice beyond 2 weeks with pale stools
+nasobiliary drain | Tube passed at ERCP from the bile duct out through the nose to drain bile
+Tokyo guidelines | International criteria for diagnosing and grading acute cholangitis and cholecystitis
+leptospirosis | Bacterial infection from animal urine; fever, jaundice and kidney failure
+ducts of Luschka | Small bile ducts running from the liver into the gallbladder bed; a cause of bile leak after cholecystectomy
+biloma | A collection of bile in the abdomen
+post-cholecystectomy syndrome | Continuing pain or dyspepsia after cholecystectomy
+sphincter of Oddi | The muscle ring around the ampulla controlling bile and pancreatic juice flow into the duodenum
+Strasberg classification / Strasberg | Grading of bile duct injury after cholecystectomy, from A (minor leak) to E (major duct cut or clipped)
+secondary biliary cirrhosis | Cirrhosis caused by long-standing bile duct obstruction or recurrent cholangitis
+Klatskin tumour / Klatskin | Cholangiocarcinoma at the junction of the right and left hepatic ducts (perihilar)
+Kasai portoenterostomy | Operation for biliary atresia joining a loop of jejunum to the porta hepatis
+Saint's triad | Gallstones, hiatus hernia and colonic diverticulosis occurring together
+Enterococcus | Gram-positive gut bacterium in bile infections; not covered by cephalosporins
+Travis criteria / Travis | Day-3 test in acute severe colitis: over 8 stools a day, or 3–8 with CRP over 45 mg/L, predicts colectomy
+indeterminate colitis | Colitis whose features fit neither Crohn's disease nor ulcerative colitis
+metachronous | Arising at a later time (a second tumour after the first); synchronous = at the same time
+pneumaturia | Passing gas in the urine, a sign of a bowel–bladder fistula
+pyoderma gangrenosum | Painful, rapidly enlarging skin ulcer with a purple undermined edge, linked with IBD
+episcleritis | Mild, painless redness of the outer white of the eye; follows IBD flares
+Heyde's syndrome / Heyde | Bleeding from colonic angiodysplasia in a patient with aortic stenosis
+faecal calprotectin / calprotectin | Protein from neutrophils measured in stool; raised in gut inflammation such as IBD
+pertechnetate | Technetium-99m tracer taken up by gastric mucosa; used in the Meckel's scan
+inverted umbrella | Fleischner's sign of ileocaecal TB: a gaping valve with a narrowed terminal ileum
+meropenem | Broad-spectrum carbapenem antibiotic kept for resistant infections
+chromogranin A / chromogranin | Protein released by neuroendocrine tumours; a blood marker of carcinoid
+desmoid / desmoids | Locally aggressive fibrous tumour that does not metastasise; occurs in FAP, often after surgery
+mesorectum / mesorectal | Fatty sheath around the rectum carrying its vessels and lymph nodes
+telangiectasia / telangiectasias | Small dilated blood vessels near the surface that bleed easily
+argon plasma coagulation | Endoscopic treatment that seals bleeding surface vessels with ionised argon gas and current
+solitary rectal ulcer syndrome / solitary rectal ulcer | Benign rectal ulcer from chronic straining and mucosal prolapse; can look like cancer
+Karydakis / Karydakis operation | Pilonidal operation: off-midline excision and closure so the scar lies to one side of the cleft
+Bascom cleft lift / Bascom | Pilonidal operation that flattens the natal cleft and places the scar off the midline
+Limberg flap / rhomboid flap | Rhomboid skin flap rotated from the buttock to close a large pilonidal excision
+lichen sclerosus | Chronic skin disease giving white, thin, itchy patches, usually anogenital; small risk of cancer
+Sellotape test / adhesive tape test / Sellotape | Clear tape pressed on the perianal skin in the morning and examined for threadworm eggs
+threadworm / threadworms | Enterobius vermicularis: small worm laying eggs on the perianal skin at night; causes anal itch in children
+jack-knife position / jack-knife | Prone position with the hips flexed over a break in the table, buttocks raised; used for anal and pilonidal surgery
+seton / setons | Thread passed through a fistula track: a loose one drains it, a tightened (cutting) one slowly divides the muscle
+sitz bath / sitz baths | Sitting in a few inches of warm water to ease anal pain and spasm and keep the area clean
+haemorrhoidopexy / stapled haemorrhoidopexy | Stapled removal of a ring of mucosa above the piles, lifting them back into the canal
+anoderm | The squamous, sensitive skin lining the anal canal below the dentate line
+proctalgia fugax | Sudden brief cramps of anal pain, often at night, with a normal examination
+secondary intention | Healing of an open wound from the base by granulation tissue, without stitches
+Puestow / Puestow procedure | Lateral pancreaticojejunostomy: the dilated pancreatic duct is opened along its length and drained into a loop of jejunum
+Frey procedure / Frey | Coring out of the pancreatic head combined with a Puestow drainage, for chronic pancreatitis with a head mass
+Beger / Beger procedure | Duodenum-preserving resection of the pancreatic head for chronic pancreatitis
+sinistral portal hypertension / left-sided portal hypertension | Raised pressure in the splenic vein alone (usually from thrombosis), giving gastric varices with a normal liver
+erythema ab igne | Net-like brown skin pigmentation from repeated heat (hot-water bottle), a sign of chronic pain
+sentinel loop | A single dilated loop of small bowel near an inflamed organ on X-ray (e.g. pancreatitis)
+colon cut-off sign / colon cut-off | Colonic gas that stops abruptly at the splenic flexure on X-ray, seen in acute pancreatitis
+necrolytic migratory erythema | Spreading red, blistering, crusting rash of the face, groin and legs, typical of glucagonoma
+macroamylasaemia | Harmless high serum amylase because amylase is bound into large complexes that the kidney cannot clear
+chain of lakes | Pancreatic duct with alternating strictures and dilatations on imaging, typical of chronic pancreatitis
+double duct sign | Dilated common bile duct and pancreatic duct together on imaging, suggesting a tumour of the pancreatic head or ampulla
+microlithiasis | Tiny gallstones or biliary sludge too small for ultrasound; a hidden cause of "idiopathic" pancreatitis
+faecal elastase | Pancreatic enzyme measured in stool; a low level shows exocrine pancreatic insufficiency
+Ivor Lewis / Ivor Lewis oesophagectomy | Two-stage oesophagectomy through the abdomen and right chest, with the anastomosis in the chest
+Killian's dehiscence / Killian | Weak gap in the back wall of the pharynx between thyropharyngeus and cricopharyngeus, where a pharyngeal pouch forms
+Collis gastroplasty / Collis | Operation that lengthens a short oesophagus by making a tube from the upper stomach
+Cameron ulcers / Cameron ulcer | Linear ulcers in a hiatus hernia where it passes through the diaphragm; cause chronic blood loss
+Schatzki ring / Schatzki | Thin mucosal ring at the lower oesophagus causing intermittent dysphagia to solid food
+dysphagia lusoria | Dysphagia from compression of the oesophagus by an abnormal right subclavian artery
+tylosis | Inherited thickening of the skin of the palms and soles, with a high risk of oesophageal squamous cell cancer
+Borchardt's triad / Borchardt | Gastric volvulus: severe epigastric pain, retching without vomiting, and failure to pass an NG tube
+Mackler's triad / Mackler | Boerhaave's perforation: vomiting, severe chest pain and surgical emphysema
+brachytherapy | Radiotherapy given from a source placed inside or next to the tumour
+conduit | Tube of stomach (or colon) pulled up to replace the oesophagus after oesophagectomy
+chylothorax | Milky lymph (chyle) in the pleural cavity from injury to the thoracic duct
+angle of His | Acute angle between the oesophagus and the fundus of the stomach; acts as a flap valve against reflux
+gas-bloat syndrome / gas-bloat | Inability to belch after a tight fundoplication, with painful abdominal distension
+transhiatal oesophagectomy / transhiatal | Oesophagectomy through the abdomen and neck without opening the chest
+pseudoachalasia | Achalasia-like picture caused by a tumour of the cardia
+leiomyoma | Benign smooth-muscle tumour; the commonest benign tumour of the oesophagus
+Seattle protocol | Four-quadrant biopsies every 1–2 cm along a Barrett's segment, plus any visible lesion
+Prague classification / Prague C & M / Prague | Description of Barrett's length: C = circumferential extent, M = maximum extent, in cm
+scolicide / scolicidal | Agent that kills hydatid protoscolices, e.g. 20% hypertonic saline or 95% alcohol
+protoscolex / protoscolices | Larval heads of the hydatid tapeworm made by the germinal layer; each can form a new cyst
+daughter cyst / daughter cysts | Small cysts formed inside a hydatid cyst
+water-lily sign | Floating detached membrane inside a hydatid cyst on ultrasound or CT
+endocystectomy | Removal of the parasite's membranes and contents from a hydatid cyst, leaving the host capsule
+pericystectomy | Removal of a hydatid cyst whole, together with its fibrous host capsule
+omentoplasty | Filling a cavity (e.g. after hydatid surgery) with a pedicle of greater omentum
+capitonnage | Closing a cyst cavity by sutures that bring its walls together from the inside
+anchovy sauce pus / anchovy sauce | Thick brown pus of an amoebic liver abscess
+diloxanide furoate / diloxanide | Luminal amoebicide that clears amoebic cysts from the bowel
+Symmers' fibrosis / pipe-stem fibrosis | Periportal fibrosis of schistosomiasis: thick white fibrous sleeves around the portal tracts
+Sugiura procedure / Sugiura | Extensive devascularisation of the stomach and oesophagus with oesophageal transection, for bleeding varices
+Kasabach–Merritt syndrome / Kasabach–Merritt | Low platelets and clotting failure from trapping in a large haemangioma
+Milan criteria / Milan | Limits for transplant in HCC: one tumour up to 5 cm, or up to 3 tumours none over 3 cm, no vascular invasion
+splenunculus / splenunculi | Accessory spleen, usually at the splenic hilum
+Howell–Jolly bodies / Howell–Jolly | Nuclear remnants inside red cells, seen on the blood film when the spleen is absent
+Traube's space / Traube | Area of the left lower chest over the gastric air bubble; dull to percussion when the spleen is enlarged
+Felty's syndrome / Felty | Rheumatoid arthritis with splenomegaly and neutropenia
+rK39 / rK39 dipstick | Rapid antibody test for visceral leishmaniasis (kala-azar)
+Capnocytophaga | Bacterium from dog bites that can cause overwhelming sepsis after splenectomy
+cancer en cuirasse / en cuirasse | Breast cancer spread through the chest-wall skin, making it hard and stiff like armour
+Hadfield's operation / Hadfield / Hadfield's | Excision of the major subareolar ducts (cone excision) for duct ectasia or discharge
+blue-domed cyst of Bloodgood / Bloodgood | Breast cyst that looks blue through its thin wall at operation
+popcorn calcification / popcorn | Coarse calcification of an old involuting fibroadenoma on mammography
+lymphoedema | Swelling from lymph that cannot drain, e.g. of the arm after axillary surgery or radiotherapy
+winged scapula | Shoulder blade lifting off the chest wall from serratus anterior palsy (long thoracic nerve injury)
+trastuzumab | Antibody against the HER2 receptor used in HER2-positive breast cancer; can weaken the heart
+Batson's plexus / Batson | Valveless vertebral venous plexus that carries cancer cells to the spine
+polythelia | Extra nipple along the milk line; the commonest breast anomaly
+axillary tail of Spence / Spence | Extension of breast tissue through the deep fascia into the axilla
+oil cyst | Cyst full of liquid fat left by healing fat necrosis
+pseudogynaecomastia | Male breast enlargement from fat alone, without glandular tissue
+Klinefelter syndrome / Klinefelter | 47,XXY male: small testes, infertility, gynaecomastia; raised male breast cancer risk
+Pólya gastrectomy / Pólya / Polya | Billroth II partial gastrectomy: the duodenal stump is closed and the stomach remnant is joined end-to-side to a jejunal loop
+Jod-Basedow / Jod-Basedow phenomenon | Thyrotoxicosis caused by giving iodine to a patient with an iodine-deficient nodular goitre
+psammoma bodies / psammoma | Round laminated calcified bodies, typical of papillary thyroid carcinoma
+Orphan Annie nuclei / Orphan Annie | Pale, empty-looking nuclei of papillary thyroid carcinoma
+Hürthle cells / Hürthle | Large thyroid cells with pink granular cytoplasm, seen in Hashimoto's and Hürthle-cell tumours
+Dunhill operation / Dunhill | Near-total thyroidectomy: lobectomy on one side and subtotal resection on the other
+Pendred's syndrome / Pendred | Inherited goitre (dyshormonogenesis) with sensorineural deafness
+pretibial myxoedema | Raised, thick, pink-brown plaques on the front of the shins in Graves' disease
+dyshormonogenesis | Inherited defect of an enzyme needed to make thyroid hormone, causing goitre and hypothyroidism
+sestamibi scan / sestamibi | Technetium-99m isotope scan that shows an overactive parathyroid adenoma
+hungry bone syndrome / hungry bones | Severe low calcium after parathyroid or thyroid surgery as demineralised bone takes up calcium
+Delphian node / Delphian | Prelaryngeal lymph node in front of the cricothyroid membrane (level VI)
+Warthin's tumour / Warthin / Warthin's | Benign parotid tumour of older male smokers, soft, sometimes bilateral
+cretinism | Congenital hypothyroidism: stunted growth and intellectual disability if untreated
+Frey's syndrome | Gustatory sweating and flushing of the cheek after parotid surgery: cut auriculotemporal nerve fibres regrow into sweat glands
+plunging ranula / ranula | Mucus retention cyst of the sublingual gland in the floor of the mouth; a plunging one extends into the neck
+Madurella mycetomatis / Madurella | Fungus that is the commonest cause of eumycetoma; forms black grains
+dot-in-circle sign | MRI sign of mycetoma: a dark grain (dot) inside a bright granuloma (circle)
+ototoxic / ototoxicity | Damaging to the inner ear, causing tinnitus, deafness or imbalance (e.g. aminoglycosides such as amikacin)
+capillary closing pressure | Pressure (about 32 mmHg) above which capillaries collapse and tissue becomes ischaemic; the basis of pressure sores
+Mohs surgery / Mohs micrographic surgery / Mohs | Skin-cancer excision in thin layers, each examined under the microscope during the operation until the margins are clear; saves tissue on the face
+Waterlow score / Waterlow | Bedside score of the risk of pressure sores (age, mobility, nutrition, continence, skin)
+lipodermatosclerosis | Hard, brown, woody skin of the lower leg from chronic venous hypertension; gives an "inverted champagne bottle" leg
+toombak | Sudanese moist oral snuff kept in the mouth; a strong cause of oral squamous cell carcinoma
+Troisier's sign / Troisier / Troisier's | An enlarged left supraclavicular (Virchow's) lymph node, a sign of gastric or other abdominal cancer
+Trendelenburg test | Varicose vein test: empty the veins, press the saphenofemoral junction, stand the patient; veins fill on release = junction incompetence
+Perthes' test / Perthes | Walking test with a tourniquet below the saphenofemoral junction; the veins empty if the deep veins are patent
+Buerger's test / Buerger's angle / Buerger / Buerger's | Leg raised until the foot turns pale (Buerger's angle; under 20° = severe ischaemia), then hung down: reactive red colour
+atrophie blanche | White, scarred, star-shaped patches of skin in chronic venous disease
+Leriche syndrome / Leriche | Aorto-iliac occlusion: buttock claudication, absent femoral pulses and erectile dysfunction
+sialolithiasis | A stone in a salivary gland or its duct, usually the submandibular
+paraphimosis | Retracted foreskin trapped behind the glans, causing painful swelling; a complication of leaving it retracted
+Babcock forceps / Babcock | Forceps with rounded fenestrated atraumatic jaws for holding bowel, appendix or tubes
+Allis forceps / Allis | Tissue forceps with fine interlocking teeth for holding tissue that will be removed, fascia or breast
+Metzenbaum scissors / Metzenbaum | Fine long scissors for delicate dissection
+Balfour retractor / Balfour | Self-retaining retractor that holds a laparotomy wound open
+Deaver retractor / Deaver | Curved hand-held retractor for deep abdominal and chest wounds
+Weitlaner retractor / Weitlaner | Small self-retaining retractor with pronged blades for shallow wounds
+Backhaus towel clip / Backhaus | Towel clip with sharp curved points that holds surgical drapes
+onycholysis | Separation of the nail from its bed (seen in hyperthyroidism)
+slip sign | The edge of a lipoma slips away from the examining finger when pressed
+epididymal cyst / epididymal cysts | Fluid cyst of the epididymis, felt above and behind a testis that is separate from it; transilluminates
+tap test / Schwartz | Varicose vein test: tapping a lower vein sends an impulse felt higher up through incompetent valves
+monofilament | A 10 g nylon filament pressed on the foot to test protective sensation in diabetes
+Wharton's duct / Wharton | Duct of the submandibular gland, opening beside the frenulum of the tongue
+Stensen's duct / Stensen | Duct of the parotid gland, opening opposite the upper second molar
+flashback | Blood seen in the cannula chamber when the needle tip enters the vein
+Poiseuille / Poiseuille's law | Flow through a tube rises with the fourth power of its radius and falls with its length
+mental capacity | Ability to understand, retain and weigh information and communicate a decision
+chaperone | A trained person present during an intimate examination to protect the patient and the doctor
+lid lag | The upper eyelid lags behind the eyeball as the patient looks down (hyperthyroidism)
+silhouette sign | Loss of the outline of the heart or diaphragm on an X-ray where a lesion of the same density touches it; it shows where the lesion is
+air bronchogram | Dark air-filled bronchi seen inside white consolidated lung on an X-ray
+Kerley B lines / Kerley lines | Short horizontal white lines at the lung edges on a chest X-ray: fluid in the interlobular septa (pulmonary oedema)
+carina | The ridge where the trachea divides into the two main bronchi
+costophrenic angle / costophrenic angles | The sharp angle between the diaphragm and the chest wall on a chest X-ray; blunted by fluid
+meniscus sign / meniscus | The curved upper edge of a pleural effusion, rising up the side wall on an erect chest X-ray
+radiolucent | Letting X-rays pass, so it looks black on the film (air)
+radio-opaque / radiopaque | Stopping X-rays, so it looks white on the film (bone, calcium, metal)
+rocker-bottom foot | Collapse of the arch of the midfoot so the sole becomes convex; the late shape of a Charcot foot
+guillotine amputation | Quick emergency amputation straight through all tissues to remove a septic limb; the stump is shaped at a second operation
+transmetatarsal amputation | Removal of the forefoot through the shafts of all the metatarsals, keeping the heel for walking
+ray amputation | Removal of a toe together with its metatarsal head or part of the shaft
+offloading | Removing weight and pressure from an ulcer (bed rest, crutches, cast or special shoe) so that it can heal
+probe-to-bone test | Gentle probing of an ulcer with a sterile blunt probe; touching hard, gritty bone suggests osteomyelitis
+claw toes | Toes extended at the base and flexed at the middle and end joints from motor neuropathy; the metatarsal heads take extra pressure
+callus / calluses | Thickened hard skin over a pressure point; in a numb diabetic foot it hides an ulcer underneath
+neuroarthropathy / Charcot neuroarthropathy | Destruction of bones and joints in a limb that has lost pain sensation (Charcot joint)
+Charcot foot / Charcot joint | Painless destruction of the bones and joints of the foot in a patient with neuropathy (usually diabetes); hot and swollen when acute
+Addisonian crisis / adrenal crisis | Sudden collapse with low blood pressure because the adrenal glands cannot make enough cortisol, for example after long-term steroids are stopped
+aminoglycoside / aminoglycosides | A group of antibiotics (such as gentamicin) that can damage the kidneys and the ear
+antiglobulin test / direct antiglobulin test | Coombs test: shows antibodies stuck to the patient's red cells, as in a haemolytic reaction
+apheresis | Collecting one blood component (such as platelets) from a donor by a machine that returns the rest of the blood
+bridging / bridging anticoagulation | A short-acting anticoagulant (LMWH or heparin) given while warfarin is stopped, so the patient stays protected from clots
+bronchospasm | Sudden narrowing of the airways by contraction of their muscle, causing wheeze
+Caprini score | A scoring system that adds up risk factors to estimate a surgical patient's risk of venous thromboembolism
+cilia | Tiny hair-like projections on the cells lining the airways that sweep mucus upwards
+citrate | The anticoagulant in stored blood; it binds calcium, so massive transfusion can lower the calcium
+cryoprecipitate | A blood product made from plasma that is rich in fibrinogen, factor VIII and von Willebrand factor
+D-dimer | A breakdown product of a blood clot; a normal level helps exclude DVT or PE when the clinical probability is low
+dantrolene | The muscle relaxant used to treat malignant hyperthermia
+duplex ultrasound / compression duplex ultrasound | Ultrasound that shows the vein and the blood flow in it; a vein that cannot be compressed contains a clot
+echocardiogram | Ultrasound examination of the heart
+electrophoresis / haemoglobin electrophoresis | A laboratory test that separates the types of haemoglobin, used to confirm sickle cell disease
+epistaxis | Bleeding from the nose
+epithelialised | Lined by a surface layer of cells (epithelium), so it no longer heals by itself
+excoriation | Raw, broken skin caused by irritation, for example by bowel content
+febrile | Having a fever
+fibrinogen | The clotting protein that is turned into fibrin to form a clot
+haemoglobinuria | Free haemoglobin in the urine, making it dark red or brown; seen when red cells are destroyed in the vessels
+haemophilia | An inherited bleeding disorder caused by lack of clotting factor VIII (haemophilia A) or IX (haemophilia B)
+haemoptysis | Coughing up blood
+hypoalbuminaemia | A low level of albumin in the blood
+ligature | A thread tied around a blood vessel to stop bleeding
+Mendelson's syndrome | Chemical pneumonitis caused by inhaling acid stomach contents during anaesthesia
+metabisulphite test / sodium metabisulphite | A slide test that makes sickle cells change shape; a screening test for sickle cell disease
+mitral valve | The heart valve between the left atrium and the left ventricle
+moribund | Dying
+nephrotoxic | Harmful to the kidneys
+phlebitis | Inflammation of a vein, often at the site of a drip
+pleuritic / pleuritic chest pain | Sharp chest pain that is worse on breathing in, caused by irritation of the pleura
+pneumonitis | Inflammation of the lung tissue
+povidone-iodine | An iodine antiseptic used to clean the skin before surgery
+chlorhexidine | An antiseptic used to clean the skin and the hands
+protamine | The drug that reverses unfractionated heparin
+reactionary haemorrhage | Bleeding within 24 hours of an operation, when a ligature slips or a clot is dislodged as the blood pressure rises
+serosanguinous | Containing serum and blood: thin, pink fluid
+sickling | The change of red cells into a sickle shape in sickle cell disease, which blocks small vessels
+spores | A dormant, very resistant form of some bacteria; only sterilisation kills them
+sputum | Mucus coughed up from the lungs
+stent / coronary stent | A small tube placed inside an artery to keep it open
+suxamethonium apnoea | Prolonged paralysis and stopped breathing after suxamethonium, in people who cannot break the drug down (inherited)
+thrombolysis | Dissolving a blood clot with a drug given into a vein
+unfractionated heparin | The standard form of heparin, given IV or SC, monitored by the APTT and reversed by protamine
+von Willebrand factor / von Willebrand disease | A protein that helps platelets stick; its lack causes an inherited bleeding disorder
+Wells score | A clinical score that estimates the probability of DVT or PE before tests are done
+antisepsis / antiseptic | Killing or reducing microorganisms on living tissue such as the skin
+disinfection | Reducing the number of organisms on objects or surfaces; spores may survive
+enoxaparin | A low molecular weight heparin, given subcutaneously to prevent or treat thrombosis
+clopidogrel | An antiplatelet drug; its effect lasts for the life of the platelets (7–10 days)
+crackles | Fine bubbling sounds heard with a stethoscope when there is fluid in the small airways
+infiltrates | Shadows on a chest X-ray caused by fluid, pus or cells in the lung
+multimodal analgesia | Pain relief with several drugs that act in different ways, so that smaller doses of each (especially opioids) are needed
+patient-controlled analgesia | A pump that gives the patient a small IV dose of opioid each time they press a button, with a safety lock-out time
+epidural analgesia | Pain relief by local anaesthetic (with or without an opioid) given through a fine catheter into the epidural space of the spine
+naloxone | The drug that reverses opioids, used for opioid-induced respiratory depression
+ondansetron | An antiemetic that blocks serotonin (5-HT3) receptors
+metoclopramide | An antiemetic that also speeds emptying of the stomach
+cyclizine | An antihistamine used as an antiemetic
+pethidine | A synthetic opioid painkiller
+diclofenac | A non-steroidal anti-inflammatory painkiller (NSAID)
+respiratory depression | Slow, shallow breathing caused by drugs such as opioids
+nerve block | Injection of local anaesthetic around a nerve to numb the area it supplies
+pacemaker | Small implanted device that sends electrical impulses to keep the heart beating at a normal rate
+relaparotomy | A second opening of the abdomen after an earlier laparotomy, to deal with a complication
+water-soluble contrast | X-ray contrast that dissolves in water and is absorbed safely if it leaks out of the bowel (e.g. Gastrografin)
+extravasation | Escape of a fluid (blood, contrast or a drug) out of the vessel or organ that should contain it
+vasopressor / vasopressors | A drug that constricts the blood vessels and raises the blood pressure (e.g. noradrenaline)
+noradrenaline / norepinephrine | Vasopressor of first choice in septic shock; it constricts the vessels and raises the blood pressure
+adrenaline / epinephrine | Hormone and drug that constricts vessels, opens the airways and strengthens the heart; the first treatment of anaphylaxis
+dobutamine | Inotrope that increases the force of heart contraction; used in cardiogenic shock
+atropine | Drug that blocks the vagus nerve and speeds up a slow heart
+chlorphenamine | Antihistamine given after adrenaline in anaphylaxis and allergic reactions
+magnesium sulphate | Magnesium given IV; in tetanus it reduces muscle spasms and the autonomic storm
+anaerobic / anaerobe / anaerobes | Living or working without oxygen (organisms such as clostridia and Bacteroides; metabolism that produces lactate)
+hyperbaric oxygen | Oxygen breathed at more than normal atmospheric pressure in a sealed chamber, used in gas gangrene
+remodelling | The last phase of wound healing, in which the collagen of the scar is reorganised and strengthened
+thready pulse | A weak, fast pulse that is hard to feel, a sign of severe shock
+alpha-toxin | The main toxin of Clostridium perfringens, a lecithinase that destroys cell membranes and muscle
+terminal phalanx | The last bone of a finger or toe, under the fingertip pulp
+osmolality | The concentration of dissolved particles in a fluid; it decides which way water moves
+tonicity | The effect of a fluid on cell volume: whether water enters or leaves the cells
+isotonic | Having the same osmolality as plasma, so cells neither swell nor shrink
+hypotonic | Having a lower osmolality than plasma, so water enters the cells
+hypertonic | Having a higher osmolality than plasma, so water leaves the cells
+aldosterone | Adrenal hormone that makes the kidney retain sodium and water and excrete potassium
+ketosis | Build-up of ketones in the blood when the body burns fat instead of glucose
+insensible loss / insensible | Water lost without being noticed, by evaporation from the skin and lungs
+diuresis | Passing a large volume of urine
+catecholamines / catecholamine | The stress hormones adrenaline and noradrenaline
+cortisol | The main stress hormone of the adrenal cortex
+turgor | The elasticity of the skin; when it is reduced, pinched skin returns slowly (a sign of dehydration)
+cross-matching / cross-match | Testing the donor's blood against the patient's blood before transfusion
+bolus | A dose or volume given quickly in one go
+embolism | Blockage of a blood vessel by material carried in the blood (clot, air or fat)
+intraosseous | Into the bone marrow
+malleolus / malleoli | The bony prominence on each side of the ankle
+cannula / cannulae | A small plastic tube placed in a vein to give fluids or drugs
+pseudohyponatraemia | A falsely low sodium result caused by very high glucose or lipids
+euvolaemic / euvolaemia | Having a normal volume of body fluid
+central pontine myelinolysis / myelinolysis | Damage to the nerve fibres of the brainstem after sodium is corrected too fast
+demyelination | Loss of the myelin sheath that covers nerve fibres
+arrhythmia / arrhythmias | An abnormal heart rhythm
+asystole | No electrical activity of the heart (a flat ECG)
+reperfusion | Return of blood flow to tissue after a period of ischaemia
+bisphosphonate / bisphosphonates | A drug that stops bone resorption and lowers blood calcium
+multiple myeloma / myeloma | A cancer of plasma cells in the bone marrow
+hypomagnesaemia | A low magnesium level in the blood
+hypermagnesaemia | A high magnesium level in the blood
+eclampsia | Convulsions in pregnancy caused by severe pre-eclampsia
+hypophosphataemia | A low phosphate level in the blood
+hyperphosphataemia | A high phosphate level in the blood
+ketoacidosis | Acidosis caused by a build-up of ketones, as in uncontrolled diabetes
+hypoventilation | Breathing that is too slow or shallow, so carbon dioxide rises
+hyperventilation | Breathing that is too fast or deep, so carbon dioxide falls
+ureterosigmoidostomy | An operation that joins the ureters to the sigmoid colon
+paradoxical aciduria / aciduria | Acid urine in a patient whose blood is alkaline
+catabolic / catabolism | Breaking down the body's own tissue (muscle, fat) to give energy
+prealbumin | A blood protein with a short half-life (2 days), used to follow recent nutrition
+lymphocyte / lymphocytes | A type of white blood cell
+triceps skinfold thickness / skinfold | Thickness of a pinch of skin and fat over the back of the arm, a measure of body fat
+nasojejunal | Through the nose into the jejunum
+thiamine | Vitamin B1, needed for the body to use glucose
+furosemide | A strong diuretic (loop diuretic)
+salbutamol | A β-agonist drug; it opens the airways and moves potassium into the cells
+calcium resonium / resonium | A resin taken by mouth or rectum that binds potassium in the gut
+digoxin | A heart drug used for atrial fibrillation and heart failure
+dialysis | Removal of waste, potassium and water from the blood by a machine or through the peritoneum
+thiazide / thiazides | A group of mild diuretics; they raise blood calcium
+zoledronate | A bisphosphonate given by vein
+contrecoup | Brain injury on the side opposite the blow, as the brain strikes the far side of the skull
+pterion | The thin area of the skull at the side of the head where four bones meet; the middle meningeal artery runs under it
+falx / falx cerebri | The fold of dura between the two cerebral hemispheres
+Valsalva manoeuvre | Forced breathing out against a closed airway, which raises the pressure in the chest
+trimodal | Having three peaks (of time of death after injury)
+golden hour | The first hour after injury, when prompt treatment saves most lives
+sternotomy | Surgical division of the sternum to reach the heart
+hyperdense | Appearing whiter than brain on CT (fresh blood, bone)
+hypodense | Appearing darker than brain on CT (fluid, old blood)
+lentiform / biconvex | Shaped like a lens, bulging on both sides
+subconjunctival | Under the conjunctiva, the thin membrane over the white of the eye
+β2-transferrin | A protein found only in CSF; its presence in nasal or ear fluid proves a CSF leak
+desmopressin | A synthetic form of antidiuretic hormone, used to treat diabetes insipidus
+levetiracetam | An antiepileptic drug used to prevent or treat fits after head injury
+impaled | Stuck through by a sharp object that remains in the body
+handlebar injury | A blow to the upper abdomen from a bicycle or motorcycle handlebar, which can crush the pancreas or duodenum
+siphon | Flow of fluid back up a tube because of a pressure difference
+exsanguinate | To bleed to death
+in-line stabilisation | Holding the head and neck in line with the body to protect a possibly injured cervical spine
+three-sided dressing / three sided dressing | A square of sterile occlusive dressing taped on three sides over a sucking chest wound; the free side lets air out on expiration but closes on inspiration (a flutter valve). Explained in 4.3, Open pneumothorax
+primary survey | The first quick assessment of an injured patient in the order (x)ABCDE, treating each life threat as it is found. Explained in 4.1, Primary survey
+secondary survey | A full head-to-toe examination with history (AMPLE), done only after the primary survey and when the patient is stable. Explained in 4.1, Secondary and tertiary survey
+head-to-toe examination | Examination of every part of the body in order, front and back, so that no injury is missed. Part of the secondary survey (4.1)
+definitive airway | A cuffed tube in the trachea, connected to oxygen and secured (endotracheal tube or surgical airway). Explained in 4.1, Airway management
+chest drain / chest drains / intercostal drain | A tube passed through the chest wall into the pleural space to let air or blood out, connected to an underwater seal. Explained in 4.3, Chest drain: insertion and care
+underwater seal | A bottle whose tube ends under water: air and blood leave the chest through it but cannot come back. Explained in 4.3, Chest drain: insertion and care
+pelvic binder | A wide belt tied around the hips at the level of the greater trochanters to close an open-book pelvic fracture and reduce bleeding. Explained in 4.1, Primary survey (C)
+hyper-resonance / hyper-resonant | A louder, more hollow note than normal on percussion of the chest, caused by air in the pleural space (pneumothorax)
+stony dull / stony dullness | A completely flat, dull note on percussion of the chest, caused by fluid or blood in the pleural space
+obstructive shock | Shock caused by a block to the filling or emptying of the heart (tension pneumothorax, cardiac tamponade, massive pulmonary embolism), not by blood loss. See 4.3
+midline shift | Movement of the brain's midline structures to one side on CT, caused by a mass such as a haematoma; more than 5 mm usually needs surgery. See 4.2
+localises / localising to pain | GCS motor score 5: the hand moves to the place of the painful stimulus. Explained in 4.2, Glasgow Coma Scale
+abnormal flexion / decorticate posture | GCS motor score 3: the arms bend stiffly at the elbows and wrists in response to pain. Explained in 4.2, Glasgow Coma Scale
+extension posture / decerebrate posture | GCS motor score 2: the arms straighten and turn inwards in response to pain; a sign of severe brain injury. Explained in 4.2, Glasgow Coma Scale
+free fluid | Fluid (in trauma, usually blood) lying loose in the peritoneal cavity, seen on FAST or CT. See 4.4, Investigations: FAST, DPL and CT
+free air / free gas | Air outside the bowel in the peritoneal cavity, seen under the diaphragm on an erect chest X-ray or on CT; a sign of a perforated hollow organ
+delayed rupture of the spleen / delayed rupture | Bleeding from a splenic injury that was contained under the capsule and ruptures days or weeks later. See 4.4, Injuries of individual organs
+packing / perihepatic packing | Filling the space around a bleeding organ (usually the liver) with large swabs to stop bleeding by pressure; the swabs are removed at a planned re-look operation. See 4.4, Damage control surgery
+re-look / re-look laparotomy | A planned second operation, usually after 24–48 h, to remove packs and complete the repair. See 4.4, Damage control surgery
+blunt dissection | Separating tissues with a closed instrument or a finger instead of cutting, so that vessels and nerves are pushed aside, not cut
+finger sweep | Passing a finger into the pleural space through the drain incision to check that it is free and that the lung is not stuck to the chest wall. See 4.3, Chest drain: insertion and care
+point tenderness | Pain on pressing one exact spot, such as over a broken rib
+gastric tube / nasogastric tube / orogastric tube | A tube passed through the nose or mouth into the stomach to empty it; passed through the mouth when a basal skull fracture is possible
+oropharyngeal airway / Guedel airway | A curved plastic tube placed in the mouth to stop the tongue falling back and blocking the airway in an unconscious patient. See 4.1, Airway management
+nasopharyngeal airway | A soft tube passed through the nose to the back of the throat to keep the airway open; not used when a basal skull fracture is possible. See 4.1, Airway management
+maxillofacial | Of the jaws and face
+inhalation burn / inhalation burns / inhalation injury | Burn of the airway from breathing hot gas or smoke; the airway may swell and close within hours, so early intubation is needed
+positive-pressure ventilation | Breathing for the patient by pushing air into the lungs with a bag or a ventilator; it can turn a simple pneumothorax into a tension pneumothorax
+air leak | Air escaping from the lung into the pleural space; seen as bubbling in the chest drain bottle
+tracheobronchial injury | A tear of the trachea or a main bronchus; suspected when a chest drain bubbles massively and the lung does not expand. See 4.3, Other chest injuries
+focal neurological deficit | Loss of a function of one part of the nervous system (weakness of one side, unequal pupils, loss of speech), pointing to a lesion in one place
+dangerous mechanism | An injury with high energy, such as a fall from a height, a pedestrian struck by a vehicle, an ejection from a vehicle, or a high-speed collision. See 4.2, Indications for CT head
+blood at the meatus | Blood at the opening of the urethra: a sign of urethral injury, so no urethral catheter is passed. See 4.4
+intra-abdominal pressure | Pressure inside the abdomen, measured through a urinary catheter; above 20 mmHg with organ failure is abdominal compartment syndrome. See 4.4
+cleared clinically / clinical clearance | Deciding without imaging that the cervical spine is not injured: an alert, sober patient with no neck pain, tenderness or neurological signs who can turn the neck. See 4.1, Cervical spine
+high-flow oxygen | Oxygen at 15 L/min through a mask with a reservoir bag, giving the highest concentration a breathing patient can receive
+diabetes insipidus | Passing large volumes of dilute urine because of a lack of ADH (cranial) or failure of the kidney to respond to it; can follow head injury
+middle meningeal artery | The artery under the thin temporal bone (pterion) whose tear causes an extradural haematoma. See 4.2, Extradural and subdural haematoma
+haemodynamic state / haemodynamically stable / haemodynamically unstable | Whether the blood pressure and pulse are normal (stable) or abnormal despite fluids (unstable); it decides between CT and theatre in abdominal trauma. See 4.4
+gurgling | A bubbling sound from the throat caused by fluid (blood, vomit, secretions) in the airway; it needs suction
+snoring | A rough sound from the throat when the tongue falls back and partly blocks the airway; it needs a jaw thrust or an airway
+obstipation | Absolute constipation: no stool and no flatus, a sign of complete large bowel obstruction (for example sigmoid volvulus)
+cholecystostomy / percutaneous cholecystostomy | A tube placed into the gallbladder (usually through the skin under ultrasound guidance) to drain it in a patient too sick for cholecystectomy
+cholangiovenous reflux | Passage of infected bile from the bile ducts into the bloodstream when the pressure in the ducts is high
+stercobilinogen | The pigment formed from bilirubin in the gut that gives stool its brown colour
+Correa sequence | Steps from H. pylori gastritis to gastric cancer: atrophy, intestinal metaplasia, dysplasia, carcinoma
+nitrosamine / nitrosamines | Cancer-causing compounds made from dietary nitrates and nitrites in the stomach
+linitis plastica | Diffuse gastric cancer that infiltrates the whole wall: a small, thick, rigid "leather-bottle" stomach
+Blumer's shelf | Hard deposit of peritoneal metastases in the rectovesical or rectouterine pouch, felt on rectal examination
+acanthosis nigricans | Dark, velvety thickening of the skin of the axillae and neck; may signal an internal cancer, especially gastric
+Dieulafoy lesion | A large artery running just under the gastric mucosa that bleeds through a tiny mucosal defect
+cyanoacrylate | Tissue glue injected at endoscopy to block bleeding gastric varices
+nerves of Latarjet | Anterior and posterior branches of the vagus along the lesser curve; their "crow's foot" supplies the pylorus
+criminal nerve of Grassi | A small early branch of the posterior vagal trunk to the fundus; if missed, vagotomy is incomplete and the ulcer recurs
+acarbose | Drug that slows sugar absorption from the gut; used for late dumping
+misoprostol | Prostaglandin E1 analogue that protects the gastric mucosa from NSAIDs
+Heineke–Mikulicz pyloroplasty | Pyloroplasty in which the pylorus is cut lengthwise and sewn crosswise to widen it
+afferent loop syndrome | After Billroth II gastrectomy: bile and pancreatic juice trapped in a kinked duodenal loop, relieved by bilious vomiting
+Taylor's method | Non-operative treatment of a sealed perforated peptic ulcer: nasogastric suction, IV fluids, antibiotics and a PPI
+lateral decubitus film | X-ray taken with the patient lying on the side; on the left side, free gas collects over the liver
+paracolic gutter | Channel in the peritoneal cavity beside the ascending or descending colon, along which fluid tracks
+intrinsic factor | Protein made by gastric parietal cells that is needed to absorb vitamin B12 in the terminal ileum
+imatinib | Tyrosine-kinase inhibitor that blocks c-KIT; used for GIST and chronic myeloid leukaemia
+interstitial cells of Cajal | Pacemaker cells of the gut wall that start peristalsis; GIST arises from them
+pre-sinusoidal | Before the liver sinusoids: portal hypertension from a block in the portal venules (for example schistosomiasis), with liver cells spared
+terlipressin | Vasopressin analogue that narrows splanchnic vessels and lowers portal pressure; first drug in variceal bleeding
+hourglass stomach | Stomach pinched into two pouches by the scar of a healed lesser-curve gastric ulcer
+incisura / incisura angularis | Notch on the lesser curve of the stomach where the body meets the antrum
+Kulchitsky cells / enterochromaffin cells | Hormone-making cells in the gut lining; carcinoid tumours arise from them
+DOTATATE | Somatostatin analogue labelled with gallium-68 for PET scanning of neuroendocrine tumours
+goose-neck deformity | Obtuse ileocaecal angle with a pulled-up caecum on barium study in ileocaecal tuberculosis
+string sign | Thin, narrowed loop of terminal ileum on barium study (Crohn's disease, ileocaecal TB)
+creeping fat | Mesenteric fat that wraps around the bowel wall in Crohn's disease
+cobblestone mucosa / cobblestoning | Islands of swollen mucosa between deep linear ulcers, typical of Crohn's disease
+pseudopolyp / pseudopolyps | Island of regenerating mucosa between ulcers in ulcerative colitis; not premalignant
+lead-pipe colon | Short, narrow colon without haustra on X-ray in long-standing ulcerative colitis
+erythema nodosum | Tender red nodules on the shins from inflammation of the fat under the skin; seen in IBD, TB, sarcoidosis
+Truelove and Witts criteria | Criteria for a severe attack of ulcerative colitis: 6 or more bloody stools a day with signs of systemic upset
+ciclosporin | Calcineurin-inhibitor immunosuppressant; rescue drug in acute severe ulcerative colitis
+budesonide | Steroid largely broken down in the liver on first pass, so it acts in the ileum with fewer side effects
+mesalazine / 5-ASA | Aminosalicylate that reduces bowel inflammation; treats and maintains remission of ulcerative colitis
+pouchitis | Inflammation of an ileal pouch after restorative proctocolectomy: diarrhoea, urgency and fever
+toxic megacolon | Acute dilatation of the colon (transverse colon over 6 cm) with systemic toxicity, mainly in severe colitis
+mucosal islands | Islands of oedematous mucosa between ulcers seen on X-ray in toxic megacolon
+faecaluria | Passage of faecal matter in the urine, a sign of a colovesical fistula
+fat stranding | Hazy streaks in the fat around inflamed bowel on CT
+Amsterdam criteria | Family history criteria for Lynch syndrome: 3 relatives, 2 generations, 1 under 50, FAP excluded
+napkin-ring tumour | Annular cancer that encircles and narrows the bowel like a ring
+abdominoperineal resection | Removal of the rectum and anus through abdominal and perineal incisions, leaving a permanent end colostomy
+Oakland score / Oakland | Score that identifies patients with lower GI bleeding who can safely be managed as outpatients
+snip biopsy / rectal snip | Small biopsy of rectal mucosa examined for schistosome eggs
+watershed area | Region at the border of two arterial territories (splenic flexure, rectosigmoid) that suffers first in low blood flow
+carcinoid crisis | Sudden flushing, low blood pressure and bronchospasm from release of tumour hormones, for example during surgery
+omphalomesenteric duct / vitello-intestinal duct | Fetal duct between the yolk sac and midgut; its remnant forms a Meckel's diverticulum
+sessile serrated lesion | Flat polyp with a saw-tooth crypt pattern, mostly in the right colon; premalignant and easy to miss
+auto-amputation | Separation of a polyp from its stalk on its own, as a juvenile polyp may do
+apple-core lesion | Short annular narrowing with shouldered edges on barium enema, typical of colorectal cancer
+Dukes stage / Dukes classification | Older staging of colorectal cancer: A within the wall, B through the wall, C nodes involved, D distant spread
+Barron's bander | Instrument used through a proctoscope to place a rubber band at the base of an internal haemorrhoid
+Milligan–Morgan haemorrhoidectomy | Open haemorrhoidectomy: each pile is excised after its pedicle is tied, and the wounds are left open with skin bridges between them
+Ferguson haemorrhoidectomy | Closed haemorrhoidectomy: the piles are excised and the wounds sutured
+keyhole deformity | Groove in the posterior anal canal after posterior sphincter division, causing soiling
+cryptoglandular | Arising from an infected anal gland that opens into a crypt at the dentate line
+supralevator | Above the levator ani muscle
+ischiorectal fossa / ischiorectal | Fat-filled space on each side of the anal canal, between the levator ani and the ischium
+Goodsall's rule | Rule predicting the course of a fistula-in-ano from the site of its external opening
+horseshoe fistula / horseshoe abscess | Fistula or abscess that spreads round both sides of the anal canal behind it
+proctodeum | Ectodermal pit of the embryo that forms the lower anal canal, below the dentate line
+ispaghula | Bulk-forming laxative made from plantain seed husk
+portal pyaemia / pylephlebitis | Infected thrombosis of the portal vein spreading infection to the liver
+lymphogranuloma venereum | Sexually transmitted Chlamydia infection that can cause anorectal strictures and fistulas
+rectopexy | Operation that fixes a prolapsing rectum to the sacrum
+puborectalis | Part of the levator ani that loops behind the anorectal junction and forms the anorectal ring
+anorectal ring | Muscular ring at the top of the anal canal formed by puborectalis and the sphincters; dividing it causes incontinence
+pruritus ani | Itching of the skin around the anus
+mebendazole | Anti-worm drug used for threadworm, given to the whole family
+diltiazem | Calcium-channel blocker; as an ointment it relaxes the internal anal sphincter to heal a fissure
+botulinum toxin / Botox | Nerve toxin that temporarily paralyses muscle; injected into the internal sphincter for chronic fissure
+sodium tetradecyl sulphate | Sclerosant injected to fibrose and fix haemorrhoids or veins
+skin tag | Small flap of skin at the anal margin, often left by an old fissure or haematoma
+perianal haematoma | Painful clot in a burst vein at the anal margin, after straining
+anal cushions | Three vascular pads of the anal canal that help seal it; when enlarged and displaced they are haemorrhoids
+advancement flap | Flap of rectal mucosa moved down to close the internal opening of a fistula, saving the sphincter
+WATERFALL trial | 2022 randomised trial in acute pancreatitis: aggressive IV fluids caused more fluid overload than moderate fluids, with no benefit
+fibrocalculous pancreatitis / tropical pancreatitis | Chronic pancreatitis of young non-drinkers in tropical countries, with large duct stones and early diabetes
+saponification | Fatty acids from fat necrosis binding calcium as soaps, which lowers serum calcium in acute pancreatitis
+Braun anastomosis / Braun | Side-to-side jejunojejunostomy between the two limbs of a loop, keeping food and bile apart
+gastrinoma triangle | Area bounded by the cystic duct, the 2nd–3rd part of the duodenum and the neck of the pancreas, where most gastrinomas lie
+islet autotransplantation / islet autotransplant | The patient's own islet cells, taken from the removed pancreas and infused into the liver to limit diabetes
+lumen-apposing metal stent | Short wide metal stent that holds a cyst wall against the stomach wall for endoscopic drainage
+pigtail stent / pigtail stents | Plastic stent with curled ends that stop it slipping out
+diazoxide | Drug that blocks insulin release; used for an inoperable insulinoma
+pancreas divisum | Congenital failure of the two pancreatic ducts to fuse, so most juice drains through the small minor papilla
+modified Marshall score | Score of lung, kidney and circulatory failure; 2 or more in one system = organ failure (revised Atlanta)
+step-up approach | Infected pancreatic necrosis treated by antibiotics, then drainage, then minimally invasive necrosectomy only if needed
+Fox's sign / Fox sign | Bruising below the inguinal ligament in haemorrhagic pancreatitis
+pancreatin | Pancreatic enzyme replacement (lipase, protease, amylase) taken with meals
+coeliac plexus block | Injection of local anaesthetic or alcohol around the coeliac nerve plexus to relieve pancreatic pain
+serous cystadenoma | Benign cystic tumour of the pancreas with many small cysts (honeycomb) and a central scar
+interstitial oedematous pancreatitis | Mild acute pancreatitis: a swollen gland without necrosis
+hypertriglyceridaemia | High blood triglycerides; above 1000 mg/dL (11.3 mmol/L) it can cause acute pancreatitis
+plasmapheresis | Removal of the patient's plasma and its replacement, to clear substances such as triglycerides from the blood
+fibrates / fibrate | Drugs that lower blood triglycerides (e.g. fenofibrate)
+cholestyramine | Resin taken by mouth that binds bile acids; relieves itch of obstructive jaundice
+cholecystojejunostomy | Bypass joining the gallbladder to the jejunum to drain bile around a blocked bile duct
+nab-paclitaxel | Paclitaxel bound to albumin nanoparticles; with gemcitabine, a chemotherapy for advanced pancreatic cancer
+Jackson's three zones / Jackson's zones | The three zones of a burn: a dead centre (coagulation), a ring of poorly perfused but living tissue (stasis) and an outer ring of inflamed, vasodilated tissue that recovers (hyperaemia). Explained in 5.1
+pseudo-eschar | A grey-white layer of cream and wound fluid that forms over a burn treated with silver sulfadiazine; it looks like eschar but is not dead skin
+fluid creep | Giving more fluid than the burn formula needs because the rate is not reduced when the urine output is high; it causes pulmonary oedema and compartment syndrome
+Integra | A dermal substitute (a collagen and silicone sheet) laid on an excised wound; the body builds a new dermis in it, then a thin split-skin graft is placed on top
+Eckardt score / Eckardt | A symptom score for achalasia (0–12) from dysphagia, regurgitation, chest pain and weight loss; 3 or less after treatment means success
+DeMeester score / DeMeester | A combined score of acid exposure on a 24-hour pH study; a score over 14.7 is abnormal
+Siewert classification / Siewert | Grouping of adenocarcinomas of the gastro-oesophageal junction by the site of their centre: types I, II and III
+Boyce's sign / Boyce | Gurgling of a neck swelling when it is pressed: a sign of a pharyngeal pouch
+nivolumab | An immunotherapy drug (anti-PD-1 antibody) that releases the immune system to attack cancer cells
+pembrolizumab | An immunotherapy drug (anti-PD-1 antibody) that releases the immune system to attack cancer cells
+gastropexy | Fixing the stomach to the abdominal wall so that it cannot twist again
+organo-axial volvulus / organo-axial | Twisting of the stomach about its long axis, the line from the cardia to the pylorus
+eosinophilic oesophagitis | Allergic inflammation of the oesophagus with many eosinophils; dysphagia and food bolus in young atopic men
+traction diverticulum | A true diverticulum (all layers) pulled outwards by scar tissue outside the wall, such as tuberculous lymph nodes
+pulsion diverticulum / pulsion | A false diverticulum (mucosa only) pushed out through a weak point by raised pressure inside the lumen
+epiphrenic diverticulum / epiphrenic | A pulsion diverticulum just above the diaphragm, linked to a motility disorder such as achalasia
+Chagas' disease / Chagas | Infection by Trypanosoma cruzi (South America) that destroys the nerve plexuses of the gut: achalasia, megacolon and cardiomyopathy
+myenteric plexus / Auerbach's plexus / Auerbach's | The nerve network between the muscle layers of the gut wall that controls peristalsis
+globus | A feeling of a lump in the throat between meals, with normal swallowing; it is not true dysphagia
+waterbrash | A sudden flow of saliva into the mouth, a reflex response to acid reflux
+acid brash | Regurgitation of sour acid fluid into the mouth
+koilonychia | Spoon-shaped nails, a sign of iron deficiency
+Zenker's diverticulum / Zenker's | A pharyngeal pouch through Killian's dehiscence
+diverticulotomy | Division of the wall between a pouch and the oesophagus, so that both empty together
+impedance | Measurement of electrical resistance inside the oesophagus that detects reflux of any fluid, acid or not
+Toupet fundoplication / Toupet | A partial (270°) posterior wrap of the gastric fundus round the lower oesophagus
+Dor fundoplication / Dor | A partial (180°) anterior wrap of the gastric fundus over the lower oesophagus
+skip lesions / skip lesion | Areas of disease separated by normal tissue
+oesophagostomy | An opening of the oesophagus onto the skin of the neck, which drains saliva (spit fistula)
+alginate / Gaviscon | An antacid that forms a raft on top of the stomach contents and blocks reflux
+Budd–Chiari syndrome / Budd–Chiari | Blockage of the hepatic veins (or the IVC above them), usually by thrombosis: RUQ pain, a big liver and ascites
+caput medusae | Dilated veins radiating from the umbilicus in portal hypertension
+fibrolamellar carcinoma / fibrolamellar | A form of hepatocellular carcinoma in young adults with a normal liver and normal AFP; it has a better outlook
+bronchobiliary fistula / bronchobiliary | An abnormal channel between the bile ducts and a bronchus: the patient coughs up bile
+culling | Removal of old or abnormal red cells by the spleen
+pitting | Removal of inclusions (such as Howell–Jolly bodies) from red cells by the spleen, leaving the cells in the blood
+Pappenheimer bodies / Pappenheimer | Iron-containing granules in red cells, seen after splenectomy
+Hackett grades / Hackett | A scale (0–5) of spleen size used in malarial areas, from not palpable to near the pubis
+Gaucher disease / Gaucher | An inherited lipid storage disease with a massive spleen and bone pain
+autosplenectomy | Shrinking and loss of function of the spleen after repeated infarcts, as in adults with sickle cell anaemia
+miltefosine | An oral drug for leishmaniasis, used with paromomycin for kala-azar
+paromomycin | An aminoglycoside antibiotic used for kala-azar (injection) and as a luminal amoebicide (by mouth)
+atezolizumab | An immunotherapy drug (anti-PD-L1 antibody), given with bevacizumab for advanced hepatocellular carcinoma
+bevacizumab | An antibody that blocks VEGF and so the growth of new tumour blood vessels
+durvalumab | An immunotherapy drug (anti-PD-L1 antibody), given with tremelimumab for advanced hepatocellular carcinoma
+tremelimumab | An immunotherapy drug (anti-CTLA-4 antibody), given with durvalumab
+lenvatinib | An oral kinase inhibitor for advanced hepatocellular carcinoma
+sorafenib | An oral kinase inhibitor for advanced hepatocellular carcinoma
+transient elastography / elastography | Ultrasound measurement of liver stiffness (in kPa), which estimates fibrosis and portal hypertension
+endophthalmitis | Infection inside the eye, with pain, redness and loss of vision
+hypervirulent Klebsiella / hypervirulent | A strain of Klebsiella pneumoniae that causes liver abscess and spreads through the blood to the eye, lung and brain
+thrombopoietin-receptor agonists / thrombopoietin-receptor agonist | Drugs (romiplostim, eltrombopag) that stimulate platelet production, used in ITP
+rifaximin | A gut antibiotic that is hardly absorbed; it prevents recurrent hepatic encephalopathy
+carvedilol | A non-selective β-blocker with α-blocking action, preferred to prevent variceal bleeding (Baveno VII)
+lipiodol | An iodised poppy-seed oil used in TACE; it carries the chemotherapy and stays in the tumour
+umbilicated | Having a central depression like a navel, as in liver metastases
+stellate scar | A central star-shaped scar, typical of focal nodular hyperplasia
+secondary hydatidosis / hydatidosis | Many new hydatid cysts after a cyst ruptures and spills its contents
+venous hum | A continuous humming sound over dilated veins, heard at the umbilicus in portal hypertension
+extramedullary haemopoiesis / haemopoiesis | Blood formation outside the bone marrow, in the spleen and liver, as in myelofibrosis
+tuftsin | A peptide made in the spleen that stimulates phagocytes
+properdin | A protein of the alternative complement pathway, made partly in the spleen
+Cooper's ligaments / ligaments of Cooper / suspensory ligaments | Fibrous bands from the pectoral fascia to the skin of the breast; a cancer that shortens them dimples the skin (not the pectineal Cooper's ligament of the groin)
+polymastia / accessory breast | Extra breast tissue along the milk line, commonest in the axilla
+amastia | Congenital absence of the breast
+athelia | Congenital absence of the nipple
+Poland syndrome | Absent sternocostal head of pectoralis major with a small or absent breast and hand anomalies on the same side
+syndactyly | Webbed or fused fingers or toes
+milk line / mammary ridge | Embryonic ridge from the axilla to the groin along which breast tissue develops
+lactiferous duct / lactiferous ducts | Duct that carries milk from one breast lobe to the nipple
+terminal duct lobular unit | The smallest functional unit of the breast (a lobule and its duct), where most breast disease begins
+apocrine | Type of sweat gland that releases part of its cell with the secretion; the breast is a modified apocrine gland
+interpectoral nodes / Rotter's nodes / Rotter's | Lymph nodes between pectoralis major and minor (level II)
+intercostobrachial nerve | Sensory nerve to the skin of the inner upper arm, crossing the axilla
+thoracodorsal nerve | Nerve to latissimus dorsi, running with the thoracodorsal vessels in the axilla
+long thoracic nerve | Nerve to serratus anterior on the medial wall of the axilla; injury gives a winged scapula
+BI-RADS | Breast Imaging Reporting and Data System: categories 0–6 that grade how suspicious a breast image is
+spiculated / spiculated mass | A mass with spikes radiating from its edge; on a mammogram it suggests carcinoma
+architectural distortion | Pulling-in of the normal breast pattern on a mammogram without a definite mass; suspicious of cancer
+stereotactic biopsy / stereotactic | Needle biopsy guided by X-ray images taken from two angles, for lesions that cannot be felt
+vacuum-assisted biopsy / vacuum-assisted excision / vacuum-assisted | Large-needle biopsy with suction that removes more tissue, or a whole small lesion
+wire localisation / seed localisation | Marking an impalpable breast lesion with a wire or a small seed before excision
+specimen X-ray | X-ray of the excised tissue to confirm that the lesion or calcification has been removed
+radial scar / complex sclerosing lesion | Benign breast lesion with radiating ducts that mimics carcinoma on a mammogram
+sclerosing adenosis | Benign increase of breast lobules with fibrosis; may form a lump or calcification
+fibroadenosis | Benign lumpy, tender breasts from cysts, fibrosis and adenosis, linked to the menstrual cycle
+papillomatosis | Many small papillary growths inside the breast ducts
+intracystic | Inside a cyst (an intracystic papilloma or carcinoma)
+prolactinoma | Pituitary tumour that makes prolactin, causing milky nipple discharge and missed periods
+ductogram / galactogram | X-ray of a breast duct after injection of contrast through the nipple
+microdochectomy | Excision of a single breast duct, usually for a papilloma
+mammary duct fistula | Track from a subareolar duct to the skin at the edge of the areola, after periductal mastitis
+duct ectasia / mammary duct ectasia | Dilated subareolar breast ducts filled with thick secretions, in older women
+fat necrosis | Death of fat after trauma; in the breast it forms a hard lump that mimics cancer
+danazol | Synthetic androgen sometimes used for severe breast pain; masculinising side effects
+gamolenic acid / evening primrose oil | Plant oil once used for breast pain; no better than placebo
+desmoplastic / desmoplasia | Dense fibrous reaction around a tumour that makes it feel hard
+scirrhous | Hard, woody (of a cancer with a dense fibrous stroma)
+satellite nodules / satellite skin nodules | Small tumour nodules in the skin near the main tumour
+cannonball metastases | Large round lung metastases on a chest X-ray
+Paget cells | Large tumour cells with pale cytoplasm in the epidermis of the nipple in Paget's disease
+E-cadherin | Adhesion protein that holds cells together; lost in invasive lobular carcinoma
+tubular carcinoma | Special type of breast cancer made of small tubules; good prognosis
+comedo / comedo necrosis | Dead cells in the centre of a duct filled with DCIS; high-grade and often calcified
+Nottingham Prognostic Index / NPI | Score from tumour size, grade and node status that predicts survival in breast cancer
+immunohistochemistry | Staining of tissue with antibodies to show proteins such as ER, PR and HER2
+in situ hybridisation | Laboratory test that counts copies of a gene (for example HER2) in tumour cells
+Ki-67 | Marker of dividing cells; a high value means a fast-growing tumour
+luminal A / luminal B | ER-positive breast cancer subtypes: A grows slowly (low Ki-67), B faster
+basal-like | Breast cancer subtype, mostly triple negative, with a poor prognosis
+Li–Fraumeni syndrome | Inherited TP53 mutation with sarcomas, breast cancer and brain tumours at a young age
+Cowden syndrome | Inherited PTEN mutation with skin lesions and cancers of the breast, thyroid and endometrium
+chemoprevention | Drug treatment to lower the risk of cancer in a healthy person at high risk
+isolated tumour cells | Single cells or clusters 0.2 mm or less in a lymph node
+micrometastasis / micrometastases | Tumour deposit over 0.2 mm and up to 2 mm in a lymph node
+macrometastasis / macrometastases | Tumour deposit over 2 mm in a lymph node
+technetium-99m | Radioactive tracer used to find the sentinel lymph node
+patent blue | Blue dye injected to show the sentinel node; can cause anaphylaxis
+capsular contracture | Tightening scar around a breast implant that hardens and distorts it
+latissimus dorsi flap | Breast reconstruction with back muscle and skin on the thoracodorsal vessels
+DIEP flap | Free flap of lower abdominal skin and fat on the deep inferior epigastric perforator vessels, for breast reconstruction
+TRAM flap | Flap of lower abdominal skin with rectus abdominis muscle, for breast reconstruction
+selective oestrogen receptor modulator / SERM | Drug that blocks the oestrogen receptor in some tissues (tamoxifen in the breast)
+ovarian suppression | Stopping ovarian oestrogen production with drugs (goserelin) or surgery
+letrozole / anastrozole / exemestane | Aromatase inhibitors for ER-positive breast cancer after the menopause
+fulvestrant | Drug that destroys the oestrogen receptor; for advanced ER-positive breast cancer
+CDK4/6 inhibitor / abemaciclib / palbociclib / ribociclib | Oral drugs that stop cancer cells dividing, given with endocrine therapy for ER-positive breast cancer
+pertuzumab | Antibody against HER2 given with trastuzumab
+trastuzumab emtansine / T-DM1 | Trastuzumab joined to a chemotherapy drug, for residual HER2-positive cancer
+anthracycline / anthracyclines | Chemotherapy drugs (doxorubicin, epirubicin) that can damage the heart
+taxane / taxanes | Chemotherapy drugs (paclitaxel, docetaxel) that can cause neuropathy
+capecitabine | Oral chemotherapy drug (a pro-drug of 5-fluorouracil)
+olaparib | PARP inhibitor for cancers in BRCA carriers
+denosumab | Antibody that blocks bone breakdown; protects bone metastases
+zoledronic acid | A bisphosphonate given by vein for bone metastases, hypercalcaemia and bone protection
+Oncotype DX / genomic recurrence score | Test of tumour genes that predicts recurrence and the benefit of chemotherapy in ER-positive breast cancer
+neutropenic sepsis | Fever with a very low neutrophil count during chemotherapy; an emergency
+oligohydramnios | Too little amniotic fluid around the fetus
+Simon grade | Grading of gynaecomastia by size and excess skin (I to III)
+Kocher's collar incision / collar incision | Transverse skin-crease incision about two finger-breadths above the sternal notch for thyroid surgery (not the subcostal Kocher's incision)
+Kocher's test | Gentle pressure on the thyroid lobes; stridor means the trachea is compressed
+foramen caecum | Pit at the junction of the front two-thirds and back third of the tongue, where the thyroid starts
+thyroglossal duct | Embryonic track from the tongue to the neck along which the thyroid descends
+pyramidal lobe | Upward extension of the thyroid isthmus, the lower end of the thyroglossal duct
+ultimobranchial body | Embryonic structure from the 4th pharyngeal pouch that brings the C cells into the thyroid
+lingual thyroid | Thyroid that failed to descend, lying at the base of the tongue
+thyroglossal fistula | Opening on the neck from an infected or incised thyroglossal cyst
+glairy | Clear and sticky, like egg white
+ligament of Berry / Berry's ligament | Band binding the back of the thyroid lobe to the larynx and trachea; the RLN enters the larynx just behind it
+thyroidea ima / thyroidea ima artery | Small extra artery to the thyroid isthmus from the aortic arch or brachiocephalic artery
+non-recurrent laryngeal nerve | Right laryngeal nerve that goes straight to the larynx without looping under the subclavian artery
+exophthalmometer | Instrument that measures how far the eye protrudes
+panendoscopy | Endoscopic examination of the mouth, pharynx, larynx and oesophagus to find a primary cancer
+lymphangioma | Benign malformation of lymph vessels
+cold abscess | Tuberculous abscess with little heat or redness
+collar-stud abscess | Tuberculous abscess with a deep and a superficial part joined through a hole in the deep fascia
+sublingual dermoid / submental dermoid | Dermoid cyst in the midline under the chin, above the hyoid
+subhyoid bursa | Small fluid sac below the hyoid that can swell in the midline
+superficial parotidectomy | Removal of the parotid tissue lateral to the facial nerve, keeping the nerve
+great auricular nerve | Sensory nerve to the ear lobe and skin over the parotid
+carotid body tumour / chemodectoma / paraganglioma | Tumour of the carotid body at the bifurcation; pulsatile, moves sideways, never biopsied
+thyroid peroxidase | Enzyme that adds iodine to thyroglobulin; the target of anti-TPO antibodies and antithyroid drugs
+T3 toxicosis | Thyrotoxicosis with a raised T3 but normal T4
+selenium | Trace element given for 6 months in mild Graves' eye disease
+mycophenolate | Immunosuppressive drug, given with steroids for active Graves' eye disease
+orbital decompression | Operation that removes bone around the orbit to relieve pressure on the eye and optic nerve
+myxoedema coma | Life-threatening hypothyroidism with hypothermia, slow pulse and drowsiness
+dysgenesis / thyroid dysgenesis | Faulty development of the thyroid (absent, small or ectopic gland)
+Riedel's thyroiditis / Riedel's | Rare thyroiditis in which fibrous tissue makes the gland woody hard
+IgG4-related disease | Inflammation with fibrosis and IgG4 plasma cells in one or more organs
+postpartum thyroiditis | Painless thyroiditis months after delivery: toxic, then hypothyroid
+acute suppurative thyroiditis | Bacterial infection of the thyroid, usually in a child with a pyriform sinus fistula
+pyriform sinus | Recess on each side of the larynx in the lower pharynx
+pearl millet / dukhn | Staple cereal of western Sudan that contains goitrogens
+goitrogen / goitrogens | Substance in food or drugs that blocks thyroid hormone making and causes goitre
+flow–volume loop | Breathing test that shows the pattern of upper airway obstruction
+thymoma | Tumour of the thymus in the anterior mediastinum, linked to myasthenia gravis
+spongiform | Sponge-like (a thyroid nodule made of many tiny cysts: benign)
+TI-RADS | Thyroid Imaging Reporting and Data System: ultrasound score of how suspicious a thyroid nodule is
+Bethesda system / Bethesda | Six-category system for reporting thyroid FNAC results
+molecular testing | Test of genes in FNAC material that helps decide if an indeterminate nodule is malignant
+capsular invasion | Tumour growth through the capsule of a nodule; it defines follicular carcinoma
+RET proto-oncogene / RET | Gene whose mutation causes familial medullary carcinoma and MEN 2
+selpercatinib | Oral drug that blocks RET, for advanced medullary carcinoma
+dabrafenib / trametinib | Oral drugs that block the BRAF pathway, given together for BRAF-mutant cancers
+R-CHOP | Chemotherapy for B-cell lymphoma: rituximab, cyclophosphamide, doxorubicin, vincristine, prednisolone
+MALT lymphoma | Low-grade lymphoma of mucosa-associated lymphoid tissue
+lateral aberrant thyroid | Old name for thyroid tissue in a lateral neck node: a metastasis of papillary carcinoma
+recombinant TSH | Man-made TSH injected so that radioiodine is taken up without stopping thyroxine
+sialadenitis | Inflammation of a salivary gland
+papillary microcarcinoma | Papillary thyroid cancer of 1 cm or less
+active surveillance | Watching a low-risk cancer with regular tests instead of operating at once
+central neck dissection | Removal of the level VI nodes around the trachea
+modified radical neck dissection | Removal of the lateral neck nodes (levels II–V) keeping the accessory nerve, internal jugular vein and sternomastoid
+AMES / MACIS | Prognostic scores for differentiated thyroid cancer (age, metastases, extent, size, completeness of resection)
+tall cell variant | Aggressive form of papillary thyroid carcinoma
+mucosal neuromas | Small nerve tumours on the lips and tongue in MEN 2B
+marfanoid | Tall and thin with long limbs, like Marfan syndrome
+metanephrines | Breakdown products of adrenaline measured to diagnose phaeochromocytoma
+capsular dissection | Dissection on the thyroid capsule to protect the nerves and parathyroid blood supply
+autotransplantation / autotransplanted | Moving a patient's own tissue (a parathyroid) to another site, such as sternomastoid
+nerve monitoring | Recording of vocal cord muscle signals during surgery to find and check the recurrent laryngeal nerve
+SCOOP | Steps to open a neck haematoma at the bedside: skin exposure, cut sutures, open skin, open strap muscles, pack
+cordotomy | Cutting part of a vocal cord to widen the airway after bilateral cord palsy
+medialisation | Moving a paralysed vocal cord towards the midline (injection or implant) to improve the voice
+Burch–Wartofsky score | Score that supports the diagnosis of thyroid storm (45 or more)
+osteitis fibrosa cystica | Bone cysts and resorption from severe hyperparathyroidism
+familial hypocalciuric hypercalcaemia | Inherited mild high calcium with low urine calcium; no surgery needed
+cinacalcet | Drug that lowers PTH by acting on the calcium-sensing receptor
+tertiary hyperparathyroidism | Autonomous parathyroid overactivity after long secondary hyperparathyroidism
+stitch granuloma | Inflammatory lump around a buried suture
+chyle leak | Leak of milky lymph from the thoracic duct after neck surgery
+cricothyroid | Laryngeal muscle that tenses the vocal cord (supplied by the EBSLN)
+completion thyroidectomy | Removal of the remaining thyroid lobe after an earlier lobectomy
+hemithyroidectomy / thyroid lobectomy | Removal of one thyroid lobe with the isthmus
+Stewart–Treves syndrome / Stewart–Treves | Lymphangiosarcoma arising in a limb with long-standing lymphoedema, classically the arm after breast cancer treatment
+lymphangiosarcoma | Malignant tumour of lymphatic vessels
+granulomatous mastitis | Chronic inflammation of the breast lobules with granulomas; it mimics breast cancer
+Zuska's disease | Recurrent subareolar abscess with a mammary duct fistula, linked to smoking
+foam cells / foam cell | Macrophages filled with fat (lipid), seen in fat necrosis
+Van Nuys Prognostic Index | Score for DCIS from size, margin width, grade and age, used to choose excision, radiotherapy or mastectomy
+brachial plexopathy | Damage to the brachial plexus nerves, causing pain, weakness and numbness of the arm
+goserelin | GnRH agonist injection that switches off the ovaries (ovarian suppression)
+scrofuloderma | Tuberculosis of the skin over an infected lymph node or bone that breaks down into an ulcer with an undermined bluish edge
+Buruli ulcer / Buruli | A large painless undermined skin ulcer caused by Mycobacterium ulcerans, seen in West and Central Africa
+hedgehog-pathway inhibitor / hedgehog inhibitor | A drug (e.g. vismodegib) that blocks the hedgehog signalling pathway driving basal cell carcinoma; used for advanced disease
+vismodegib | Oral hedgehog-pathway inhibitor for locally advanced or metastatic basal cell carcinoma
+cemiplimab | Anti-PD-1 immunotherapy drug for advanced cutaneous squamous cell carcinoma
+in-transit metastasis / in-transit metastases | Melanoma deposits in the skin or subcutaneous tissue between the primary tumour and its regional lymph nodes
+Braden | Braden scale: a score for the risk of pressure sores (sensation, moisture, activity, mobility, nutrition, friction)
+gumma / gummas / syphilitic gumma | A soft, destructive granuloma of late (tertiary) syphilis; as an ulcer it is punched out with a wash-leather slough
+transcutaneous oxygen pressure | Oxygen tension measured through the skin with a heated electrode; under 25 mmHg means poor perfusion for healing
+total contact cast / total contact casting | A close-fitting, non-removable below-knee plaster that spreads the load over the whole sole to offload a plantar ulcer or Charcot foot
+halo naevus / halo naevi | A benign mole surrounded by a white ring of lost pigment
+acral | Of the distal parts of the limbs: palms, soles and nail beds
+ugly duckling sign / ugly duckling | A mole that looks different from the patient's other moles; a warning sign of melanoma
+Treponema vincentii | A spirochaete that acts with Fusobacterium in tropical ulcer and acute ulcerative gingivitis (formerly Borrelia vincentii)
+Fusobacterium | Anaerobic Gram-negative rods of the mouth and gut; with spirochaetes they cause tropical ulcer
+Kaposi sarcoma / Kaposi's sarcoma / Kaposi | A vascular tumour caused by human herpesvirus 8, mostly with HIV: purple plaques and nodules on the skin and in the mouth
+xeroderma pigmentosum | An inherited defect of DNA repair after ultraviolet damage: skin cancers from childhood
+Bowen's disease / Bowen | Squamous cell carcinoma in situ of the skin: a slowly growing red scaly plaque
+claudication / intermittent claudication | Cramping pain in a muscle (usually the calf) on walking, relieved by rest, from arterial narrowing
+itraconazole | Oral azole antifungal drug; the main drug for eumycetoma; can damage the liver
+amikacin | An aminoglycoside antibiotic given by injection; can damage the kidneys and the inner ear (hearing)
+co-trimoxazole | Trimethoprim with sulfamethoxazole; the base of antibiotic treatment for actinomycetoma
+imiquimod | A cream that stimulates the local immune response; used for superficial basal cell carcinoma and solar keratoses
+neuro-ischaemic | Having both neuropathy and arterial insufficiency (of the diabetic foot)
+Clark level / Clark's level / Clark | The skin layer reached by a melanoma (I in situ to V fat); replaced by Breslow thickness for staging
+chronic limb-threatening ischaemia / CLTI | Peripheral arterial disease with rest pain for over 2 weeks, an ulcer or gangrene: the newer name for critical limb ischaemia
+toe pressure / toe pressures / toe–brachial index | Blood pressure measured at the toe; used when calcified ankle arteries make the ABPI falsely high
+Rigler's sign | Both sides of the bowel wall visible on an abdominal film because of free gas in the peritoneum
+cardiothoracic ratio | Width of the heart divided by the width of the chest on a PA film; normal under 0.5
+triangle of safety | Area for a chest drain: lateral border of pectoralis major, anterior border of latissimus dorsi and a line at the nipple level (5th intercostal space)
+SPIKES | Six steps for breaking bad news: setting, perception, invitation, knowledge, emotions, strategy and summary
+DRIPE | Checks of a chest film before reading it: details, rotation, inspiration, projection, exposure
+warning shot | A short sentence that prepares a patient for bad news before it is given
+three-way catheter | Urinary catheter with a third channel for continuous bladder irrigation
+pack-years | Packs of cigarettes smoked per day multiplied by the number of years of smoking
+neurogenic claudication | Leg pain on walking from spinal canal stenosis, relieved by sitting or bending forward
+spinal stenosis | Narrowing of the spinal canal that compresses the nerves
+dependent rubor | Red-purple colour of an ischaemic foot when it hangs down
+tourniquet test | Test of varicose veins with a tourniquet at different levels to find the incompetent perforator
+undermined edge | Ulcer edge overhanging the floor, typical of tuberculous ulcers
+rolled edge | Raised pearly ulcer edge, typical of basal cell carcinoma
+everted edge | Ulcer edge turned outwards, typical of squamous cell carcinoma
+punched-out ulcer | Ulcer with a vertical edge, typical of neuropathic and ischaemic ulcers
+branchial cyst | Cyst from the 2nd branchial cleft at the front border of sternomastoid in a young adult
+sequestrum | A piece of dead bone separated from living bone in chronic osteomyelitis
+ileal conduit / urostomy | Urinary diversion through a short segment of ileum brought out as a stoma
+Kocher forceps / Kocher's forceps | Straight heavy clamp with a tooth at the tip, for tough tissue (not the subcostal Kocher's incision)
+needle holder | Instrument with short cross-hatched jaws that holds a curved suture needle
+Mayo scissors | Heavy scissors for tough tissue and sutures
+towel clip | Clip that fixes the drapes
+lid retraction | Upper lid raised so that sclera shows above the iris; a sympathetic sign of thyrotoxicosis
+deep ring | Opening in the transversalis fascia at the mid-point of the inguinal ligament, entry of the indirect hernia
+pubic tubercle | Bony knob at the medial end of the inguinal ligament; inguinal hernias lie above and medial, femoral below and lateral
+shifting dullness | Dullness that moves with the patient's position: a sign of ascites
+fluid thrill | Wave felt across the abdomen when it is tapped: a sign of large ascites
+palmar erythema | Red palms, a sign of chronic liver disease
+leuconychia | White nails, a sign of low albumin (chronic liver disease)
+translocational hyponatraemia | A low sodium caused by a very high glucose, which draws water out of the cells into the plasma
+fidaxomicin | A narrow-spectrum antibiotic taken by mouth for Clostridioides difficile colitis
+peracetic acid | A chemical used for high-level disinfection of endoscopes
+patiromer | A potassium-binding powder taken by mouth that lowers a high potassium
+sodium zirconium cyclosilicate | A potassium binder taken by mouth that lowers a high potassium within hours
+ticagrelor | An antiplatelet drug (P2Y12 inhibitor) given after heart attacks and stents
+prasugrel | An antiplatelet drug (P2Y12 inhibitor) given after coronary stents
+norpethidine | The breakdown product of pethidine; it builds up and causes convulsions
+euglycaemic diabetic ketoacidosis | Ketoacidosis with a normal or only slightly raised glucose, a risk of SGLT2 inhibitors
+metabolic equivalent / metabolic equivalents | A unit of exercise effort; 4 metabolic equivalents is about climbing two flights of stairs
+Winters' formula | Expected PCO₂ in a metabolic acidosis = 1.5 × HCO₃⁻ + 8 (± 2) mmHg
+dapagliflozin / empagliflozin | SGLT2 inhibitor drugs for diabetes and heart failure
+basal insulin | Long-acting insulin that covers the body's background need between meals
+osmotic demyelination | Damage to the myelin of the brainstem caused by raising a low sodium too fast
+glutaraldehyde | A chemical used for high-level disinfection of instruments that cannot be heated
+dostarlimab | An immunotherapy drug (PD-1 blocker) that can clear mismatch-repair-deficient rectal cancer
+vedolizumab | A biologic drug for IBD that blocks white cells from entering the gut wall
+ustekinumab | A biologic drug for Crohn's disease and UC that blocks interleukins 12 and 23
+total neoadjuvant therapy | All chemotherapy and radiotherapy given before surgery for rectal cancer
+watch and wait | Close surveillance instead of surgery when rectal cancer has disappeared after chemoradiotherapy
+levofloxacin | A fluoroquinolone antibiotic used in second-line H. pylori treatment
+pre-emptive TIPS / early TIPS | TIPS placed within 72 hours of a variceal bleed in high-risk cirrhosis to prevent rebleeding and death

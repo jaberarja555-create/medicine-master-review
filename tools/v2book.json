@@ -1,0 +1,127 @@
+{
+ "_": "Book settings for tools/port_v2.py: the Obstetrics app code is copied with these replacements (owner, 11 Nov 2026: Surgery exactly like Obstetrics, in its own blue).",
+ "prefix": "srr",
+ "pal": [
+  "srg",
+  "الافتراضي",
+  "#1768b3",
+  "#EFF6FB"
+ ],
+ "replace": [
+  [
+   "Obstetrics Master Review",
+   "Surgery Master Review"
+  ],
+  [
+   "<b>Obstetrics<span>",
+   "<b>Surgery<span>"
+  ],
+  [
+   "4th Edition · 2026",
+   "1st Edition · 2026"
+  ],
+  [
+   "4th Edition",
+   "1st Edition"
+  ],
+  [
+   "Obstetric Drugs",
+   "Surgical Drugs"
+  ],
+  [
+   "Obstetric drugs",
+   "Surgical drugs"
+  ],
+  [
+   "learning obstetrics",
+   "learning surgery"
+  ],
+  [
+   "أدوية التوليد",
+   "أدوية الجراحة"
+  ],
+  [
+   "تعلّم التوليد",
+   "تعلّم الجراحة"
+  ],
+  [
+   "OBS-XXXX-XXXX",
+   "SMR-XXXX-XXXX"
+  ],
+  [
+   "الكتاب مقسّم إلى سبعة فصول",
+   "الكتاب مقسّم إلى تسعة عشر فصلًا"
+  ],
+  [
+   "t.ch===7",
+   "t.ch===BK.osce"
+  ],
+  [
+   "img/v2_fetus.jpg",
+   "img/cover4.jpg"
+  ],
+  [
+   "img/v2_consult.jpg",
+   "img/chcover_3.jpg"
+  ],
+  [
+   "url(fonts/",
+   "url(img/fonts/"
+  ],
+  [
+   "qbank-v",
+   "qbank"
+  ]
+ ],
+ "bk": {
+  "name": "Surgery Master Review",
+  "short": "Surgery",
+  "ed": "1st Edition",
+  "book": "srg",
+  "osce": 18,
+  "drugs": 0,
+  "cover": "img/cover4.jpg",
+  "chFallback": [
+   "img/cover4.jpg"
+  ],
+  "prefix": "srr",
+  "code": "SMR",
+  "aboutImg": {
+   "authors": "img/abt_authors.jpg",
+   "reviewers": "img/abt_reviewers.jpg",
+   "edition": "img/abt_edition.jpg",
+   "howto": "img/abt_howto.jpg",
+   "tools": "img/abt_tools.jpg",
+   "refs": "img/abt_refs.jpg",
+   "contents": "img/abt_contents.jpg",
+   "rr": "img/rrcover.jpg"
+  }
+ },
+ "access": {
+  "_": "Merged into META.access by the new-app build. key_hash = SHA-256 of this book's key in Supabase (obs_book_keys, printed by migration 009 when it is applied); old_until = launch day + one month (old PMR codes stop then).",
+  "supabase_url": "https://kgdmjeffeqfdlfnjnnek.supabase.co",
+  "supabase_anon": "sb_publishable_aUgkKc4QpItV4yKKViVFCg_dipnUdDl",
+  "key_hash": "bc52a398de0d99cb5dd3c2e24fa4980630e979928a4e3bd6723a7b7df04df7d0",
+  "old_until": "2026-12-12T23:59:59+02:00",
+  "plans": [
+   {
+    "id": "month",
+    "ar": "شهري",
+    "en": "Monthly",
+    "price": "10,000 SD"
+   },
+   {
+    "id": "year",
+    "ar": "سنوي",
+    "en": "Annual",
+    "price": "30,000 SD"
+   },
+   {
+    "id": "life",
+    "ar": "مدى الحياة",
+    "en": "Lifetime",
+    "price": "50,000 SD"
+   }
+  ]
+ }
+}
