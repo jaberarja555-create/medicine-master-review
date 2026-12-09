@@ -317,7 +317,8 @@
      "title": "Headache & CNS Infections",
      "sub": "Meningitis · encephalitis · migraine",
      "short": "CNS infection",
-     "no": "6.3"
+     "no": "6.3",
+     "nb": true
     },
     {
      "id": "spinal-cord",
