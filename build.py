@@ -466,7 +466,7 @@ def nb_split(body):
                 ncol = len(re.findall(r'<th', hd.group(3))) if hd else 0
                 # owner, 15 Nov 2026 (text 13 pt everywhere): a comparison table that would fill most of a page may now continue on the next
                 # page too (header shown again), otherwise it cannot fit at the larger size
-                big = hd and len(rows) >= 3 and tab_h(tb, ncol) > 380
+                big = hd and len(rows) >= 3 and tab_h(tb, ncol) > 260   # Medicine (Dec 2026): tall tables of few long rows were unbreakable blocks that left big gaps
                 if hd and ((len(rows) >= 4 and ncol <= 3 and not re.search(r'<th>\s*</th>', hd.group(3))) or big):
                     op, cg, th = hd.group(1), hd.group(2) or '', hd.group(3)
                     grp = [rows[:2]] + [[r] for r in rows[2:-2]] + [rows[-2:]] if len(rows) >= 4 else [[r] for r in rows]
@@ -475,7 +475,7 @@ def nb_split(body):
                             units.append((op + cg + th + ''.join(rs) + '</table>', k, True, False))
                         else:
                             units.append((op + '<!--cg-->' + cg + '<!--/cg--><!--th:' + th + '-->' + ''.join(rs) + '</table>', k, False, True))
-                elif tb.startswith('<ul class="nbl">') and len(re.findall(r'<li\b', tb)) >= 4 and len(text(tb)) > 380:
+                elif tb.startswith('<ul class="nbl">') and len(re.findall(r'<li\b', tb)) >= 4 and len(text(tb)) > 300:
                     # owner, 15 Nov 2026 ("a lot of bad spaces" at 13 pt): a long bullet list may continue on the next page between its items
                     lis = top_li(tb[len('<ul class="nbl">'):tb.rindex('</ul>')])
                     grp = [lis[:2]] + [[x] for x in lis[2:-2]] + [lis[-2:]] if len(lis) >= 4 else [lis]

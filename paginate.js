@@ -72,7 +72,7 @@ const MARGIN = 75, GAP = 10, CONT_TOP = 48, JOIN = 40;  // a box piece at the to
   const NBT = new Set(JSON.parse(fs.readFileSync(path.join(__dirname, 'content', 'book.json'), 'utf8')).chapters.filter(c => (c.topics || []).some(t => t.nb)).map(c => 'ch' + c.no));  // layout keys are chapters
   const layout = {}, report = [];
   for (const [key, ch] of Object.entries(data)) {
-    const A = ch.atoms, cap = ch.cap - (ROOMY[key] || (NBT.has(key) ? 40 : MARGIN)), pages = [];   // new-design chapters keep 150 px for air
+    const A = ch.atoms, cap = ch.cap - (ROOMY[key] || (NBT.has(key) ? 55 : MARGIN)), pages = [];   // new-design chapters keep 150 px for air
     if (key === 'rr' && A.some(a => a.k === 'rvt' && a.rq)) {   // owner (7 Nov 2026): exam recap cards, whole, full width, one
       // flowing stream; a chapter band stays with its first card; the page's spare height is shared between its cards
       const GP = 14, P = [], F = []; let cur = [], h = 0;

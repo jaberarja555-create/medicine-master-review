@@ -60,28 +60,32 @@
      "title": "Arrhythmias",
      "sub": "AF · SVT · VT · heart block · ECG",
      "short": "Arrhythmias",
-     "no": "1.5"
+     "no": "1.5",
+     "nb": true
     },
     {
      "id": "hypertension",
      "title": "Hypertension",
      "sub": "Diagnosis · treatment steps · emergencies",
      "short": "Hypertension",
-     "no": "1.6"
+     "no": "1.6",
+     "nb": true
     },
     {
      "id": "myo-peri",
      "title": "Cardiomyopathy & Pericardial Disease",
      "sub": "HOCM · DCM · pericarditis · tamponade",
      "short": "Myo & peri",
-     "no": "1.7"
+     "no": "1.7",
+     "nb": true
     },
     {
      "id": "aorta",
      "title": "Diseases of the Aorta",
      "sub": "Aortic aneurysm · dissection · Marfan",
      "short": "Aorta",
-     "no": "1.8"
+     "no": "1.8",
+     "nb": true
     }
    ],
    "part": "Systems"
