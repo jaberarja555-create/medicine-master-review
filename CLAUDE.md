@@ -59,5 +59,11 @@ Best next step · Mnemonic · Distinguishing features · Local practice; callout
 - Rules learned: no rowspan in tables; never a cell that is exactly an app word ("Marked", "hard", "All", "Home"…); write cross-references
   as bare numbers ("see 8.4"), the build adds the topic name and link.
 - Review copy (account jaberarja555): https://claude.ai/artifact/8mSQwMaHuDiEmPje4biGYV (artifact/index.html + content/img as img/<name>, fonts as img/fonts/<name>).
-- Still Surgery's: front pages, cover, chapter covers, seal ("SG" on the Rapid Review banner), app texts, access keys, server. Then flashcards
-  and question bank for Medicine.
+- **Live (9 Dec 2026, owner: «put it with the other books in the living and also in SMRA»; paid like the others):** own brand (prefix `mrr`,
+  book 'med', codes MMR-, maroon palette, emblem drawn as SVG: stethoscope + heart with ECG over an open book, cover `img/cover_med.jpg` = the
+  owner's cover), front pages for Medicine (tools/frontpages.py; no Reviewers page until the owner sends names; card/question counts hidden while
+  there are none), key_hash = SHA-256 of the 'med' key (obstetrics migration 028), no Worker (book.json access.server null, no public_key).
+  Hosted by SMRA: `tools/to_smra.sh <obstetrics checkout on ccr-38b3f943-ba1ode>` copies docs/ into ishrah/bk/medicine (served at
+  https://studentmasterreview.com/books/medicine/); then release SMRA (bump SHELL in ishrah/sw.js, tools/ishrah/stamp.py, push both ccr branches).
+  Old platform (obstetrics main platform/js/catalogue.js) opens that address. Admin shows Medicine.
+- Still to do: flashcards and question bank (the app shows 0), chapter covers, the owner's reviewers.
