@@ -542,7 +542,8 @@
      "title": "Abdominal Examination",
      "sub": "Liver · spleen · ascites",
      "short": "Abdomen exam",
-     "no": "11.4"
+     "no": "11.4",
+     "nb": true
     },
     {
      "id": "osce-neuro",
