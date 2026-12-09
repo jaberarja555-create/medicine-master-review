@@ -144,5 +144,8 @@ in everything": no "exam", "MCQ" or "expected answer" in the text; Rapid Review 
   emblem is kept as med_heart_logo.png). **Chapter opening pages** (build.py `chapter_open`, CSS "Medicine chapter opening page in the owner's
   mock-ups"): header in the chapter shade with the emblem and "MEDICINE / Master Review", the chapter picture `content/img/chart_<no>.jpg`
   faded in on the right (2–9 cut from his mock-ups; 1 = the heart of his earlier emblem on a red glow; 10–11 drawn), gold waves, part pill,
-  chapter band, "In this chapter" with an icon tile per topic, series band. The same pictures are the app's chapter pictures (v2.book.js
+  chapter band, "In this chapter" with an icon tile per topic, series band. The emblem on each chapter page takes the chapter's header colour
+  (owner, 9 Dec 2026: "the logo colour must match the place colour"): `python3 tools/chlogo.py` writes `content/img/logo_ch<N>.webp`
+  (navy/teal parts recoloured to CHHD, silver and white kept); re-run after tools/logo.py. The book's offline copy re-downloads a picture
+  whose content changed under the same name (src/sw.js `H`, picture hashes from build.py). The same pictures are the app's chapter pictures (v2.book.js
   `chImg`, build.py `chimg`) and the faded pictures of the Contents bands (`CH_IMG`).

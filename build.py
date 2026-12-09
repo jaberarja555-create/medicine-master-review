@@ -1066,7 +1066,7 @@ def chapter_open(book, ch, pno, part_no, part, tops):
             f'<path class="acc" d="M0 244C130 276 250 236 380 222" fill="none" stroke-width="6"/>'
             f'<path d="{foot}" fill="none" stroke="url(#c2o{n})" stroke-width="4"/>'
             f'<path class="acc" d="M0 1046C140 1016 250 1050 360 1044" fill="none" stroke-width="5"/></svg>'
-            f'<div class="c2brand"><img src="img/logo3.webp" alt=""><i></i><div><b>{book["subject"].upper()}</b><span>Master Review</span></div></div>'
+            f'<div class="c2brand"><img src="img/{"logo_ch%d.webp" % n if (CONTENT / "img" / ("logo_ch%d.webp" % n)).exists() else "logo3.webp"}" alt=""><i></i><div><b>{book["subject"].upper()}</b><span>Master Review</span></div></div>'
             f'<div class="c2body"><div class="c2part">Part {PARTS[part_no - 1]}: {part}</div>'
             f'<div class="c2band"><span class="c2no">Chapter {n}</span>{ico(CHICO.get(n, "steth"), "c2bi")}<i></i><h1 class="cvt">{ch["title"]}</h1></div>'
             f'{intro}<div class="c2in"><span>{ico("clip")}In this chapter</span></div><div class="c2list">{rows}</div></div>'
