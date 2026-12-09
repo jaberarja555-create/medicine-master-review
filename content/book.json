@@ -421,7 +421,8 @@
      "title": "Visceral Leishmaniasis (Kala-azar)",
      "sub": "Diagnosis · SSG and paromomycin · PKDL",
      "short": "Kala-azar",
-     "no": "8.4"
+     "no": "8.4",
+     "nb": true
     },
     {
      "id": "schisto",
