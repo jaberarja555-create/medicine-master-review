@@ -333,7 +333,8 @@
      "title": "Peripheral Neuropathy & Neuromuscular Disease",
      "sub": "GBS · myasthenia · myopathy",
      "short": "Neuromuscular",
-     "no": "6.5"
+     "no": "6.5",
+     "nb": true
     },
     {
      "id": "movement",
