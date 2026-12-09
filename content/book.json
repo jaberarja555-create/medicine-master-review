@@ -165,14 +165,16 @@
      "title": "Diabetes Mellitus",
      "sub": "Types · diagnosis · treatment · complications",
      "short": "Diabetes",
-     "no": "3.1"
+     "no": "3.1",
+     "nb": true
     },
     {
      "id": "dm-emergencies",
      "title": "Diabetic Emergencies",
      "sub": "DKA · HHS · hypoglycaemia",
      "short": "DM emergencies",
-     "no": "3.2"
+     "no": "3.2",
+     "nb": true
     },
     {
      "id": "thyroid",
