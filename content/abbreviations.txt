@@ -152,7 +152,7 @@ PET | Positron emission tomography
 PID | Pelvic inflammatory disease
 POEM | Peroral endoscopic myotomy
 PPI | Proton pump inhibitor
-PR | Per rectum (rectal examination)
+PR | PR interval on the ECG; also per rectum (rectal examination)
 PSC | Primary sclerosing cholangitis
 PT | Prothrombin time
 PTC | Percutaneous transhepatic cholangiography
@@ -290,7 +290,7 @@ ACS | Abdominal compartment syndrome
 ANC | Acute necrotic collection (pancreatitis)
 AP | Anteroposterior (X-ray view)
 APFC | Acute peripancreatic fluid collection
-AR | Anterior resection (rectum)
+AR | Aortic regurgitation
 AUS | Atypia of undetermined significance (Bethesda III)
 B1 / B12 | Vitamin B1 (thiamine) / vitamin B12 (cobalamin)
 BCG | Bacille Calmette–Guérin (vaccine)
@@ -329,7 +329,7 @@ MAP | Mean arterial pressure
 MCV | Mean corpuscular volume
 MEN1 / MEN2 | Multiple endocrine neoplasia type 1 / 2
 MOF | Multiple organ failure
-MR | Magnetic resonance
+MR | Mitral regurgitation; with imaging words (MR venography, MR enterography), magnetic resonance
 NF1 / NF2 | Neurofibromatosis type 1 / 2
 PARP | Poly-ADP-ribose polymerase (inhibitors)
 PCV | Packed cell volume (haematocrit)
@@ -473,7 +473,7 @@ TURP | Transurethral resection of the prostate
 CTR | Cardiothoracic ratio
 ETT | Endotracheal tube
 CVC | Central venous catheter
-PA | Posteroanterior (X-ray view: beam from back to front)
+PA | Posteroanterior (X-ray view: beam from back to front); also pulmonary artery
 IWGDF | International Working Group on the Diabetic Foot
 IDSA | Infectious Diseases Society of America
 RBG | Random blood glucose
@@ -528,3 +528,249 @@ WSES | World Society of Emergency Surgery
 EAST | Eastern Association for the Surgery of Trauma
 CODA | Comparison of Outcomes of antibiotic Drugs and Appendectomy (a trial)
 ENETS | European Neuroendocrine Tumor Society
+ACTH | Adrenocorticotropic hormone
+STEMI | ST-elevation myocardial infarction
+NSTEMI | Non-ST-elevation myocardial infarction
+FEV1 | Forced expiratory volume in 1 second
+FVC | Forced vital capacity
+ARB / ARBs | Angiotensin II receptor blocker(s)
+ARNI | Angiotensin receptor–neprilysin inhibitor (sacubitril–valsartan)
+CD4 | CD4 T-helper lymphocyte (count in HIV)
+LMN | Lower motor neurone
+UMN | Upper motor neurone
+CKD | Chronic kidney disease
+ANCA | Antineutrophil cytoplasmic antibody
+GH | Growth hormone
+EULAR | European Alliance of Associations for Rheumatology
+BNP | B-type natriuretic peptide
+DOAC / DOACs | Direct oral anticoagulant(s)
+MS | Mitral stenosis; in neurology, multiple sclerosis
+RNA | Ribonucleic acid
+ANA | Antinuclear antibody
+VT | Ventricular tachycardia
+BTS | British Thoracic Society
+LABA | Long-acting β2-agonist
+LAMA | Long-acting muscarinic antagonist
+SABA | Short-acting β2-agonist
+PEF | Peak expiratory flow
+ESC | European Society of Cardiology
+NIV | Non-invasive ventilation
+GOLD | Global Initiative for Chronic Obstructive Lung Disease
+GINA | Global Initiative for Asthma
+RA | Rheumatoid arthritis
+DIP | Distal interphalangeal (joint)
+PIP | Proximal interphalangeal (joint)
+MTP | Metatarsophalangeal (joint)
+DC | Direct current (cardioversion)
+EEG | Electroencephalogram
+EMG | Electromyography
+HHS | Hyperosmolar hyperglycaemic state
+AS | Aortic stenosis; in rheumatology, ankylosing spondylitis
+DLCO | Diffusing capacity of the lung for carbon monoxide
+TTP | Thrombotic thrombocytopenic purpura
+ABPM | Ambulatory blood pressure monitoring
+HBPM | Home blood pressure monitoring
+KDIGO | Kidney Disease: Improving Global Outcomes
+CABG | Coronary artery bypass grafting
+NYHA | New York Heart Association (heart failure class)
+ICD | Implantable cardioverter-defibrillator
+PKDL | Post-kala-azar dermal leishmaniasis
+LP / LPs | Lumbar puncture(s)
+CTPA | CT pulmonary angiography
+JBDS | Joint British Diabetes Societies
+ACT / ACTs | Artemisinin-based combination therapy
+IRIS | Immune reconstitution inflammatory syndrome
+ASO | Antistreptolysin O (titre)
+LDL | Low-density lipoprotein (cholesterol)
+HDL | High-density lipoprotein (cholesterol)
+CPAP | Continuous positive airway pressure
+ALL | Acute lymphoblastic leukaemia
+AML | Acute myeloid leukaemia
+MDR | Multidrug-resistant (tuberculosis resistant to isoniazid and rifampicin)
+XDR | Extensively drug-resistant (tuberculosis)
+IPF | Idiopathic pulmonary fibrosis
+SSRIs | Selective serotonin reuptake inhibitors
+FSGS | Focal segmental glomerulosclerosis
+MPO | Myeloperoxidase (MPO-ANCA)
+PR3 | Proteinase 3 (PR3-ANCA)
+RF | Rheumatoid factor
+DMARD / DMARDs | Disease-modifying antirheumatic drug(s)
+HOCM | Hypertrophic obstructive cardiomyopathy
+HCM | Hypertrophic cardiomyopathy
+TLD | Tenofovir, lamivudine and dolutegravir (HIV first-line pill)
+EGFR | Epidermal growth factor receptor (also estimated GFR as eGFR)
+ALK | Anaplastic lymphoma kinase
+ROS1 | ROS proto-oncogene 1 (lung cancer driver)
+GFR | Glomerular filtration rate
+MRC | Medical Research Council (power grading; dyspnoea scale)
+FSH | Follicle-stimulating hormone
+B19 | Parvovirus B19
+JAK | Janus kinase
+JAK2 | Janus kinase 2 (gene mutated in myeloproliferative neoplasms)
+CALR | Calreticulin (gene)
+MPL | Thrombopoietin receptor gene
+LVH | Left ventricular hypertrophy
+LAD | Left anterior descending (coronary artery)
+P2Y12 | Platelet ADP receptor (clopidogrel, prasugrel, ticagrelor)
+V4R | Right-sided chest lead V4
+CPR | Cardiopulmonary resuscitation
+GRACE | Global Registry of Acute Coronary Events (risk score)
+WPW | Wolff–Parkinson–White syndrome
+EVAR | Endovascular aneurysm repair
+TEVAR | Thoracic endovascular aortic repair
+DEXA | Dual-energy X-ray absorptiometry (bone density scan)
+VSD | Ventricular septal defect
+ASD | Atrial septal defect
+PDA | Patent ductus arteriosus
+MVP | Mitral valve prolapse
+CAP | Community-acquired pneumonia
+HAP | Hospital-acquired pneumonia
+CAT | COPD Assessment Test
+PNH | Paroxysmal nocturnal haemoglobinuria
+HRP2 | Histidine-rich protein 2 (malaria rapid test antigen)
+DAS28 | Disease Activity Score in 28 joints
+IGRA | Interferon-gamma release assay
+BSH | British Society for Haematology
+BSR | British Society for Rheumatology
+RDW | Red cell distribution width
+PND | Paroxysmal nocturnal dyspnoea
+AIDS | Acquired immunodeficiency syndrome
+MTB | Mycobacterium tuberculosis
+CFTR | Cystic fibrosis transmembrane conductance regulator
+HUS | Haemolytic uraemic syndrome
+PCP | Pneumocystis pneumonia
+MPGN | Membranoproliferative glomerulonephritis
+AA | AA (serum amyloid A) amyloidosis, secondary to chronic inflammation
+AL | AL (light-chain) amyloidosis; in malaria, artemether–lumefantrine
+PPD | Purified protein derivative (tuberculin)
+NAPQI | N-acetyl-p-benzoquinone imine (toxic paracetamol metabolite)
+NAC | N-acetylcysteine
+QTc | Corrected QT interval
+PEA | Pulseless electrical activity
+SOFA | Sequential Organ Failure Assessment (score)
+NEWS2 | National Early Warning Score 2
+MASLD | Metabolic dysfunction-associated steatotic liver disease
+NAFLD | Non-alcoholic fatty liver disease (older name of MASLD)
+ABVD | Doxorubicin (Adriamycin), bleomycin, vinblastine, dacarbazine
+HPLC | High-performance liquid chromatography (haemoglobin analysis)
+TAVI | Transcatheter aortic valve implantation
+O157 | Escherichia coli serotype O157:H7 (Shiga toxin)
+JC | JC polyomavirus (cause of progressive multifocal leukoencephalopathy)
+BK | BK polyomavirus (transplant kidney infection)
+PMTCT | Prevention of mother-to-child transmission (of HIV)
+MODY | Maturity-onset diabetes of the young
+GAD | Glutamic acid decarboxylase (antibodies in type 1 diabetes)
+GIP | Glucose-dependent insulinotropic polypeptide
+NPH | Normal pressure hydrocephalus
+ABPA | Allergic bronchopulmonary aspergillosis
+ILAE | International League Against Epilepsy
+RNP | Ribonucleoprotein (anti-U1 RNP antibody)
+TTE | Transthoracic echocardiography
+TOE | Transoesophageal echocardiography
+HACEK | Haemophilus, Aggregatibacter, Cardiobacterium, Eikenella, Kingella
+S1Q3T3 | S wave in lead I, Q wave and inverted T wave in lead III
+PESI | Pulmonary Embolism Severity Index
+ERS | European Respiratory Society
+ATS | American Thoracic Society
+CTEPH | Chronic thromboembolic pulmonary hypertension
+PAH | Pulmonary arterial hypertension
+BMPR2 | Bone morphogenetic protein receptor type 2 (gene)
+CRH | Corticotropin-releasing hormone
+ECCO | European Crohn's and Colitis Organisation
+DQ8 | HLA-DQ8 (with DQ2, the coeliac disease genotype)
+DR1 | HLA-DR1
+TIBC | Total iron-binding capacity
+MAHA | Microangiopathic haemolytic anaemia
+HELLP | Haemolysis, elevated liver enzymes, low platelets
+PEXIVAS | Plasma Exchange and Glucocorticoids in ANCA vasculitis (trial)
+REM | Rapid eye movement (sleep)
+COMT | Catechol-O-methyltransferase
+APRI | AST to platelet ratio index
+NIHSS | National Institutes of Health Stroke Scale
+MART | Maintenance and reliever therapy (asthma)
+SIGN | Scottish Intercollegiate Guidelines Network
+RSV | Respiratory syncytial virus
+VWF | von Willebrand factor
+UIP | Usual interstitial pneumonia
+BASDAI | Bath Ankylosing Spondylitis Disease Activity Index
+PAN | Polyarteritis nodosa
+OGTT | Oral glucose tolerance test
+MDMA | 3,4-methylenedioxymethamphetamine (ecstasy)
+AVP | Arginine vasopressin
+APOL1 | Apolipoprotein L1 (kidney-risk gene)
+PDE5 | Phosphodiesterase type 5
+IIb / IIIa | Glycoprotein IIb/IIIa (platelet receptor)
+SA | Sinoatrial (node)
+LBBB | Left bundle branch block
+RCUK | Resuscitation Council UK
+HFE | Haemochromatosis gene
+EASL | European Association for the Study of the Liver
+AASLD | American Association for the Study of Liver Diseases
+NS1 | Non-structural protein 1 (dengue antigen test)
+PUO | Pyrexia of unknown origin
+FLT3 | FMS-like tyrosine kinase 3 (gene)
+BTK | Bruton tyrosine kinase
+MYC | MYC oncogene
+IMWG | International Myeloma Working Group
+MGUS | Monoclonal gammopathy of undetermined significance
+MASCC | Multinational Association for Supportive Care in Cancer (score)
+FBN1 | Fibrillin-1 gene (Marfan syndrome)
+ECMO | Extracorporeal membrane oxygenation
+MCH | Mean corpuscular haemoglobin
+FRAX | Fracture Risk Assessment Tool
+GBS | Guillain–Barré syndrome
+CAA | Cerebral amyloid angiopathy
+CCR5 / CXCR4 | Chemokine co-receptors used by HIV
+NNN | Novy–MacNeal–Nicolle (culture medium for Leishmania)
+CGRP | Calcitonin gene-related peptide
+ESCMID | European Society of Clinical Microbiology and Infectious Diseases
+IUD | Intrauterine device
+ESETT | Established Status Epilepticus Treatment Trial
+ISN / RPS | International Society of Nephrology / Renal Pathology Society
+MIBG | Metaiodobenzylguanidine (scan)
+ESE | European Society of Endocrinology
+MMX | Multi-matrix (delayed-release) formulation
+ADAMTS13 | Von Willebrand factor-cleaving protease
+CD55 / CD59 | Complement-regulating proteins missing in PNH
+CD3 / CD5 / CD10 / CD19 / CD23 | Cluster of differentiation markers (lymphocyte typing)
+PSA | Prostate-specific antigen
+MGIT | Mycobacteria growth indicator tube (liquid culture)
+DOT | Directly observed therapy
+EGPA | Eosinophilic granulomatosis with polyangiitis
+MOG | Myelin oligodendrocyte glycoprotein (antibody disease)
+EDSS | Expanded Disability Status Scale (multiple sclerosis)
+HDV | Hepatitis D virus
+TDF | Tenofovir disoproxil fumarate
+TAF | Tenofovir alafenamide
+ESO | European Stroke Organisation
+NASCET | North American Symptomatic Carotid Endarterectomy Trial
+ABCD2 | Age, BP, Clinical features, Duration, Diabetes (TIA risk score)
+QRISK / QRISK3 | Cardiovascular risk calculator (UK)
+EDTA | Ethylenediaminetetraacetic acid
+ICR | International Consensus Report (on ITP)
+ISTH | International Society on Thrombosis and Haemostasis
+RTS / R21 | Malaria vaccines (RTS,S and R21/Matrix-M)
+ILD | Interstitial lung disease
+TLC | Total lung capacity
+HRCT | High-resolution computed tomography
+PLA2R | Phospholipase A2 receptor (membranous nephropathy antibody)
+LV | Left ventricle
+GCA | Giant cell arteritis
+ESA | Erythropoiesis-stimulating agent
+EBUS | Endobronchial ultrasound
+APL | Acute promyelocytic leukaemia
+MAC | Mycobacterium avium complex
+CIDP | Chronic inflammatory demyelinating polyneuropathy
+PICA | Posterior inferior cerebellar artery
+TACS / PACS | Total / partial anterior circulation stroke (Oxford classification)
+LACS / POCS | Lacunar / posterior circulation stroke (Oxford classification)
+ROSIER | Recognition of Stroke in the Emergency Room (scale)
+AVMs | Arteriovenous malformations
+ALS | Amyotrophic lateral sclerosis; in resuscitation, advanced life support
+ATN | Acute tubular necrosis
+SSC | Surviving Sepsis Campaign
+IPTp | Intermittent preventive treatment of malaria in pregnancy
+HPZM | Isoniazid, rifapentine, pyrazinamide, moxifloxacin (4-month TB regimen)
+TIF | Thalassaemia International Federation
+LAP | Leucocyte alkaline phosphatase (score)
+TS | Tricuspid stenosis

@@ -1626,3 +1626,500 @@ total neoadjuvant therapy | All chemotherapy and radiotherapy given before surge
 watch and wait | Close surveillance instead of surgery when rectal cancer has disappeared after chemoradiotherapy
 levofloxacin | A fluoroquinolone antibiotic used in second-line H. pylori treatment
 pre-emptive TIPS / early TIPS | TIPS placed within 72 hours of a variceal bleed in high-risk cirrhosis to prevent rebleeding and death
+# Internal medicine terms (Medicine Master Review, Dec 2026)
+endocarditis / infective endocarditis | Infection of the heart valves or endocardium, usually by bacteria, forming vegetations
+pericarditis | Inflammation of the pericardium (the sac around the heart): sharp chest pain eased by sitting forward
+myocarditis | Inflammation of the heart muscle, usually viral
+carditis | Inflammation of the heart (pericardium, myocardium or endocardium), as in rheumatic fever
+rheumatic fever | Immune reaction to group A streptococcal throat infection that damages joints and heart valves
+pericardial effusion | Fluid in the pericardial sac
+constrictive pericarditis | A thick, stiff pericardium that stops the heart filling
+cardiogenic shock | Shock caused by failure of the heart as a pump
+diastolic | Of diastole, when the heart relaxes and fills
+pansystolic | Lasting the whole of systole (murmur of mitral or tricuspid regurgitation)
+tricuspid | The valve between the right atrium and right ventricle
+bicuspid aortic valve | An aortic valve with two cusps instead of three (congenital); stenoses early
+septal | Of the septum, the wall between two heart chambers
+troponin | Heart muscle protein released into the blood when heart muscle is damaged
+syncope | Brief loss of consciousness from reduced blood flow to the brain, with quick recovery
+postural hypotension / orthostatic hypotension | A fall in blood pressure on standing (systolic 20 mmHg or more)
+anticoagulation / anticoagulant / anticoagulate | Treatment with drugs that stop blood clotting (heparin, warfarin, DOACs)
+antiplatelet | A drug that stops platelets sticking together (aspirin, clopidogrel, ticagrelor)
+thrombus | A blood clot formed inside a vessel or heart chamber
+emboli / embolus | Material (clot, vegetation, fat) carried in the blood that blocks a distant vessel
+thromboembolism | Blockage of a vessel by a clot carried from elsewhere
+thrombophilia | An inherited or acquired tendency to form clots
+echocardiography | Ultrasound of the heart
+cardioversion | Restoring normal rhythm by an electric shock or drugs
+defibrillation | An unsynchronised electric shock to stop ventricular fibrillation or pulseless VT
+shockable rhythm | A cardiac arrest rhythm treated by defibrillation: ventricular fibrillation or pulseless ventricular tachycardia
+pulseless | Without a palpable pulse
+statin | Cholesterol-lowering drug that blocks HMG-CoA reductase (atorvastatin, rosuvastatin)
+amiodarone | Antiarrhythmic drug for ventricular and atrial arrhythmias; can affect thyroid, lungs, liver and skin
+verapamil | Rate-limiting calcium channel blocker; never with a β-blocker or in VT
+nifedipine / amlodipine | Dihydropyridine calcium channel blockers: lower blood pressure by widening arteries
+digoxin | Drug that slows the ventricular rate in atrial fibrillation and strengthens heart contraction
+ivabradine | Drug that slows the sinus rate (If channel blocker)
+sacubitril / sacubitril–valsartan | Neprilysin inhibitor combined with valsartan (ARNI) for heart failure with reduced ejection fraction
+eplerenone / spironolactone | Mineralocorticoid receptor antagonists (potassium-sparing diuretics); raise potassium
+flecainide | Class Ic antiarrhythmic; avoided in structural heart disease
+procainamide | Class Ia antiarrhythmic, used for pre-excited AF
+alteplase / tenecteplase / streptokinase | Thrombolytic (fibrinolytic) drugs that dissolve clots
+fibrinolysis / thrombolysis | Dissolving a clot with drugs
+thrombectomy | Removal of a clot (mechanical thrombectomy in stroke)
+angioplasty / PCI | Opening a narrowed artery with a balloon and usually a stent
+unfractionated heparin | Heparin given IV by infusion, monitored by APTT, reversed by protamine
+fondaparinux | Synthetic factor Xa inhibitor given by injection
+apixaban / rivaroxaban / edoxaban | Oral factor Xa inhibitors (DOACs)
+dabigatran | Oral direct thrombin inhibitor (DOAC), reversed by idarucizumab
+idarucizumab | Antibody that reverses dabigatran
+tirofiban | Glycoprotein IIb/IIIa inhibitor (IV antiplatelet)
+nitrates / isosorbide | Drugs that widen veins and coronary arteries to relieve angina
+coarctation of the aorta | Congenital narrowing of the aorta, usually beyond the left subclavian artery
+hypertrophic cardiomyopathy | Inherited thickening of the heart muscle, a cause of sudden death in young people
+peripartum cardiomyopathy | Heart failure from late pregnancy to 5 months after delivery
+pulsus paradoxus | A fall in systolic pressure of more than 10 mmHg on inspiration (tamponade, severe asthma)
+pulsus alternans | Alternating strong and weak pulse beats (severe left ventricular failure)
+Mobitz | Second-degree heart block: type I (Wenckebach, PR lengthens) or type II (sudden dropped beats)
+torsades de pointes | Polymorphic ventricular tachycardia with a long QT, twisting around the baseline
+Janeway lesions | Painless red spots on the palms and soles in infective endocarditis
+Osler's nodes | Painful nodules on the finger pads in infective endocarditis
+Roth spots | Retinal haemorrhages with a pale centre (infective endocarditis)
+vegetations | Masses of clot and bacteria on heart valves in endocarditis
+Graham Steell murmur | Early diastolic murmur of pulmonary regurgitation in pulmonary hypertension
+Austin Flint murmur | Mid-diastolic murmur at the apex in severe aortic regurgitation
+Carey Coombs murmur | Soft mid-diastolic murmur of acute rheumatic carditis
+Quincke's sign | Visible capillary pulsation in the nail bed (aortic regurgitation)
+de Musset's sign | Head nodding with each heartbeat (aortic regurgitation)
+Dressler syndrome | Pericarditis weeks after myocardial infarction (immune)
+valvotomy | Opening a stenosed valve (balloon mitral valvotomy)
+benzathine penicillin | Long-acting penicillin injection given every 3–4 weeks to prevent rheumatic fever
+parasternal heave | A lift felt beside the sternum from right ventricular hypertrophy
+cardiomegaly | Enlarged heart (cardiothoracic ratio over 50% on a PA film)
+Valsalva manoeuvre | Forced expiration against a closed airway; slows the heart (stops SVT) and changes murmurs
+resynchronisation therapy / CRT | A biventricular pacemaker that makes both ventricles contract together
+Marfan syndrome / Marfan's syndrome | Inherited connective tissue disease (fibrillin-1): tall, long limbs, lens dislocation, aortic dilatation
+Ehlers–Danlos syndrome | Inherited collagen disease with stretchy skin and loose joints
+Takayasu arteritis | Large-vessel vasculitis of young women affecting the aorta and its branches (pulseless disease)
+xanthelasma | Yellow cholesterol plaques on the eyelids
+pleural / pleura | The membrane lining the lungs and chest wall
+pleural effusion | Fluid in the pleural space
+exudate / exudates | Protein-rich fluid from inflammation, infection or cancer (Light's criteria)
+transudate | Protein-poor fluid from raised pressure or low protein (heart failure, cirrhosis, nephrotic syndrome)
+parapneumonic effusion | A pleural effusion beside a pneumonia
+pleurodesis | Sticking the pleural layers together to stop fluid or air coming back
+thoracoscopy | Looking into the pleural space with a camera
+pleurisy | Inflammation of the pleura causing sharp pain on breathing
+bronchiectasis | Permanent widening of the bronchi with chronic cough and sputum
+sarcoidosis | Multisystem disease with non-caseating granulomas, most often in the lungs and lymph nodes
+spirometry | Measurement of the volume and speed of air breathed out (FEV1, FVC)
+reversibility | Improvement in FEV1 after a bronchodilator (12% and 200 mL): suggests asthma
+bronchodilator | A drug that opens the airways (salbutamol, ipratropium, formoterol)
+hypercapnia | Raised carbon dioxide in the blood
+hypoxaemia | Low oxygen in the blood
+wheeze | A whistling sound from narrowed airways
+monophonic wheeze | A single-note wheeze from a narrowing of one airway (tumour, foreign body)
+exacerbation / exacerbations | A worsening of a chronic disease beyond day-to-day change
+hyperinflation | Over-filled lungs (flat diaphragms) from air trapping in COPD or asthma
+cor pulmonale / pulmonale | Right heart failure caused by lung disease
+pneumoconiosis | Lung disease from inhaled mineral dust (coal, silica, asbestos)
+asbestosis | Lung fibrosis from inhaled asbestos fibres
+silicosis | Lung fibrosis from inhaled silica (quarrying, sandblasting)
+Pancoast tumour | Lung cancer at the apex, invading the brachial plexus and sympathetic chain (Horner's syndrome)
+paraneoplastic | Caused by substances made by a cancer, not by the tumour mass itself
+pneumocystis / Pneumocystis jirovecii | Fungus causing pneumonia in HIV with low CD4 counts
+Legionella | Bacterium from water systems causing atypical pneumonia with hyponatraemia
+Mycoplasma | Small bacterium causing atypical pneumonia in young people
+Klebsiella | Gram-negative bacterium; upper-lobe pneumonia in alcoholics, hospital infections
+pneumococcal / pneumococcus | Of Streptococcus pneumoniae, the commonest cause of pneumonia and meningitis
+tactile vocal fremitus / fremitus | Vibration felt on the chest wall when the patient speaks
+whispering pectoriloquy / pectoriloquy | Whispered words heard clearly over consolidated lung
+bronchial breathing | Harsh breath sounds with a gap between inspiration and expiration, heard over consolidation
+pectus excavatum | Sunken chest
+kyphoscoliosis | Spine curved forwards and sideways
+gibbus | A sharp angulation of the spine (spinal tuberculosis)
+cricosternal distance | Distance from the cricoid cartilage to the sternal notch; short in hyperinflation
+Venturi mask | Oxygen mask that gives a fixed oxygen percentage (24–60%)
+antitrypsin / alpha-1 antitrypsin deficiency | Inherited lack of a protein that protects the lungs and liver: early emphysema
+leukotriene receptor antagonist / montelukast | Oral asthma drug that blocks leukotrienes
+ipratropium | Short-acting muscarinic antagonist bronchodilator
+formoterol | Long-acting β2-agonist with fast onset (used in MART)
+theophylline | Old oral bronchodilator with a narrow safety margin
+nebulised | Given as a mist through a nebuliser
+inhaler | Device that delivers a drug into the airways
+bronchoscopy | Looking into the airways with a flexible camera
+desaturation | A fall in oxygen saturation
+Kussmaul breathing | Deep, sighing breathing of metabolic acidosis (DKA, uraemia)
+proteinuria | Protein in the urine
+albuminuria | Albumin in the urine (urine albumin–creatinine ratio)
+haematuria | Blood in the urine
+nephrotic syndrome / nephrotic | Heavy proteinuria (over 3.5 g a day), low albumin, oedema and high lipids
+nephritic syndrome / nephritic | Haematuria, red cell casts, hypertension, oedema and reduced kidney function from glomerular inflammation
+glomerulonephritis | Inflammation of the glomeruli
+nephritis | Inflammation of the kidney
+nephropathy | Kidney disease (diabetic nephropathy, IgA nephropathy)
+membranous nephropathy | Commonest cause of nephrotic syndrome in adults: immune deposits under the podocytes (anti-PLA2R)
+mesangial | Of the mesangium, the supporting tissue inside the glomerulus
+crescents | Proliferating cells in Bowman's space: crescentic (rapidly progressive) glomerulonephritis
+glomeruli / glomerular | The filtering units of the kidney
+haemodialysis | Blood cleaned by a machine through an artificial kidney
+uraemic / uraemia | The illness of advanced kidney failure from retained waste products
+nephrogenic | Arising from the kidney (nephrogenic diabetes insipidus)
+hydronephrosis | Swelling of the kidney pelvis from obstruction to urine flow
+polycystic kidney disease / polycystic | Inherited disease with many cysts in both kidneys
+nephrotoxins / nephrotoxic | Substances that damage the kidney (NSAIDs, aminoglycosides, contrast)
+calcineurin inhibitor | Immunosuppressant (ciclosporin, tacrolimus) used after transplant
+erythropoietin | Kidney hormone that drives red cell production; given in CKD anaemia
+dipstick | A paper strip dipped in urine to test for blood, protein, glucose and more
+hepatorenal syndrome | Kidney failure from severe liver disease with normal kidneys
+Goodpasture's disease / anti-GBM disease | Antibodies against the glomerular basement membrane: lung haemorrhage and glomerulonephritis
+Henoch–Schönlein purpura / IgA vasculitis | Small-vessel IgA vasculitis: purpura on the legs, arthritis, abdominal pain, nephritis
+vasculitis | Inflammation of blood vessel walls
+polyangiitis | Vasculitis of many vessels (granulomatosis with polyangiitis, microscopic polyangiitis)
+granulomatosis with polyangiitis | ANCA vasculitis (PR3) of the nose, lungs and kidneys (formerly Wegener's)
+arteritis | Inflammation of an artery
+polyarteritis nodosa | Vasculitis of medium arteries, linked to hepatitis B; spares the lungs
+cryoglobulinaemia | Proteins in the blood that clump in the cold, causing vasculitis (often hepatitis C)
+aortitis | Inflammation of the aorta
+uveitis | Inflammation of the middle layer of the eye (iris, ciliary body, choroid)
+scleritis | Painful inflammation of the white of the eye
+spondylitis / ankylosing spondylitis | Inflammatory arthritis of the spine and sacroiliac joints in young men (HLA-B27)
+spondyloarthritis | Family of HLA-B27-linked arthritis: ankylosing spondylitis, psoriatic, reactive, enteropathic
+sacroiliitis | Inflammation of the sacroiliac joints
+enthesitis | Inflammation where tendons attach to bone (Achilles heel)
+dactylitis | Swelling of a whole finger or toe (sausage digit)
+psoriatic arthritis / psoriatic | Arthritis linked to psoriasis
+reactive arthritis | Arthritis after a gut or genital infection (urethritis, conjunctivitis)
+urethritis | Inflammation of the urethra
+polyarthritis | Arthritis of five or more joints
+oligoarthritis | Arthritis of two to four joints
+monoarthritis | Arthritis of one joint
+arthralgia | Joint pain without swelling
+arthropathy | Disease of a joint
+synovial | Of the synovium, the lining of a joint
+subluxation | Partial dislocation of a joint
+erosions / erosive | Bone loss at the joint margins seen on X-ray (rheumatoid arthritis)
+Heberden's nodes | Bony swellings at the DIP joints in osteoarthritis
+pseudogout | Arthritis from calcium pyrophosphate crystals (positively birefringent)
+birefringent / birefringence | Crystals that shine under polarised light: gout negatively, pseudogout positively
+pyrophosphate | Calcium pyrophosphate (crystals of pseudogout, chondrocalcinosis)
+haemarthrosis | Bleeding into a joint
+dermatomyositis | Inflammatory muscle disease with a rash (heliotrope eyelids, Gottron's papules); linked to cancer
+polymyositis | Inflammatory muscle disease without a rash
+myositis | Inflammation of muscle
+polymyalgia rheumatica | Pain and stiffness of the shoulders and hips in people over 50, rapid response to prednisolone
+Raynaud's phenomenon / Raynaud phenomenon / Raynaud's | Fingers turn white, blue, then red in the cold from arterial spasm
+scleroderma / systemic sclerosis | Autoimmune thickening of the skin and internal organs
+serositis | Inflammation of the pleura or pericardium (lupus)
+livedo reticularis | Lace-like purple pattern on the skin (antiphospholipid syndrome)
+antiphospholipid syndrome | Clots and pregnancy losses with antiphospholipid antibodies
+photosensitivity | A rash after sun exposure
+autoantibodies | Antibodies against the body's own tissues
+antinuclear | Against the cell nucleus (antinuclear antibody, ANA)
+methotrexate | First-line DMARD for rheumatoid arthritis, given once a week with folic acid
+sulfasalazine | DMARD used in rheumatoid and spondyloarthritis
+leflunomide | DMARD; avoided in pregnancy
+hydroxychloroquine | Antimalarial used in lupus and rheumatoid arthritis; check the eyes yearly after 5 years
+azathioprine | Immunosuppressant (check TPMT before starting)
+cyclophosphamide | Strong immunosuppressant for severe lupus nephritis and vasculitis
+rituximab | Antibody against CD20 B cells (lymphoma, vasculitis, rheumatoid arthritis)
+tocilizumab | Antibody against the interleukin-6 receptor
+adalimumab | Anti-TNF antibody
+belimumab | Antibody against B-cell activating factor, used in lupus
+biologics | Antibody or protein drugs aimed at one part of the immune system
+colchicine | Anti-inflammatory drug for gout attacks, pericarditis and familial Mediterranean fever
+allopurinol | Xanthine oxidase inhibitor that lowers uric acid
+hydrocortisone | Short-acting steroid (same as cortisol), used IV in adrenal crisis and shock
+prednisolone | Oral corticosteroid
+methylprednisolone | Steroid given IV in pulses for severe inflammation
+dexamethasone | Long-acting potent steroid (brain oedema, meningitis, suppression test)
+fludrocortisone | Mineralocorticoid replacement in Addison's disease
+immunosuppression | Reduced immune response (disease or drugs)
+acromegaly | Excess growth hormone in adults: large hands, feet and jaw
+hypopituitarism | Underactive pituitary gland
+pituitary apoplexy / apoplexy | Sudden bleeding into a pituitary tumour: headache, visual loss, shock
+prolactin | Pituitary hormone for milk production
+bromocriptine / cabergoline | Dopamine agonists that shrink prolactinomas
+diabetes insipidus / insipidus | Large volumes of dilute urine from lack of ADH or kidney resistance to it
+polyuria | Passing large volumes of urine
+polydipsia | Excessive thirst and drinking
+somatostatin / octreotide | Hormone (and its analogue) that blocks growth hormone and gut hormones
+Synacthen test | Test of adrenal reserve: synthetic ACTH given and cortisol measured
+adrenalectomy | Surgical removal of an adrenal gland
+hyperaldosteronism | Excess aldosterone: hypertension and low potassium (Conn's syndrome)
+striae | Stretch marks (purple and wide in Cushing's syndrome)
+thyroxine / levothyroxine | Thyroid hormone (T4); replacement for hypothyroidism
+antithyroid drugs / antithyroid | Carbimazole or propylthiouracil, which block thyroid hormone production
+propylthiouracil | Antithyroid drug used in the first trimester and thyroid storm
+Hashimoto's thyroiditis / Hashimoto | Autoimmune hypothyroidism
+osteomalacia | Soft bones from lack of vitamin D in adults
+parathyroid | The four small glands that control calcium (parathyroid hormone)
+metformin | First-line oral drug for type 2 diabetes (biguanide); stop if eGFR under 30
+sulfonylurea / sulfonylureas / gliclazide | Oral drugs that make the pancreas release insulin; can cause hypoglycaemia
+pioglitazone | Thiazolidinedione; causes fluid retention, avoided in heart failure
+isophane / NPH insulin | Intermediate-acting insulin
+premixed insulin | Fixed mixture of short and intermediate insulin
+euglycaemic DKA / euglycaemic | Ketoacidosis with near-normal glucose (SGLT2 inhibitors)
+hyperglycaemic | With high blood glucose
+osmolar / osmolality | Concentration of dissolved particles in the blood or urine
+osmotic | Caused by dissolved particles drawing water (osmotic diuresis)
+retinopathy | Disease of the retina (diabetic, hypertensive)
+microaneurysms | Tiny bulges of retinal capillaries, the first sign of diabetic retinopathy
+glucagon | Hormone that raises glucose; IM injection for severe hypoglycaemia
+tolvaptan | Vasopressin receptor antagonist for hyponatraemia
+vasopressin | Antidiuretic hormone (ADH)
+coeliac disease / coeliac | Gluten sensitivity damaging the small bowel (villous atrophy)
+pylori / Helicobacter pylori / helicobacter | Bacterium in the stomach causing peptic ulcer, gastritis and gastric cancer
+peptic ulcer / peptic | Ulcer in the stomach or duodenum
+oesophageal / oesophagus | Of the gullet
+duodenal / duodenum | Of the first part of the small bowel
+rebleeding | Bleeding again after it had stopped
+hepatocellular | Of liver cells (hepatocellular carcinoma, hepatocellular jaundice)
+hepatosplenomegaly | Enlarged liver and spleen
+periportal fibrosis | Fibrosis around the portal tracts from Schistosoma mansoni eggs (pipe-stem fibrosis), with good liver function
+bilirubin | Yellow pigment from haemoglobin breakdown, raised in jaundice
+unconjugated | Not yet processed by the liver (haemolysis, Gilbert's)
+biliary | Of the bile ducts or gall bladder
+ascitic | Of ascites (fluid in the peritoneal cavity)
+cirrhotic | With cirrhosis
+haemochromatosis | Inherited iron overload damaging the liver, pancreas, heart and skin
+Wilson's disease / Kayser–Fleischer rings | Inherited copper overload; the rings are copper in the cornea
+fetor hepaticus / hepaticus | Sweet breath smell of liver failure
+stigmata of chronic liver disease / stigmata | Signs of long-standing liver disease (spider naevi, palmar erythema, gynaecomastia)
+leukonychia | White nails (low albumin)
+Dupuytren's contracture / Dupuytren | Thickening of the palm fascia pulling the fingers into flexion
+Virchow's node | Enlarged left supraclavicular node from abdominal cancer (Troisier's sign)
+enteropathy | Disease of the small bowel
+Clostridioides difficile / difficile | Bacterium causing antibiotic-associated colitis
+Campylobacter | Bacterium causing bloody diarrhoea; may be followed by Guillain–Barré syndrome
+Shigella | Bacterium causing bacillary dysentery
+bacillary dysentery / bacillary | Bloody diarrhoea caused by Shigella
+luminal | Acting inside the bowel lumen (luminal amoebicide)
+fulminant | Sudden and severe
+terlipressin | Vasopressin analogue for variceal bleeding and hepatorenal syndrome
+thalassaemia | Inherited reduced production of globin chains: microcytic anaemia
+globin | The protein part of haemoglobin
+haemoglobin | The oxygen-carrying protein of red cells
+ferritin | Iron-storage protein: low in iron deficiency, raised in inflammation
+transferrin | Iron-carrying protein in the blood
+reticulocytes | Young red cells: raised when the marrow responds (bleeding, haemolysis)
+microcytic | With small red cells (iron deficiency, thalassaemia)
+macrocytic | With large red cells (B12 or folate deficiency, alcohol, liver disease)
+megaloblastic | With large abnormal marrow precursors (B12 or folate deficiency)
+normocytic | With normal-sized red cells
+aplastic anaemia / aplastic | Marrow failure: low red cells, white cells and platelets
+polycythaemia | Raised red cell mass (polycythaemia vera, or secondary to hypoxia)
+myelofibrosis | Marrow scarring with a massive spleen and tear-drop cells
+myeloproliferative | Marrow disorders with too many blood cells (polycythaemia vera, essential thrombocythaemia, myelofibrosis, CML)
+myelodysplasia | Marrow disorder with abnormal, ineffective blood cell production
+promyelocytic | Acute promyelocytic leukaemia (DIC, treated with all-trans retinoic acid)
+Burkitt lymphoma / Burkitt | Fast-growing B-cell lymphoma (jaw tumour in African children, starry-sky pattern)
+hyperviscosity | Thick blood from very high cell counts or proteins: headache, blurred vision, bleeding
+venesection | Removing blood to lower haemoglobin or iron
+neutropenia / neutropenic | Low neutrophil count
+lymphopenia | Low lymphocyte count
+lymphocytosis | Raised lymphocyte count
+eosinophilia / eosinophils | Raised eosinophils (parasites, allergy, drugs)
+hyposplenism | Poor spleen function: risk of severe infection by encapsulated bacteria
+von Willebrand disease / Willebrand | Commonest inherited bleeding disorder: lack of von Willebrand factor
+purpura | Purple spots from bleeding under the skin that do not blanch
+haemorrhagic | With bleeding
+hydroxyurea / hydroxycarbamide | Oral drug that raises fetal haemoglobin in sickle cell disease and lowers cell counts
+deferoxamine / deferasirox / deferiprone | Iron chelators that remove excess iron after many transfusions
+tranexamic acid / tranexamic | Antifibrinolytic drug that reduces bleeding
+prothrombin | Clotting factor II (prothrombin time measures the extrinsic pathway)
+antithrombin | Natural anticoagulant protein; heparin works through it
+fibrin | The protein mesh of a clot
+lymphadenopathy | Enlarged lymph nodes
+falciparum / Plasmodium falciparum | The malaria parasite that causes severe and cerebral malaria
+malariae / Plasmodium malariae | Malaria parasite causing quartan fever and nephrotic syndrome
+quartan | Fever every fourth day (every 72 hours): P. malariae
+parasitaemia | Parasites in the blood (percentage of red cells infected)
+hypnozoites | Dormant liver forms of P. vivax and P. ovale that cause relapses (killed by primaquine)
+gametocytes | Sexual forms of the malaria parasite taken up by mosquitoes
+artesunate | IV artemisinin, first-line treatment of severe malaria
+artemether / lumefantrine / artemether–lumefantrine | Artemisinin combination tablet for uncomplicated malaria; taken with fatty food
+artemisinin | Fast-acting antimalarial from the sweet wormwood plant
+quinine | Older antimalarial; causes hypoglycaemia and cinchonism
+primaquine | Antimalarial that kills hypnozoites and gametocytes; check G6PD
+mefloquine | Antimalarial for prophylaxis; may cause psychiatric effects
+antimalarial / antimalarials | Drugs against malaria
+leishmaniasis / visceral leishmaniasis / kala-azar | Parasitic disease spread by sandflies: fever, massive spleen, pancytopenia (Leishmania donovani)
+donovani / Leishmania donovani | The parasite of visceral leishmaniasis in Sudan
+sandfly | Small fly that transmits leishmaniasis
+leishmanin skin test / leishmanin | Skin test showing past exposure to Leishmania
+antimony / sodium stibogluconate | Pentavalent antimonial drug for kala-azar (with paromomycin)
+liposomal amphotericin / liposomal | Fat-wrapped amphotericin B, less toxic to the kidney
+amphotericin | Antifungal (and antileishmanial) drug; toxic to the kidney
+brucellosis / Brucella | Infection from unpasteurised milk or animals: undulant fever, sweats, back pain, big spleen
+undulant fever / undulant | Fever that comes and goes in waves (brucellosis)
+schistosomiasis / mansoni / haematobium | Blood fluke infection: S. mansoni (gut and liver), S. haematobium (bladder, haematuria)
+Katayama fever / Katayama | Acute schistosomiasis: fever, urticaria, eosinophilia weeks after freshwater contact
+hookworm | Gut worm causing iron-deficiency anaemia
+albendazole | Anthelmintic drug for worms and hydatid disease
+neurocysticercosis | Brain cysts of the pork tapeworm larva: seizures
+toxoplasmosis | Protozoal infection; ring-enhancing brain lesions in advanced HIV
+cryptococcal / Cryptococcus | Fungus causing meningitis in advanced HIV (India ink, CrAg)
+candidiasis | Candida (yeast) infection (oral thrush, oesophagitis)
+fluconazole | Oral azole antifungal
+pyrimethamine | Antiparasitic drug for toxoplasmosis (with sulfadiazine and folinic acid)
+co-trimoxazole / trimoxazole | Trimethoprim with sulfamethoxazole: treats and prevents Pneumocystis pneumonia
+tuberculous / tuberculin | Of tuberculosis / the TB protein used in the skin test
+miliary tuberculosis / miliary | Blood-borne TB with tiny millet-seed nodules throughout the lungs
+extrapulmonary | Outside the lungs
+isoniazid | First-line TB drug; give pyridoxine to prevent neuropathy
+rifampicin | First-line TB drug; turns urine orange and speeds up the breakdown of many drugs
+pyrazinamide | First-line TB drug; causes gout and hepatitis
+ethambutol | First-line TB drug; can damage colour vision (optic neuritis)
+streptomycin | Injectable aminoglycoside used for TB and brucellosis
+bedaquiline | Oral drug for drug-resistant tuberculosis (prolongs QT)
+rifapentine / moxifloxacin | Drugs in the 4-month TB regimen and in TB prevention
+pyridoxine | Vitamin B6; prevents isoniazid neuropathy
+hepatotoxic / hepatotoxicity | Damaging to the liver
+tenofovir / lamivudine / dolutegravir | Antiretroviral drugs in the first-line HIV pill (TLD); tenofovir also treats hepatitis B
+zidovudine / efavirenz / nevirapine | Older antiretroviral drugs
+retinitis | Inflammation of the retina (CMV retinitis in advanced HIV)
+bacteraemia | Bacteria in the blood
+viridans streptococci / viridans | Mouth streptococci; the classic cause of subacute endocarditis after dental work
+streptococcal / streptococci / streptococcus | Gram-positive cocci in chains
+staphylococci | Gram-positive cocci in clusters (Staphylococcus aureus)
+enterococci | Gut Gram-positive cocci; resistant to many antibiotics
+meningococcal | Of Neisseria meningitidis (meningitis, purpuric rash)
+Haemophilus influenzae / Haemophilus | Gram-negative bacterium (pneumonia, COPD exacerbations, meningitis)
+gonococcus | Neisseria gonorrhoeae (septic arthritis in young adults)
+agglutination | Clumping of cells or particles by antibodies (Brucella agglutination test)
+serology | Blood tests for antibodies
+macrolide | Antibiotic class (azithromycin, clarithromycin), covers atypical organisms
+fluoroquinolone | Antibiotic class (ciprofloxacin, levofloxacin, moxifloxacin)
+piperacillin–tazobactam / piperacillin / tazobactam | Broad-spectrum IV antibiotic covering Pseudomonas
+vancomycin / linezolid | Antibiotics for MRSA
+chloramphenicol | Old antibiotic (typhoid, meningitis where others are lacking); risk of aplastic anaemia
+benzylpenicillin | IV penicillin G
+flucloxacillin | Penicillin for Staphylococcus aureus
+nitrofurantoin | Antibiotic for lower urinary tract infection
+pyrexia | Fever
+myalgia | Muscle pain
+ataxia / ataxic | Unsteady, uncoordinated movement
+cerebellar | Of the cerebellum, which coordinates movement
+brainstem | The midbrain, pons and medulla
+medulla / medullary | The lowest part of the brainstem
+pontine | Of the pons
+thalamus | Relay centre deep in the brain (sensation)
+hemianopia / homonymous hemianopia | Loss of half of the visual field; homonymous = the same side in both eyes
+bitemporal hemianopia / bitemporal | Loss of both outer visual fields from a lesion of the optic chiasm (pituitary tumour)
+chiasm / optic chiasm | Where the optic nerves cross
+hemiplegia / hemiparesis | Paralysis / weakness of one side of the body
+paraplegia / paraparesis | Paralysis / weakness of both legs
+quadriparesis | Weakness of all four limbs
+spasticity | Velocity-dependent stiffness of an upper motor neurone lesion (clasp-knife)
+cogwheel rigidity / cogwheel | Ratchet-like stiffness of parkinsonism with tremor
+bradykinesia | Slowness of movement (parkinsonism)
+parkinsonism / parkinsonian | Bradykinesia with rigidity, tremor or postural instability
+levodopa | Dopamine precursor, the main drug for Parkinson's disease
+clonus | Repeated beats of a muscle after a sudden stretch (upper motor neurone sign)
+fasciculation | Visible twitching of muscle fibres (lower motor neurone sign)
+myopathy | Disease of muscle (proximal weakness)
+myelopathy | Disease of the spinal cord
+myelitis / transverse myelitis | Inflammation of the spinal cord
+syringomyelia | A fluid cavity in the spinal cord: cape-like loss of pain and temperature
+Chiari malformation / Chiari | Cerebellar tonsils pushed down through the foramen magnum
+cauda equina / equina | Nerve roots below the end of the cord; compression = saddle numbness, bladder failure
+Friedreich's ataxia / Friedreich | Inherited ataxia with absent reflexes and up-going plantars
+mononeuritis multiplex / mononeuritis | Damage to two or more separate nerves (diabetes, vasculitis, leprosy)
+polyneuropathy | Damage to many peripheral nerves (glove-and-stocking)
+demyelinating | Losing the myelin sheath of nerves
+neuromyelitis optica / optica | Autoimmune attacks on the optic nerves and spinal cord (aquaporin-4 antibodies)
+aquaporin | Water channel protein (aquaporin-4 antibodies in neuromyelitis optica)
+optic neuritis / neuritis | Inflammation of a nerve; optic neuritis = painful visual loss
+Guillain–Barré syndrome / Guillain-Barré / Guillain | Acute ascending paralysis with lost reflexes after an infection
+myasthenia gravis / myasthenia / myasthenic | Antibodies against acetylcholine receptors: fatigable weakness, ptosis, double vision
+fatigable | Getting weaker with repeated use
+thymectomy | Removal of the thymus (myasthenia gravis)
+ptosis | Drooping of the upper eyelid
+nystagmus | Rhythmic jerking of the eyes
+dysarthria | Difficulty articulating speech
+bulbar / pseudobulbar | Of the lower brainstem nuclei (LMN: wasted fasciculating tongue) / their upper neurones (UMN: spastic tongue, brisk jaw jerk)
+Romberg's test / Romberg | Steady with eyes open, falls with eyes closed = loss of position sense
+Charcot joint / Charcot | Destroyed painless joint from loss of sensation (diabetes, syphilis)
+hydrocephalus | Excess cerebrospinal fluid enlarging the ventricles
+normal pressure hydrocephalus | Gait disturbance, urinary incontinence and dementia with large ventricles
+subarachnoid haemorrhage / subarachnoid | Bleeding into the space around the brain, usually from an aneurysm
+thunderclap headache / thunderclap | Severe headache reaching its peak within a minute
+intracerebral | Inside the brain substance
+lacunar | Small deep infarct from small-vessel disease
+infarct / infarcts | Area of tissue death from loss of blood supply
+endarterectomy | Removal of the inner lining and plaque of an artery (carotid)
+vasospasm | Spasm narrowing an artery
+photophobia | Discomfort from light
+trigeminal neuralgia / trigeminal | Brief electric-shock face pain in the fifth nerve area (carbamazepine)
+status epilepticus / epilepticus | Seizure lasting 5 minutes or more, or repeated seizures without recovery
+clonic / myoclonic / atonic | Jerking / brief shock-like jerks / sudden loss of tone (seizure types)
+valproate | Broad-spectrum antiseizure drug; avoided in women who can become pregnant
+carbamazepine | Antiseizure drug for focal seizures and trigeminal neuralgia
+lamotrigine | Antiseizure drug, safer in pregnancy
+phenytoin | Antiseizure drug (IV for status epilepticus); narrow safety margin
+phenobarbital | Old antiseizure drug
+gabapentin | Drug for neuropathic pain
+topiramate | Antiseizure and migraine-prevention drug
+teratogenic | Causing birth defects
+Wernicke's encephalopathy / Wernicke | Confusion, ataxia and eye-movement palsy from thiamine deficiency
+natalizumab / ocrelizumab | Antibody treatments for multiple sclerosis
+amitriptyline / tricyclics | Tricyclic antidepressants (also neuropathic pain); dangerous in overdose
+antipsychotics / haloperidol | Drugs for psychosis and agitation
+benzodiazepine | Sedative and anticonvulsant drugs (diazepam, lorazepam)
+organophosphate | Insecticide that blocks cholinesterase: salivation, small pupils, bradycardia
+cholinesterase | Enzyme that breaks down acetylcholine
+cholinergic / anticholinergic | Increasing / blocking acetylcholine effects
+muscarinic / nicotinic | The two types of acetylcholine receptor (glands and heart / muscles)
+miosis | Small pupils
+salivation | Excess saliva
+antivenom | Antibody treatment against snake venom
+envenoming | Poisoning by venom from a bite or sting
+paraphenylenediamine | Hair dye (black henna) whose ingestion causes neck swelling, rhabdomyolysis and kidney failure
+rhabdomyolysis | Muscle breakdown releasing myoglobin, which damages the kidneys
+myoglobin | Muscle protein; in the urine after rhabdomyolysis
+salicylate / salicylates | Aspirin and related compounds (overdose: respiratory alkalosis then metabolic acidosis)
+acetylcysteine | Antidote to paracetamol overdose
+antidotes | Drugs that reverse a poison
+toxidromes | Patterns of signs that point to a class of poison
+tachypnoea | Fast breathing
+orthopnoea | Breathlessness lying flat
+hoarseness | Rough voice
+haematological | Of the blood
+angioedema | Swelling of the deep skin layers (lips, tongue, throat)
+antihistamine / antihistamines | Drugs that block histamine (allergy)
+erythema nodosum / nodosum | Tender red nodules on the shins (TB, sarcoidosis, streptococci, IBD)
+stomatitis | Inflammation of the mouth
+glossitis | Smooth sore tongue (iron, B12 or folate deficiency)
+amyloidosis | Deposition of abnormal folded protein (amyloid) in organs: kidney, heart, nerves (AL, AA)
+cyanosis | Blue colour of the skin or lips from deoxygenated haemoglobin (central or peripheral)
+chorea | Brief, irregular, dance-like involuntary movements (Sydenham's chorea of rheumatic fever)
+subacute | Coming on over days to weeks; between acute and chronic
+gentamicin | Aminoglycoside antibiotic; toxic to the kidney and ear (check levels)
+doxycycline | Tetracycline antibiotic (brucellosis, atypical pneumonia, malaria prophylaxis)
+clarithromycin / azithromycin | Macrolide antibiotics (atypical pneumonia, H. pylori)
+amoxiclav / co-amoxiclav | Amoxicillin with clavulanic acid
+labetalol | Combined α- and β-blocker, given IV in hypertensive emergencies and pregnancy
+losartan | Angiotensin II receptor blocker (ARB)
+domperidone | Antiemetic that does not cross into the brain (safe in Parkinson's disease)
+fundoscopy | Looking at the retina with an ophthalmoscope
+auscultation | Listening with a stethoscope
+palpation | Examination by touch
+sublingual | Under the tongue
+paroxysmal | Coming in sudden attacks
+precipitant / precipitants | A factor that triggers an attack or worsening
+modifiable risk factor / modifiable | A risk factor that can be changed (smoking, blood pressure, lipids)
+granulomatous / granuloma | With granulomas: collections of macrophages from chronic inflammation (TB, sarcoidosis)
+proliferative | With overgrowth of cells or vessels (proliferative retinopathy, proliferative glomerulonephritis)
+membranoproliferative | Glomerulonephritis with thickened basement membrane and mesangial overgrowth
+hypertensive emergency | Severe hypertension (usually over 180/120 mmHg) with acute organ damage
+purulent | Containing pus
+aspirate | Fluid or cells drawn out through a needle; also to withdraw them
+vasodilators | Drugs that widen blood vessels
+zoster / herpes zoster | Shingles: reactivated chickenpox virus in a dermatome
+arteriovenous | Between an artery and a vein (arteriovenous fistula for dialysis, malformation)
+deaminase / adenosine deaminase | Enzyme raised in tuberculous pleural, pericardial and peritoneal fluid
+hyperlipidaemia / dyslipidaemia | Abnormal blood lipids (high cholesterol or triglycerides)
+splenic | Of the spleen
+subclinical | Without symptoms; found only by tests
+contraindicated / contraindication / contraindications | Not to be used because of a risk of harm

@@ -46,5 +46,17 @@ Best next step · Mnemonic · Distinguishing features · Local practice; callout
 "Monitoring the response" wherever treatment is given; no cramped `.nbflow` with long text (use a Step | Treatment table).
 
 ## State
-- 9 Dec 2026: project set up; model topic 1.1 `ihd` written (19 pages), built and checked. Owner asleep; asked: "build the book and go through
-  all resources and make the best you can". Next: the rest of chapter 1, then chapters 2–11 in order, saving after each topic.
+- 9 Dec 2026: project set up; model topic 1.1 `ihd` written. Owner asleep; asked: "build the book and go through all resources and make the
+  best you can".
+- 9 Dec 2026 (later): **all 11 chapters, 56 topics written in the new design** (650 pages, "All pages fit"). Rapid Review: one card per topic
+  in `content/rr/<topic>.json` (short-topic format), written by `tools/rr/ch1.py … ch11.py` (helper `tools/rr/mk.py`; re-run a chapter script
+  after changing its topics). About 250 medicine abbreviations and 500 glossary terms added (AR, MR, PR, PA re-defined for medicine).
+  Mnemonic tiles enlarged to 12–12.5 pt (end of src/app.css).
+- Build changes for Medicine: `ROOMY = {ch11: 70}` in paginate.js; pipeline `/home/user/medbuild.sh` (mark_nb, topic_sub, paginate, build,
+  fill, build, check); helpers `tools/tpages.py <id>` (pages of a topic), `tools/pgtext.py <page>` (text of a page), `tools/appwords.py`
+  (text nodes that are exactly an app word: they get translated by the language layer; the front-matter and Rapid Review running-head
+  hits are expected).
+- Rules learned: no rowspan in tables; never a cell that is exactly an app word ("Marked", "hard", "All", "Home"…); write cross-references
+  as bare numbers ("see 8.4"), the build adds the topic name and link.
+- Still Surgery's: front pages, cover, chapter covers, seal ("SG" on the Rapid Review banner), app texts, access keys, server. Then flashcards
+  and question bank for Medicine.
