@@ -83,3 +83,7 @@ Best next step · Mnemonic · Distinguishing features · Local practice; callout
   Every chapter in book.json has an `intro`: a chapter without a chcover picture opens with a typographic page (build.py `chapter_cover`, class
   `chop`: big chapter number, intro, "In this chapter" with each topic's sub line; CSS "Medicine chapter opening page"). Contents shows no
   tap-meaning marks (`.toc` in TSKIP). Other chapters: same treatment after the owner approves chapter 1.
+- **Professional wording (owner, 9 Dec 2026: "we should [not] say such things [as] Older local notes; use professional language"):** never write
+  "older notes", "local notes", "local MCQs", "local exam answers" or "some notes say". An outdated point is an Exam trap phrased as "Earlier
+  guidelines gave …", "The earlier definition of … was …", "Earlier teaching gave …", "… still appears in examination questions"; a plain
+  error is stated correctly ("Goblet cells are not increased in Crohn's disease"). "Local practice" notes stay for practical local differences.
