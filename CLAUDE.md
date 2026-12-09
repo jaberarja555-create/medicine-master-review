@@ -58,5 +58,6 @@ Best next step · Mnemonic · Distinguishing features · Local practice; callout
   hits are expected).
 - Rules learned: no rowspan in tables; never a cell that is exactly an app word ("Marked", "hard", "All", "Home"…); write cross-references
   as bare numbers ("see 8.4"), the build adds the topic name and link.
+- Review copy (account jaberarja555): https://claude.ai/artifact/8mSQwMaHuDiEmPje4biGYV (artifact/index.html + content/img as img/<name>, fonts as img/fonts/<name>).
 - Still Surgery's: front pages, cover, chapter covers, seal ("SG" on the Rapid Review banner), app texts, access keys, server. Then flashcards
   and question bank for Medicine.
