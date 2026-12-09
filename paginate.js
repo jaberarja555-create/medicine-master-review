@@ -4,7 +4,7 @@
 // Writes content/layout.json and rebuilds the book.
 const path = require('path'), fs = require('fs'), os = require('os'), { execSync } = require('child_process');
 const pw = (() => { try { return require('playwright'); } catch (e) { return require('/opt/node-tools/node_modules/playwright'); } })();
-const ROOMY = {ch11: 70};   // owner, 13 Nov 2026 ("avoid crowding"): chapters rebuilt in the new design keep more room on every page, which fillPage turns into air between lines and sections
+const ROOMY = {ch11: 70, ch7: 60, ch3: 55, ch4: 55};   // owner, 13 Nov 2026 ("avoid crowding"): chapters rebuilt in the new design keep more room on every page, which fillPage turns into air between lines and sections
 const MARGIN = 75, GAP = 10, CONT_TOP = 48, JOIN = 40;  // a box piece at the top of a page gets a 'continued' heading and its table header
 (async () => {
   let data;
@@ -72,7 +72,7 @@ const MARGIN = 75, GAP = 10, CONT_TOP = 48, JOIN = 40;  // a box piece at the to
   const NBT = new Set(JSON.parse(fs.readFileSync(path.join(__dirname, 'content', 'book.json'), 'utf8')).chapters.filter(c => (c.topics || []).some(t => t.nb)).map(c => 'ch' + c.no));  // layout keys are chapters
   const layout = {}, report = [];
   for (const [key, ch] of Object.entries(data)) {
-    const A = ch.atoms, cap = ch.cap - (ROOMY[key] || (NBT.has(key) ? 55 : MARGIN)), pages = [];   // new-design chapters keep 150 px for air
+    const A = ch.atoms, cap = ch.cap - (ROOMY[key] || (NBT.has(key) ? 32 : MARGIN)), pages = [];   // new-design chapters keep 150 px for air
     if (key === 'rr' && A.some(a => a.k === 'rvt' && a.rq)) {   // owner (7 Nov 2026): exam recap cards, whole, full width, one
       // flowing stream; a chapter band stays with its first card; the page's spare height is shared between its cards
       const GP = 14, P = [], F = []; let cur = [], h = 0;

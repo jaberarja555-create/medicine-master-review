@@ -67,3 +67,10 @@ Best next step · Mnemonic · Distinguishing features · Local practice; callout
   https://studentmasterreview.com/books/medicine/); then release SMRA (bump SHELL in ishrah/sw.js, tools/ishrah/stamp.py, push both ccr branches).
   Old platform (obstetrics main platform/js/catalogue.js) opens that address. Admin shows Medicine.
 - Still to do: flashcards and question bank (the app shows 0), chapter covers, the owner's reviewers.
+- **Denser pages (owner, 9 Dec 2026: "a lot of empty spaces, a whole page just has angina risk factors, over 600 pages, distortion from the
+  beginning"):** 13 pt text kept; tighter base spacing (CSS block "Medicine density" before fp:start); fillNb stretches only up to --ft 4 and
+  --fgap 16 px; short lists (4+ items) run in two columns (`ul.nbl.c2`, and `span.nbcg` inside two-column tables; never in 3+ column tables);
+  tables of 2+ tall rows and lists of 3+ items may break between rows/items; planner reserve 32 px (ROOMY ch3/ch4 55, ch7 60, ch11 70: these
+  ran over the footer); no build-time `vj` spacing on new-design pages. Book 660 → 576 topic pages; after the fill the median page ends 34 px
+  above the footer. Contents on 2 pages (N_CONTENTS 2, packed from the top, maroon header); authors photo copied from Surgery. Topic links:
+  numbers after "−", "activity", "score" or before "or less / =" are no longer turned into topic links (the T-score −2.5 had become a link to 2.5).

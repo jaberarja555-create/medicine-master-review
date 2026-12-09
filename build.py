@@ -53,8 +53,8 @@ def chapter_css(no, c):
 # Topic references with their names (owner, 14 Nov 2026: "show the topic name with all of them"): a topic number used as a
 # cross-reference ("(10.1)", "see 9.4", "described in 2.2") is written "10.1 <topic title>" as a link (a.xr data-t, page set by app.js);
 # measurements (BMI below 18.5, ABPI over 1.3, 2.2–2.6 mmol/L) and figure numbers are left alone.
-XR_UNIT=r'\s*(?:mmol|mg|g\b|kg|cm|mm|mL|L\b|%|°|µ|ng|U\b|x\b|×|h\b|hours|days|weeks|years|mmHg|kPa|IU|/|–|-)'
-XR_BAD=re.compile(r'(?:over|below|above|under|pH|ABPI|INR|BMI|Figure|Table|version|edition|to|than|–|-|<|>|≥|≤|&gt;|&lt;|±|×|\d)\s*$',re.I)
+XR_UNIT=r'\s*(?:or less|or more|or lower|or higher|=|mmol|mg|g\b|kg|cm|mm|mL|L\b|%|°|µ|ng|U\b|x\b|×|h\b|hours|days|weeks|years|mmHg|kPa|IU|/|–|-)'
+XR_BAD=re.compile(r'(?:over|below|above|under|pH|ABPI|INR|BMI|Figure|Table|version|edition|to|than|activity|score|–|−|-|<|>|≥|≤|&gt;|&lt;|±|×|\d)\s*$',re.I)
 XR_GOOD=re.compile(r'(?:\bsee|\bin|\bat|\band|\bor|:|·|,)\s*$',re.I)
 def xrname(src, titles, own, log=None):
     """Every topic number used as a reference gets its topic name and becomes a link: '(10.1)' -> '(10.1 Small Bowel: …)'."""
@@ -282,6 +282,9 @@ def nb_tidy(src):
                 if len(ps) < 2 or len(text(c)) < 140:
                     continue
             new = a + '<span class="nbcl">' + '</span><span class="nbcl">'.join(cap1(x) for x in ps) + '</span>' + z
+            ln = sorted(len(text(x)) for x in ps)
+            if len(cells) == 2 and len(ps) >= 5 and ln[-1] <= 50 and ln[len(ln) // 2] <= 26:   # Medicine (Dec 2026): short points run in two columns
+                new = a + '<span class="nbcg">' + new[len(a):-len(z)] + '</span>' + z
             out = out.replace(a + c + z, new, 1)
         return out
     src = re.sub(r'<tr>.*?</tr>', row, src, flags=re.S)
@@ -343,6 +346,17 @@ def nb_tidy(src):
         out.append(src[i:])
         return ''.join(out)
     src = walk(src)
+    # Medicine (Dec 2026, owner: "a whole page just has the risk factors"): a list of 4+ short items runs in two columns
+    def c2(lim):
+        def f(m):
+            lis = re.findall(r'<li\b[^>]*>(.*?)</li>', m.group(1), re.S)
+            ln = sorted(len(text(x)) for x in lis)
+            if len(lis) >= 4 and '<ul' not in m.group(1) and ln[-1] <= lim + 15 and ln[len(ln) // 2] <= lim - 6:
+                return '<ul class="nbl c2">' + m.group(1) + '</ul>'
+            return m.group(0)
+        return f
+    src = re.sub(r'<tr>.*?</tr>', lambda m: m.group(0).replace('<ul class="nbl">', '<ul class="nbl" data-nc="1">') if len(re.findall(r'<td\b', m.group(0))) != 2 else re.sub(r'<td[^>]*>.*?</td>', lambda m: re.sub(r'<ul class="nbl">((?:(?!</?ul\b).)*)</ul>', c2(30), m.group(0), flags=re.S), m.group(0), flags=re.S), src, flags=re.S)
+    src = re.sub(r'<ul class="nbl">((?:(?!</?ul\b).)*)</ul>', c2(40), src, flags=re.S)
     src = re.sub(r'<figure class="nbfig"(?: style="[^"]*")?>(.*?)</figure>', figrow, src, flags=re.S)
     src = figruns(src)
     return src.replace('<figure class="nbfig" data-k="1"', '<figure class="nbfig"')
@@ -466,7 +480,7 @@ def nb_split(body):
                 ncol = len(re.findall(r'<th', hd.group(3))) if hd else 0
                 # owner, 15 Nov 2026 (text 13 pt everywhere): a comparison table that would fill most of a page may now continue on the next
                 # page too (header shown again), otherwise it cannot fit at the larger size
-                big = hd and len(rows) >= 3 and tab_h(tb, ncol) > 260   # Medicine (Dec 2026): tall tables of few long rows were unbreakable blocks that left big gaps
+                big = hd and len(rows) >= 2 and tab_h(tb, ncol) > 200   # Medicine (Dec 2026): tall tables of few long rows were unbreakable blocks that left big gaps
                 if hd and ((len(rows) >= 4 and ncol <= 3 and not re.search(r'<th>\s*</th>', hd.group(3))) or big):
                     op, cg, th = hd.group(1), hd.group(2) or '', hd.group(3)
                     grp = [[r] for r in rows]   # Medicine (Dec 2026): any row boundary may be a page break (paginate.js charges for it)
@@ -475,12 +489,12 @@ def nb_split(body):
                             units.append((op + cg + th + ''.join(rs) + '</table>', k, True, False))
                         else:
                             units.append((op + '<!--cg-->' + cg + '<!--/cg--><!--th:' + th + '-->' + ''.join(rs) + '</table>', k, False, True))
-                elif tb.startswith('<ul class="nbl">') and len(re.findall(r'<li\b', tb)) >= 4 and len(text(tb)) > 300:
+                elif re.match(r'<ul class="nbl( c2)?">', tb) and len(re.findall(r'<li\b', tb)) >= 3 and len(text(tb)) > 160:
                     # owner, 15 Nov 2026 ("a lot of bad spaces" at 13 pt): a long bullet list may continue on the next page between its items
-                    lis = top_li(tb[len('<ul class="nbl">'):tb.rindex('</ul>')])
-                    grp = [lis[:2]] + [[x] for x in lis[2:]] if len(lis) >= 4 else [lis]
+                    uo = tb[:tb.index('>') + 1]; lis = top_li(tb[len(uo):tb.rindex('</ul>')])
+                    grp = [lis[:1]] + [[x] for x in lis[1:]]
                     for g_, ls in enumerate(grp):
-                        units.append(('<ul class="nbl">' + ('' if g_ == 0 else '<!--lc-->') + ''.join(ls) + '</ul>', k, g_ == 0, False if g_ == 0 else 'l'))
+                        units.append((uo + ('' if g_ == 0 else '<!--lc-->') + ''.join(ls) + '</ul>', k, g_ == 0, False if g_ == 0 else 'l'))
                 else:
                     units.append((c, k, True, False))
             groups = [[]]
@@ -876,7 +890,7 @@ CH_IMG = {1: 'fluids_bottles', 2: 'preop_ted', 3: 'inf_healing_phases', 4: 'head
           6: 'ch6_pneumoperitoneum', 7: 'lichtenstein_mesh', 8: 'gallstone_ultrasound', 9: 'gastric_ulcer', 10: 'uc_granularity',
           11: 'colon_polyp', 12: 'chronic_pancreatitis_ct', 13: 'achalasia_barium', 14: 'hcc_triphasic_ct', 15: 'breast_mammogram',
           16: 'goitre', 17: 'skin_lipoma'}  # faded picture at the right end of each chapter band in the contents
-N_CONTENTS = 3  # owner, 8 Nov 2026: 19 chapters no longer fit on two pages
+N_CONTENTS = 2  # Medicine (Dec 2026): 11 chapters fit on two pages; three pages spread them with big gaps
 LOGO = ('<svg viewBox="0 0 64 46" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round">'
         '<path d="M31 41C24 35 14 33 5 34V9C14 8 24 10 31 16" stroke="#fff" stroke-width="3.6"/><path d="M33 41C40 35 50 33 59 34V9C50 8 40 10 33 16" stroke="#fff" stroke-width="3.6"/>'
         '<path d="M31 35C25 30 18 28 11 28.5V4C18 4 25 6 31 11" stroke="#d4a62a" stroke-width="3.2"/><path d="M33 35C39 30 46 28 53 28.5V4C46 4 39 6 33 11" stroke="#d4a62a" stroke-width="3.2"/></g>'
@@ -1367,7 +1381,7 @@ def build():
                 body = re.sub(r'</table></div>\s*<div class="mnb nbc nbj nbtc"><table[^>]*><!--cg-->.*?<!--/cg--><!--th:.*?-->', '', body, flags=re.S)
                 body = re.sub(r'<!--cg-->(.*?)<!--/cg--><!--th:(.*?)-->', r'\1\2', body, flags=re.S)
                 body = body.replace('<div class="mnb nbc nbj nbtc">', '<div class="mnb nbc nbj">').replace('<div class="mnb nbc nbj nbxc">', '<div class="mnb nbc nbj">')
-                body = re.sub(r'</ul>\s*</div>\s*<div class="mnb nbc nbj"><ul class="nbl"><!--lc-->', '', body)
+                body = re.sub(r'</ul>\s*</div>\s*<div class="mnb nbc nbj"><ul class="nbl(?: c2)?"><!--lc-->', '', body)
                 body = body.replace('<!--lc-->', '')
                 body = re.sub(r'</div>\s*<div class="mnb nbc nbj">', '<!--j-->', body)
                 body = body.replace('<!--j-->', '')
@@ -1380,7 +1394,7 @@ def build():
                                for i, a in enumerate(stream))
             fills = plan.get('fills') or []
             k_ = len(paged_keys := [x for x in paged if x[0] not in ('cover', 'rrcover', 'poster') and x[5] == key])
-            vj = min(30, int(max(0, fills[k_] - 40) * .85 / max(1, len(rows) - 1))) if k_ < len(fills) and not MEASURE else 0
+            vj = min(30, int(max(0, fills[k_] - 40) * .85 / max(1, len(rows) - 1))) if k_ < len(fills) and not MEASURE and not first[4].get("nb") else 0
             rqx = 0
             if key == 'rr' and k_ < len(fills) and not MEASURE and 'class="mb rv rq' in body:
                 # owner (Nov 2026, as in Pediatrics): whole recap cards; the page's spare height goes between the cards

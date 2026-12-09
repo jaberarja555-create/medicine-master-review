@@ -3337,6 +3337,41 @@ html.lz .pw{content-visibility:auto}
 .page .mnl{gap:8px 16px}
 .page .mnl>span{font-size:12.5pt;line-height:1.4;gap:7px}
 .page .mnl i{font:800 12pt Inter;min-width:24px;padding:2px 7px;border-radius:5px}
+/* Medicine density (owner, Dec 2026: "a lot of empty spaces, pages have very few content, 600+ pages"): the 13 pt text is kept; the base
+   spacing is tighter so a page holds more, and the page fill (app.js fillNb, --ft capped at 4) opens it up only a little */
+html .page.mz.nb .mzm,html .page.mz.nb.fill .mzm{line-height:calc(1.5 + var(--ft,0)*.03)}
+html .page.nb p.nblead{line-height:1.5}
+html .page.mz.nb .mzm p,html .page.mz.nb.fill .mzm p{margin-bottom:calc(6px + var(--ft,0)*1.2px)}
+html .page.mz.nb .mzm p:last-child{margin-bottom:0}
+html .page.mz.nb ul.nbl>li,html .page.mz.nb ol.nbo>li,html .page.mz.nb.fill ul.nbl>li,html .page.mz.nb.fill ol.nbo>li{margin-bottom:calc(3px + var(--ft,0)*1.2px)}
+html .page.mz.nb table.nbtab,html .page.mz.nb.fill table.nbtab{line-height:calc(1.42 + var(--ft,0)*.02)}
+html .page.mz.nb table.nbtab td,html .page.mz.nb table.nbtab th,html .page.mz.nb.fill table.nbtab td,html .page.mz.nb.fill table.nbtab th{padding:calc(5px + var(--ft,0)*1.3px) 10px}
+html .page.mz.nb table.nbtab ul.nbl>li{margin-bottom:calc(2px + var(--ft,0)*.6px)}
+html .page.mz.nb .mzm > *:not(:last-child),html .page.mz.nb.fill .mzm > *:not(:last-child){margin-bottom:calc(9px + var(--ft,0)*1.6px + var(--fgap,0px)) !important}
+html .page.mz.nb .mnb.nbs{padding-top:2px}
+html .page.mz.nb .nbhd,html .page.mz.nb.fill .nbhd{margin-bottom:calc(8px + var(--ft,0)*1px)}
+html .page.mz.nb .nbhd .nbht{padding:5px 12px 5px 10px}
+html .page.mz.nb .nbx>div,html .page.mz.nb.fill .nbx>div{padding:calc(7px + var(--ft,0)*1px) 14px}
+html .page.mz.nb .nbx.nbxw>span,html .page.mz.nb.fill .nbx.nbxw>span{padding:calc(5px + var(--ft,0)*.5px) 14px}
+html .page.mz.nb .nbx:not(.nbxw)>span,html .page.mz.nb.fill .nbx:not(.nbxw)>span{padding-top:calc(7px + var(--ft,0)*1px);padding-bottom:calc(7px + var(--ft,0)*1px)}
+html .page.mz.nb .nbx{line-height:1.5}
+html .page.mz.nb .nbs>.nbx,html .page.mz.nb .nbc>.nbx,html .page.mz.nb.fill .nbs>.nbx,html .page.mz.nb.fill .nbc>.nbx{margin-top:calc(8px + var(--ft,0)*1px)}
+html .page.mz.nb .nbbox,html .page.mz.nb.fill .nbbox{padding:calc(8px + var(--ft,0)*1px) 14px;line-height:1.5}
+html .page.mz.nb .nbbox>b:first-child,html .page.mz.nb.fill .nbbox>b:first-child{margin:calc(-8px - var(--ft,0)*1px) -14px 7px;padding:5px 14px}
+html .page.mz.nb .nbflow>div,html .page.mz.nb.fill .nbflow>div{padding-top:calc(7px + var(--ft,0)*1px);padding-bottom:calc(7px + var(--ft,0)*1px);line-height:1.4}
+html .page.mz.nb h4,html .page.mz.nb.fill h4{margin-bottom:calc(6px + var(--ft,0)*1px);padding:4px 10px}
+html .page.mz.nb figure.nbfig figcaption{line-height:1.42}
+html .page.mz.nb .nbx.loc>div{padding:1px 12px 6px}
+html .page.mz.nb td .nbcl+.nbcl{margin-top:calc(2px + var(--ft,0)*.6px)}
+html .page.mz.nb ul.nbl.c2{columns:2;column-gap:22px}
+html .page.mz.nb ul.nbl.c2>li{break-inside:avoid}
+html .page.mz.nb td ul.nbl.c2{column-gap:14px}
+html .page.mz.nb .nb2:not(.stk) ul.nbl.c2{columns:1}
+html .page.mz.nb td .nbcg{display:block;columns:2;column-gap:14px}
+html .page.mz.nb td .nbcg>.nbcl{break-inside:avoid;margin-top:0;margin-bottom:calc(2px + var(--ft,0)*.6px)}
+/* Medicine contents (owner, Dec 2026: "distortion from the beginning of the book"): chapters packed from the top, maroon header */
+html .toc.tcv{justify-content:flex-start;gap:14px}
+html .toc-h{background:linear-gradient(100deg,#4A0D1E 0,#8E1B3A 100%);border-bottom-color:#c99a3b}
 /* fp:start — front pages in the poster design (tools/frontpages.py; do not edit by hand) */
 .fp{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;justify-content:space-between;padding:28px 42px 54px;box-sizing:border-box;direction:rtl;text-align:right;font-family:'Cairo','Inter',sans-serif;color:#1d2622;
   --fpd:#4A0D1E;--fpp:#8E1B3A;--fps:#F4DCE2;--fpb:#FBF3F4;--fpbd:#EBD5DB;--fpg:#C9A24A;
