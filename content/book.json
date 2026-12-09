@@ -181,14 +181,16 @@
      "title": "Thyroid Disease",
      "sub": "Thyrotoxicosis · hypothyroidism · thyroiditis",
      "short": "Thyroid",
-     "no": "3.3"
+     "no": "3.3",
+     "nb": true
     },
     {
      "id": "pituitary",
      "title": "Pituitary Disease",
      "sub": "Prolactinoma · acromegaly · SIADH · DI",
      "short": "Pituitary",
-     "no": "3.4"
+     "no": "3.4",
+     "nb": true
     },
     {
      "id": "adrenal",
