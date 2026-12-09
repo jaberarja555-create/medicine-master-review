@@ -5,13 +5,13 @@ Dr. Alabass Abdulrahman. Fourth book after Obstetrics, Surgery and Pediatrics. *
 (owner, 9 Dec 2026: "build medicine book the same way as we build the other master review books, esp. the new design of obstetrics and surgery").
 Read `/home/user/surgery-rapid-review/CLAUDE.md` (or the surgery repo) for every rule of the new design: they all apply here.
 
-## Where the work lives (until the owner creates its own repo)
-- No `medicine-master-review` GitHub repo exists yet (Claude cannot create repos). The project is developed in `/home/user/medicine-master-review`
-  and saved with `/home/user/save_med.sh "<message>"` into the PRIVATE surgery repo, branch `ccr-38b3f943-ba1ode`, folder `medicine-master-review/`
-  (worktree `/home/user/srg-ccr`). A new session: fetch that branch and copy the folder out. When the owner creates the repo
-  (private, Claude GitHub app installed), move the folder there with its history.
+## Where the work lives
+- Repo **jaberarja555-create/medicine-master-review** (private, created by the owner 9 Dec 2026), branch `ccr-38b3f943-ba1ode`; the history
+  of the first day (when the project lived in the surgery repo, folder `medicine-master-review/`) came with it. Save with
+  `/home/user/save_med.sh "<message>"` (commits here and pushes) or plain git.
 - The copyrighted resource PDFs are only ever kept in a PRIVATE repo. `resources/Notes_and_Notes_MRCP_Hamad_2022.pdf` (115 MB) is over GitHub's
   limit and is not saved; its text is in `resources/text/notes_and_notes_2022.txt`.
+- Live copy: built docs/ are copied into SMRA (`tools/to_smra.sh`, see State).
 
 ## Resources (`resources/`, text in `resources/text/`)
 | File | What it is | Use |
