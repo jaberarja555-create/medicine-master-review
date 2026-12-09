@@ -12,12 +12,7 @@
   ],
   [
    "Clinical features and diagnosis",
-   "Wheeze, breathlessness, chest tightness and cough, <b>worse at night and early morning</b>, variable over time · Spirometry: FEV1/FVC under 0.7 with <b>reversibility of 12% and 200 mL</b> after a bronchodilator · Peak-flow diurnal variation <b>over 10%</b>; raised FeNO (over 40–50 ppb); bronchial challenge test",
-   {
-    "tr": [
-     "Older thresholds (15% and 400 mL, variation over 20%) are outdated"
-    ]
-   }
+   "Wheeze, breathlessness, chest tightness and cough, <b>worse at night and early morning</b>, variable over time · Spirometry: FEV1/FVC under 0.7 with <b>reversibility of 12% and 200 mL</b> after a bronchodilator · Peak-flow diurnal variation <b>over 10%</b>; raised FeNO (over 40–50 ppb); bronchial challenge test"
   ],
   [
    "Obstructive and restrictive lung disease",
@@ -28,7 +23,7 @@
    "Preferred reliever at every step: <b>as-needed low-dose budesonide–formoterol</b> (Track 1) · Steps 1–2: as-needed budesonide–formoterol · Step 3: low-dose maintenance and reliever therapy · Step 4: medium dose · Step 5: add LAMA, refer for biologics (anti-IgE, anti-IL-5) · Before stepping up: check <b>inhaler technique, adherence</b>, diagnosis, triggers and smoking",
    {
     "tr": [
-     "A SABA alone is no longer recommended for adults: it raises the risk of severe attacks",
+     "A SABA alone is not recommended for adults: it raises the risk of severe attacks",
      "Track 2 locally: salbutamol reliever with a daily beclometasone or fluticasone inhaler and a spacer"
     ]
    }

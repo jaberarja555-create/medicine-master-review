@@ -7,12 +7,7 @@
   ],
   [
    "Universal definition of myocardial infarction",
-   "A <b>rise and fall of troponin</b> with at least one value above the 99th percentile, plus evidence of ischaemia (symptoms, ECG changes, imaging or thrombus)",
-   {
-    "tr": [
-     "The old \"2 of 3\" rule (pain, ECG, enzymes) is outdated: without a troponin rise it is unstable angina"
-    ]
-   }
+   "A <b>rise and fall of troponin</b> with at least one value above the 99th percentile, plus evidence of ischaemia (symptoms, ECG changes, imaging or thrombus)"
   ],
   [
    "Electrocardiography",
@@ -53,21 +48,11 @@
   ],
   [
    "Management of NSTEMI and unstable angina",
-   "Risk scoring with <b>GRACE</b> · Very high risk (shock, ongoing pain, arrhythmia, acute heart failure): angiography within <b>2 hours</b> · High risk (confirmed NSTEMI, dynamic ST changes, GRACE over 140): angiography within <b>24 hours</b> · No fibrinolysis in NSTEMI",
-   {
-    "tr": [
-     "Earlier guidelines gave angiography \"within 4 days\" and routine tirofiban; tirofiban is now only for complications during PCI"
-    ]
-   }
+   "Risk scoring with <b>GRACE</b> · Very high risk (shock, ongoing pain, arrhythmia, acute heart failure): angiography within <b>2 hours</b> · High risk (confirmed NSTEMI, dynamic ST changes, GRACE over 140): angiography within <b>24 hours</b> · No fibrinolysis in NSTEMI"
   ],
   [
    "Secondary prevention",
-   "<b>Dual antiplatelet therapy for 12 months</b> after any ACS, then aspirin for life · <b>High-intensity statin</b>, β-blocker (especially with a weak ventricle), <b>ACE inhibitor</b>, cardiac rehabilitation, stop smoking · Eplerenone or spironolactone if the ejection fraction is 40% or less with heart failure or diabetes · With dual antiplatelets and a high bleeding risk give a PPI: <b>pantoprazole</b>, because omeprazole reduces the effect of clopidogrel",
-   {
-    "tr": [
-     "Clopidogrel \"for 1 month after STEMI\" is outdated: 12 months after any ACS"
-    ]
-   }
+   "<b>Dual antiplatelet therapy for 12 months</b> after any ACS, then aspirin for life · <b>High-intensity statin</b>, β-blocker (especially with a weak ventricle), <b>ACE inhibitor</b>, cardiac rehabilitation, stop smoking · Eplerenone or spironolactone if the ejection fraction is 40% or less with heart failure or diabetes · With dual antiplatelets and a high bleeding risk give a PPI: <b>pantoprazole</b>, because omeprazole reduces the effect of clopidogrel"
   ],
   [
    "Complications of myocardial infarction",

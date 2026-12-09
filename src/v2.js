@@ -31,11 +31,11 @@ document.body.classList.add('v2');
 
 /* ---------- display mode and colour (independent) ---------- */
 var MODE=sp('mode')||'day',PAL=sp('pal')||'med',MQ=window.matchMedia?matchMedia('(prefers-color-scheme: dark)'):{matches:false};
-var PALS=[['med','الافتراضي','#8E1B3A'],['navy','كحلي','#3E64A8'],['green','أخضر فاتح','#A8DDB5'],['orange','برتقالي فاتح','#F3C08A'],['red','أحمر فاتح','#F2ABAF'],['mono','أبيض وأسود','linear-gradient(135deg,#fff 50%,#161616 50%)']];
+var PALS=[['med','الافتراضي','#0E5E80'],['navy','كحلي','#3E64A8'],['green','أخضر فاتح','#A8DDB5'],['orange','برتقالي فاتح','#F3C08A'],['red','أحمر فاتح','#F2ABAF'],['mono','أبيض وأسود','linear-gradient(135deg,#fff 50%,#161616 50%)']];
 function isDark(){return MODE==='night'||(MODE==='auto'&&MQ.matches)}
 function applyLook(){var d=isDark();root.setAttribute('data-pal',PAL);root.setAttribute('data-theme',d?'dark':'light');st('theme',d?'dark':'light');
   SMODE=d?'night':'day';try{setNight()}catch(e){}
-  $('v2th').innerHTML=I(d?'moon':'sun');var m=document.querySelector('meta[name=theme-color]');if(m)m.content=getComputedStyle(root).getPropertyValue('--bg').trim()||'#FBF3F4'}
+  $('v2th').innerHTML=I(d?'moon':'sun');var m=document.querySelector('meta[name=theme-color]');if(m)m.content=getComputedStyle(root).getPropertyValue('--bg').trim()||'#F2F7F9'}
 if(MQ.addEventListener)MQ.addEventListener('change',function(){if(MODE==='auto')applyLook()});
 $('v2th').onclick=function(){MODE=isDark()?'day':'night';sp('mode',MODE);applyLook();if(CURV==='v2settings')R.v2settings()};
 

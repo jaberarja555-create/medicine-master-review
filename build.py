@@ -898,6 +898,83 @@ LOGO = ('<svg viewBox="0 0 64 46" aria-hidden="true"><g fill="none" stroke-linec
 PARTS = 'I II III IV V'.split()
 
 
+# Line icons for the chapter opening pages (Medicine, owner's mock-up, 9 Dec 2026): 24 x 24, drawn with the current colour
+ICO = {
+ 'heart': '<path d="M12 20.5S3.5 15.3 3.5 9.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 8.5 2.2c0 6.1-8.5 11.3-8.5 11.3z"/>',
+ 'heartpulse': '<path d="M12 20.5S3.5 15.3 3.5 9.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 8.5 2.2c0 6.1-8.5 11.3-8.5 11.3z"/><path d="M6.5 12h3l1.4-2.6 2 5 1.6-2.4h3"/>',
+ 'pulse': '<path d="M1.5 12h4.5l2-5.5 3.5 11 3-8.5 1.8 3H22.5"/>',
+ 'gauge': '<path d="M3.5 17a8.5 8.5 0 1 1 17 0"/><path d="M12 17l4.5-5.5"/><circle cx="12" cy="17" r="1.3"/><path d="M6.5 17H5M19 17h-1.5M12 9.5V8"/>',
+ 'aorta': '<path d="M7.5 21.5v-9a4.5 4.5 0 0 1 9 0v3"/><path d="M9.5 8.6V3.5M12 8V3M14.5 8.6V3.5"/><path d="M16.5 15.5v6"/>',
+ 'lungs': '<path d="M12 3v9M12 9.5c-1 1.6-2 2.3-3 2.5M12 9.5c1 1.6 2 2.3 3 2.5"/><path d="M8.5 6.5C5.5 7 3.5 11 3.5 16c0 2.3 1.2 3.5 3.2 3.5 2.2 0 3.3-1.4 3.3-3.6V8.3c0-1.1-.6-1.9-1.5-1.8zM15.5 6.5c3 .5 5 4.5 5 9.5 0 2.3-1.2 3.5-3.2 3.5-2.2 0-3.3-1.4-3.3-3.6V8.3c0-1.1.6-1.9 1.5-1.8z"/>',
+ 'virus': '<circle cx="12" cy="12" r="5"/><path d="M12 7V3.5M12 17v3.5M7 12H3.5M17 12h3.5M8.5 8.5 6 6M15.5 15.5 18 18M8.5 15.5 6 18M15.5 8.5 18 6"/><circle cx="10.5" cy="11" r=".8"/><circle cx="13.5" cy="13.2" r=".8"/>',
+ 'kidney': '<path d="M15.5 3c3.2 0 5 3.4 5 8.2 0 5.3-2.2 9.8-6.2 9.8-2.6 0-3.8-1.8-3.8-3.6 0-1.6 1.1-2.4 1.1-5.2s-1.1-3.2-1.1-4.8C10.5 4.8 12.6 3 15.5 3z"/><path d="M11 12.3c-2.5 0-4.5 1.3-5.5 4.2v5"/>',
+ 'brain': '<path d="M11 4.6a2.7 2.7 0 0 0-4.6 1.6 3 3 0 0 0-2.2 4.4 3 3 0 0 0 .6 4.8 3 3 0 0 0 4 3.9A2.5 2.5 0 0 0 11 18.5zM13 4.6a2.7 2.7 0 0 1 4.6 1.6 3 3 0 0 1 2.2 4.4 3 3 0 0 1-.6 4.8 3 3 0 0 1-4 3.9 2.5 2.5 0 0 1-2.2-.8z"/><path d="M7.5 10.5c1 .3 1.8 1 2 2M16.5 10.5c-1 .3-1.8 1-2 2"/>',
+ 'bolt': '<path d="M13.5 2.5 5 13.5h6.2l-1.2 8 8.5-11h-6.3z"/>',
+ 'spine': '<rect x="9" y="2.5" width="6" height="4" rx="1.2"/><rect x="8.5" y="8.2" width="7" height="4" rx="1.2"/><rect x="8.5" y="13.9" width="7" height="4" rx="1.2"/><path d="M12 19.5v2.5M6 4.5h3M15 4.5h3M5.5 10.2h3M15.5 10.2h3"/>',
+ 'drop': '<path d="M12 3s6.2 7.2 6.2 11.5a6.2 6.2 0 0 1-12.4 0C5.8 10.2 12 3 12 3z"/><path d="M9.2 14.5a2.8 2.8 0 0 0 2.8 2.8"/>',
+ 'cells': '<circle cx="8" cy="9" r="4.2"/><circle cx="16.5" cy="15" r="4.2"/><circle cx="8" cy="9" r="1.6"/><circle cx="16.5" cy="15" r="1.6"/>',
+ 'flask': '<path d="M9 3h6M10 3v6.2L4.8 18.4A1.8 1.8 0 0 0 6.4 21h11.2a1.8 1.8 0 0 0 1.6-2.6L14 9.2V3"/><path d="M7.4 15h9.2"/>',
+ 'thyroid': '<path d="M12 7.5v9"/><path d="M12 9.5C10.2 6 4.5 6 4.5 11.5c0 4.4 3.8 7 7.5 4.5M12 9.5C13.8 6 19.5 6 19.5 11.5c0 4.4-3.8 7-7.5 4.5"/>',
+ 'syringe': '<path d="M18 2.5 21.5 6M16.2 4.3l3.5 3.5M17.9 6.1 8.4 15.6l-3.3.8.8-3.3 9.5-9.5M10.8 9.6l1.6 1.6M8.6 11.8l1.6 1.6M5.9 18.1 2.5 21.5"/>',
+ 'siren': '<path d="M6 18v-5.5a6 6 0 0 1 12 0V18"/><path d="M4 18h16v3H4zM12 2.5v2.5M4.2 6.2 6 8M19.8 6.2 18 8M9.5 12.5a2.5 2.5 0 0 1 2.5-2.5"/>',
+ 'bone': '<path d="M8.6 6.2a2.6 2.6 0 1 0-3.3 3.3L14.5 18.7a2.6 2.6 0 1 0 3.3-3.3 2.6 2.6 0 1 0-3.3-3.3L5.3 9.5"/><path d="M8.6 6.2a2.6 2.6 0 1 0-3.3 3.3"/>',
+ 'joint': '<path d="M9 2.5v6.5a3 3 0 0 0 6 0V2.5"/><path d="M9 21.5V15a3 3 0 0 1 6 0v6.5"/><path d="M7 12h10"/>',
+ 'stomach': '<path d="M8.5 2.5v3.8c0 1.8-2.6 3-3.6 5.6-1.4 3.7.7 8.4 5.7 9.3 4.6.8 9-2 9.4-6.6.3-3.4-2.1-5.6-4.6-5.3-1.9.2-2.7 1.9-4.7 2"/><path d="M19.6 13.5l2 .7"/>',
+ 'liver': '<path d="M2.5 9.8C2.5 7 4.7 5.5 8.3 5.5c4.2 0 8.6-.4 11.4.1 1.3.2 1.9 1.1 1.9 2.2 0 3.2-3.2 6.6-7.7 8.7-2.4 1.1-4.6 1.7-6.5 1.7-3.2 0-4.9-3.2-4.9-8.4z"/><path d="M12.5 5.7c-1 2.6-1 5.4.3 8"/><path d="M13.2 16.2c.3 1.6 1.3 2.3 2.3 2.1"/>',
+ 'thermo': '<path d="M14 14.3V5a2 2 0 0 0-4 0v9.3a4 4 0 1 0 4 0z"/><path d="M12 9v7"/>',
+ 'shield': '<path d="M12 2.8 4.5 5.8v5.6c0 4.8 3.2 8.4 7.5 9.8 4.3-1.4 7.5-5 7.5-9.8V5.8z"/><path d="M8.8 12l2.2 2.2 4.4-4.4"/>',
+ 'poison': '<path d="M9.5 2.5h5v3.8l2.5 3.2v10.3a1.7 1.7 0 0 1-1.7 1.7H8.7A1.7 1.7 0 0 1 7 19.8V9.5l2.5-3.2z"/><path d="M10 13l4 4M14 13l-4 4"/>',
+ 'steth': '<path d="M5.5 3v5.5a4.5 4.5 0 0 0 9 0V3"/><path d="M10 13v2.2a4.2 4.2 0 0 0 8.4 0V12.4"/><circle cx="18.4" cy="10.3" r="2.1"/><path d="M4 3h3M13 3h3"/>',
+ 'clip': '<rect x="5" y="4" width="14" height="17.5" rx="2"/><path d="M9 4V2.8h6V4M8.5 9.5h7M8.5 13h7M8.5 16.5h4.5"/>',
+}
+TICO = {'angina': 'heart', 'acs': 'heartpulse', 'heart-failure': 'heart', 'rheumatic-fever': 'joint', 'valvular': 'heart', 'endocarditis': 'virus',
+        'arrhythmias': 'pulse', 'hypertension': 'gauge', 'cardiomyopathy': 'heart', 'pericardial': 'heart', 'aorta': 'aorta',
+        'airways': 'lungs', 'pneumonia': 'virus', 'pleura': 'lungs', 'pe': 'drop', 'ild': 'lungs', 'lung-cancer': 'lungs', 'resp-failure': 'gauge',
+        'diabetes': 'syringe', 'dm-emergencies': 'siren', 'thyroid': 'thyroid', 'pituitary': 'brain', 'adrenal': 'kidney', 'calcium': 'bone',
+        'upper-gi': 'stomach', 'hepatitis': 'liver', 'cirrhosis': 'liver', 'ibd': 'stomach', 'aki': 'kidney', 'ckd': 'kidney',
+        'glomerular': 'kidney', 'electrolytes': 'flask', 'stroke': 'brain', 'epilepsy': 'bolt', 'cns-infection': 'brain', 'spinal-cord': 'spine',
+        'neuromuscular': 'bolt', 'movement': 'brain', 'anaemia': 'drop', 'sickle': 'cells', 'bleeding': 'drop', 'haem-malignancy': 'cells',
+        'malaria': 'virus', 'tb': 'lungs', 'hiv': 'shield', 'kala-azar': 'virus', 'schisto': 'drop', 'fevers': 'thermo', 'ra': 'joint',
+        'sle': 'shield', 'spondylo': 'bone', 'vasculitis': 'drop', 'poisoning': 'poison', 'shock-sepsis': 'siren', 'osce-history': 'clip'}
+CHICO = {1: 'heartpulse', 2: 'lungs', 3: 'thyroid', 4: 'liver', 5: 'kidney', 6: 'brain', 7: 'drop', 8: 'virus', 9: 'joint', 10: 'siren', 11: 'steth'}
+
+
+def ico(name, cls=''):
+    return (f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" '
+            f'stroke-linejoin="round" aria-hidden="true">{ICO.get(name, ICO["steth"])}</svg>')
+
+
+def chapter_open(book, ch, pno, part_no, part, tops):
+    """Chapter opening page in the owner's mock-up (Medicine, 9 Dec 2026: "be creative about the chapter page like this, match the colour and
+    logo"): a navy header with the heart emblem and the book title in gold, a glowing chapter drawing over an ECG line, the part label,
+    the chapter band, "In this chapter" with a line icon, title, description and page for every topic, and a navy series band."""
+    hero = (f'<svg class="c2hero" viewBox="0 0 340 230" aria-hidden="true"><defs><filter id="c2g{ch["no"]}" x="-30%" y="-30%" width="160%" height="160%">'
+            f'<feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
+            f'<pattern id="c2p{ch["no"]}" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M17 0H0V17" fill="none" stroke="#5fd6e0" stroke-opacity=".13"/></pattern></defs>'
+            f'<rect x="0" y="0" width="340" height="230" fill="url(#c2p{ch["no"]})"/>'
+            f'<path d="M0 132h70l12-26 16 58 18-92 16 76 10-16h30M198 132h30l10-22 14 44 14-58 12 36h62" class="ecg" fill="none" stroke="#7fe6ef" stroke-width="2.4" filter="url(#c2g{ch["no"]})"/>'
+            f'<g transform="translate(108 30) scale(5.3)" fill="none" stroke="#fff" stroke-width=".55" stroke-linecap="round" stroke-linejoin="round" filter="url(#c2g{ch["no"]})">{ICO[CHICO.get(ch["no"], "steth")]}</g></svg>')
+    rows = ''.join(f'<div class="cvr" data-p="{t["p"]}"><i>{t["no"]}</i><s></s>{ico(TICO.get(t["id"], CHICO.get(ch["no"], "steth")), "c2i")}'
+                   f'<div><b>{t["title"]}</b><span>{t.get("sub", "")}</span></div><em>{t["p"]}</em></div>' for t in tops)
+    intro = f'<p class="c2intro">{ch.get("intro", "")}</p>' if len(tops) <= 5 and ch.get('intro') else ''
+    k = (' few' if len(tops) <= 5 else '') + (' long' if len(ch['title']) > 22 else '')
+    return (f'<section class="page chcov cop{k} c{ch["no"]}" id="p{pno}" data-id="p{pno}">'
+            f'<svg class="c2bg" viewBox="0 0 816 1152" preserveAspectRatio="none" aria-hidden="true">'
+            f'<defs><linearGradient id="c2n{ch["no"]}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#021c33"/><stop offset=".55" stop-color="#05325a"/><stop offset="1" stop-color="#0a4f7a"/></linearGradient>'
+            f'<linearGradient id="c2o{ch["no"]}" x1="0" x2="1"><stop offset="0" stop-color="#b8892e"/><stop offset=".5" stop-color="#f3d27a"/><stop offset="1" stop-color="#b8892e"/></linearGradient></defs>'
+            f'<path d="M0 0H816V236C690 300 560 214 410 232 270 250 150 300 0 262Z" fill="url(#c2n{ch["no"]})"/>'
+            f'<path d="M0 262C150 300 270 250 410 232 560 214 690 300 816 236" fill="none" stroke="url(#c2o{ch["no"]})" stroke-width="5"/>'
+            f'<path class="acc" d="M520 222C640 214 720 262 816 206" fill="none" stroke="#25c2cf" stroke-width="7" stroke-opacity=".75"/>'
+            f'<path d="M0 1062C170 1022 320 1078 470 1054 610 1032 720 1006 816 1030V1152H0Z" fill="url(#c2n{ch["no"]})"/>'
+            f'<path d="M0 1062C170 1022 320 1078 470 1054 610 1032 720 1006 816 1030" fill="none" stroke="url(#c2o{ch["no"]})" stroke-width="4"/>'
+            f'<path class="acc" d="M0 1046C140 1016 250 1050 360 1044" fill="none" stroke="#25c2cf" stroke-width="5" stroke-opacity=".7"/></svg>'
+            f'{hero}<div class="c2brand"><img src="img/logo3.webp" alt=""><i></i><div><b>{book["subject"].upper()}</b><span>Master Review</span></div></div>'
+            f'<div class="c2body"><div class="c2part">Part {PARTS[part_no - 1]}: {part}</div>'
+            f'<div class="c2band"><span class="c2no">Chapter {ch["no"]}</span>{ico(CHICO.get(ch["no"], "steth"), "c2bi")}<i></i><h1 class="cvt">{ch["title"]}</h1></div>'
+            f'{intro}<div class="c2in"><span>{ico("clip")}In this chapter</span></div><div class="c2list">{rows}</div></div>'
+            f'<div class="c2foot">{book["subject"].upper()} MASTER REVIEW<i></i>{book["edition"].upper().replace(" · ", "<i></i>")}</div></section>\n')
+
+
 def chapter_cover(book, ch, pno):
     """Opening page of a chapter (owner, Nov 2026): book title band, chapter number and title, picture
     (content/img/chcover_<no>.jpg), the chapter's topics with their pages, series band."""
@@ -906,6 +983,8 @@ def chapter_cover(book, ch, pno):
     tops = [t for t in ch['topics'] if t.get('p')]
     rows = ''.join(f'<div class="cvr" data-p="{t["p"]}"><i>{t["no"]}</i><div><b>{t["title"]}</b><span>{t.get("sub", "")}</span></div><em>{t["p"]}</em></div>' for t in tops)
     many = ' many' if len(tops) > 5 else ''   # long chapters (OSCE): two-column topic list, shorter picture
+    if not (CONTENT / 'img' / f'chcover_{ch["no"]}.jpg').exists():
+        return chapter_open(book, ch, pno, part_no, part, tops)
     if not (CONTENT / 'img' / f'chcover_{ch["no"]}.jpg').exists():
         many = ' chop'   # typographic opening page: full topic list with descriptions
     return (f'<section class="page chcov{many} c{ch["no"]}" id="p{pno}" data-id="p{pno}">'
@@ -1265,7 +1344,7 @@ def build():
                 # each callout label carries a small sign of its kind (owner, 13 Nov 2026: the round discs looked bad; "write Mnemonic,
                 # not Memory aid, with a symbol such as 💡")
                 NBI = {'exam point': '🎯', 'exam trap': '⚠️', 'exam traps': '⚠️', 'clinical caution': '🚩', 'key point': '🔑',
-                       'best next step': '👉', 'mnemonic': '💡', 'distinguishing features': '🔍', 'end-points of resuscitation': '✅', 'local practice': '🏥', 'sudanese practice': '🏥'}
+                       'best next step': '👉', 'mnemonic': '💡', 'distinguishing features': '🔍', 'end-points of resuscitation': '✅', 'local practice': '🏥', 'local guideline': '🏥', 'sudanese practice': '🏥'}
                 src = re.sub(r'(<div class="nbx \w+(?: nbxw)?"><span>)(.*?)(</span>)',
                              lambda m: m.group(1) + f'<i class="nbi">{NBI.get(text(m.group(2)).strip().lower(), "📌")}</i>' + m.group(2) + m.group(3), src)
             src = re.sub(r'(<div class="mnl">.*?</div>)', lambda m: re.sub(r'<span><i>(.*?)</i>(.*?)</span>', r'<span><i>\1</i><span class="mw">\2</span></span>', m.group(1)), src, flags=re.S)  # tile text in one box, so definition marks do not split it

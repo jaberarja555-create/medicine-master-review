@@ -15,19 +15,14 @@
   ],
   [
    "Classification of patients",
-   "New or previously treated; drug-susceptible, rifampicin-resistant, <b>MDR</b> (rifampicin and isoniazid) · <b>Pre-XDR</b>: MDR plus fluoroquinolone resistance · <b>XDR</b>: pre-XDR plus bedaquiline or linezolid resistance (WHO 2021)",
-   {
-    "tr": [
-     "The old XDR definition (injectable drugs) and the old categories 1–4 are outdated"
-    ]
-   }
+   "New or previously treated; drug-susceptible, rifampicin-resistant, <b>MDR</b> (rifampicin and isoniazid) · <b>Pre-XDR</b>: MDR plus fluoroquinolone resistance · <b>XDR</b>: pre-XDR plus bedaquiline or linezolid resistance (WHO 2021)"
   ],
   [
    "Treatment of drug-susceptible TB (WHO 2022)",
    "<b>2HRZE / 4HR</b>: isoniazid, rifampicin, pyrazinamide and ethambutol for 2 months, then isoniazid and rifampicin for 4 months · Selected adolescents and adults: 4-month <b>HPZM</b> (rifapentine, moxifloxacin) · <b>TB meningitis and bone TB: 12 months</b> (2HRZE/10HR) · MDR or rifampicin-resistant: <b>BPaLM</b> for 6 months (bedaquiline, pretomanid, linezolid, moxifloxacin) · Give <b>pyridoxine</b> with isoniazid",
    {
     "tr": [
-     "Category 2 with streptomycin is no longer used"
+     "Category 2 with streptomycin is not used"
     ]
    }
   ],

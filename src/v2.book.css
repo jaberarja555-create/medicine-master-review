@@ -1,7 +1,7 @@
-/* ===== Medicine Master Review in the new app (owner, 11 Nov 2026: exactly like Obstetrics, in the book's own maroon (Medicine, Dec 2026)). src/v2.css comes from
+/* ===== Medicine Master Review in the new app (owner, 11 Nov 2026: exactly like Obstetrics, in the book's own navy and teal (owner's heart logo, Dec 2026) (Medicine, Dec 2026)). src/v2.css comes from
    tools/port_v2.py; this file adds the blue palette and hides the earlier surgery-blue screens, which the new app replaces. ===== */
-:root[data-pal="med"][data-pal]{--bg:#FBF3F4;--sf:#fff;--sf2:#FDF7F8;--tx:#2A1016;--sub:#6E5A60;--pri:#8E1B3A;--pon:#fff;--sel:#F4DCE2;--bd:#EBD5DB;--deep:#4A0D1E;--deep2:#6E1530;--gold:#C9A24A}
-:root[data-pal="med"][data-theme="dark"]{--bg:#1A0F12;--sf:#24161A;--sf2:#2C1B20;--tx:#F8EEF0;--sub:#C4A9B0;--pri:#F2A7B8;--pon:#2A0A14;--sel:#3A2228;--bd:#43282F;--deep:#12080A;--deep2:#24161A}
+:root[data-pal="med"][data-pal]{--bg:#F2F7F9;--sf:#fff;--sf2:#F7FAFB;--tx:#0E1E2A;--sub:#56677A;--pri:#0E5E80;--pon:#fff;--sel:#D6ECF1;--bd:#D5E3EA;--deep:#032844;--deep2:#0A4566;--gold:#C9A24A}
+:root[data-pal="med"][data-theme="dark"]{--bg:#0B141B;--sf:#111E27;--sf2:#16262F;--tx:#EAF3F6;--sub:#9FB4C2;--pri:#6FD3DD;--pon:#04202E;--sel:#18313D;--bd:#22394A;--deep:#060E14;--deep2:#111E27}
 #welc{display:none!important}
 .app:not(.rd)>.bar{display:none}
 #home,#sideNav,#readerNav,#chapters,#study,#more,#progress,#install{display:none!important}

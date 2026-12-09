@@ -3371,13 +3371,13 @@ html .page.mz.nb td .nbcg{display:block;columns:2;column-gap:14px}
 html .page.mz.nb td .nbcg>.nbcl{break-inside:avoid;margin-top:0;margin-bottom:calc(2px + var(--ft,0)*.6px)}
 /* Medicine contents (owner, Dec 2026: "distortion from the beginning of the book"): chapters packed from the top, maroon header */
 html .toc.tcv{justify-content:flex-start;gap:14px}
-html .toc-h{background:linear-gradient(100deg,#4A0D1E 0,#8E1B3A 100%);border-bottom-color:#c99a3b}
+html .toc-h{background:linear-gradient(100deg,#032844 0,#0E5E80 100%);border-bottom-color:#C9A24A}
 /* Medicine chapter opening page (Dec 2026): maroon bands; without a picture, a large chapter number with a short introduction, then the
    chapter's topics with their descriptions and pages (build.py chapter_cover, class chop) */
-html .chcov .cvtop{background:radial-gradient(120% 140% at 50% 0,#8E1B3A 0,#4A0D1E 62%,#2e0812 100%);box-shadow:0 5px 0 #c99a3b,0 10px 24px rgba(74,13,30,.25)}
-html .chcov .cvno b,html .chcov .cvin h3,html .chcov .cvbot{background:#4A0D1E}
-html .chcov .cvr b{color:#2e0812}
-html .page.chcov{background:linear-gradient(180deg,#fbf3f4 0,#fff 55%)}
+html .chcov .cvtop{background:radial-gradient(120% 140% at 50% 0,#0E5E80 0,#032844 62%,#011A2E 100%);box-shadow:0 5px 0 #C9A24A,0 10px 24px rgba(3,40,68,.25)}
+html .chcov .cvno b,html .chcov .cvin h3,html .chcov .cvbot{background:#032844}
+html .chcov .cvr b{color:#011A2E}
+html .page.chcov{background:linear-gradient(180deg,#F2F7F9 0,#fff 55%)}
 html .chcov.chop .cvintro{position:absolute;top:426px;left:56px;right:56px;display:flex;align-items:center;gap:26px;padding:4px 0 18px;border-bottom:1.5px solid var(--ch-line)}
 html .chcov.chop .cvintro b{flex:none;font:900 80pt/0.9 'NB Serif',Georgia,serif;color:transparent;-webkit-text-stroke:2.5px var(--ch);letter-spacing:-2px}
 html .chcov.chop .cvintro p{margin:0;font:400 12pt/1.5 Inter,sans-serif;color:#2a2a2a}
@@ -3386,9 +3386,60 @@ html .chcov.chop .cvr{padding:3px 4px;gap:12px}
 html .chcov.chop .cvr b{font-size:11.5pt}
 html .chcov.chop .cvr span{font-size:9pt;color:#5b5552}
 html .chcov.chop .cvr i{width:42px;font-size:10pt}
+/* Medicine chapter opening page, owner's mock-up (9 Dec 2026: "be creative about the chapter page like this, match the colour and logo"):
+   navy header with the heart emblem and gold title, glowing chapter drawing over an ECG line, part pill, chapter band, "In this chapter"
+   with a line icon per topic, navy series band (build.py chapter_open, class cop) */
+html .page.chcov.cop{background:linear-gradient(180deg,#eef5f9 0,#f7fafc 40%,#eef4f8 100%);font-family:Inter,sans-serif}
+.cop .c2bg{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.cop .c2hero{position:absolute;top:8px;right:18px;width:340px;height:230px;z-index:1}
+.cop .c2brand{position:absolute;top:38px;left:40px;display:flex;align-items:center;gap:18px;z-index:2}
+.cop .c2brand img{width:118px;height:118px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.35))}
+.cop .c2brand>i{width:2px;height:92px;background:linear-gradient(180deg,transparent,#e3bd62 20%,#e3bd62 80%,transparent)}
+.cop .c2brand b{display:block;font:800 37pt/1 'NB Serif',Georgia,serif;color:#fff;letter-spacing:2px;text-shadow:0 2px 8px rgba(0,0,0,.35)}
+.cop .c2brand span{display:block;margin-top:6px;font:700 23pt/1.1 'NB Serif',Georgia,serif;background:linear-gradient(180deg,#f8dc8a,#c99a3b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cop .c2body{position:absolute;top:280px;left:40px;right:40px;bottom:112px;z-index:2;display:flex;flex-direction:column}
+.cop .c2part{align-self:flex-start;padding:8px 26px;border-radius:24px;background:linear-gradient(180deg,#fff,#f3f6f9);border:2.5px solid #d8b25a;box-shadow:0 3px 8px rgba(3,40,68,.12);
+  font:800 12pt Inter;letter-spacing:2.2px;text-transform:uppercase;color:#05213a}
+.cop .c2band{position:relative;display:flex;align-items:center;gap:20px;margin:18px 0 0;height:86px;padding:0 30px 0 0;border-radius:18px 50px 50px 18px;
+  background:linear-gradient(100deg,#03243f 0,#073a62 55%,#0a5079 100%);box-shadow:0 0 0 2px #d8b25a,0 8px 20px rgba(3,40,68,.28)}
+.cop .c2no{flex:none;align-self:stretch;display:flex;align-items:center;padding:0 34px 0 26px;margin-left:-6px;border-radius:16px 0 0 16px;
+  clip-path:polygon(0 0,100% 0,88% 100%,0 100%);background:linear-gradient(180deg,#1aa3b2,#0b6f86);color:#fff;font:800 19pt Inter;white-space:nowrap}
+.cop .c2bi{flex:none;width:52px;height:52px;color:#fff}
+.cop .c2band>i{flex:none;width:2px;height:56px;background:#d8b25a}
+.cop .c2band h1.cvt{margin:0;padding:0;background:none;box-shadow:none;border:0;color:#fff;font:800 31pt/1.05 'NB Serif',Georgia,serif;text-align:left;letter-spacing:.3px}
+.cop.long .c2band h1.cvt{font-size:25pt}
+.cop .c2intro{margin:22px 6px 0;font:400 12pt/1.6 Inter,sans-serif;color:#24323d}
+.cop .c2in{position:relative;display:flex;justify-content:center;margin:18px 0 10px}
+.cop .c2in::before{content:'';position:absolute;left:0;right:0;top:50%;height:1.5px;background:linear-gradient(90deg,transparent,#d8b25a 12%,#d8b25a 88%,transparent)}
+.cop .c2in span{position:relative;display:flex;align-items:center;gap:12px;padding:9px 34px;border-radius:26px;background:linear-gradient(180deg,#0f7189,#07465f);
+  border:2.5px solid #d8b25a;color:#fff;font:700 15pt Inter;box-shadow:0 4px 10px rgba(3,40,68,.2)}
+.cop .c2in span svg{width:24px;height:24px}
+.cop .c2list{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-evenly;padding:4px 18px;border-radius:16px;background:rgba(255,255,255,.88);
+  border:1.5px solid #c9dce8;box-shadow:0 6px 18px rgba(3,40,68,.08)}
+.cop .cvr{display:flex;align-items:center;gap:14px;padding:4px 0;border-bottom:1px solid #dde8ef}
+.cop.few .cvr b{font-size:14pt}.cop.few .cvr span{font-size:10.4pt}
+.cop .cvr:last-child{border-bottom:0}
+.cop .cvr i{flex:none;width:54px;padding:6px 0;border-radius:9px;background:linear-gradient(180deg,#167f92,#0a4f66);color:#fff;font:800 11.5pt Inter;font-style:normal;text-align:center;box-shadow:0 2px 4px rgba(3,40,68,.25)}
+.cop .cvr s{flex:none;width:1.5px;height:30px;background:#b9cfdc}
+.cop .cvr .c2i{flex:none;width:34px;height:34px;color:var(--ch)}
+.cop .cvr div{flex:1;min-width:0}
+.cop .cvr b{display:block;font:800 13pt/1.2 Inter;color:#04213a}
+.cop .cvr span{display:block;margin-top:2px;font:400 9.6pt/1.3 Inter;color:#3e4f5c}
+.cop .cvr em{flex:none;min-width:46px;padding:6px 8px;border-radius:14px;background:linear-gradient(180deg,#e8f3f8,#cfe5ef);color:#04213a;font:800 12pt Inter;font-style:normal;text-align:center}
+.cop .c2foot{position:absolute;left:0;right:0;bottom:36px;z-index:2;display:flex;justify-content:center;align-items:center;gap:22px;color:#fff;font:600 11pt Inter;letter-spacing:3.5px}
+.cop .c2foot i{width:8px;height:8px;border-radius:50%;background:#e3bd62}
+/* the opening page takes the chapter's own colour (owner, 9 Dec 2026: "the cardiology colour red is ok, match the red colour to the
+   chapter page"): chapter tab, number badges, "In this chapter", page numbers, the ECG glow and the accent waves */
+.cop .c2no,.cop .c2in span,.cop .cvr i{background:linear-gradient(180deg,var(--ch),var(--ch-dark))}
+.cop .cvr em{background:var(--ch-tint);color:var(--ch-dark)}
+.cop .cvr s{background:var(--ch-line)}
+.cop .c2list{border-color:var(--ch-line)}
+.cop .c2hero .ecg{stroke:color-mix(in srgb,var(--ch) 45%,#fff)}
+.cop .c2bg .acc{stroke:var(--ch);stroke-opacity:.85}
+.cop .c2hero g{stroke:#fff}
 /* fp:start — front pages in the poster design (tools/frontpages.py; do not edit by hand) */
 .fp{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;justify-content:space-between;padding:28px 42px 54px;box-sizing:border-box;direction:rtl;text-align:right;font-family:'Cairo','Inter',sans-serif;color:#1d2622;
-  --fpd:#4A0D1E;--fpp:#8E1B3A;--fps:#F4DCE2;--fpb:#FBF3F4;--fpbd:#EBD5DB;--fpg:#C9A24A;
+  --fpd:#032844;--fpp:#0E5E80;--fps:#D6ECF1;--fpb:#F2F7F9;--fpbd:#D5E3EA;--fpg:#C9A24A;
   background:radial-gradient(520px 340px at 0% 0%,color-mix(in srgb,var(--fps) 80%,transparent),transparent 70%),
     radial-gradient(560px 360px at 100% 100%,color-mix(in srgb,var(--fps) 75%,transparent),transparent 70%),linear-gradient(180deg,var(--fpb),#fff 45%,var(--fpb))}
 .page:has(>.fp) .ftr{z-index:2}
@@ -3522,8 +3573,8 @@ html:not([data-lang=en]) .fp[lang=en],html[data-lang=en] .fp[lang=ar]{display:no
 .fp-bk{display:flex;flex-direction:column;align-items:stretch;position:relative}
 .fp-bkc{height:198px;display:flex;align-items:flex-end;justify-content:center;padding:0 6px}
 .fp-bkc img{max-height:192px;max-width:100%;border-radius:3px;box-shadow:0 8px 16px rgba(0,0,0,.28)}
-.fp-pn{width:128px;height:186px;border-radius:3px;background:linear-gradient(180deg,#fff 0 58%,#8E1B3A 58%);border:1px solid #EBD5DB;box-shadow:0 8px 16px rgba(0,0,0,.28);
-  display:flex;flex-direction:column;align-items:center;padding:10px 6px;font-family:'Inter',sans-serif;color:#4A0D1E;text-align:center}
+.fp-pn{width:128px;height:186px;border-radius:3px;background:linear-gradient(180deg,#fff 0 58%,#0E5E80 58%);border:1px solid #D5E3EA;box-shadow:0 8px 16px rgba(0,0,0,.28);
+  display:flex;flex-direction:column;align-items:center;padding:10px 6px;font-family:'Inter',sans-serif;color:#032844;text-align:center}
 .fp-pn span{font-size:6pt;letter-spacing:1.5px;font-weight:800}.fp-pn b{font:800 15pt/1.05 'Inter',sans-serif;margin-top:12px}.fp-pn i{margin-top:auto;color:#fff;font-size:7pt;font-style:normal;font-weight:700}
 .fp-bkt{margin-top:16px;flex:1;background:rgba(255,255,255,.92);border:1px solid var(--fpbd);border-radius:12px;padding:8px 7px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:5px;box-shadow:0 4px 12px rgba(20,40,30,.06)}
 .fp-bkt b{font:700 10.6pt/1.25 'Source Serif 4','NB Serif',Georgia,serif;color:var(--fpd)}

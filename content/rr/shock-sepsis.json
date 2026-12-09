@@ -14,7 +14,7 @@
    "<b>Sepsis-3</b>: infection with organ dysfunction (rise in SOFA score of 2 or more) · <b>Septic shock</b>: vasopressors needed for MAP 65 mmHg and <b>lactate over 2 mmol/L</b> despite fluids · Screening: <b>qSOFA</b> (respiratory rate 22 or more, altered mentation, systolic 100 or less) or NEWS2",
    {
     "tr": [
-     "SIRS criteria are no longer used to define sepsis"
+     "SIRS criteria are not used to define sepsis"
     ]
    }
   ],

@@ -22,7 +22,7 @@ BK = {
                series_line='وكتاب <b class="en">Pediatric Master Review</b> هو كتاب طب الأطفال في السلسلة، بعد كتابي النساء والتوليد والجراحة.',
                teach='طب الأطفال'),
     False: dict(name='Medicine Master Review', ar='الباطنية', cover='cover_med.jpg', subj='الطب الباطني',
-                deep='#4A0D1E', pri='#8E1B3A', sel='#F4DCE2', bg='#FBF3F4', bd='#EBD5DB', gold='#C9A24A',
+                deep='#032844', pri='#0E5E80', sel='#D6ECF1', bg='#F2F7F9', bd='#D5E3EA', gold='#C9A24A',
                 series_line='وكتاب <b class="en">Medicine Master Review</b> هو كتاب الطب الباطني في السلسلة، بعد كتب النساء والتوليد والجراحة وطب الأطفال.',
                 teach='الطب الباطني'),
 }[PED]

@@ -83,12 +83,22 @@ Best next step · Mnemonic · Distinguishing features · Local practice; callout
   Every chapter in book.json has an `intro`: a chapter without a chcover picture opens with a typographic page (build.py `chapter_cover`, class
   `chop`: big chapter number, intro, "In this chapter" with each topic's sub line; CSS "Medicine chapter opening page"). Contents shows no
   tap-meaning marks (`.toc` in TSKIP). Other chapters: same treatment after the owner approves chapter 1.
-- **Professional wording (owner, 9 Dec 2026: "we should [not] say such things [as] Older local notes; use professional language"):** never write
-  "older notes", "local notes", "local MCQs", "local exam answers" or "some notes say". An outdated point is an Exam trap phrased as "Earlier
-  guidelines gave …", "The earlier definition of … was …", "Earlier teaching gave …", "… still appears in examination questions"; a plain
-  error is stated correctly ("Goblet cells are not increased in Crohn's disease"). "Local practice" notes stay for practical local differences.
+- **Professional wording, no old guidelines (owner, 9 Dec 2026: "we should [not] say such things [as] Older local notes; use professional
+  language", then "we don't need to say what older guideline or things no longer used: remove them; if local guidelines, just say local
+  guideline"):** never write "older notes", "local notes", "local MCQs", "earlier guidelines gave …", "the earlier definition …", "no longer
+  used/recommended" or "outdated": state only the current fact (Exam point / Exam trap). A local protocol that differs is a callout
+  `<div class="nbx loc"><span>Local guideline</span>…` (🏥) with the international guideline named after it. Former disease names (Wegener's,
+  NAFLD) stay. Rapid Review cards are cleaned by `tools/rr/clean.py` (run by medbuild.sh).
 - **Pictures from the resources (owner, 9 Dec 2026: "can't you add images from the resources I gave you"):** 71 pictures from the owner's
   OneNote notes and the Kibreet notes (clinical signs, X-rays, CT, ECGs, blood films, drawings) placed by `tools/addfigs.py <extracted dir>`
   (list F: source, name, topic, section, caption, crop; files `content/img/r_*.jpg`; re-running replaces them and renumbers every topic's
   figures). Printed labels, slide titles, copyright lines and eye bars cropped; shutterstock-marked ECGs not used. Not used: the published MRCP
   books and El-Zohry (copyrighted). Picture rows are compact for Medicine (build.py figruns: single 280 px, rows 240 px high).
+- **Logo and colours (owner, 9 Dec 2026, his heart logo: "match the colors"):** emblem = the owner's heart with an ECG in navy/teal rings
+  (`content/img/med_logo_master.png`; v2_logo, logo2/logo3, icons, brand-mark/brand-icon SVG made from it); app palette navy #032844 /
+  blue #0E5E80 / ice #F2F7F9 with gold #C9A24A as the accent (his mock-up). Chapter colours stay (Cardiology red).
+- **Chapter opening pages (owner's mock-up, 9 Dec 2026: "be creative about the chapter page like this, match the colour and logo"; "the
+  cardiology colour red is ok, match the red colour to the chapter page"):** build.py `chapter_open` (class `cop`): navy header with the emblem
+  and gold "Master Review", a glowing chapter drawing over an ECG line, Part pill, chapter band, "In this chapter" with a line icon per topic
+  (`ICO`, `TICO`, `CHICO` in build.py), navy series band. Tab, badges, pill, page numbers, ECG glow and accent waves take the chapter colour.
+  Chapters with 5 topics or fewer also show the chapter intro.
