@@ -450,10 +450,11 @@
    "topics": [
     {
      "id": "ra",
-     "title": "Rheumatoid Arthritis",
-     "sub": "Criteria · DMARDs · extra-articular",
+     "title": "Rheumatoid Arthritis & Osteoarthritis",
+     "sub": "Criteria · DMARDs · osteoarthritis · septic arthritis",
      "short": "RA",
-     "no": "9.1"
+     "no": "9.1",
+     "nb": true
     },
     {
      "id": "sle",
