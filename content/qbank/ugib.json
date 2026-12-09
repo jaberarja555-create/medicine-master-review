@@ -1,0 +1,107 @@
+[
+{
+"q": "A man with cirrhosis vomits blood, pulse 120, BP 85/50. After resuscitation, the drugs to start before endoscopy are:",
+"o": [
+"Propranolol and lactulose",
+"PPI and tranexamic acid",
+"Vasopressin and PPI",
+"Terlipressin and ceftriaxone",
+"Octreotide and vitamin K only"
+],
+"a": 3,
+"e": "Suspected variceal bleeding: vasoactive drug and antibiotics at once.",
+"k": "Terlipressin (2 mg IV 4-hourly",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 65-year-old has melaena; Hb 8.2 g/dL, no heart disease, stable. Transfusion is:",
+"o": [
+"Not needed now: transfuse below 7 g/dL",
+"Platelets instead",
+"Needed: 4 units",
+"Needed: target 12 g/dL",
+"Needed: any Hb under 10"
+],
+"a": 0,
+"e": "Restrictive transfusion: threshold 7 g/dL (8 with cardiovascular disease).",
+"k": "transfuse if haemoglobin is below 7 g/dL",
+"s": "new",
+"d": 2
+},
+{
+"q": "A young man vomits fresh blood after a night of heavy drinking and repeated retching. The likely cause is:",
+"o": [
+"Dieulafoy lesion",
+"Mallory–Weiss tear",
+"Gastric cancer",
+"Oesophageal varices",
+"Boerhaave's syndrome"
+],
+"a": 1,
+"e": "Bleeding after repeated retching: Mallory–Weiss tear; usually stops by itself.",
+"k": "Mallory–Weiss tear",
+"s": "new",
+"d": 1
+},
+{
+"q": "Endoscopy shows a duodenal ulcer with a visible vessel. The correct endoscopic treatment is:",
+"o": [
+"No treatment, PPI only",
+"Adrenaline plus clips or thermal coagulation",
+"Adrenaline injection alone",
+"Cyanoacrylate glue",
+"Band ligation"
+],
+"a": 1,
+"e": "Adrenaline must be combined with a second method.",
+"k": "adrenaline alone is not enough",
+"s": "new",
+"d": 2
+},
+{
+"q": "A Sudanese farmer has haematemesis, a huge spleen, no jaundice or ascites and normal albumin. The likely cause is:",
+"o": [
+"Peptic ulcer",
+"Alcoholic cirrhosis",
+"Hepatitis B cirrhosis",
+"Budd–Chiari syndrome",
+"Schistosomal periportal fibrosis"
+],
+"a": 4,
+"e": "Periportal fibrosis: varices and large spleen with preserved liver function; praziquantel is given.",
+"k": "schistosomal periportal fibrosis",
+"s": "new",
+"d": 2
+},
+{
+"q": "Variceal bleeding continues despite terlipressin and band ligation. The bridge to TIPS is:",
+"o": [
+"Propranolol",
+"Repeat banding every hour",
+"Liver transplant",
+"Balloon tamponade (Sengstaken–Blakemore tube)",
+"Surgical shunt"
+],
+"a": 3,
+"e": "Balloon tamponade or an oesophageal stent for up to 24 hours, then TIPS.",
+"k": "Balloon tamponade",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which score is used before endoscopy to identify patients safe for outpatient care?",
+"o": [
+"Glasgow–Blatchford",
+"MELD",
+"Forrest",
+"Rockall",
+"Child–Pugh"
+],
+"a": 0,
+"e": "Blatchford 0–1: outpatient management.",
+"k": "Glasgow–Blatchford score",
+"s": "new",
+"d": 1
+}
+]

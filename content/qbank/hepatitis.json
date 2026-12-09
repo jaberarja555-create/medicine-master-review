@@ -1,0 +1,122 @@
+[
+{
+"q": "HBsAg negative, anti-HBc negative, anti-HBs positive. This means:",
+"o": [
+"Past infection with immunity",
+"Window period",
+"Acute infection",
+"Chronic infection",
+"Vaccinated"
+],
+"a": 4,
+"e": "Anti-HBs alone, with negative anti-HBc, follows vaccination.",
+"k": "after vaccination (anti-HBc negative)",
+"s": "new",
+"d": 1
+},
+{
+"q": "HBsAg negative, anti-HBc IgM positive, anti-HBs negative. This is:",
+"o": [
+"Window period of acute hepatitis B",
+"Vaccination",
+"False positive",
+"Chronic carrier",
+"Past infection"
+],
+"a": 0,
+"e": "In the window period HBsAg has gone and anti-HBs has not yet appeared; anti-HBc IgM is positive.",
+"k": "window period",
+"s": "new",
+"d": 2
+},
+{
+"q": "A woman 32 weeks pregnant in a displaced persons camp develops jaundice and confusion during an outbreak. The likely virus is:",
+"o": [
+"Hepatitis C",
+"Hepatitis A",
+"Hepatitis D",
+"Hepatitis B",
+"Hepatitis E"
+],
+"a": 4,
+"e": "Hepatitis E in the third trimester causes fulminant liver failure; water-borne outbreaks.",
+"k": "Hepatitis E in pregnancy",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient has positive anti-HCV antibody. The next test is:",
+"o": [
+"ALT only",
+"Genotype only",
+"HCV RNA",
+"Liver biopsy",
+"Repeat antibody"
+],
+"a": 2,
+"e": "Antibody stays positive after cure; HCV RNA confirms active infection.",
+"k": "then HCV RNA to confirm active infection",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man with chronic hepatitis B has cirrhosis on elastography but HBV DNA of 800 IU/mL. Treatment is:",
+"o": [
+"Interferon only",
+"Not needed: DNA under 2000",
+"Lamivudine only",
+"Repeat in 1 year",
+"Tenofovir or entecavir"
+],
+"a": 4,
+"e": "Every patient with cirrhosis is treated whatever the viral load.",
+"k": "Cirrhosis (clinical or APRI over 1",
+"s": "new",
+"d": 2
+},
+{
+"q": "A baby is born to an HBsAg-positive mother. The baby should receive:",
+"o": [
+"HBIG only",
+"Tenofovir syrup",
+"Nothing until tested",
+"Hepatitis B vaccine within 24 hours and HBIG",
+"Vaccine at 6 weeks only"
+],
+"a": 3,
+"e": "Birth-dose vaccine within 24 hours plus immunoglobulin when the mother is HBsAg-positive.",
+"k": "birth dose within 24 hours",
+"s": "new",
+"d": 1
+},
+{
+"q": "An HCV patient completes 12 weeks of sofosbuvir–velpatasvir. Cure is shown by:",
+"o": [
+"Normal ultrasound",
+"Negative anti-HCV",
+"Negative HBsAg",
+"Undetectable HCV RNA 12 weeks after treatment",
+"Normal ALT at the end"
+],
+"a": 3,
+"e": "Sustained virological response = undetectable RNA 12 weeks after treatment; antibody stays positive.",
+"k": "sustained virological response",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which hepatitis B marker is NEVER positive after vaccination alone?",
+"o": [
+"HBsAg transiently",
+"Anti-HBs",
+"None of the antibodies",
+"Both anti-HBs and anti-HBe",
+"Anti-HBc IgG"
+],
+"a": 4,
+"e": "The vaccine contains only surface antigen; anti-HBc means natural infection.",
+"k": "never after vaccination",
+"s": "new",
+"d": 3
+}
+]

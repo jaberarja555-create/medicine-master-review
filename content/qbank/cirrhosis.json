@@ -1,0 +1,122 @@
+[
+{
+"q": "A cirrhotic patient with ascites has fever and mild abdominal pain. Ascitic neutrophils 480/mm³. Treatment is:",
+"o": [
+"IV ceftriaxone plus IV albumin",
+"Laparotomy",
+"Oral ciprofloxacin only",
+"Metronidazole",
+"Large-volume paracentesis"
+],
+"a": 0,
+"e": "SBP: neutrophils 250 or more; IV cephalosporin plus albumin 1.5 g/kg day 1 and 1 g/kg day 3.",
+"k": "IV ceftriaxone or cefotaxime for 5–7 days",
+"s": "new",
+"d": 1
+},
+{
+"q": "Ascites: serum albumin 3.0 g/dL, ascitic albumin 2.5 g/dL. The likely cause is:",
+"o": [
+"Schistosomiasis",
+"Tuberculous peritonitis",
+"Right heart failure",
+"Cirrhosis",
+"Budd–Chiari syndrome"
+],
+"a": 1,
+"e": "SAAG 0.5 g/dL (below 1.1): peritoneal disease such as TB or malignancy.",
+"k": "below 1.1 g/dL = peritoneal disease",
+"s": "new",
+"d": 2
+},
+{
+"q": "A cirrhotic becomes drowsy with a flapping tremor two days after starting furosemide; potassium 2.9. The first steps are:",
+"o": [
+"Stop diuretics, correct potassium, lactulose",
+"IV albumin only",
+"Protein restriction and sedation",
+"Give flumazenil only",
+"Increase furosemide"
+],
+"a": 0,
+"e": "Over-diuresis and hypokalaemia precipitate encephalopathy: treat the precipitant and give lactulose.",
+"k": "Find and treat the precipitant",
+"s": "new",
+"d": 2
+},
+{
+"q": "Which combination is used to start diuretic treatment of cirrhotic ascites?",
+"o": [
+"Mannitol",
+"Spironolactone 100 mg + furosemide 40 mg",
+"Spironolactone 25 mg",
+"Hydrochlorothiazide",
+"Furosemide 40 mg alone"
+],
+"a": 1,
+"e": "Spironolactone 100 with furosemide 40 (ratio 100:40), raised every 3–5 days.",
+"k": "Spironolactone 100 mg daily",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 20-year-old has liver disease, tremor and a brown ring at the edge of the cornea. The best test is:",
+"o": [
+"HBsAg",
+"Serum caeruloplasmin",
+"Alpha-fetoprotein",
+"Ferritin",
+"Anti-mitochondrial antibody"
+],
+"a": 1,
+"e": "Wilson's disease: Kayser–Fleischer rings; low caeruloplasmin, high urine copper.",
+"k": "Wilson's disease",
+"s": "new",
+"d": 2
+},
+{
+"q": "A cirrhotic with tense ascites has 6 L drained. Which is given to prevent circulatory dysfunction?",
+"o": [
+"Furosemide",
+"Terlipressin",
+"IV albumin 8 g per litre removed",
+"Saline 2 L",
+"Blood transfusion"
+],
+"a": 2,
+"e": "Albumin 8 g/L removed when over 5 L is drained.",
+"k": "IV albumin 8 g per litre removed",
+"s": "new",
+"d": 2
+},
+{
+"q": "A cirrhotic with ascites develops rising creatinine that does not improve after stopping diuretics and two days of albumin; no shock or nephrotoxins. Treatment is:",
+"o": [
+"Ciprofloxacin",
+"Terlipressin with albumin",
+"Haemodialysis first",
+"Furosemide infusion",
+"ACE inhibitor"
+],
+"a": 1,
+"e": "Hepatorenal syndrome: terlipressin and albumin; transplantation cures.",
+"k": "terlipressin with albumin",
+"s": "new",
+"d": 3
+},
+{
+"q": "A middle-aged woman has itching, fatigue and a high ALP. Which antibody is most likely positive?",
+"o": [
+"Anti-LKM",
+"Anti-smooth muscle",
+"Anti-tTG",
+"Anti-mitochondrial",
+"ANCA"
+],
+"a": 3,
+"e": "Primary biliary cholangitis: anti-mitochondrial antibody; treated with ursodeoxycholic acid.",
+"k": "anti-mitochondrial antibodies",
+"s": "new",
+"d": 1
+}
+]

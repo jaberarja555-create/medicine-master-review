@@ -1,0 +1,92 @@
+[
+{
+"q": "A woman with type 1 diabetes has iron-deficiency anaemia not responding to oral iron. The first test is:",
+"o": [
+"Stool culture",
+"Hydrogen breath test",
+"IgA tTG with total IgA",
+"Colonoscopy",
+"Faecal elastase"
+],
+"a": 2,
+"e": "Coeliac disease is linked to type 1 diabetes and causes iron deficiency; serology first.",
+"k": "IgA tissue transglutaminase antibodies",
+"s": "new",
+"d": 1
+},
+{
+"q": "A patient has negative tTG IgA but clinical features of coeliac disease and recurrent infections. What should be checked?",
+"o": [
+"ESR",
+"HLA-B27",
+"Total IgA level",
+"Faecal calprotectin",
+"Vitamin D"
+],
+"a": 2,
+"e": "IgA deficiency gives false-negative IgA tTG; use IgG-based tests.",
+"k": "IgA deficiency",
+"s": "new",
+"d": 2
+},
+{
+"q": "An itchy blistering rash on the elbows and knees points to which bowel disease?",
+"o": [
+"Crohn's disease",
+"Ulcerative colitis",
+"Whipple's disease",
+"Giardiasis",
+"Coeliac disease"
+],
+"a": 4,
+"e": "Dermatitis herpetiformis: almost all have coeliac disease.",
+"k": "Dermatitis herpetiformis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A middle-aged man has malabsorption, arthritis, lymphadenopathy and abnormal eye movements. Biopsy shows PAS-positive macrophages. Treatment is:",
+"o": [
+"Steroids",
+"Metronidazole",
+"Ceftriaxone then co-trimoxazole",
+"Pancreatic enzymes",
+"Gluten-free diet"
+],
+"a": 2,
+"e": "Whipple's disease (Tropheryma whipplei).",
+"k": "Whipple's disease",
+"s": "new",
+"d": 2
+},
+{
+"q": "A traveller has bloating, flatulence and foul-smelling diarrhoea after drinking stream water. Treatment is:",
+"o": [
+"Metronidazole",
+"Doxycycline",
+"Albendazole",
+"Ciprofloxacin",
+"Praziquantel"
+],
+"a": 0,
+"e": "Giardiasis: metronidazole or single-dose tinidazole.",
+"k": "Giardiasis",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 58-year-old with presumed IBS reports new nocturnal diarrhoea and weight loss. The next step is:",
+"o": [
+"Antispasmodics",
+"Loperamide",
+"Colonoscopy",
+"Reassurance",
+"Low-FODMAP diet"
+],
+"a": 2,
+"e": "Red flags (age over 50, nocturnal diarrhoea, weight loss) need colonoscopy.",
+"k": "Any of these needs colonoscopy",
+"s": "new",
+"d": 2
+}
+]

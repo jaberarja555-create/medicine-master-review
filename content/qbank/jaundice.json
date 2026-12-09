@@ -1,0 +1,77 @@
+[
+{
+"q": "A 22-year-old has mild yellow eyes after fasting in Ramadan. Bilirubin 2.8 mg/dL unconjugated, liver enzymes and blood count normal. The diagnosis is:",
+"o": [
+"Hepatitis A",
+"Dubin–Johnson syndrome",
+"Choledocholithiasis",
+"Gilbert's syndrome",
+"Haemolytic anaemia"
+],
+"a": 3,
+"e": "Unconjugated bilirubin rising with fasting, normal enzymes and no haemolysis: Gilbert's.",
+"k": "Gilbert's syndrome",
+"s": "new",
+"d": 1
+},
+{
+"q": "A jaundiced man has dark urine, pale stools, itching and ALP five times normal. The first investigation is:",
+"o": [
+"Liver biopsy",
+"CT abdomen",
+"Abdominal ultrasound",
+"ERCP",
+"HIDA scan"
+],
+"a": 2,
+"e": "Ultrasound first: dilated ducts mean obstruction.",
+"k": "The first imaging test",
+"s": "new",
+"d": 1
+},
+{
+"q": "A child with sickle cell disease is jaundiced. The urine colour is normal. The type of jaundice is:",
+"o": [
+"Hepatocellular",
+"Pre-hepatic (haemolytic)",
+"Mixed",
+"Cholestatic drug",
+"Obstructive"
+],
+"a": 1,
+"e": "Haemolysis raises unconjugated bilirubin, which does not reach the urine.",
+"k": "Pre-hepatic (haemolytic)",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which pattern suggests hepatocellular jaundice?",
+"o": [
+"ALT 1500 U/L, ALP mildly raised",
+"ALP 900 U/L, ALT normal",
+"Unconjugated bilirubin only",
+"Raised haptoglobin",
+"Normal enzymes, high LDH"
+],
+"a": 0,
+"e": "Very high ALT and AST point to hepatocellular injury.",
+"k": "ALT and AST very high",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient on anti-TB drugs becomes jaundiced. The type of jaundice is most likely:",
+"o": [
+"Gilbert's",
+"Hepatocellular",
+"Congenital",
+"Haemolytic",
+"Obstructive"
+],
+"a": 1,
+"e": "Anti-TB drugs (isoniazid, rifampicin, pyrazinamide) cause hepatitis.",
+"k": "drugs (anti-TB drugs, paracetamol)",
+"s": "new",
+"d": 2
+}
+]

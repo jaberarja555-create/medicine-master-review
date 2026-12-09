@@ -1,0 +1,107 @@
+[
+{
+"q": "A 30-year-old has epigastric pain at night relieved by food. No alarm features. The best next step is:",
+"o": [
+"Serum gastrin",
+"Endoscopy",
+"CT abdomen",
+"Barium meal",
+"Test for H. pylori (stool antigen or breath test)"
+],
+"a": 4,
+"e": "Without alarm features: test and treat H. pylori (or a 4-week PPI trial).",
+"k": "Test and treat",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which test cannot confirm H. pylori eradication?",
+"o": [
+"Urea breath test",
+"Rapid urease test",
+"Stool antigen",
+"Histology",
+"Serology"
+],
+"a": 4,
+"e": "Antibodies persist after cure.",
+"k": "Serology stays positive after cure",
+"s": "new",
+"d": 1
+},
+{
+"q": "A 60-year-old man has 3 months of dyspepsia, weight loss and iron-deficiency anaemia. The next step is:",
+"o": [
+"Urgent endoscopy",
+"PPI trial",
+"Reassurance",
+"Ultrasound abdomen",
+"H. pylori stool antigen"
+],
+"a": 0,
+"e": "Alarm features (age, weight loss, anaemia) call for endoscopy.",
+"k": "Alarm features (refer for endoscopy)",
+"s": "new",
+"d": 1
+},
+{
+"q": "A man with multiple jejunal ulcers resistant to PPIs and chronic diarrhoea most likely has:",
+"o": [
+"Crohn's disease",
+"Carcinoid syndrome",
+"Zollinger–Ellison syndrome",
+"Coeliac disease",
+"NSAID ulcers"
+],
+"a": 2,
+"e": "Gastrinoma: multiple, refractory ulcers in unusual sites with diarrhoea; very high fasting gastrin.",
+"k": "Zollinger–Ellison syndrome",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with a known duodenal ulcer has projectile vomiting of old food and a succussion splash. The expected blood gas is:",
+"o": [
+"Normal",
+"Hypochloraemic metabolic alkalosis",
+"Respiratory acidosis",
+"Respiratory alkalosis",
+"Metabolic acidosis"
+],
+"a": 1,
+"e": "Gastric outlet obstruction: loss of acid gives hypochloraemic, hypokalaemic alkalosis.",
+"k": "gastric outlet obstruction",
+"s": "new",
+"d": 2
+},
+{
+"q": "Before a urea breath test the patient takes omeprazole. The advice is to stop it:",
+"o": [
+"2 weeks before",
+"4 weeks before",
+"Not needed",
+"3 days before",
+"1 day before"
+],
+"a": 0,
+"e": "PPIs suppress H. pylori and give false negatives: stop 2 weeks before.",
+"k": "Stop PPIs for 2 weeks",
+"s": "new",
+"d": 2
+},
+{
+"q": "A gastric ulcer is found at endoscopy. Which step is essential that is not needed for a duodenal ulcer?",
+"o": [
+"PPI",
+"Iron replacement",
+"Stop NSAIDs",
+"H. pylori test",
+"Biopsy and repeat endoscopy to confirm healing"
+],
+"a": 4,
+"e": "Some gastric ulcers are cancers: biopsy and repeat endoscopy at 6–8 weeks.",
+"k": "Some ulcers are cancers",
+"s": "new",
+"d": 2
+}
+]

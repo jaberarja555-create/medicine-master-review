@@ -1,0 +1,122 @@
+[
+{
+"q": "A 24-year-old has bloody diarrhoea with mucus, urgency and tenesmus for 2 months. Colonoscopy: continuous inflammation from the rectum. The diagnosis is:",
+"o": [
+"Ulcerative colitis",
+"Amoebic colitis",
+"Crohn's disease",
+"Irritable bowel syndrome",
+"Ischaemic colitis"
+],
+"a": 0,
+"e": "Continuous disease from the rectum with bloody diarrhoea = UC.",
+"k": "always starting in the rectum",
+"s": "new",
+"d": 1
+},
+{
+"q": "Biopsy shows non-caseating granulomas in the terminal ileum. Which is the diagnosis?",
+"o": [
+"Ulcerative colitis",
+"Lymphoma",
+"Crohn's disease",
+"Ileocaecal TB",
+"Yersinia"
+],
+"a": 2,
+"e": "Non-caseating granuloma is the hallmark of Crohn's; TB gives caseating granulomas.",
+"k": "Non-caseating granulomas",
+"s": "new",
+"d": 1
+},
+{
+"q": "A UC patient has 9 bloody stools a day, pulse 110, temperature 38.2 °C. The treatment is:",
+"o": [
+"Oral budesonide",
+"Loperamide",
+"Oral mesalazine",
+"IV hydrocortisone, fluids and LMWH",
+"Immediate colectomy"
+],
+"a": 3,
+"e": "Acute severe colitis: admit for IV steroids with thromboprophylaxis.",
+"k": "IV hydrocortisone 100 mg 6-hourly",
+"s": "new",
+"d": 1
+},
+{
+"q": "On day 3 of IV steroids a patient with acute severe UC has 10 stools a day and CRP 70 mg/L. The next step is:",
+"o": [
+"Continue steroids for 2 weeks",
+"Add loperamide",
+"Rescue infliximab or ciclosporin",
+"Barium enema",
+"Discharge on prednisolone"
+],
+"a": 2,
+"e": "Over 8 stools on day 3 predicts colectomy: start rescue therapy.",
+"k": "Rescue therapy with infliximab or ciclosporin",
+"s": "new",
+"d": 2
+},
+{
+"q": "A Crohn's patient on azathioprine develops epigastric pain radiating to the back. The likely cause is:",
+"o": [
+"Gallstones",
+"Peptic ulcer",
+"Biliary colic",
+"Drug-induced acute pancreatitis",
+"Crohn's flare"
+],
+"a": 3,
+"e": "Azathioprine causes acute pancreatitis.",
+"k": "drug-induced acute pancreatitis",
+"s": "new",
+"d": 2
+},
+{
+"q": "Before starting infliximab for Crohn's, which screening is essential?",
+"o": [
+"Faecal calprotectin",
+"TB and hepatitis B",
+"Colonoscopy",
+"DEXA",
+"HLA-B27"
+],
+"a": 1,
+"e": "Anti-TNF reactivates TB and hepatitis B.",
+"k": "Screen for TB and hepatitis B before biologics",
+"s": "new",
+"d": 1
+},
+{
+"q": "Which extra-intestinal feature of IBD runs independently of bowel activity?",
+"o": [
+"Aphthous ulcers",
+"Erythema nodosum",
+"Peripheral arthritis",
+"Episcleritis",
+"Ankylosing spondylitis"
+],
+"a": 4,
+"e": "Spinal disease, uveitis and PSC are independent of activity.",
+"k": "spinal disease does not",
+"s": "new",
+"d": 2
+},
+{
+"q": "A patient with severe colitis has a distended abdomen. X-ray: transverse colon 7 cm. Which drug must be stopped?",
+"o": [
+"Loperamide",
+"Potassium",
+"Hydrocortisone",
+"Ceftriaxone",
+"LMWH"
+],
+"a": 0,
+"e": "Toxic megacolon is provoked by antidiarrhoeals, opioids and anticholinergics.",
+"k": "antidiarrhoeal drugs (loperamide)",
+"s": "new",
+"d": 2
+}
+]
