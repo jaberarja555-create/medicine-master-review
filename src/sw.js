@@ -34,4 +34,6 @@ self.addEventListener('fetch',function(e){var r=e.request,u=new URL(r.url);
   if(r.mode==='navigate'||/\/(index\.html)?$/.test(u.pathname)){   // the book itself: the saved copy at once; the internet only when nothing is saved yet
     e.respondWith(caches.open(C).then(function(c){return c.match('./').then(function(m){if(m)return m;
       return fetch(r,{cache:'no-cache'}).then(function(res){if(res&&res.ok)c.put('./',res.clone());return res})})}).catch(function(){return fetch(r)}));return}
-  e.respondWith(caches.match(r).then(function(m){return m||fetch(r).then(function(res){if(res&&res.ok){var cp=res.clone();caches.open(C).then(function(c){c.put(r,cp)})}return res})}))});
+  /* asked with no-cache (10 Dec 2026): the browser keeps pictures for 4 hours, so a picture changed by a new version was taken from that
+     store and then saved here for good (the owner's phone kept the old Cardiology picture); now the server is asked (a small 304 when unchanged) */
+  e.respondWith(caches.match(r).then(function(m){return m||fetch(r,{cache:'no-cache'}).then(function(res){if(res&&res.ok){var cp=res.clone();caches.open(C).then(function(c){c.put(r,cp)})}return res})}))});

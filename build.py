@@ -1798,6 +1798,9 @@ def build():
     sw = (OUT / 'sw.js').read_text()
     # hash of every picture: the worker copies a saved picture from an older copy only when it is unchanged (9 Dec 2026, old logo kept on phones)
     hs = {a: hashlib.sha1((OUT / a).read_bytes()).hexdigest()[:10] for a in assets if a.startswith('img/')}
+    # chapter pictures and logos saved stale on phones before 10 Dec 2026 (the browser's 4-hour store, see src/sw.js): a new mark makes every
+    # phone download them once again instead of copying the saved (old) copy
+    hs = {a: ('r1' + h[:8] if re.match(r'img/(chart_|logo|v2_logo|brand|med_logo)', a) else h) for a, h in hs.items()}
     ver = hashlib.sha1(((OUT / 'index.html').read_text() + json.dumps(hs, sort_keys=True)).encode()).hexdigest()[:10]   # a changed picture = a new copy too
     sw = re.sub(r"var C='[^']*',ASSETS=\[.*?\],H=\{.*?\};", lambda m: "var C='mrr-" + ver + "',ASSETS=" + json.dumps(assets) + ",H=" + json.dumps(hs) + ";", sw, count=1, flags=re.S)
     (OUT / 'sw.js').write_text(sw)
