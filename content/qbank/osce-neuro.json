@@ -133,5 +133,149 @@
 "k": "Conductive deafness",
 "s": "new",
 "d": 3
+},
+{
+"q": "A patient has right arm and leg weakness with brisk reflexes and right lower facial weakness sparing the forehead. Where is the lesion?",
+"o": [
+"Brainstem on the right",
+"Spinal cord",
+"Right hemisphere",
+"Peripheral nerves",
+"Left cerebral hemisphere"
+],
+"a": 4,
+"e": "UMN signs with same-side UMN face = opposite hemisphere.",
+"k": "opposite hemisphere",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient has a left third nerve palsy with a dilated pupil and headache. What is the urgent concern?",
+"o": [
+"Multiple sclerosis",
+"Diabetic mononeuropathy",
+"Bell’s palsy",
+"Compression by a posterior communicating artery aneurysm",
+"Myasthenia gravis"
+],
+"a": 3,
+"e": "Urgent CT angiography; diabetic palsies spare the pupil.",
+"k": "dilated pupil = compression",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient has right facial weakness and left arm and leg weakness. Where is the lesion?",
+"o": [
+"Cerebellum",
+"Right hemisphere",
+"Cervical cord",
+"Brainstem (crossed signs)",
+"Left hemisphere"
+],
+"a": 3,
+"e": "Crossed signs localise to the brainstem.",
+"k": "Crossed signs",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient has past-pointing, intention tremor and nystagmus on the left. Where is the lesion?",
+"o": [
+"Spinal cord",
+"Basal ganglia",
+"Left cerebellar hemisphere",
+"Left frontal lobe",
+"Right cerebellar hemisphere"
+],
+"a": 2,
+"e": "Cerebellar signs are on the same side as the lesion.",
+"k": "same side as the lesion",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient walks with a high-stepping gait and slapping foot. What is the likely cause?",
+"o": [
+"Cerebellar disease",
+"Foot drop (common peroneal nerve or L5 root)",
+"Proximal myopathy",
+"Parkinson’s disease",
+"Hemiplegia"
+],
+"a": 1,
+"e": "Waddling gait = proximal myopathy.",
+"k": "high-stepping",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A patient has bitemporal hemianopia. Where is the lesion?",
+"o": [
+"Optic tract",
+"Retina",
+"Optic nerve",
+"Optic chiasm (e.g. pituitary tumour)",
+"Occipital lobe"
+],
+"a": 3,
+"e": "Homonymous hemianopia = tract or radiation.",
+"k": "bitemporal",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A patient speaks fluently but makes no sense and cannot follow commands. What is this?",
+"o": [
+"Dysarthria",
+"Expressive (Broca’s) aphasia",
+"Dysphonia",
+"Receptive (Wernicke’s) aphasia",
+"Mutism"
+],
+"a": 3,
+"e": "Lesion in the dominant temporal lobe.",
+"k": "Wernicke's",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A reflex is absent at the ankle; which root does this test?",
+"o": [
+"C5–C6",
+"L1",
+"C7–C8",
+"L3–L4",
+"S1–S2"
+],
+"a": 4,
+"e": "Knee L3–4, biceps C5–6, triceps C7–8.",
+"k": "ankle S1–2",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient has lost pain and temperature over both shoulders and arms (\"cape\") with wasted hands, but touch is preserved. What is the diagnosis?",
+"o": [
+"Syringomyelia",
+"Multiple sclerosis",
+"Motor neuron disease",
+"Peripheral neuropathy",
+"Cervical spondylosis only"
+],
+"a": 0,
+"e": "Dissociated sensory loss from a central cord cavity.",
+"k": "Dissociated",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

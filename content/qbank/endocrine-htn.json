@@ -88,5 +88,117 @@
 "k": "Every one is tested for hormone excess",
 "s": "new",
 "d": 3
+},
+{
+"q": "A 40-year-old has resistant hypertension and K⁺ 3.1 mmol/L off diuretics. What is the screening test?",
+"o": [
+"Aldosterone–renin ratio",
+"TSH",
+"Dexamethasone suppression test",
+"Renal artery Doppler",
+"Urine metanephrines"
+],
+"a": 0,
+"e": "Primary hyperaldosteronism is the commonest secondary cause; potassium is often normal.",
+"k": "aldosterone–renin ratio",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A woman has episodes of severe headache, sweating and palpitations with BP 220/120 mmHg. What is the best test?",
+"o": [
+"Renin",
+"Aldosterone–renin ratio",
+"Plasma or urine metanephrines",
+"Cortisol",
+"CT adrenals first"
+],
+"a": 2,
+"e": "Phaeochromocytoma; image after biochemistry.",
+"k": "metanephrines",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Before surgery for phaeochromocytoma, which drug is started first?",
+"o": [
+"Spironolactone",
+"Amlodipine alone",
+"Propranolol",
+"Furosemide",
+"Phenoxybenzamine (α-blocker)"
+],
+"a": 4,
+"e": "A β-blocker before α-blockade causes unopposed α action and hypertensive crisis.",
+"k": "α-blocker",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Hyperaldosteronism is confirmed; CT shows bilateral adrenal hyperplasia. What is the treatment?",
+"o": [
+"Spironolactone",
+"Phenoxybenzamine",
+"Bilateral adrenalectomy",
+"Radiotherapy",
+"Unilateral adrenalectomy"
+],
+"a": 0,
+"e": "Adenoma → surgery; hyperplasia → mineralocorticoid antagonist.",
+"k": "spironolactone",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 3 cm adrenal mass is found on CT for back pain. What is checked?",
+"o": [
+"Remove it at once",
+"Biopsy at once",
+"Hormone excess: dexamethasone suppression, metanephrines and (if hypertensive) aldosterone–renin ratio",
+"Chemotherapy",
+"Nothing; benign"
+],
+"a": 2,
+"e": "Remove if functioning, over 4 cm or suspicious.",
+"k": "incidentaloma",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A young man with phaeochromocytoma, medullary thyroid carcinoma and high calcitonin. Which syndrome?",
+"o": [
+"MEN 2",
+"Neurofibromatosis",
+"Von Hippel–Lindau",
+"Carney complex",
+"MEN 1"
+],
+"a": 0,
+"e": "MEN 2: RET mutation; MEN 1: parathyroid, pituitary, pancreas.",
+"k": "MEN 2",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Before adrenalectomy for a CT-visible adenoma in a 60-year-old with hyperaldosteronism, which test proves the adenoma is the source?",
+"o": [
+"Adrenal vein sampling",
+"MIBG scan",
+"Repeat CT",
+"Biopsy",
+"Renin alone"
+],
+"a": 0,
+"e": "Non-functioning incidentalomas are common in older people.",
+"k": "adrenal vein sampling",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

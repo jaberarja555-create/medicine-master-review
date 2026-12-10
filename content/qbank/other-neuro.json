@@ -73,5 +73,53 @@
 "k": "Ramsay Hunt syndrome",
 "s": "new",
 "d": 2
+},
+{
+"q": "A man woke with weakness of the whole right side of his face including the forehead; he cannot close the right eye. Within 72 hours, what is given?",
+"o": [
+"No treatment",
+"Aciclovir alone",
+"Prednisolone and eye protection",
+"Aspirin for stroke",
+"CT and thrombolysis"
+],
+"a": 2,
+"e": "Bell's palsy: LMN palsy involving the forehead; steroids within 72 hours, tape and lubricate the eye.",
+"k": "Bell's palsy",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A patient has facial weakness of the lower face only, sparing the forehead, with arm weakness. What is the lesion?",
+"o": [
+"Guillain–Barré syndrome",
+"Upper motor neuron lesion (stroke)",
+"Ramsay Hunt syndrome",
+"Parotid tumour",
+"Bell's palsy"
+],
+"a": 1,
+"e": "The forehead has bilateral cortical supply and is spared in UMN lesions.",
+"k": "LMN facial palsy",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man has a painful vesicular rash in the ear canal with facial palsy. What is the diagnosis?",
+"o": [
+"Lyme disease",
+"Ramsay Hunt syndrome (herpes zoster)",
+"Otitis media",
+"Stroke",
+"Bell's palsy"
+],
+"a": 1,
+"e": "Treat with aciclovir and prednisolone; worse prognosis than Bell’s palsy.",
+"k": "Bell's palsy",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

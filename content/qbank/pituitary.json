@@ -133,5 +133,133 @@
 "k": "Euvolaemic (no oedema, no dehydration)",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 28-year-old woman has amenorrhoea and galactorrhoea; prolactin is 2500 mU/L and MRI shows a 15 mm adenoma with visual field loss. What is the first treatment?",
+"o": [
+"Bromocriptine never; surgery only",
+"Radiotherapy",
+"Cabergoline",
+"Trans-sphenoidal surgery at once",
+"Observation"
+],
+"a": 2,
+"e": "Dopamine agonists shrink prolactinomas even with visual loss.",
+"k": "cabergoline",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman has amenorrhoea and raised prolactin. She takes metoclopramide for nausea. What is done first?",
+"o": [
+"Stop metoclopramide and recheck prolactin; check pregnancy and TSH",
+"Bromocriptine",
+"Radiotherapy",
+"MRI and cabergoline",
+"Surgery"
+],
+"a": 0,
+"e": "Exclude drugs, pregnancy and hypothyroidism before imaging.",
+"k": "Hyperprolactinaemia",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man has coarse features, large hands, sweating and carpal tunnel syndrome. What is the first test?",
+"o": [
+"Prolactin",
+"Random GH",
+"IGF-1",
+"Dexamethasone test",
+"MRI first"
+],
+"a": 2,
+"e": "Raised IGF-1, then OGTT fails to suppress GH.",
+"k": "IGF-1",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "After a severe postpartum haemorrhage, a woman cannot breastfeed and her periods have not returned. What is the diagnosis?",
+"o": [
+"Sheehan's syndrome",
+"Asherman's syndrome",
+"Postpartum thyroiditis",
+"Premature ovarian failure",
+"Prolactinoma"
+],
+"a": 0,
+"e": "Pituitary infarction causes hypopituitarism.",
+"k": "Sheehan's",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A woman with hypopituitarism needs both hydrocortisone and levothyroxine. Which is started first and why?",
+"o": [
+"Growth hormone first",
+"Neither",
+"Levothyroxine, to raise metabolism",
+"Both together at full dose",
+"Hydrocortisone, because thyroxine can precipitate adrenal crisis"
+],
+"a": 4,
+"e": "Thyroxine increases cortisol clearance.",
+"k": "hydrocortisone before thyroxine",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A smoker has Na 122 mmol/L, plasma osmolality 255, urine osmolality 450, urine Na 50 mmol/L, normal volume and normal thyroid and adrenal tests. What is the diagnosis?",
+"o": [
+"Diabetes insipidus",
+"SIADH, possibly from small cell lung cancer",
+"Dehydration",
+"Addison’s disease",
+"Psychogenic polydipsia"
+],
+"a": 1,
+"e": "Concentrated urine in hyponatraemia with euvolaemia; fluid restriction and treat cause.",
+"k": "SIADH",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man on lithium passes 6 L of dilute urine a day. After water deprivation his urine stays dilute, and desmopressin does not concentrate it. What is the diagnosis?",
+"o": [
+"Nephrogenic diabetes insipidus",
+"Diabetes mellitus",
+"Psychogenic polydipsia",
+"SIADH",
+"Cranial diabetes insipidus"
+],
+"a": 0,
+"e": "No response to desmopressin = nephrogenic; stop lithium, thiazide.",
+"k": "Nephrogenic",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient with a pituitary tumour has sudden severe headache, vomiting, visual loss and collapse. What is given at once?",
+"o": [
+"IV hydrocortisone",
+"Desmopressin",
+"Thrombolysis",
+"Cabergoline",
+"Mannitol"
+],
+"a": 0,
+"e": "Pituitary apoplexy causes acute ACTH deficiency; urgent neurosurgical review.",
+"k": "apoplexy",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

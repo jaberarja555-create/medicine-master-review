@@ -88,5 +88,117 @@
 "k": "Negative during active kala-azar",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 12-year-old from Gedaref has 2 months of fever, weight loss, massive splenomegaly and pancytopenia. rK39 is positive. What is the first-line treatment?",
+"o": [
+"Albendazole",
+"Doxycycline",
+"Sodium stibogluconate with paromomycin for 17 days",
+"Praziquantel",
+"Chloroquine"
+],
+"a": 2,
+"e": "East Africa: SSG + PM for 17 days.",
+"k": "paromomycin",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A pregnant woman has visceral leishmaniasis. What is the treatment?",
+"o": [
+"Sodium stibogluconate",
+"Miltefosine",
+"Defer until delivery",
+"Liposomal amphotericin B",
+"Paromomycin alone"
+],
+"a": 3,
+"e": "Miltefosine is teratogenic; antimonials are avoided in pregnancy.",
+"k": "Liposomal amphotericin",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man treated for kala-azar 4 months ago has fever and enlarging spleen again. rK39 is positive. How is relapse confirmed?",
+"o": [
+"Ultrasound",
+"Splenic or marrow aspirate for parasites",
+"Blood film",
+"Repeat rK39",
+"DAT titre"
+],
+"a": 1,
+"e": "Serology stays positive after cure; parasites must be shown.",
+"k": "test of cure",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "After treatment of kala-azar, a child develops papules and nodules on the face. What is the diagnosis?",
+"o": [
+"Leprosy",
+"Measles",
+"Drug rash",
+"Cutaneous TB",
+"Post-kala-azar dermal leishmaniasis"
+],
+"a": 4,
+"e": "PKDL is common in Sudan; most heals by itself.",
+"k": "PKDL",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man with kala-azar and HIV co-infection needs treatment. Which is preferred?",
+"o": [
+"Liposomal amphotericin B with miltefosine",
+"Paromomycin alone",
+"Sodium stibogluconate alone",
+"Pentamidine",
+"No treatment until CD4 rises"
+],
+"a": 0,
+"e": "HIV, pregnancy, severe disease and age over 50: liposomal amphotericin based treatment.",
+"k": "HIV",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient on sodium stibogluconate develops palpitations. What must be monitored?",
+"o": [
+"Liver size",
+"Hearing",
+"ECG (QT prolongation and arrhythmias)",
+"Urine colour",
+"Vision"
+],
+"a": 2,
+"e": "Antimonials cause cardiotoxicity, pancreatitis and liver toxicity.",
+"k": "sodium stibogluconate",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Which aspirate is most sensitive for Leishman–Donovan bodies?",
+"o": [
+"Lymph node",
+"Splenic aspirate",
+"Peripheral blood",
+"Bone marrow",
+"Liver biopsy"
+],
+"a": 1,
+"e": "Most sensitive but risks bleeding; avoid with low platelets or prolonged INR.",
+"k": "Splenic aspirate",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

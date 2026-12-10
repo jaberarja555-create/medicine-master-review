@@ -103,5 +103,101 @@
 "k": "Long-term azithromycin",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 35-year-old woman has daily cough with large volumes of purulent sputum since childhood measles, clubbing and coarse crackles. What is the best investigation?",
+"o": [
+"Ventilation–perfusion scan",
+"High-resolution CT of the chest",
+"Spirometry only",
+"Bronchoscopy",
+"Sputum cytology"
+],
+"a": 1,
+"e": "HRCT shows dilated bronchi larger than the accompanying artery (signet-ring sign).",
+"k": "signet-ring",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man with bronchiectasis, recurrent sinusitis and infertility has the heart on the right side. What is the diagnosis?",
+"o": [
+"ABPA",
+"Young syndrome",
+"Common variable immunodeficiency",
+"Kartagener syndrome",
+"Cystic fibrosis"
+],
+"a": 3,
+"e": "Primary ciliary dyskinesia with situs inversus is Kartagener syndrome.",
+"k": "Kartagener",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with bronchiectasis has an exacerbation; sputum grows Pseudomonas. Which oral antibiotic is used?",
+"o": [
+"Clarithromycin",
+"Co-trimoxazole",
+"Doxycycline",
+"Amoxicillin",
+"Ciprofloxacin"
+],
+"a": 4,
+"e": "Ciprofloxacin is the oral drug active against Pseudomonas.",
+"k": "ciprofloxacin",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with asthma has worsening control, fleeting X-ray shadows, eosinophilia, high IgE and central bronchiectasis. What is the diagnosis?",
+"o": [
+"Aspergilloma",
+"Löffler syndrome only",
+"Sarcoidosis",
+"Allergic bronchopulmonary aspergillosis",
+"Invasive aspergillosis"
+],
+"a": 3,
+"e": "ABPA is an allergic reaction to Aspergillus in asthma, causing central bronchiectasis.",
+"k": "ABPA",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "After a drinking binge and a seizure, a man has swinging fever and foul sputum; X-ray shows a cavity with an air–fluid level. What is the treatment?",
+"o": [
+"Steroids",
+"Immediate lobectomy",
+"Anti-TB drugs at once",
+"Prolonged antibiotics with anaerobic cover for 4–6 weeks and postural drainage",
+"Five days of amoxicillin"
+],
+"a": 3,
+"e": "Lung abscess after aspiration needs prolonged antibiotics; surgery is rarely needed.",
+"k": "Lung abscess",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with bronchiectasis has three exacerbations a year despite airway clearance. What reduces exacerbations?",
+"o": [
+"Theophylline",
+"Inhaled salbutamol only",
+"Long-term macrolide (azithromycin)",
+"Long-term oral steroid",
+"Antitussives"
+],
+"a": 2,
+"e": "A long-term macrolide is used for frequent exacerbations.",
+"k": "macrolide",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

@@ -103,5 +103,133 @@
 "k": "Glasgow–Blatchford score",
 "s": "new",
 "d": 1
+},
+{
+"q": "A 50-year-old with haematemesis has pulse 120/min and BP 90/60 mmHg. After resuscitation, when should endoscopy be done?",
+"o": [
+"After 1 week",
+"Within 72 hours",
+"Only after transfusion to Hb 12 g/dL",
+"Not needed",
+"Immediately after resuscitation"
+],
+"a": 4,
+"e": "Unstable patients need endoscopy immediately after resuscitation; others within 24 hours.",
+"k": "Endoscopy within 24 hours",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with cirrhosis vomits fresh blood. What is given before endoscopy?",
+"o": [
+"Omeprazole only",
+"Propranolol",
+"Terlipressin and IV ceftriaxone",
+"Vitamin K only",
+"Tranexamic acid"
+],
+"a": 2,
+"e": "Suspected variceal bleeding: terlipressin and antibiotics before endoscopy, then band ligation.",
+"k": "terlipressin",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with upper GI bleeding has Hb 7.6 g/dL, is stable and has no heart disease. Should he be transfused?",
+"o": [
+"Yes; always transfuse 2 units",
+"No; transfuse when Hb is under 7 g/dL",
+"Only fresh frozen plasma",
+"Yes; transfuse to Hb 12 g/dL",
+"Only platelets"
+],
+"a": 1,
+"e": "A restrictive threshold (under 7 g/dL; under 8 with heart disease) gives better outcomes.",
+"k": "under 7 g/dL",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "After endoscopic treatment of a bleeding duodenal ulcer, which drug is given?",
+"o": [
+"High-dose PPI, then H. pylori eradication if positive",
+"Octreotide",
+"Tranexamic acid infusion",
+"No treatment",
+"Warfarin"
+],
+"a": 0,
+"e": "PPIs after endoscopic therapy reduce rebleeding.",
+"k": "high-dose PPI",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A young man vomits several times after drinking alcohol, then vomits fresh blood. He is stable. What is the most likely cause?",
+"o": [
+"Oesophageal varices",
+"Duodenal ulcer",
+"Gastric cancer",
+"Boerhaave syndrome",
+"Mallory–Weiss tear"
+],
+"a": 4,
+"e": "A tear at the gastro-oesophageal junction after retching usually stops by itself.",
+"k": "Mallory–Weiss",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A patient with variceal bleeding continues to bleed despite terlipressin and two attempts at band ligation. What is the bridge to definitive treatment?",
+"o": [
+"Balloon tamponade, then TIPS",
+"Laparotomy",
+"High-dose PPI",
+"Repeat terlipressin only",
+"IV vitamin K"
+],
+"a": 0,
+"e": "Sengstaken–Blakemore tube as a bridge; TIPS for failure of endoscopic therapy.",
+"k": "TIPS",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Why is the blood urea high out of proportion to creatinine in upper GI bleeding?",
+"o": [
+"Rhabdomyolysis",
+"Liver failure",
+"Acute tubular necrosis",
+"Dehydration only",
+"Digestion of blood protein in the gut"
+],
+"a": 4,
+"e": "Blood in the gut is digested and absorbed as protein, raising urea.",
+"k": "raised urea",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 35-year-old has a single episode of melaena, normal observations, Hb 14 g/dL and urea normal. Glasgow–Blatchford score is 0. What is the plan?",
+"o": [
+"Transfuse 2 units",
+"Urgent endoscopy tonight",
+"Outpatient investigation",
+"Start terlipressin",
+"Admit to ICU"
+],
+"a": 2,
+"e": "A Blatchford score of 0 identifies patients safe for outpatient care.",
+"k": "Glasgow–Blatchford",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

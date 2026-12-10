@@ -103,5 +103,101 @@
 "k": "type 1 (distal)",
 "s": "new",
 "d": 3
+},
+{
+"q": "ABG: pH 7.20, PaCO2 22 mmHg, bicarbonate 8 mmol/L; Na 140, Cl 100. What is the disorder?",
+"o": [
+"Metabolic alkalosis",
+"Normal anion gap metabolic acidosis",
+"High anion gap metabolic acidosis with appropriate respiratory compensation",
+"Mixed metabolic and respiratory acidosis",
+"Respiratory acidosis"
+],
+"a": 2,
+"e": "Anion gap = 140 − 108 = 32 (high). Expected PaCO2 = 1.5 × 8 + 8 = 20 ± 2: compensation is appropriate.",
+"k": "Winter's formula",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man with severe diarrhoea has pH 7.28, bicarbonate 14, Na 138, Cl 116. What type of acidosis is this?",
+"o": [
+"High anion gap acidosis",
+"Lactic acidosis",
+"Respiratory acidosis",
+"Ketoacidosis",
+"Normal anion gap (hyperchloraemic) acidosis"
+],
+"a": 4,
+"e": "Anion gap = 138 − 130 = 8 (normal); diarrhoea loses bicarbonate.",
+"k": "Normal anion gap",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with pyloric stenosis has been vomiting for a week. What blood picture is expected?",
+"o": [
+"Respiratory alkalosis",
+"Hyperkalaemic acidosis",
+"Hyperchloraemic acidosis",
+"Hypochloraemic hypokalaemic metabolic alkalosis",
+"High anion gap acidosis"
+],
+"a": 3,
+"e": "Loss of gastric acid causes alkalosis with low chloride and potassium.",
+"k": "vomiting",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man drank home-made alcohol and has blurred vision and severe high anion gap acidosis. What is the toxin and the antidote?",
+"o": [
+"Lactate; bicarbonate only",
+"Methanol; fomepizole or ethanol, and dialysis",
+"Salicylate; N-acetylcysteine",
+"Ethylene glycol; naloxone",
+"Methanol; flumazenil"
+],
+"a": 1,
+"e": "Methanol causes blindness; alcohol dehydrogenase is blocked by fomepizole or ethanol; dialysis removes it.",
+"k": "methanol",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A woman took many aspirin tablets 2 hours ago. What is the early blood gas finding?",
+"o": [
+"Respiratory acidosis",
+"Normal gas",
+"Metabolic alkalosis",
+"Normal anion gap acidosis",
+"Respiratory alkalosis"
+],
+"a": 4,
+"e": "Salicylate stimulates breathing first (respiratory alkalosis), then causes a high anion gap acidosis.",
+"k": "salicylate",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "An anxious young woman has tingling of the lips and fingers and carpopedal spasm. ABG: pH 7.52, PaCO2 25 mmHg. What is the cause of the tingling?",
+"o": [
+"Metabolic acidosis",
+"Stroke",
+"Hypokalaemia",
+"Respiratory alkalosis lowering ionised calcium",
+"Hypoglycaemia"
+],
+"a": 3,
+"e": "Alkalosis increases calcium binding to albumin, lowering ionised calcium.",
+"k": "Respiratory alkalosis",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

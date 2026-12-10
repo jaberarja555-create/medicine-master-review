@@ -118,5 +118,133 @@
 "k": "change to azathioprine before pregnancy",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 25-year-old woman has a malar rash, arthritis, mouth ulcers and proteinuria. ANA is positive. Which test is most specific and follows nephritis activity?",
+"o": [
+"Rheumatoid factor",
+"Anti-histone",
+"Anti-centromere",
+"Anti-dsDNA",
+"ANA titre"
+],
+"a": 3,
+"e": "Anti-Smith is most specific but does not follow activity.",
+"k": "anti-dsDNA",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Which drug should every patient with SLE take unless contraindicated?",
+"o": [
+"Hydroxychloroquine",
+"Prednisolone 40 mg",
+"Rituximab",
+"Cyclophosphamide",
+"Methotrexate"
+],
+"a": 0,
+"e": "Reduces flares and deaths; yearly eye checks after 5 years.",
+"k": "Hydroxychloroquine",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A woman with SLE has rising anti-dsDNA, falling C3 and C4, and new red cell casts. What is the next step?",
+"o": [
+"Stop hydroxychloroquine",
+"Reassure",
+"Kidney biopsy for lupus nephritis",
+"Start antibiotics",
+"Renal ultrasound only"
+],
+"a": 2,
+"e": "Biopsy defines the class and treatment.",
+"k": "kidney biopsy",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Kidney biopsy shows class IV lupus nephritis. What is the induction treatment?",
+"o": [
+"Hydroxychloroquine alone",
+"ACE inhibitor alone",
+"Steroids with mycophenolate (or low-dose IV cyclophosphamide)",
+"Dialysis",
+"NSAIDs"
+],
+"a": 2,
+"e": "Add belimumab or a calcineurin inhibitor; maintenance with mycophenolate or azathioprine.",
+"k": "mycophenolate",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man on hydralazine has arthralgia, rash and serositis; anti-histone antibodies are positive and kidneys are normal. What is the treatment?",
+"o": [
+"Stop hydralazine",
+"Start high-dose steroids for life",
+"Start cyclophosphamide",
+"Rituximab",
+"Kidney biopsy"
+],
+"a": 0,
+"e": "Drug-induced lupus resolves on stopping the drug.",
+"k": "Drug-induced",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A pregnant woman with anti-Ro antibodies. What must be monitored in the fetus?",
+"o": [
+"Fetal thyroid",
+"Amniotic fluid only",
+"Fetal glucose",
+"Fetal kidney size",
+"Fetal heart rate (congenital heart block)"
+],
+"a": 4,
+"e": "Anti-Ro crosses the placenta and damages the conducting system.",
+"k": "Anti-Ro",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient with SLE has fever and a high CRP; her usual flares have high ESR but normal CRP. What should be suspected?",
+"o": [
+"A typical lupus flare",
+"Lupus nephritis",
+"Antiphospholipid syndrome",
+"Drug-induced lupus",
+"Infection"
+],
+"a": 4,
+"e": "CRP is usually normal in active lupus (except serositis); a high CRP suggests infection.",
+"k": "normal CRP",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A woman with SLE has a DVT and recurrent miscarriages. Which antibodies should be checked?",
+"o": [
+"Antiphospholipid antibodies",
+"Anti-Scl-70",
+"c-ANCA",
+"Anti-CCP",
+"Anti-Jo-1"
+],
+"a": 0,
+"e": "Lupus anticoagulant, anticardiolipin and anti-β2-glycoprotein I.",
+"k": "antiphospholipid",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

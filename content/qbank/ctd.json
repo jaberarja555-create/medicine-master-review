@@ -73,5 +73,101 @@
 "k": "nifedipine (modified release) first",
 "s": "new",
 "d": 1
+},
+{
+"q": "A woman with diffuse systemic sclerosis has sudden severe hypertension and rising creatinine. What is the treatment?",
+"o": [
+"High-dose steroids",
+"ACE inhibitor (captopril)",
+"β-blocker",
+"Calcium channel blocker only",
+"Diuretic only"
+],
+"a": 1,
+"e": "Scleroderma renal crisis; steroids can precipitate it.",
+"k": "renal crisis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman has Raynaud’s, tight skin of the fingers, dysphagia and telangiectasia; anti-centromere is positive. Which complication is screened for yearly?",
+"o": [
+"Pulmonary hypertension (echocardiography)",
+"Lung cancer",
+"Lymphoma",
+"Kidney stones",
+"Heart block"
+],
+"a": 0,
+"e": "Limited systemic sclerosis (CREST) is linked to pulmonary hypertension.",
+"k": "CREST",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A woman has dry eyes and dry mouth with parotid swelling; anti-Ro and anti-La are positive. Which serious complication is she at risk of?",
+"o": [
+"Gout",
+"Lymphoma",
+"Stroke",
+"Aortic aneurysm",
+"Colon cancer"
+],
+"a": 1,
+"e": "Sjögren's syndrome raises lymphoma risk; watch for persistent gland enlargement.",
+"k": "lymphoma risk",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 25-year-old woman has white then blue fingers in the cold, no ulcers, normal nail-fold capillaries and negative ANA. What is the diagnosis and treatment?",
+"o": [
+"Vasculitis; cyclophosphamide",
+"Systemic sclerosis; steroids",
+"Thoracic outlet; surgery",
+"Primary Raynaud's; keep warm, nifedipine if needed",
+"SLE; hydroxychloroquine"
+],
+"a": 3,
+"e": "Primary disease is benign.",
+"k": "Raynaud's",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with proximal muscle weakness, mechanic’s hands and interstitial lung disease. Which antibody?",
+"o": [
+"Anti-histone",
+"Anti-Jo-1",
+"Anti-La",
+"Anti-centromere",
+"Anti-dsDNA"
+],
+"a": 1,
+"e": "Antisynthetase syndrome.",
+"k": "anti-Jo-1",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Which antibody is linked to diffuse systemic sclerosis with lung fibrosis?",
+"o": [
+"Anti-Ro",
+"Anti-CCP",
+"Anti-centromere",
+"Anti-Scl-70 (topoisomerase)",
+"Anti-Smith"
+],
+"a": 3,
+"e": "Diffuse disease affects lungs and kidneys early.",
+"k": "Scl-70",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

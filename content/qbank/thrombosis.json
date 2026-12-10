@@ -88,5 +88,117 @@
 "k": "not for mechanical valves",
 "s": "new",
 "d": 1
+},
+{
+"q": "A man on warfarin has INR 9 and no bleeding. What is done?",
+"o": [
+"Continue warfarin",
+"Omit warfarin and give oral vitamin K",
+"FFP",
+"Protamine",
+"IV vitamin K and PCC"
+],
+"a": 1,
+"e": "Major bleeding needs IV vitamin K and PCC.",
+"k": "oral vitamin K",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman on warfarin starts clarithromycin. What happens to the INR?",
+"o": [
+"It rises",
+"It falls only in men",
+"It falls",
+"No change",
+"It becomes unmeasurable"
+],
+"a": 0,
+"e": "Enzyme inhibitors raise INR; inducers (rifampicin) lower it.",
+"k": "interactions",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient on dabigatran has a major bleed. What reverses it?",
+"o": [
+"FFP alone",
+"Idarucizumab",
+"Protamine",
+"Andexanet for dabigatran",
+"Vitamin K"
+],
+"a": 1,
+"e": "Andexanet reverses factor Xa inhibitors.",
+"k": "idarucizumab",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman has had a DVT and two miscarriages; anticardiolipin antibodies are positive twice 12 weeks apart. What is the long-term treatment?",
+"o": [
+"Aspirin alone",
+"Warfarin (DOACs are avoided)",
+"No treatment",
+"Rivaroxaban",
+"LMWH for 3 months only"
+],
+"a": 1,
+"e": "Antiphospholipid syndrome; LMWH and aspirin in pregnancy.",
+"k": "Antiphospholipid",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient with kidney failure (creatinine clearance 20 mL/min) needs heparin. Which is preferred?",
+"o": [
+"Dabigatran",
+"Rivaroxaban",
+"Fondaparinux",
+"Full-dose LMWH unchanged",
+"Unfractionated heparin with APTT monitoring"
+],
+"a": 4,
+"e": "LMWH accumulates in kidney failure; UFH is reversible with protamine.",
+"k": "unfractionated",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "What is the target INR for a mechanical mitral valve?",
+"o": [
+"2.5–3.5",
+"1.5–2.0",
+"2.0–3.0",
+"4.0–5.0",
+"Under 1.5"
+],
+"a": 0,
+"e": "Mechanical valves need warfarin; DOACs are contraindicated.",
+"k": "mechanical mitral",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Which inherited thrombophilia is the commonest?",
+"o": [
+"Antithrombin deficiency",
+"Protein S deficiency",
+"Protein C deficiency",
+"Prothrombin gene mutation",
+"Factor V Leiden"
+],
+"a": 4,
+"e": "Resistance to activated protein C.",
+"k": "factor V Leiden",
+"s": "new",
+"d": 1,
+"x": 1
 }
 ]

@@ -118,5 +118,165 @@
 "k": "Hb below 7 g/dL",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 65-year-old man has Hb 9 g/dL, MCV 70 fL and ferritin 8 µg/L. He has no GI symptoms. What is the next step?",
+"o": [
+"Oral iron and no further tests",
+"Bone marrow biopsy",
+"Blood transfusion",
+"Haemoglobin electrophoresis",
+"Upper and lower GI endoscopy"
+],
+"a": 4,
+"e": "Iron deficiency in a man or postmenopausal woman needs investigation for GI cancer.",
+"k": "GI: ulcers, cancer",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman with microcytic anaemia has normal ferritin and raised HbA2. What is the diagnosis?",
+"o": [
+"Anaemia of chronic disease",
+"Iron deficiency",
+"Lead poisoning",
+"Sideroblastic anaemia",
+"β-thalassaemia trait"
+],
+"a": 4,
+"e": "Iron does not help thalassaemia trait; offer genetic counselling.",
+"k": "raised HbA2",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman with rheumatoid arthritis has Hb 10 g/dL, MCV 82 fL, ferritin 250 µg/L, low serum iron and low TIBC. What is the diagnosis?",
+"o": [
+"Iron deficiency",
+"Anaemia of chronic disease",
+"B12 deficiency",
+"Thalassaemia trait",
+"Aplastic anaemia"
+],
+"a": 1,
+"e": "Ferritin is an acute-phase protein; low TIBC distinguishes it from iron deficiency.",
+"k": "chronic disease",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient with pernicious anaemia and neurological signs starts B12. How is hydroxocobalamin given?",
+"o": [
+"Monthly for 3 months only",
+"Single IM dose",
+"IM 1 mg on alternate days until neurology stops improving, then every 2–3 months for life",
+"IV daily for a week then stop",
+"Oral 50 µg daily"
+],
+"a": 2,
+"e": "Lifelong replacement because absorption is lost.",
+"k": "hydroxocobalamin",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman with B12 deficiency and folate deficiency is given folic acid alone. What is the danger?",
+"o": [
+"Hypercalcaemia",
+"Haemolysis",
+"Worsening of subacute combined degeneration of the cord",
+"Thrombosis",
+"Iron overload"
+],
+"a": 2,
+"e": "Always replace B12 first (or together).",
+"k": "folic acid",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman starts oral iron for iron deficiency anaemia. When does a response first appear?",
+"o": [
+"No change for 3 months",
+"Hb normal in 1 week",
+"MCV normal in 2 days",
+"Reticulocyte rise in 7–10 days",
+"Ferritin normal in 3 days"
+],
+"a": 3,
+"e": "Hb rises 1–2 g/dL every 2–3 weeks; continue 3 months after Hb is normal.",
+"k": "reticulocytes",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Twenty minutes into a blood transfusion, a patient has fever, loin pain and hypotension. What is done first?",
+"o": [
+"Give antihistamine and continue",
+"Stop the transfusion and check patient and unit identity",
+"Give paracetamol and continue",
+"Give furosemide and continue",
+"Slow the transfusion"
+],
+"a": 1,
+"e": "Acute haemolytic reaction from ABO incompatibility.",
+"k": "ABO incompatibility",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "An elderly patient with heart failure becomes breathless with raised JVP and crackles during a 4-unit transfusion. What is the likely cause?",
+"o": [
+"Haemolysis",
+"Sepsis",
+"Anaphylaxis",
+"TRALI",
+"Transfusion-associated circulatory overload (TACO)"
+],
+"a": 4,
+"e": "TACO responds to diuretics; TRALI has normal JVP and needs no diuretic.",
+"k": "TACO",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man from Kassala with kala-azar has pancytopenia and a huge spleen. What is the mechanism?",
+"o": [
+"Iron deficiency",
+"Aplastic anaemia",
+"B12 deficiency only",
+"Leukaemia",
+"Hypersplenism with marrow involvement"
+],
+"a": 4,
+"e": "Pancytopenia improves with treatment of kala-azar.",
+"k": "hypersplenism",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient received chloramphenicol and developed pancytopenia with a hypocellular marrow. What is the diagnosis?",
+"o": [
+"Myelofibrosis",
+"Aplastic anaemia",
+"Leukaemia",
+"Hypersplenism",
+"Megaloblastic anaemia"
+],
+"a": 1,
+"e": "Treat with ciclosporin and ATG or transplant.",
+"k": "Aplastic",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

@@ -133,5 +133,165 @@
 "k": "pre-XDR",
 "s": "new",
 "d": 3
+},
+{
+"q": "A 35-year-old man has cough for 6 weeks, night sweats and weight loss; chest X-ray shows an upper-lobe cavity. What is the first test?",
+"o": [
+"IGRA",
+"Xpert MTB/RIF Ultra on sputum",
+"Tuberculin skin test",
+"CT chest",
+"Bronchoscopy"
+],
+"a": 1,
+"e": "Xpert detects TB and rifampicin resistance in 2 hours.",
+"k": "Xpert",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "After 2 months of HRZE for smear-positive TB, the sputum smear is still positive at month 5. What is this?",
+"o": [
+"Normal; continue",
+"Relapse",
+"IRIS",
+"Treatment failure; test for drug resistance",
+"Cure"
+],
+"a": 3,
+"e": "Positive at month 5 or later = failure.",
+"k": "month 5",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman on rifampicin for TB asks about her combined contraceptive pill. What advice is correct?",
+"o": [
+"Take the pill twice daily",
+"Stop TB treatment",
+"No interaction",
+"Rifampicin reduces the pill’s effect; use another method",
+"Double the TB dose"
+],
+"a": 3,
+"e": "Rifampicin is a strong enzyme inducer (also warfarin and some ART).",
+"k": "Rifampicin",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient on TB treatment reports that red and green look the same. Which drug is responsible?",
+"o": [
+"Pyrazinamide",
+"Streptomycin",
+"Isoniazid",
+"Ethambutol",
+"Rifampicin"
+],
+"a": 3,
+"e": "Optic neuritis: colour vision is lost first; stop ethambutol.",
+"k": "Ethambutol",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man with HIV (CD4 90) is diagnosed with pulmonary TB. When is ART started?",
+"o": [
+"Never with rifampicin",
+"After TB treatment ends",
+"Within 2 weeks of starting TB treatment",
+"After 6 months",
+"Before TB treatment"
+],
+"a": 2,
+"e": "Early ART reduces death; delay to 4–8 weeks only in TB meningitis.",
+"k": "within 2 weeks",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Three weeks after starting ART, a man on TB treatment has new fever and enlarging neck nodes. His TB was improving. What is the likely cause?",
+"o": [
+"Lymphoma",
+"TB drug resistance",
+"IRIS (immune reconstitution); continue both treatments",
+"Drug allergy; stop ART",
+"ART failure"
+],
+"a": 2,
+"e": "Paradoxical worsening as immunity recovers; prednisolone if severe.",
+"k": "IRIS",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient on HRZE has ALT 6 times normal without symptoms. What is the management?",
+"o": [
+"Continue all drugs",
+"Stop ethambutol only",
+"Add steroids",
+"Stop all TB drugs and reintroduce one by one when ALT falls",
+"Switch to streptomycin alone"
+],
+"a": 3,
+"e": "Drug hepatitis: ALT over 5 times normal without symptoms, or 3 times with symptoms.",
+"k": "Drug-induced hepatitis",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Pleural fluid: exudate, lymphocytes, adenosine deaminase 75 U/L; Xpert is negative. What is the likely diagnosis?",
+"o": [
+"Heart failure",
+"Tuberculous pleural effusion",
+"Empyema",
+"Malignant effusion",
+"Parapneumonic effusion"
+],
+"a": 1,
+"e": "ADA over 40 U/L in a lymphocytic exudate supports TB; pleural biopsy confirms.",
+"k": "adenosine deaminase",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Xpert shows TB with rifampicin resistance. What is the WHO-preferred treatment?",
+"o": [
+"BPaLM for 6 months",
+"Add streptomycin to HRZE",
+"HRZE for 12 months",
+"2HRZE/4HR",
+"Isoniazid alone"
+],
+"a": 0,
+"e": "Bedaquiline, pretomanid, linezolid, moxifloxacin.",
+"k": "BPaLM",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "The 3-year-old child of a woman with smear-positive TB is well with a normal chest X-ray. What is advised?",
+"o": [
+"Repeat X-ray in a year",
+"TB preventive treatment",
+"Full 6-month treatment",
+"BCG booster only",
+"Nothing"
+],
+"a": 1,
+"e": "Household contacts receive preventive therapy (isoniazid 6 months or 3HP).",
+"k": "household contacts",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

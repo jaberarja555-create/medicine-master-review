@@ -103,5 +103,133 @@
 "k": "does not correct = inhibitor",
 "s": "new",
 "d": 3
+},
+{
+"q": "A boy has a swollen painful knee after minor trauma. APTT is prolonged; PT and platelets are normal. His maternal uncle bled after surgery. What is the diagnosis?",
+"o": [
+"Vitamin K deficiency",
+"ITP",
+"von Willebrand disease",
+"Haemophilia A or B",
+"DIC"
+],
+"a": 3,
+"e": "X-linked; factor VIII or IX assay; treat with factor replacement.",
+"k": "Haemophilia",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A woman has heavy periods and gum bleeding; bleeding time is prolonged, platelets normal; her father has the same. What is the diagnosis?",
+"o": [
+"Vitamin K deficiency",
+"ITP",
+"Glanzmann thrombasthenia only",
+"von Willebrand disease",
+"Haemophilia A"
+],
+"a": 3,
+"e": "Commonest inherited bleeding disorder; desmopressin and tranexamic acid.",
+"k": "von Willebrand",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 30-year-old woman has petechiae and platelets 8 × 10⁹/L; blood count and film are otherwise normal. What is the first treatment?",
+"o": [
+"Platelet transfusion alone",
+"Heparin",
+"No treatment",
+"Splenectomy",
+"Prednisolone (with IVIG if bleeding)"
+],
+"a": 4,
+"e": "ITP; treat when bleeding or platelets under 20–30.",
+"k": "Immune thrombocytopenia",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman with placental abruption bleeds from cannula sites; platelets are low, PT and APTT prolonged, fibrinogen 80 mg/dL. What is given with treatment of the cause?",
+"o": [
+"Vitamin K only",
+"Tranexamic acid only",
+"Cryoprecipitate, FFP and platelets",
+"Heparin",
+"Nothing"
+],
+"a": 2,
+"e": "DIC: replace when bleeding; cryoprecipitate when fibrinogen is under 150 mg/dL.",
+"k": "Disseminated intravascular coagulation",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient on heparin for 7 days has platelets fall from 250 to 90 × 10⁹/L with a new leg DVT. What is done?",
+"o": [
+"Give platelets",
+"Switch to LMWH",
+"Stop all heparin and start a non-heparin anticoagulant (e.g. argatroban)",
+"Start warfarin alone at once",
+"Continue heparin"
+],
+"a": 2,
+"e": "Heparin-induced thrombocytopenia causes thrombosis, not bleeding.",
+"k": "HIT",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient has a prolonged APTT that does not correct with normal plasma, and recurrent miscarriages. What is the likely cause?",
+"o": [
+"von Willebrand disease",
+"Lupus anticoagulant (antiphospholipid syndrome)",
+"Vitamin K deficiency",
+"Haemophilia",
+"Liver disease"
+],
+"a": 1,
+"e": "Despite the name, it causes clotting.",
+"k": "lupus anticoagulant",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man with prolonged PT has obstructive jaundice. Why?",
+"o": [
+"Vitamin K malabsorption",
+"Platelet dysfunction",
+"DIC",
+"Heparin effect",
+"Factor VIII deficiency"
+],
+"a": 0,
+"e": "Vitamin K needs bile salts for absorption; give IV vitamin K before surgery.",
+"k": "vitamin K deficiency",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with mild haemophilia A needs a tooth extraction. What can raise factor VIII?",
+"o": [
+"Desmopressin with tranexamic acid",
+"Platelets",
+"Vitamin K",
+"Aspirin",
+"FFP only"
+],
+"a": 0,
+"e": "Desmopressin releases factor VIII and von Willebrand factor.",
+"k": "desmopressin",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

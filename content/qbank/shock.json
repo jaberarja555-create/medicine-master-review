@@ -73,5 +73,117 @@
 "k": "boluses of 250–500 mL",
 "s": "new",
 "d": 1
+},
+{
+"q": "A man with a massive anterior MI has BP 80/50 mmHg, cold peripheries, raised JVP and crackles. What type of shock?",
+"o": [
+"Septic",
+"Neurogenic",
+"Cardiogenic",
+"Anaphylactic",
+"Hypovolaemic"
+],
+"a": 2,
+"e": "Fluids can worsen pulmonary oedema; inotrope and urgent PCI.",
+"k": "Cardiogenic",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A trauma patient has hypotension, distended neck veins and absent breath sounds with tracheal deviation. What is done first?",
+"o": [
+"Pericardiocentesis",
+"Fluid bolus 2 L",
+"Noradrenaline",
+"Chest X-ray",
+"Needle decompression of the chest"
+],
+"a": 4,
+"e": "Tension pneumothorax is obstructive shock; treat clinically.",
+"k": "tension pneumothorax",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with hypotension, raised JVP, muffled heart sounds and pulsus paradoxus. What is the diagnosis?",
+"o": [
+"Cardiac tamponade",
+"Tension pneumothorax",
+"Sepsis",
+"Massive PE",
+"Hypovolaemia"
+],
+"a": 0,
+"e": "Beck’s triad; echocardiography and pericardiocentesis.",
+"k": "tamponade",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with septic shock remains at MAP 58 mmHg after 30 mL/kg of fluids. What is next?",
+"o": [
+"Noradrenaline",
+"Another 3 L of fluid",
+"Dobutamine alone",
+"Dopamine first line",
+"Steroids alone"
+],
+"a": 0,
+"e": "Noradrenaline is first-line vasopressor; target MAP 65 mmHg.",
+"k": "noradrenaline",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with spinal cord injury at T2 has BP 80/40 mmHg, pulse 50/min and warm limbs. What type of shock?",
+"o": [
+"Anaphylaxis",
+"Cardiogenic shock",
+"Septic shock",
+"Neurogenic shock",
+"Hypovolaemic shock"
+],
+"a": 3,
+"e": "Loss of sympathetic tone gives hypotension with bradycardia; exclude bleeding first.",
+"k": "neurogenic",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Which sign is the best simple measure that resuscitation of shock is working?",
+"o": [
+"Haemoglobin",
+"Temperature",
+"Pupil size",
+"Urine output over 0.5 mL/kg/hour",
+"Respiratory rate only"
+],
+"a": 3,
+"e": "With MAP 65 or more, falling lactate and better mental state.",
+"k": "urine over 0.5",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with suspected cardiogenic shock is given 2 L of saline and now has worse breathing and SpO₂ 82%. What was the error?",
+"o": [
+"Not giving antibiotics",
+"Giving oxygen",
+"Not giving steroids",
+"Too little fluid",
+"Large fluid boluses without checking for fluid overload"
+],
+"a": 4,
+"e": "Assess JVP and lungs after each 250–500 mL bolus.",
+"k": "reassess",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

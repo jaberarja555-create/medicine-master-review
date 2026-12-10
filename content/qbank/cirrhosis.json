@@ -118,5 +118,133 @@
 "k": "anti-mitochondrial antibodies",
 "s": "new",
 "d": 1
+},
+{
+"q": "A man with cirrhosis and ascites has fever, abdominal tenderness and confusion. Ascitic tap shows 450 neutrophils/mm³. What is the treatment?",
+"o": [
+"IV ceftriaxone with albumin 1.5 g/kg on day 1 and 1 g/kg on day 3",
+"Large-volume paracentesis only",
+"Laparotomy",
+"Diuretics only",
+"Oral metronidazole"
+],
+"a": 0,
+"e": "SBP: neutrophils 250/mm³ or more; antibiotics with albumin reduce kidney failure and death.",
+"k": "250/mm³",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with cirrhosis becomes confused with a flapping tremor. He had melaena yesterday. What is the first treatment?",
+"o": [
+"Sedate with diazepam",
+"Treat the bleeding and give lactulose",
+"Protein-free diet",
+"Start a β-blocker",
+"Stop all feeding"
+],
+"a": 1,
+"e": "Find and treat the precipitant (GI bleed); lactulose to 2–3 soft stools a day; protein is not restricted.",
+"k": "lactulose",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Ascitic fluid: SAAG 1.6 g/dL, protein 1.2 g/dL. What is the cause?",
+"o": [
+"Tuberculous peritonitis",
+"Portal hypertension from cirrhosis",
+"Nephrotic syndrome only",
+"Pancreatic ascites",
+"Peritoneal carcinomatosis"
+],
+"a": 1,
+"e": "SAAG 1.1 g/dL or more means portal hypertension; low protein fits cirrhosis.",
+"k": "SAAG",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man with tense ascites has 8 L drained. How much albumin should be given?",
+"o": [
+"20 g only",
+"8 g per litre removed (64 g)",
+"100 g per litre",
+"1 g per kg",
+"None"
+],
+"a": 1,
+"e": "Albumin 8 g per litre removed when over 5 L prevents circulatory dysfunction.",
+"k": "8 g per litre",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 20-year-old has liver disease, tremor, behavioural change and brown rings around the cornea. Which test is low?",
+"o": [
+"α1-antitrypsin",
+"Alpha-fetoprotein",
+"Ferritin",
+"Serum caeruloplasmin",
+"Serum copper in urine"
+],
+"a": 3,
+"e": "Wilson's disease: low caeruloplasmin, high urinary copper, Kayser–Fleischer rings.",
+"k": "Wilson's",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with cirrhosis has rising creatinine with no shock, no nephrotoxins and no improvement after 2 days of albumin. Urine is bland. What is the diagnosis and treatment?",
+"o": [
+"Acute tubular necrosis; dialysis",
+"Pre-renal failure; more saline",
+"Glomerulonephritis; steroids",
+"Hepatorenal syndrome; terlipressin with albumin",
+"Obstruction; catheter"
+],
+"a": 3,
+"e": "Hepatorenal syndrome is functional kidney failure in advanced cirrhosis; transplant is the cure.",
+"k": "Hepatorenal",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man with newly diagnosed cirrhosis has medium varices on endoscopy and has never bled. What is advised?",
+"o": [
+"TIPS",
+"Isosorbide mononitrate alone",
+"Sclerotherapy",
+"Carvedilol (or band ligation)",
+"No treatment"
+],
+"a": 3,
+"e": "Primary prevention: a non-selective β-blocker (carvedilol) or band ligation.",
+"k": "carvedilol",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 50-year-old man with diabetes, arthralgia, bronze skin and cirrhosis has high ferritin and transferrin saturation 80%. What is the treatment?",
+"o": [
+"Iron chelation first line",
+"Steroids",
+"Liver transplant at once",
+"Regular venesection",
+"Penicillamine"
+],
+"a": 3,
+"e": "Haemochromatosis is treated by venesection.",
+"k": "haemochromatosis",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

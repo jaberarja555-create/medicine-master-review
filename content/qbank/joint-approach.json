@@ -88,5 +88,101 @@
 "k": "Salmonella in sickle cell disease",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 60-year-old with diabetes has a hot, swollen, very painful knee and fever 38.8 °C. What is done before antibiotics?",
+"o": [
+"MRI of the knee",
+"Aspirate the joint for Gram stain, culture and crystals, and take blood cultures",
+"Start allopurinol",
+"Intra-articular steroid",
+"Wait 48 hours"
+],
+"a": 1,
+"e": "Septic arthritis destroys the joint in days; aspirate first, then IV antibiotics.",
+"k": "Aspirate the joint",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Synovial fluid from a swollen knee has 80 000 white cells/mm³, mostly neutrophils, and no crystals. What is the likely diagnosis?",
+"o": [
+"Gout",
+"Osteoarthritis",
+"Haemarthrosis",
+"Rheumatoid arthritis",
+"Septic arthritis"
+],
+"a": 4,
+"e": "Over 50 000/mm³ suggests infection; crystals can coexist with infection too.",
+"k": "septic usually over 50 000",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A sexually active 22-year-old woman has a pustular rash, tenosynovitis of the wrist and a swollen knee. Which organism is likely?",
+"o": [
+"Staphylococcus aureus",
+"Salmonella",
+"Mycobacterium tuberculosis",
+"Streptococcus pneumoniae",
+"Neisseria gonorrhoeae"
+],
+"a": 4,
+"e": "Disseminated gonococcal infection; ceftriaxone.",
+"k": "gonococcus",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A gout patient has a hot knee; aspirate shows urate crystals and Gram-positive cocci. What is the management?",
+"o": [
+"Intra-articular steroid",
+"NSAID only",
+"Allopurinol only",
+"Colchicine only",
+"Treat as septic arthritis with IV antibiotics and washout"
+],
+"a": 4,
+"e": "Crystals do not exclude infection.",
+"k": "septic arthritis",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A woman has 2 hours of morning stiffness in both hands that improves with use. What type of joint disease is this?",
+"o": [
+"Degenerative only",
+"Psychogenic",
+"Mechanical",
+"Inflammatory",
+"Septic"
+],
+"a": 3,
+"e": "Morning stiffness over 30 minutes that improves with activity is inflammatory.",
+"k": "Inflammatory",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "How long are antibiotics usually given for septic arthritis of a native joint?",
+"o": [
+"About 2 weeks IV, then oral to a total of about 6 weeks",
+"6 months",
+"Single dose",
+"1 year",
+"3 days"
+],
+"a": 0,
+"e": "Flucloxacillin (vancomycin for MRSA).",
+"k": "2 weeks",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

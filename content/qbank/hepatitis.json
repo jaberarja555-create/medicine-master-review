@@ -118,5 +118,133 @@
 "k": "never after vaccination",
 "s": "new",
 "d": 3
+},
+{
+"q": "Serology: HBsAg negative, anti-HBs positive, anti-HBc negative. What does this mean?",
+"o": [
+"Immunity from vaccination",
+"Past natural infection",
+"Window period",
+"Chronic infection",
+"Acute infection"
+],
+"a": 0,
+"e": "Vaccination gives anti-HBs only; natural infection also gives anti-HBc.",
+"k": "Anti-HBs",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Serology: HBsAg negative, anti-HBs negative, anti-HBc IgM positive. What is the state?",
+"o": [
+"Window period of acute hepatitis B",
+"Hepatitis D",
+"Chronic carrier",
+"Vaccinated",
+"Never infected"
+],
+"a": 0,
+"e": "Between loss of HBsAg and appearance of anti-HBs only anti-HBc IgM is positive.",
+"k": "window period",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A pregnant woman in her third trimester has acute hepatitis with jaundice and rapid liver failure after drinking well water. Which virus is most likely?",
+"o": [
+"Hepatitis A",
+"Hepatitis D",
+"Hepatitis C",
+"Hepatitis E",
+"Hepatitis B"
+],
+"a": 3,
+"e": "Hepatitis E is faeco-oral and causes severe liver failure in pregnancy.",
+"k": "pregnancy",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 30-year-old with chronic hepatitis B has ALT twice normal and HBV DNA 50 000 IU/mL. What is the treatment?",
+"o": [
+"Ribavirin",
+"No treatment",
+"Interferon for 2 weeks",
+"Tenofovir or entecavir long term",
+"Lamivudine for 3 months"
+],
+"a": 3,
+"e": "Raised ALT with HBV DNA over 2000 IU/mL is an indication; tenofovir or entecavir are first line.",
+"k": "tenofovir",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with chronic hepatitis C has vasculitic purpura and proteinuria. What is the best treatment of the cause?",
+"o": [
+"Steroids alone",
+"Lamivudine",
+"Interferon alone for a year",
+"No treatment is possible",
+"Direct-acting antivirals for 12 weeks"
+],
+"a": 4,
+"e": "Direct-acting antivirals cure over 95% and treat cryoglobulinaemia.",
+"k": "sofosbuvir",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A student took 40 paracetamol tablets 6 hours ago. What is the antidote?",
+"o": [
+"Vitamin K",
+"N-acetylcysteine",
+"Flumazenil",
+"Naloxone",
+"Activated charcoal only"
+],
+"a": 1,
+"e": "N-acetylcysteine replenishes glutathione; give according to the level and timing.",
+"k": "N-acetylcysteine",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Which patient with chronic hepatitis B needs 6-monthly ultrasound for hepatocellular carcinoma?",
+"o": [
+"A child with acute hepatitis A",
+"A person with past infection and no cirrhosis",
+"A vaccinated nurse",
+"A man with cirrhosis",
+"A person with anti-HBs only"
+],
+"a": 3,
+"e": "Cirrhosis and high-risk carriers need ultrasound (with or without AFP) every 6 months.",
+"k": "every 6 months",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with known hepatitis B suddenly deteriorates with a flare of hepatitis. Which co-infection should be checked?",
+"o": [
+"Cytomegalovirus",
+"Hepatitis G",
+"Hepatitis A",
+"Hepatitis E",
+"Hepatitis D"
+],
+"a": 4,
+"e": "Hepatitis D needs hepatitis B; superinfection causes a severe flare.",
+"k": "Hepatitis D",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

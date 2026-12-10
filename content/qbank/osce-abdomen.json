@@ -88,5 +88,133 @@
 "k": "visceral leishmaniasis",
 "s": "new",
 "d": 2
+},
+{
+"q": "A left upper quadrant mass: you cannot get above it, it has a notch, moves towards the right iliac fossa on breathing and is dull. What is it?",
+"o": [
+"Pancreatic cyst",
+"Spleen",
+"Stomach",
+"Left kidney",
+"Colon"
+],
+"a": 1,
+"e": "Kidney is ballotable, resonant and you can get above it.",
+"k": "Spleen",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man from an endemic area has a spleen 15 cm below the costal margin. Which cause is NOT a usual cause of massive splenomegaly?",
+"o": [
+"Myelofibrosis",
+"Hyper-reactive malarial splenomegaly",
+"Kala-azar",
+"CML",
+"Infectious mononucleosis"
+],
+"a": 4,
+"e": "Glandular fever causes mild splenomegaly.",
+"k": "Massive splenomegaly",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Dilated abdominal veins flow away from the umbilicus. What does this indicate?",
+"o": [
+"Normal veins",
+"Portal hypertension",
+"Heart failure",
+"IVC obstruction",
+"SVC obstruction"
+],
+"a": 1,
+"e": "Upward flow below the umbilicus suggests IVC obstruction.",
+"k": "away from the umbilicus",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Which sign is the most reliable for moderate ascites?",
+"o": [
+"Shifting dullness",
+"Bulging flanks only",
+"Fluid thrill",
+"Caput medusae",
+"Everted umbilicus"
+],
+"a": 0,
+"e": "Fluid thrill appears only with large tense ascites.",
+"k": "Shifting dullness",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man has a large, hard, irregular liver with a bruit. What is the likely diagnosis?",
+"o": [
+"Amoebic abscess",
+"Right heart failure",
+"Hepatitis A",
+"Fatty liver",
+"Hepatocellular carcinoma"
+],
+"a": 4,
+"e": "Check AFP; bruit also in alcoholic hepatitis.",
+"k": "bruit over the liver",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient has bilateral ballotable flank masses, hypertension and haematuria. What is the diagnosis?",
+"o": [
+"Bilateral hydronephrosis only",
+"Renal cell carcinoma",
+"Adult polycystic kidney disease",
+"Lymphoma",
+"Massive splenomegaly"
+],
+"a": 2,
+"e": "Associated with berry aneurysms and liver cysts.",
+"k": "polycystic",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Which signs of chronic liver disease are found on the hands?",
+"o": [
+"Heberden’s nodes",
+"Leukonychia, clubbing, palmar erythema, Dupuytren’s contracture and flapping tremor",
+"Koilonychia only",
+"Tophi",
+"Splinter haemorrhages"
+],
+"a": 1,
+"e": "Leukonychia reflects low albumin.",
+"k": "leukonychia",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A patient with cirrhosis has an enlarged left lobe of the liver and a huge spleen with preserved liver function. Which cause is likely in Sudan?",
+"o": [
+"Wilson’s disease",
+"Haemochromatosis",
+"Primary biliary cholangitis",
+"Schistosomal periportal fibrosis",
+"Alcoholic cirrhosis"
+],
+"a": 3,
+"e": "Left lobe enlargement occurs in schistosomiasis and HCC.",
+"k": "Left lobe enlargement",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

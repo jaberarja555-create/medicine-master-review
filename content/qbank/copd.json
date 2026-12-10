@@ -133,5 +133,117 @@
 "k": "When sputum becomes purulent",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 64-year-old smoker with COPD has an exacerbation. ABG on 4 L/min oxygen: pH 7.29, PaCO2 8.4 kPa, PaO2 11 kPa. What should be done next?",
+"o": [
+"Intubate immediately",
+"Increase oxygen to 15 L/min",
+"Change to a 28% Venturi mask aiming at saturation 88–92% and consider NIV",
+"Give IV sodium bicarbonate",
+"Stop oxygen completely"
+],
+"a": 2,
+"e": "Over-oxygenation causes CO2 retention; controlled oxygen to 88–92%, and NIV if pH stays 7.35 or less with raised CO2.",
+"k": "88–92%",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A 38-year-old non-smoker has emphysema mainly in the lower lobes and abnormal liver tests. What is the likely cause?",
+"o": [
+"α1-antitrypsin deficiency",
+"Biomass smoke",
+"Sarcoidosis",
+"Bronchiectasis",
+"Asthma"
+],
+"a": 0,
+"e": "Young age, lower-lobe emphysema and liver disease suggest α1-antitrypsin deficiency.",
+"k": "α1-antitrypsin",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Which measures improve survival in COPD?",
+"o": [
+"Inhaled steroids alone",
+"Stopping smoking and long-term oxygen when indicated",
+"Mucolytics",
+"Theophylline",
+"Long-term antibiotics in all patients"
+],
+"a": 1,
+"e": "Only stopping smoking (slows FEV1 decline) and long-term oxygen improve survival.",
+"k": "improve survival",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A 70-year-old ex-smoker with COPD has resting PaO2 7.0 kPa on two occasions 3 weeks apart while stable. What is advised?",
+"o": [
+"Home NIV for all",
+"Oxygen only at night",
+"Oxygen only during exercise",
+"Long-term oxygen for at least 15 hours a day",
+"No oxygen, because CO2 may rise"
+],
+"a": 3,
+"e": "PaO2 7.3 kPa or less when stable is an indication for long-term oxygen in a non-smoker.",
+"k": "15 hours",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman with COPD (group E) has two exacerbations a year on LABA + LAMA; blood eosinophils are 450/µL. What is added?",
+"o": [
+"Oral prednisolone daily",
+"Montelukast",
+"An inhaled corticosteroid",
+"Theophylline",
+"A second LAMA"
+],
+"a": 2,
+"e": "GOLD advises adding an ICS for exacerbations when eosinophils are 300/µL or more.",
+"k": "300/µL",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Which feature points to COPD rather than asthma?",
+"o": [
+"Onset in childhood",
+"Night-time symptoms with atopy",
+"A 60-year-old smoker with progressive symptoms and little reversibility",
+"FEV1 improves by 400 mL after salbutamol",
+"Raised FeNO"
+],
+"a": 2,
+"e": "COPD: older smoker, progressive symptoms, little reversibility; marked reversibility suggests asthma.",
+"k": "little reversibility",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A woman from a rural village has cooked over wood fires for 40 years and never smoked. She has a chronic productive cough and FEV1/FVC 0.6 after bronchodilator. What is the diagnosis?",
+"o": [
+"Tuberculosis",
+"Sarcoidosis",
+"Idiopathic pulmonary fibrosis",
+"Asthma",
+"COPD from biomass smoke"
+],
+"a": 4,
+"e": "Biomass smoke is an important cause of COPD in women in rural areas.",
+"k": "biomass",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

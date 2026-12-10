@@ -103,5 +103,117 @@
 "k": "Chronic carrier",
 "s": "new",
 "d": 3
+},
+{
+"q": "A man has 8 days of rising fever, headache, constipation and a pulse of 84/min with temperature 39.5 °C. What is the best test now?",
+"o": [
+"Widal test",
+"Bone marrow biopsy only",
+"Stool culture",
+"Blood culture",
+"Urine culture"
+],
+"a": 3,
+"e": "Blood culture is best in week 1; relative bradycardia is a clue.",
+"k": "Blood culture",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man with typhoid in the third week has sudden severe abdominal pain, rigidity and falling BP. What has happened?",
+"o": [
+"Pancreatitis",
+"Normal course",
+"Cholecystitis",
+"Drug reaction",
+"Ileal perforation; needs surgery"
+],
+"a": 4,
+"e": "Perforation of Peyer’s patches in the terminal ileum.",
+"k": "perforation",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with suspected typhoid received antibiotics for a week before admission and blood cultures are negative. Which test is most sensitive?",
+"o": [
+"Stool culture",
+"Widal test",
+"Bone marrow culture",
+"Urine culture",
+"Repeat blood culture"
+],
+"a": 2,
+"e": "Marrow culture stays positive after antibiotics.",
+"k": "bone marrow culture",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "What is the treatment of uncomplicated typhoid?",
+"o": [
+"Metronidazole",
+"Ciprofloxacin for 3 days",
+"Chloramphenicol IV only",
+"Amoxicillin for 3 days",
+"Azithromycin 1 g on day 1, then 500 mg daily for 7 days"
+],
+"a": 4,
+"e": "Fluoroquinolone resistance is common; ceftriaxone for severe disease.",
+"k": "azithromycin",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with typhoid has delirium and shock. What is added to ceftriaxone?",
+"o": [
+"Metronidazole",
+"Furosemide",
+"Dexamethasone",
+"Quinine",
+"Heparin"
+],
+"a": 2,
+"e": "Dexamethasone reduces death in severe typhoid with delirium or shock.",
+"k": "Dexamethasone",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient on correct antibiotics for typhoid still has fever on day 4. What is the plan?",
+"o": [
+"Stop antibiotics",
+"Change to a second antibiotic at once",
+"Add steroids",
+"Laparotomy",
+"Continue; fever settles slowly over 4–6 days if he is stable"
+],
+"a": 4,
+"e": "Slow defervescence is normal; watch for complications.",
+"k": "Fever settles slowly",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A food handler is a chronic typhoid carrier. Where do the bacteria usually live?",
+"o": [
+"Kidney",
+"Spleen",
+"Gallbladder",
+"Appendix",
+"Bone marrow"
+],
+"a": 2,
+"e": "Gallstones favour carriage; prolonged antibiotics or cholecystectomy.",
+"k": "gallbladder",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

@@ -103,5 +103,117 @@
 "k": "without waiting",
 "s": "new",
 "d": 3
+},
+{
+"q": "A 9-year-old boy has cola-coloured urine, periorbital oedema and BP 150/95 mmHg, 2 weeks after a sore throat. C3 is low and ASO raised. What is the prognosis?",
+"o": [
+"Good; supportive treatment and C3 returns to normal by 8 weeks",
+"Needs IV cyclophosphamide",
+"Progression to kidney failure in most",
+"Needs lifelong penicillin",
+"Needs plasma exchange"
+],
+"a": 0,
+"e": "Post-streptococcal GN in children usually recovers fully.",
+"k": "Post-streptococcal",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 22-year-old man has visible haematuria one day after the start of a sore throat. Complement is normal. What is the diagnosis?",
+"o": [
+"Lupus nephritis",
+"Post-streptococcal glomerulonephritis",
+"IgA nephropathy",
+"Minimal change disease",
+"Anti-GBM disease"
+],
+"a": 2,
+"e": "Haematuria within 1–2 days of infection with normal complement suggests IgA nephropathy; post-streptococcal GN follows after 1–3 weeks with low C3.",
+"k": "IgA nephropathy",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 30-year-old man has haemoptysis and a creatinine that has risen over 10 days; urine has red cell casts. Which antibody is most likely?",
+"o": [
+"Anti-glomerular basement membrane antibody",
+"Anti-CCP",
+"ANA",
+"ASO",
+"Anti-PLA2R"
+],
+"a": 0,
+"e": "Lung haemorrhage with rapidly progressive GN suggests Goodpasture disease (or ANCA vasculitis).",
+"k": "anti-GBM",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Which treatment is specific to anti-GBM disease in addition to steroids and cyclophosphamide?",
+"o": [
+"Rituximab only",
+"Plasma exchange",
+"ACE inhibitor alone",
+"Splenectomy",
+"Penicillin"
+],
+"a": 1,
+"e": "Plasma exchange removes the circulating antibody.",
+"k": "plasma exchange",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A boy has purpura on the buttocks and legs, knee arthritis, colicky abdominal pain and microscopic haematuria. What is the diagnosis?",
+"o": [
+"Meningococcal sepsis",
+"Haemophilia",
+"SLE",
+"ITP",
+"IgA vasculitis (Henoch–Schönlein purpura)"
+],
+"a": 4,
+"e": "Palpable purpura with normal platelets, arthritis, abdominal pain and nephritis = IgA vasculitis.",
+"k": "Henoch–Schönlein",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man with chronic hepatitis C has nephritic syndrome, purpura and low complement. Which lesion is likely?",
+"o": [
+"FSGS",
+"Membranoproliferative GN with cryoglobulinaemia",
+"IgA nephropathy",
+"Minimal change disease",
+"Membranous nephropathy"
+],
+"a": 1,
+"e": "Hepatitis C causes cryoglobulinaemia and membranoproliferative GN with low complement.",
+"k": "membranoproliferative",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Which glomerular disease does NOT cause low complement?",
+"o": [
+"Lupus nephritis",
+"Post-streptococcal GN",
+"Membranoproliferative GN",
+"IgA nephropathy",
+"GN of infective endocarditis"
+],
+"a": 3,
+"e": "IgA nephropathy and ANCA vasculitis have normal complement.",
+"k": "normal complement",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

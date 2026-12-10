@@ -103,5 +103,133 @@
 "k": "U waves",
 "s": "new",
 "d": 1
+},
+{
+"q": "A 75-year-old woman taking bendroflumethiazide has sodium 121 mmol/L, dry mucosa and postural hypotension. What is the treatment?",
+"o": [
+"Stop the thiazide and give 0.9% saline",
+"Fluid restriction",
+"3% saline bolus",
+"Furosemide",
+"Demeclocycline"
+],
+"a": 0,
+"e": "Hypovolaemic hyponatraemia from a thiazide needs the drug stopped and saline.",
+"k": "Hypovolaemic",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with small cell lung cancer is euvolaemic with sodium 122 mmol/L, plasma osmolality low, urine osmolality 500 mOsm/kg and urine sodium 50 mmol/L. What is the first treatment?",
+"o": [
+"Hypertonic saline in all cases",
+"Furosemide alone",
+"Fluid restriction",
+"Desmopressin",
+"0.9% saline"
+],
+"a": 2,
+"e": "SIADH: concentrated urine and natriuresis in a euvolaemic patient; restrict fluid.",
+"k": "SIADH",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman with sodium 112 mmol/L has a seizure. What is the immediate treatment?",
+"o": [
+"150 mL of 3% saline over 20 minutes, repeated to raise sodium by about 5 mmol/L",
+"Correct sodium to normal within 6 hours",
+"Desmopressin",
+"0.9% saline 2 L quickly",
+"Fluid restriction"
+],
+"a": 0,
+"e": "Severe symptomatic hyponatraemia needs hypertonic saline boluses.",
+"k": "3% saline",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Hyponatraemia (110 mmol/L) is corrected to 128 mmol/L in 24 hours. Three days later the patient develops quadriparesis and difficulty swallowing. What has happened?",
+"o": [
+"Osmotic demyelination (central pontine myelinolysis)",
+"Cerebral oedema",
+"Guillain–Barré syndrome",
+"Hypokalaemic paralysis",
+"Stroke"
+],
+"a": 0,
+"e": "Raising sodium by more than 8–10 mmol/L in 24 hours causes osmotic demyelination.",
+"k": "8–10 mmol/L",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Glucose is 900 mg/dL (50 mmol/L) and measured sodium 126 mmol/L. What is the cause of the low sodium?",
+"o": [
+"Addison disease",
+"SIADH",
+"Thiazide use",
+"Water drawn out of cells by high glucose (pseudohyponatraemia)",
+"Primary polydipsia"
+],
+"a": 3,
+"e": "Hyperglycaemia lowers measured sodium; the corrected sodium is higher.",
+"k": "Pseudohyponatraemia",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient has potassium 2.6 mmol/L. How fast can IV potassium be given on a general ward?",
+"o": [
+"40 mmol over 10 minutes",
+"Only orally",
+"No faster than 10 mmol/hour",
+"100 mmol per hour",
+"20 mmol as a bolus"
+],
+"a": 2,
+"e": "Fast IV potassium causes arrhythmias; 10 mmol/hour on a ward, maximum 40 mmol per litre.",
+"k": "10 mmol/hour",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "An elderly unconscious woman found at home after 3 days has sodium 162 mmol/L. How fast should sodium be lowered?",
+"o": [
+"Only with hypertonic saline",
+"20 mmol/L per day",
+"To normal within 6 hours",
+"No more than 10 mmol/L in 24 hours",
+"It should not be lowered"
+],
+"a": 3,
+"e": "Rapid correction of chronic hypernatraemia causes cerebral oedema.",
+"k": "cerebral oedema",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with hypertension has potassium 2.9 mmol/L, metabolic alkalosis and is not on diuretics. Which hormone is likely high?",
+"o": [
+"Insulin",
+"PTH",
+"ADH",
+"Aldosterone",
+"Cortisol"
+],
+"a": 3,
+"e": "Conn's syndrome: hypertension, hypokalaemia and alkalosis.",
+"k": "Conn's",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

@@ -133,5 +133,133 @@
 "k": "Bronchial challenge",
 "s": "new",
 "d": 3
+},
+{
+"q": "A 24-year-old woman with asthma has PEF 40% of her best, respiratory rate 28/min, pulse 118/min and cannot finish sentences. Saturation is 95%. How is this attack classified?",
+"o": [
+"Acute severe asthma",
+"Mild asthma",
+"Life-threatening asthma",
+"Moderate asthma",
+"Near-fatal asthma"
+],
+"a": 0,
+"e": "PEF 33–50%, respiratory rate 25/min or more, pulse 110/min or more or inability to complete sentences = acute severe.",
+"k": "Acute severe",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "In acute asthma, which blood gas finding is the most worrying?",
+"o": [
+"A raised PaO2 on oxygen",
+"A mild respiratory alkalosis",
+"A normal PaCO2 in a breathless patient",
+"A normal bicarbonate",
+"A low PaCO2"
+],
+"a": 2,
+"e": "A tiring patient stops blowing off CO2; a normal PaCO2 is a life-threatening feature and a raised one near-fatal.",
+"k": "normal PaCO2",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man with acute severe asthma has not improved after back-to-back salbutamol, ipratropium and prednisolone. What is the next drug?",
+"o": [
+"IV aminophylline as first choice",
+"Oral montelukast",
+"IV magnesium sulphate 1.2–2 g over 20 minutes",
+"Nebulised budesonide",
+"IV salbutamol before magnesium"
+],
+"a": 2,
+"e": "IV magnesium is given for severe or life-threatening asthma not responding to initial treatment; then ICU.",
+"k": "magnesium sulphate",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 19-year-old has asthma symptoms twice a month and uses salbutamol only. According to GINA 2024 (Track 1), what is the preferred treatment?",
+"o": [
+"Oral prednisolone courses",
+"Montelukast daily",
+"As-needed low-dose budesonide–formoterol",
+"High-dose inhaled steroid",
+"Salbutamol alone as needed"
+],
+"a": 2,
+"e": "GINA no longer advises salbutamol alone; as-needed budesonide–formoterol reduces severe attacks at steps 1–2.",
+"k": "budesonide–formoterol",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman with asthma is started on timolol eye drops for glaucoma and her asthma worsens. Why?",
+"o": [
+"Timolol is an allergen",
+"It causes vocal cord dysfunction",
+"β-blockers, even as eye drops, cause bronchospasm",
+"It reduces steroid absorption",
+"It causes eosinophilia"
+],
+"a": 2,
+"e": "Non-selective β-blockers, including topical ones, are triggers for asthma.",
+"k": "β-blockers",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 30-year-old with suspected asthma has normal spirometry today. Which test best supports the diagnosis?",
+"o": [
+"Arterial blood gas",
+"Sputum culture",
+"Peak-flow diurnal variation over 10% or a raised FeNO",
+"Chest X-ray",
+"Blood eosinophil count alone"
+],
+"a": 2,
+"e": "Asthma is variable: peak-flow variability, FeNO or a bronchial challenge test can confirm it when spirometry is normal.",
+"k": "diurnal variation",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Which spirometry result fits interstitial lung fibrosis?",
+"o": [
+"FEV1/FVC 0.85 with low FVC and low transfer factor",
+"FEV1/FVC 0.55 with 15% reversibility",
+"FEV1/FVC 0.6 with no reversibility",
+"Normal FVC with high transfer factor",
+"FEV1/FVC 0.6 with high transfer factor"
+],
+"a": 0,
+"e": "Fibrosis gives a restrictive pattern (normal or high ratio, low volumes) and a low transfer factor.",
+"k": "Restrictive",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man admitted with acute asthma now has PEF 80% of his best. What must be arranged before discharge?",
+"o": [
+"Discharge on salbutamol only",
+"Long-term oxygen",
+"Inhaled steroid, written action plan, checked inhaler technique and review within 2 working days",
+"Chest X-ray in 6 weeks",
+"Stop all steroids at once"
+],
+"a": 2,
+"e": "Discharge needs PEF over 75%, an inhaled steroid, a plan, technique check and early review.",
+"k": "review in 2 working days",
+"s": "new",
+"d": 1,
+"x": 1
 }
 ]

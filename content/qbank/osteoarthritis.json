@@ -73,5 +73,85 @@
 "k": "MCP joints and wrists are usually spared",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 65-year-old obese woman has knee pain worse on walking and stiffness for 10 minutes in the morning. X-ray shows joint space narrowing and osteophytes. What is the first treatment?",
+"o": [
+"Knee replacement at once",
+"Methotrexate",
+"Arthroscopic washout",
+"Exercise, weight loss and topical NSAIDs",
+"Long-term oral steroids"
+],
+"a": 3,
+"e": "NICE 2022: exercise is core; arthroscopic washout is not advised.",
+"k": "exercise",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Which hand joints are typical of osteoarthritis?",
+"o": [
+"Elbows",
+"Ulnar styloid",
+"Wrists only",
+"DIP joints (Heberden's nodes) and base of thumb",
+"MCP joints"
+],
+"a": 3,
+"e": "RA spares DIPs; psoriatic arthritis also affects DIPs.",
+"k": "Heberden's",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man with OA of the hip has severe pain at night and cannot walk 100 m despite full medical treatment. What is next?",
+"o": [
+"Oral steroids",
+"Increase NSAID dose",
+"Referral for total hip replacement",
+"Bed rest",
+"Glucosamine"
+],
+"a": 2,
+"e": "Replacement when symptoms affect quality of life despite treatment.",
+"k": "joint replacement",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "An elderly man with OA of the knee and a past peptic ulcer needs an oral NSAID. What should be given with it?",
+"o": [
+"Warfarin",
+"Steroid",
+"Antacid only",
+"Aspirin",
+"A PPI"
+],
+"a": 4,
+"e": "Oral NSAIDs with PPI at the lowest dose for the shortest time.",
+"k": "PPI",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Which blood test result fits osteoarthritis?",
+"o": [
+"High urate",
+"High CK",
+"Low complement",
+"Normal ESR and CRP with negative rheumatoid factor",
+"High ESR and anti-CCP"
+],
+"a": 3,
+"e": "OA is non-inflammatory; tests are for excluding other causes.",
+"k": "normal calcium",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

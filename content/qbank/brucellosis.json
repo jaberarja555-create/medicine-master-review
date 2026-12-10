@@ -88,5 +88,85 @@
 "k": "blocking antibodies, prozone",
 "s": "new",
 "d": 3
+},
+{
+"q": "A herdsman who drinks raw camel milk has 2 months of fever, night sweats, back pain and a tender lower spine. What is the treatment?",
+"o": [
+"NSAIDs only",
+"Doxycycline with gentamicin (or rifampicin) for at least 12 weeks",
+"Doxycycline for 7 days",
+"Anti-TB treatment",
+"Ceftriaxone for 5 days"
+],
+"a": 1,
+"e": "Brucella spondylitis needs 12 weeks; uncomplicated disease 6 weeks.",
+"k": "spondylitis 12 weeks",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A pregnant woman has brucellosis. What is the treatment?",
+"o": [
+"Doxycycline",
+"Rifampicin",
+"Streptomycin",
+"Ciprofloxacin",
+"Gentamicin with doxycycline"
+],
+"a": 1,
+"e": "Tetracyclines and aminoglycosides are avoided in pregnancy.",
+"k": "pregnancy",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Which titre of the standard agglutination test supports brucellosis?",
+"o": [
+"1:40",
+"1:160 or more",
+"1:20",
+"Any positive at all",
+"1:10"
+],
+"a": 1,
+"e": "Blood culture is slow; serology is used.",
+"k": "1:160",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A young man has fever, sweats and a painful swollen testis after working with goats. What is the likely diagnosis?",
+"o": [
+"Brucellosis with orchitis",
+"Hernia",
+"Mumps only",
+"Gonorrhoea",
+"Testicular torsion"
+],
+"a": 0,
+"e": "Epididymo-orchitis is a complication of brucellosis.",
+"k": "orchitis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Brucellosis and TB can both cause spondylitis. Which feature favours brucellosis?",
+"o": [
+"Cold abscess",
+"Gibbus with vertebral collapse",
+"Lumbar spine with preserved vertebral shape and raw milk exposure",
+"Thoracic spine with paraplegia",
+"Lung cavity"
+],
+"a": 2,
+"e": "TB destroys vertebrae and forms gibbus and abscesses.",
+"k": "sacroiliitis",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

@@ -88,5 +88,117 @@
 "k": "Any of these needs colonoscopy",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 30-year-old woman has iron deficiency anaemia not responding to oral iron, bloating and an itchy blistering rash on the elbows. What is the first test?",
+"o": [
+"IgA tissue transglutaminase with total IgA",
+"Hydrogen breath test",
+"Faecal elastase",
+"Stool culture",
+"Colonoscopy"
+],
+"a": 0,
+"e": "Coeliac disease with dermatitis herpetiformis; test on a gluten-containing diet.",
+"k": "tissue transglutaminase",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with suspected coeliac disease has negative tTG IgA, but total IgA is undetectable. What next?",
+"o": [
+"IgG-based tests or duodenal biopsy",
+"Colonoscopy",
+"Repeat IgA test in 1 year",
+"Coeliac disease is excluded",
+"Start a gluten-free diet"
+],
+"a": 0,
+"e": "IgA deficiency (commoner in coeliac disease) causes a false-negative IgA test.",
+"k": "IgA deficiency",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A woman started a gluten-free diet a month ago and now wants testing for coeliac disease. What should she do?",
+"o": [
+"Test her children instead",
+"Eat gluten for at least 6 weeks before testing",
+"No test is possible",
+"Have a biopsy only",
+"Test now"
+],
+"a": 1,
+"e": "Serology and biopsy return to normal on a gluten-free diet.",
+"k": "gluten-containing diet",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with long-standing coeliac disease that had been well controlled now has weight loss, abdominal pain and diarrhoea despite strict diet. What should be suspected?",
+"o": [
+"Anxiety",
+"Irritable bowel syndrome",
+"Giardiasis only",
+"Enteropathy-associated T-cell lymphoma",
+"Lactose intolerance only"
+],
+"a": 3,
+"e": "Refractory symptoms in coeliac disease raise concern for lymphoma.",
+"k": "T-cell lymphoma",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man who drinks heavily has chronic epigastric pain going to the back, steatorrhoea and diabetes. Which test supports the cause of malabsorption?",
+"o": [
+"Giardia antigen",
+"Low faecal elastase",
+"Positive tTG",
+"Raised calprotectin",
+"Positive breath test"
+],
+"a": 1,
+"e": "Chronic pancreatitis causes exocrine insufficiency (low faecal elastase); treat with pancreatic enzymes.",
+"k": "chronic pancreatitis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A traveller has foul-smelling greasy diarrhoea, bloating and flatulence for 3 weeks. What is the treatment?",
+"o": [
+"Mesalazine",
+"Pancreatic enzymes",
+"Gluten-free diet",
+"Ciprofloxacin",
+"Metronidazole (or tinidazole)"
+],
+"a": 4,
+"e": "Giardiasis causes malabsorption and is treated with metronidazole.",
+"k": "giardiasis",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A 28-year-old woman has 6 months of abdominal pain relieved by defecation and alternating bowel habit; weight, blood count, CRP and calprotectin are normal. What is the diagnosis?",
+"o": [
+"Crohn's disease",
+"Ulcerative colitis",
+"Colon cancer",
+"Coeliac disease",
+"Irritable bowel syndrome"
+],
+"a": 4,
+"e": "IBS: symptoms for 3 months or more without red flags, with normal tests.",
+"k": "Irritable bowel syndrome",
+"s": "new",
+"d": 1,
+"x": 1
 }
 ]

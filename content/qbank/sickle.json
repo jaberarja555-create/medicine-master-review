@@ -103,5 +103,133 @@
 "k": "painless haematuria",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 20-year-old with sickle cell disease has chest pain, fever, SpO₂ 89% and a new infiltrate on chest X-ray. What is the diagnosis?",
+"o": [
+"Simple pneumonia only",
+"Pulmonary embolism",
+"Asthma",
+"Painful crisis",
+"Acute chest syndrome"
+],
+"a": 4,
+"e": "Leading cause of death; oxygen, antibiotics, analgesia and exchange transfusion when severe.",
+"k": "Acute chest syndrome",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A child with sickle cell disease suddenly becomes pale and shocked with a rapidly enlarging spleen; Hb fell from 8 to 4 g/dL. What is the treatment?",
+"o": [
+"Hydroxyurea",
+"Splenectomy today",
+"Urgent top-up transfusion",
+"Antibiotics only",
+"Exchange transfusion"
+],
+"a": 2,
+"e": "Splenic sequestration can kill within hours.",
+"k": "sequestration",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A child with sickle cell disease has Hb 4 g/dL and reticulocytes almost absent after a febrile illness. What is the cause?",
+"o": [
+"Splenic sequestration",
+"Haemolytic crisis",
+"Folate deficiency",
+"Iron deficiency",
+"Aplastic crisis from parvovirus B19"
+],
+"a": 4,
+"e": "Parvovirus stops red cell production.",
+"k": "parvovirus",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A child with sickle cell disease suddenly develops right-sided weakness. What is the treatment?",
+"o": [
+"Exchange transfusion",
+"Aspirin only",
+"Thrombolysis",
+"Top-up transfusion only",
+"Hydroxyurea only"
+],
+"a": 0,
+"e": "Lower HbS below 30%; transcranial Doppler screening prevents strokes.",
+"k": "stroke: exchange transfusion",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man with sickle cell disease has 3 painful crises a year needing admission. What long-term drug reduces them?",
+"o": [
+"Hydroxyurea",
+"Morphine daily",
+"Iron",
+"Prednisolone",
+"Warfarin"
+],
+"a": 0,
+"e": "Raises HbF; also reduces acute chest syndrome.",
+"k": "Hydroxyurea",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A patient with sickle cell disease has fever and a painful swollen tibia. Which organism must be covered?",
+"o": [
+"Klebsiella",
+"Listeria",
+"Pseudomonas",
+"Salmonella",
+"Mycoplasma"
+],
+"a": 3,
+"e": "Salmonella osteomyelitis is typical in sickle cell disease (Staph. aureus is also common).",
+"k": "Salmonella osteomyelitis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient in a painful sickle crisis arrives in the emergency department. What is the target time for analgesia?",
+"o": [
+"Next morning",
+"After investigations",
+"Within 30 minutes of arrival",
+"Only when pain score is 10",
+"Within 4 hours"
+],
+"a": 2,
+"e": "Opioids early, fluids and oxygen if saturation is under 95%.",
+"k": "within 30 minutes",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Why do adults with sickle cell anaemia need penicillin prophylaxis and pneumococcal vaccines?",
+"o": [
+"Neutropenia",
+"Low immunoglobulins",
+"Functional asplenia from splenic infarction",
+"Low complement",
+"Steroid use"
+],
+"a": 2,
+"e": "Howell–Jolly bodies show hyposplenism.",
+"k": "penicillin prophylaxis",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

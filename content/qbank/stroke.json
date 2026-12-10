@@ -133,5 +133,165 @@
 "k": "prothrombin complex concentrate plus IV vitamin K",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 68-year-old man woke at 7 am with right arm and face weakness and difficulty speaking. He was last seen well at 11 pm. CT shows no bleeding. Should he receive alteplase now on clinical timing alone?",
+"o": [
+"No; onset is taken as the time last seen well, which is over 4.5 hours ago",
+"Yes; if BP is under 220/120 mmHg",
+"Yes; symptoms were found 1 hour ago",
+"No; thrombolysis is never given after sleep",
+"Yes; any stroke within 24 hours"
+],
+"a": 0,
+"e": "Onset = last seen well. Wake-up strokes may be treated only with advanced imaging showing salvageable brain.",
+"k": "4.5 hours",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A woman with acute ischaemic stroke, eligible for alteplase, has BP 200/115 mmHg. What is done first?",
+"o": [
+"Lower BP to under 185/110 mmHg, then thrombolyse",
+"Give alteplase at once",
+"Withhold thrombolysis permanently",
+"Lower BP to 120/80 mmHg",
+"Give aspirin 300 mg first"
+],
+"a": 0,
+"e": "BP must be under 185/110 before and under 180/105 for 24 hours after thrombolysis.",
+"k": "185/110",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man has sudden left face and arm weakness, left visual field loss and neglect of the left side. Which artery is affected?",
+"o": [
+"Left posterior cerebral artery",
+"Right middle cerebral artery",
+"Right anterior cerebral artery",
+"Basilar artery",
+"Left middle cerebral artery"
+],
+"a": 1,
+"e": "Face and arm more than leg with neglect = non-dominant (right) MCA territory.",
+"k": "Middle cerebral",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient has vertigo, right facial loss of pain and temperature, right Horner’s syndrome, dysphagia and loss of pain and temperature on the left body. Where is the lesion?",
+"o": [
+"Left cerebellum",
+"Right lateral medulla (PICA)",
+"Right pons (medial)",
+"Right thalamus",
+"Left internal capsule"
+],
+"a": 1,
+"e": "Lateral medullary syndrome: ipsilateral face, Horner’s, IX–X palsy; contralateral body pain and temperature loss.",
+"k": "Lateral medullary",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A 40-year-old has a sudden worst-ever headache and neck stiffness. CT done 10 hours later is normal. What next?",
+"o": [
+"Lumbar puncture at least 12 hours after onset for xanthochromia",
+"EEG",
+"MRI in 2 weeks",
+"Start triptan",
+"Discharge with analgesia"
+],
+"a": 0,
+"e": "CT after 6 hours may miss subarachnoid haemorrhage; lumbar puncture at 12 hours.",
+"k": "xanthochromia",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with subarachnoid haemorrhage is treated with nimodipine. Why?",
+"o": [
+"To treat hydrocephalus",
+"To prevent seizures",
+"To lower BP to normal",
+"To prevent rebleeding",
+"To prevent delayed ischaemia from vasospasm"
+],
+"a": 4,
+"e": "Nimodipine 60 mg 4-hourly for 21 days reduces ischaemia from vasospasm.",
+"k": "Nimodipine",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with AF has a minor ischaemic stroke. When should a DOAC be started?",
+"o": [
+"Immediately before CT",
+"Never; aspirin only",
+"After 6 months",
+"After 14 days in every case",
+"After about 1–2 days, once haemorrhage is excluded"
+],
+"a": 4,
+"e": "Timing depends on stroke size: early (1–2 days) for minor, about 6–7 days for severe stroke.",
+"k": "DOAC",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man had a TIA 3 days ago; carotid Doppler shows 75% stenosis of the artery on the symptomatic side. What is advised?",
+"o": [
+"Carotid endarterectomy within 2 weeks",
+"Endarterectomy only if stenosis is 100%",
+"Aspirin alone and review in 6 months",
+"No treatment",
+"Warfarin"
+],
+"a": 0,
+"e": "Symptomatic 50–99% stenosis: endarterectomy as soon as possible, within 2 weeks.",
+"k": "endarterectomy within 2 weeks",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient on warfarin has an intracerebral haemorrhage with INR 3.5. What is given?",
+"o": [
+"Prothrombin complex concentrate and IV vitamin K",
+"Platelets",
+"Fresh frozen plasma only after 24 hours",
+"Idarucizumab",
+"Protamine"
+],
+"a": 0,
+"e": "Reverse at once with PCC and vitamin K; idarucizumab is for dabigatran.",
+"k": "prothrombin complex concentrate",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 25-year-old Sudanese woman with no vascular risk factors has a stroke. Examination shows a mid-diastolic murmur and AF. What is the likely source?",
+"o": [
+"Lacunar infarct",
+"Amyloid angiopathy",
+"Carotid atherosclerosis",
+"Migraine",
+"Rheumatic mitral stenosis with left atrial thrombus"
+],
+"a": 4,
+"e": "Rheumatic heart disease is a common cause of cardioembolic stroke in young people locally.",
+"k": "rheumatic",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

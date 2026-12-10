@@ -118,5 +118,149 @@
 "k": "Rapid recovery",
 "s": "new",
 "d": 2
+},
+{
+"q": "A man has been fitting for 7 minutes in the emergency department. IV access is in place. What is given first?",
+"o": [
+"IM haloperidol",
+"IV phenytoin 20 mg/kg",
+"IV lorazepam 4 mg",
+"IV thiopental",
+"Oral levetiracetam"
+],
+"a": 2,
+"e": "A seizure of 5 minutes or more is status epilepticus: benzodiazepine first, repeat once.",
+"k": "lorazepam",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Seizures continue after two doses of lorazepam. What is the next step?",
+"o": [
+"A third dose of lorazepam",
+"IV levetiracetam, valproate or phenytoin",
+"Rectal diazepam",
+"Wait 30 minutes",
+"Oral carbamazepine"
+],
+"a": 1,
+"e": "Second-line drug at about 20 minutes; anaesthesia in ICU if still fitting at 40–60 minutes.",
+"k": "Second line",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 23-year-old woman planning pregnancy has generalised tonic–clonic seizures. Which drug is preferred?",
+"o": [
+"Lamotrigine or levetiracetam",
+"Phenobarbital",
+"Sodium valproate",
+"Carbamazepine",
+"Phenytoin"
+],
+"a": 0,
+"e": "Valproate is highly teratogenic; avoid in women who could become pregnant.",
+"k": "lamotrigine",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 17-year-old has jerks of the arms in the morning, dropping cups, and one generalised seizure after a late night. What is the diagnosis and drug?",
+"o": [
+"Juvenile myoclonic epilepsy; valproate (men) or levetiracetam",
+"Tics; haloperidol",
+"Absence epilepsy; ethosuximide",
+"Focal epilepsy; carbamazepine",
+"Syncope; no drug"
+],
+"a": 0,
+"e": "Carbamazepine worsens myoclonic and absence seizures.",
+"k": "myoclonic",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man fainted while standing in a hot queue; he went pale, had a few jerks and recovered within a minute with no confusion. What is the diagnosis?",
+"o": [
+"Hypoglycaemia",
+"Stroke",
+"Focal seizure",
+"Generalised epilepsy",
+"Vasovagal syncope"
+],
+"a": 4,
+"e": "Brief jerks can occur in syncope; rapid recovery without confusion favours syncope.",
+"k": "Syncope",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A woman on carbamazepine becomes confused; sodium is 121 mmol/L. What is the cause?",
+"o": [
+"Addison’s disease",
+"Valproate toxicity",
+"Status epilepticus",
+"Psychogenic polydipsia",
+"SIADH caused by carbamazepine"
+],
+"a": 4,
+"e": "Carbamazepine causes hyponatraemia through SIADH.",
+"k": "hyponatraemia",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman with epilepsy on carbamazepine wants contraception. Which advice is correct?",
+"o": [
+"Any pill is fine",
+"Progesterone-only pill is best",
+"Double the pill dose has no effect",
+"The combined pill is unreliable; use an IUD or depot injection",
+"She cannot use any contraception"
+],
+"a": 3,
+"e": "Enzyme inducers reduce hormonal contraceptives; copper or levonorgestrel IUD or depot injection are reliable.",
+"k": "contraceptive pill",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man on phenytoin has gum overgrowth, ataxia and nystagmus after a small dose increase. Why did a small increase cause toxicity?",
+"o": [
+"Phenytoin induces its own metabolism",
+"Drug allergy",
+"Renal failure",
+"Phenytoin has zero-order (saturable) kinetics",
+"Hypoalbuminaemia only"
+],
+"a": 3,
+"e": "Small dose changes give large rises in level once metabolism is saturated.",
+"k": "zero-order",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A child stares blankly for 10 seconds many times a day; hyperventilation provokes an episode. EEG shows 3 Hz spike-and-wave. What is the treatment?",
+"o": [
+"Phenytoin",
+"Carbamazepine",
+"Gabapentin",
+"No treatment",
+"Ethosuximide (or valproate)"
+],
+"a": 4,
+"e": "Absence seizures; carbamazepine and phenytoin make them worse.",
+"k": "Absence",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

@@ -88,5 +88,101 @@
 "k": "suggest another cause",
 "s": "new",
 "d": 2
+},
+{
+"q": "A young man from the Gezira scheme has haematemesis, a huge spleen and normal liver function. Ultrasound shows periportal fibrosis. What is the diagnosis?",
+"o": [
+"Hepatitis B cirrhosis",
+"Schistosoma mansoni (Symmers' fibrosis)",
+"Budd–Chiari syndrome",
+"Alcoholic cirrhosis",
+"Kala-azar"
+],
+"a": 1,
+"e": "Presinusoidal portal hypertension with preserved liver function.",
+"k": "Symmers'",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A boy who swims in canals has terminal haematuria. Where should eggs be looked for?",
+"o": [
+"Sputum",
+"CSF",
+"Blood film",
+"Morning stool",
+"Terminal urine collected around midday"
+],
+"a": 4,
+"e": "S. haematobium eggs with a terminal spine; excretion peaks around noon.",
+"k": "terminal urine",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A traveller has fever, urticaria, cough and eosinophilia 4 weeks after swimming in the Nile. What is the treatment?",
+"o": [
+"Antibiotics",
+"No treatment",
+"Albendazole",
+"Praziquantel once only",
+"Steroids with praziquantel, repeated after 6–8 weeks"
+],
+"a": 4,
+"e": "Katayama fever: praziquantel does not kill young worms, so repeat it.",
+"k": "Katayama",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A 50-year-old man from an endemic area has haematuria and a bladder mass. What type of cancer is linked to S. haematobium?",
+"o": [
+"Renal cell carcinoma",
+"Adenocarcinoma of the prostate",
+"Transitional cell carcinoma only",
+"Lymphoma",
+"Squamous cell carcinoma of the bladder"
+],
+"a": 4,
+"e": "Chronic irritation from eggs causes squamous metaplasia.",
+"k": "squamous cell carcinoma",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A young man from an endemic area develops rapid weakness of both legs and urinary retention. Which treatment is given with praziquantel?",
+"o": [
+"Antibiotics",
+"Albendazole",
+"Corticosteroids",
+"IV immunoglobulin",
+"Plasma exchange"
+],
+"a": 2,
+"e": "Neuroschistosomiasis (conus lesion): praziquantel with steroids.",
+"k": "neuroschistosomiasis",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "What is the dose of praziquantel for schistosomiasis?",
+"o": [
+"40 mg/kg as a single or divided dose",
+"5 mg/kg daily for 14 days",
+"400 mg single",
+"10 mg/kg weekly",
+"100 mg/kg daily for 3 months"
+],
+"a": 0,
+"e": "Check for eggs 3 months later.",
+"k": "Praziquantel 40 mg/kg",
+"s": "new",
+"d": 1,
+"x": 1
 }
 ]

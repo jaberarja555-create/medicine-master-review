@@ -118,5 +118,117 @@
 "k": "stopping smoking",
 "s": "new",
 "d": 1
+},
+{
+"q": "A 60-year-old smoker has confusion and sodium 118 mmol/L with concentrated urine; chest X-ray shows a central mass. Which tumour is most likely?",
+"o": [
+"Small cell carcinoma",
+"Mesothelioma",
+"Adenocarcinoma",
+"Squamous cell carcinoma",
+"Carcinoid"
+],
+"a": 0,
+"e": "SIADH and ectopic ACTH are typical of small cell carcinoma.",
+"k": "SIADH",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A smoker with a central cavitating lung mass has calcium 13 mg/dL (3.2 mmol/L) and low PTH. What is the cause?",
+"o": [
+"Sarcoidosis",
+"Vitamin D toxicity",
+"Bone metastases from adenocarcinoma",
+"Primary hyperparathyroidism",
+"PTHrP from squamous cell carcinoma"
+],
+"a": 4,
+"e": "Squamous cell carcinoma secretes PTH-related peptide; PTH is suppressed.",
+"k": "PTHrP",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man has shoulder pain, wasting of the small hand muscles, ptosis and a small pupil on the same side. Where is the tumour?",
+"o": [
+"Hilum",
+"Lung apex (Pancoast tumour)",
+"Mediastinum",
+"Lower lobe",
+"Pleura of the base"
+],
+"a": 1,
+"e": "An apical tumour invades the brachial plexus and sympathetic chain (Horner syndrome).",
+"k": "Pancoast",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A patient with lung cancer has a swollen face and arms, headache and distended non-pulsatile neck veins. What is the immediate management?",
+"o": [
+"Surgery to remove the tumour at once",
+"Thrombolysis alone",
+"Dexamethasone and a stent in the superior vena cava, then treat the tumour",
+"Radiotherapy is never used",
+"Diuretics and discharge"
+],
+"a": 2,
+"e": "Superior vena cava obstruction: steroids and stenting, then tumour treatment.",
+"k": "Superior vena cava",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A non-smoking woman has stage IV lung adenocarcinoma with an EGFR mutation. What is the first-line treatment?",
+"o": [
+"Osimertinib",
+"Radiotherapy only",
+"Lobectomy",
+"Best supportive care only",
+"Platinum and etoposide"
+],
+"a": 0,
+"e": "EGFR-mutant adenocarcinoma is treated with an EGFR tyrosine kinase inhibitor.",
+"k": "osimertinib",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A smoker with proximal muscle weakness that improves on repeated effort and reduced reflexes has a lung mass. What is the syndrome?",
+"o": [
+"Lambert–Eaton syndrome",
+"Guillain–Barré syndrome",
+"Polymyositis",
+"Myasthenia gravis",
+"Motor neuron disease"
+],
+"a": 0,
+"e": "Lambert–Eaton (antibodies to calcium channels) is linked to small cell cancer; strength improves with effort.",
+"k": "Lambert–Eaton",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Which lung cancer is usually not treated by surgery because it has spread at diagnosis?",
+"o": [
+"Stage I adenocarcinoma",
+"Stage I squamous cell carcinoma",
+"Solitary nodule",
+"Carcinoid tumour",
+"Small cell carcinoma"
+],
+"a": 4,
+"e": "Small cell cancer is treated with chemotherapy and immunotherapy, radiotherapy for limited disease.",
+"k": "Small cell",
+"s": "new",
+"d": 1,
+"x": 1
 }
 ]

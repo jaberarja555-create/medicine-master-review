@@ -88,5 +88,101 @@
 "k": "progressive multifocal leukoencephalopathy",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 26-year-old woman has painful blurred vision in one eye over 3 days and a relative afferent pupillary defect. Two years ago she had leg numbness for 3 weeks. What is the diagnosis?",
+"o": [
+"Multiple sclerosis (relapsing–remitting)",
+"Giant cell arteritis",
+"Central retinal artery occlusion",
+"Migraine",
+"Pituitary tumour"
+],
+"a": 0,
+"e": "Episodes separated in time and space; MRI and CSF oligoclonal bands support it.",
+"k": "relapsing–remitting",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A woman with MS has a disabling relapse. What is the treatment?",
+"o": [
+"Plasma exchange first line",
+"Methylprednisolone 500 mg–1 g daily for 3–5 days",
+"No treatment ever",
+"Antibiotics",
+"Interferon-β started that day as relapse treatment"
+],
+"a": 1,
+"e": "Steroids shorten the relapse but do not change the long-term course.",
+"k": "methylprednisolone",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with MS notices her symptoms worsen in a hot bath. What is this called?",
+"o": [
+"Lhermitte's sign",
+"Uhthoff's phenomenon",
+"Hoffmann's sign",
+"Romberg's sign",
+"Babinski sign"
+],
+"a": 1,
+"e": "Heat slows conduction in demyelinated nerves.",
+"k": "Uhthoff's",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A patient cannot adduct the right eye on looking left; the left eye has nystagmus on abduction. Convergence is normal. What is the lesion?",
+"o": [
+"Left frontal lobe",
+"Right medial longitudinal fasciculus (internuclear ophthalmoplegia)",
+"Right third nerve palsy",
+"Left sixth nerve palsy",
+"Myasthenia gravis"
+],
+"a": 1,
+"e": "Internuclear ophthalmoplegia in a young adult suggests MS.",
+"k": "internuclear ophthalmoplegia",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A woman with MS has painful spasticity of the legs. What is the first drug?",
+"o": [
+"Levodopa",
+"Pyridostigmine",
+"Amitriptyline",
+"Baclofen",
+"Carbamazepine"
+],
+"a": 3,
+"e": "Baclofen or gabapentin for spasticity; physiotherapy.",
+"k": "baclofen",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Which MRI finding supports multiple sclerosis?",
+"o": [
+"Ring-enhancing lesion",
+"Cerebellar tumour",
+"Periventricular white-matter plaques",
+"Basal ganglia haemorrhage",
+"Temporal lobe oedema"
+],
+"a": 2,
+"e": "Plaques in periventricular, juxtacortical, infratentorial and spinal areas.",
+"k": "periventricular",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

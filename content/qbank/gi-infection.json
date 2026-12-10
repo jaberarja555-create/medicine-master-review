@@ -103,5 +103,117 @@
 "k": "Protozoa such as amoebae and giardia do not cause eosinophilia",
 "s": "new",
 "d": 2
+},
+{
+"q": "A man has fever, right upper quadrant pain and a tender liver; he had bloody diarrhoea 3 months ago. Ultrasound shows a 6 cm right-lobe abscess. What is the treatment?",
+"o": [
+"Metronidazole then a luminal agent; aspiration only if no response or very large",
+"Albendazole",
+"Ceftriaxone alone",
+"Steroids",
+"Surgical drainage at once"
+],
+"a": 0,
+"e": "Amoebic liver abscess usually responds to metronidazole within 72 hours.",
+"k": "Amoebic liver abscess",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "After metronidazole for amoebic dysentery, why is diloxanide or paromomycin given?",
+"o": [
+"To treat Giardia",
+"To prevent liver abscess rupture only",
+"To reduce diarrhoea",
+"To treat bacterial infection",
+"To clear cysts in the bowel lumen and prevent relapse"
+],
+"a": 4,
+"e": "Metronidazole acts on tissue forms; a luminal agent clears cysts.",
+"k": "luminal agent",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A child has sudden fever, frequent small bloody stools and tenesmus. Which drug should be avoided?",
+"o": [
+"Paracetamol",
+"Oral rehydration solution",
+"Loperamide",
+"Azithromycin",
+"Ciprofloxacin"
+],
+"a": 2,
+"e": "Antimotility drugs in dysentery risk toxic megacolon and prolonged infection.",
+"k": "antimotility",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man with asthma is given high-dose steroids and develops severe diarrhoea, pneumonia and Gram-negative sepsis. He has eosinophilia. What is the likely cause?",
+"o": [
+"Hookworm",
+"Ascaris",
+"Amoebiasis",
+"Strongyloides hyperinfection",
+"Giardia"
+],
+"a": 3,
+"e": "Steroids trigger hyperinfection; treat with ivermectin and screen before steroids.",
+"k": "Strongyloides",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A woman has iron deficiency anaemia with eosinophilia and walks barefoot in farms. What is the treatment?",
+"o": [
+"Blood transfusion only",
+"Metronidazole",
+"Ivermectin only",
+"Praziquantel",
+"Albendazole and iron"
+],
+"a": 4,
+"e": "Hookworm causes chronic blood loss.",
+"k": "Hookworm",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A patient has seizures; CT shows multiple small calcified cysts in the brain. Which parasite is likely?",
+"o": [
+"Taenia solium (neurocysticercosis)",
+"Hookworm",
+"Entamoeba",
+"Ascaris",
+"Giardia"
+],
+"a": 0,
+"e": "Neurocysticercosis is a common cause of seizures in endemic areas.",
+"k": "neurocysticercosis",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient has an amoebic liver abscess in the left lobe. Why is aspiration considered?",
+"o": [
+"It never responds to drugs",
+"It is always bacterial",
+"To diagnose malaria",
+"Risk of rupture into the pericardium",
+"To relieve jaundice"
+],
+"a": 3,
+"e": "Large, left-lobe or non-responding abscesses are aspirated.",
+"k": "left lobe",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

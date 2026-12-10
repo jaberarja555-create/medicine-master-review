@@ -133,5 +133,117 @@
 "k": "Chylothorax",
 "s": "new",
 "d": 1
+},
+{
+"q": "Pleural fluid: protein 3.4 g/dL (serum 6.0), LDH 260 U/L (serum 300, upper limit 250). What is the fluid?",
+"o": [
+"Chylothorax",
+"Cannot be decided",
+"Exudate",
+"Transudate",
+"Haemothorax"
+],
+"a": 2,
+"e": "Fluid/serum protein 0.57 (over 0.5) and fluid/serum LDH 0.87 (over 0.6): exudate by Light's criteria.",
+"k": "Light's criteria",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A Sudanese man has fever, weight loss and a unilateral effusion. Fluid is a lymphocytic exudate with adenosine deaminase 75 U/L. What is the most likely cause?",
+"o": [
+"Pulmonary embolism",
+"Mesothelioma",
+"Tuberculosis",
+"Rheumatoid arthritis",
+"Heart failure"
+],
+"a": 2,
+"e": "A lymphocytic exudate with high adenosine deaminase (over 40) suggests tuberculous pleurisy.",
+"k": "adenosine deaminase",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "After vomiting forcefully, a man has chest pain and a left effusion with very high amylase. What is the diagnosis?",
+"o": [
+"Myocardial infarction",
+"Pancreatitis",
+"Oesophageal rupture",
+"Pneumonia",
+"Pulmonary embolism"
+],
+"a": 2,
+"e": "Raised pleural amylase: pancreatitis or oesophageal rupture; vomiting points to Boerhaave rupture.",
+"k": "oesophageal rupture",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A tall 20-year-old smoker has sudden chest pain; X-ray shows a 3 cm rim at the hilum. He is only mildly breathless. What is advised (BTS 2023)?",
+"o": [
+"Needle decompression in the 2nd space",
+"High-flow oxygen for 1 week",
+"Conservative management with follow-up is acceptable",
+"Immediate surgery",
+"Chest drain in all cases"
+],
+"a": 2,
+"e": "Primary pneumothorax with few symptoms can be managed conservatively even if large; aspiration if symptomatic.",
+"k": "conservative",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A ventilated patient suddenly becomes hypotensive with absent breath sounds and tracheal deviation. What is done first?",
+"o": [
+"Chest X-ray first",
+"Needle decompression in the 4th or 5th intercostal space, mid-axillary line",
+"CT chest",
+"IV fluids and wait",
+"Intubation"
+],
+"a": 1,
+"e": "Tension pneumothorax is treated immediately, before imaging, then a chest drain.",
+"k": "Tension",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Why should no more than 1.5 L be removed at one therapeutic pleural aspiration?",
+"o": [
+"Because the fluid re-forms",
+"To avoid re-expansion pulmonary oedema",
+"To avoid hypotension from protein loss",
+"To avoid infection",
+"To avoid pneumothorax"
+],
+"a": 1,
+"e": "Rapid lung re-expansion can cause pulmonary oedema.",
+"k": "re-expansion",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A woman with breast cancer has a malignant effusion that re-accumulates after two aspirations. What is the management?",
+"o": [
+"Chest drain left for months",
+"Weekly aspiration for life",
+"Diuretics",
+"Antibiotics",
+"Talc pleurodesis or an indwelling pleural catheter"
+],
+"a": 4,
+"e": "Recurrent malignant effusion: pleurodesis or an indwelling catheter.",
+"k": "pleurodesis",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

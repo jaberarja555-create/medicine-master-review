@@ -133,5 +133,117 @@
 "k": "a negative result cannot exclude PE",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 32-year-old woman on the combined pill has sudden pleuritic pain and breathlessness. Wells score is 1.5. What is the next test?",
+"o": [
+"CT pulmonary angiography at once",
+"D-dimer",
+"Echocardiography",
+"V/Q scan",
+"Lower-limb venography"
+],
+"a": 1,
+"e": "PE unlikely (Wells 4 or less): D-dimer first; a negative result excludes PE.",
+"k": "D-dimer",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man 5 days after hip surgery has sudden breathlessness, BP 78/50 mmHg and a raised JVP. Bedside echo shows a dilated right ventricle. What is the treatment?",
+"o": [
+"IV furosemide",
+"Thrombolysis with alteplase",
+"Low-molecular-weight heparin only",
+"Inferior vena cava filter only",
+"Start apixaban and observe"
+],
+"a": 1,
+"e": "High-risk (massive) PE with shock needs thrombolysis, or embolectomy if thrombolysis is contraindicated.",
+"k": "alteplase",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A pregnant woman at 28 weeks has suspected PE and a normal chest X-ray. Which test is preferred?",
+"o": [
+"CTPA in all cases",
+"No test; treat empirically for life",
+"MR angiography only",
+"D-dimer alone",
+"V/Q (perfusion) scan"
+],
+"a": 4,
+"e": "A V/Q scan is preferred in pregnancy with a normal X-ray; D-dimer rises normally in pregnancy.",
+"k": "pregnancy",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Which anticoagulant is used for PE in pregnancy?",
+"o": [
+"Low-molecular-weight heparin",
+"Dabigatran",
+"Rivaroxaban",
+"Apixaban",
+"Warfarin"
+],
+"a": 0,
+"e": "Warfarin and DOACs are contraindicated in pregnancy.",
+"k": "LMWH",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A 45-year-old man has an unprovoked PE with no cancer found and low bleeding risk. How long should he be anticoagulated?",
+"o": [
+"3 months only",
+"6 weeks",
+"No anticoagulation after the acute phase",
+"1 week",
+"Indefinitely, reviewing bleeding risk"
+],
+"a": 4,
+"e": "Provoked: 3 months; unprovoked or recurrent: indefinite if bleeding risk allows.",
+"k": "unprovoked",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "What is the commonest ECG finding in pulmonary embolism?",
+"o": [
+"Right bundle branch block",
+"ST elevation in V1–V3",
+"Atrial fibrillation",
+"Sinus tachycardia",
+"S1Q3T3"
+],
+"a": 3,
+"e": "S1Q3T3 is classic but uncommon; sinus tachycardia is commonest.",
+"k": "sinus tachycardia",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A woman with PE has a normal BP, but CT shows right ventricular dilatation and troponin is raised. What is the management?",
+"o": [
+"Surgical embolectomy at once",
+"Anticoagulate and monitor; rescue thrombolysis if she deteriorates",
+"IVC filter",
+"Discharge on a DOAC",
+"Immediate thrombolysis"
+],
+"a": 1,
+"e": "Intermediate-high risk: anticoagulation with close monitoring.",
+"k": "Intermediate risk",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

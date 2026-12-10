@@ -73,5 +73,85 @@
 "k": "the commonest cause of death",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 1-year-old has severe anaemia, hepatosplenomegaly and frontal bossing; HbF is very high. What is the diagnosis?",
+"o": [
+"Sickle cell trait",
+"β-thalassaemia trait",
+"HbH disease",
+"Iron deficiency",
+"β-thalassaemia major"
+],
+"a": 4,
+"e": "Starts after 6 months when HbF falls.",
+"k": "β-thalassaemia major",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A transfusion-dependent patient with thalassaemia has ferritin 2500 µg/L. What is needed?",
+"o": [
+"Oral iron",
+"Vitamin C alone",
+"Venesection",
+"Stop transfusions",
+"Iron chelation (deferasirox or desferrioxamine)"
+],
+"a": 4,
+"e": "Iron overload damages heart, liver and endocrine glands.",
+"k": "chelation",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A young man with thalassaemia major dies of heart failure at 25. What is the usual cause?",
+"o": [
+"Rheumatic heart disease",
+"Coronary disease",
+"Hypertension",
+"Endocarditis",
+"Iron overload cardiomyopathy"
+],
+"a": 4,
+"e": "Cardiac MRI T2* monitors cardiac iron.",
+"k": "Iron overload",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Two carriers of β-thalassaemia trait plan a family. What is the risk for each pregnancy of a child with thalassaemia major?",
+"o": [
+"25%",
+"50%",
+"100%",
+"0%",
+"75%"
+],
+"a": 0,
+"e": "Autosomal recessive; premarital screening is advised.",
+"k": "β-thalassaemia trait",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "What Hb target is used for transfusion in thalassaemia major?",
+"o": [
+"Transfuse only under 7 g/dL",
+"Only when symptomatic",
+"Keep Hb over 15 g/dL",
+"Keep pre-transfusion Hb 9.5–10.5 g/dL",
+"Transfuse once a year"
+],
+"a": 3,
+"e": "Suppresses ineffective erythropoiesis and bone changes.",
+"k": "9.5–10.5",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

@@ -103,5 +103,117 @@
 "k": "Some ulcers are cancers",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 60-year-old man has 2 months of new epigastric pain, early satiety and 6 kg weight loss. What is the next step?",
+"o": [
+"Test and treat H. pylori",
+"Urgent upper GI endoscopy",
+"Reassurance",
+"Abdominal ultrasound only",
+"4-week PPI trial"
+],
+"a": 1,
+"e": "Age 55 or over with new symptoms and weight loss are alarm features: endoscopy to exclude cancer.",
+"k": "alarm features",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A woman needs a urea breath test for H. pylori. She takes omeprazole daily. What must she do?",
+"o": [
+"Nothing; PPIs do not affect the test",
+"Take antibiotics first",
+"Stop the PPI for 2 weeks before the test",
+"Take an extra dose before the test",
+"Stop it for 24 hours only"
+],
+"a": 2,
+"e": "PPIs and antibiotics suppress H. pylori and cause false negatives: stop PPI 2 weeks and antibiotics 4 weeks before.",
+"k": "urea breath test",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 45-year-old has a duodenal ulcer and H. pylori. She has no penicillin allergy. What is the treatment?",
+"o": [
+"PPI + amoxicillin + clarithromycin (or metronidazole) for 14 days",
+"Surgery",
+"PPI alone for 8 weeks",
+"Amoxicillin alone for 7 days",
+"Ranitidine for 4 weeks"
+],
+"a": 0,
+"e": "Triple therapy for 14 days; bismuth quadruple therapy where clarithromycin resistance is high.",
+"k": "14 days",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man with a gastric ulcer seen at endoscopy has had it biopsied. What follow-up is needed?",
+"o": [
+"CT abdomen",
+"No follow-up",
+"Serum gastrin",
+"Barium meal",
+"Repeat endoscopy after treatment to confirm healing and exclude cancer"
+],
+"a": 4,
+"e": "Gastric ulcers may be malignant: biopsy and repeat endoscopy.",
+"k": "repeat endoscopy",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with recurrent duodenal ulcers in unusual places, diarrhoea and very high gastrin despite stopping PPIs. What is the diagnosis?",
+"o": [
+"Coeliac disease",
+"Zollinger–Ellison syndrome (gastrinoma)",
+"Pernicious anaemia",
+"H. pylori infection",
+"NSAID ulcers"
+],
+"a": 1,
+"e": "A gastrinoma secretes gastrin causing multiple and distal ulcers; it may be part of MEN 1.",
+"k": "Zollinger",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient with long-standing reflux has salmon-coloured mucosa above the gastro-oesophageal junction; biopsy shows intestinal metaplasia. What is the risk?",
+"o": [
+"Achalasia",
+"Adenocarcinoma of the oesophagus (Barrett's oesophagus)",
+"Squamous carcinoma of the stomach",
+"Mallory–Weiss tear",
+"Varices"
+],
+"a": 1,
+"e": "Barrett's oesophagus increases the risk of adenocarcinoma; it needs endoscopic surveillance.",
+"k": "Barrett's",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 70-year-old with arthritis needs long-term naproxen and has had a peptic ulcer before. What reduces the risk of another ulcer?",
+"o": [
+"Add an H2 blocker at low dose",
+"Add aspirin",
+"Take naproxen with milk",
+"Add a PPI",
+"Add a steroid"
+],
+"a": 3,
+"e": "A PPI protects patients at risk who need NSAIDs; eradicate H. pylori if present.",
+"k": "NSAIDs",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

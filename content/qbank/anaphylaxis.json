@@ -73,5 +73,101 @@
 "k": "At least 6 hours",
 "s": "new",
 "d": 1
+},
+{
+"q": "Minutes after IV ceftriaxone, a woman has stridor, urticaria and BP 70/40 mmHg. What is given first?",
+"o": [
+"IM adrenaline 0.5 mg into the thigh",
+"IV hydrocortisone",
+"IV adrenaline 1 mg bolus",
+"Oral antihistamine",
+"Salbutamol only"
+],
+"a": 0,
+"e": "IM adrenaline is first; steroids and antihistamines are not first-line.",
+"k": "IM adrenaline 0.5 mg",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Five minutes after the first IM adrenaline the patient is still hypotensive. What is done?",
+"o": [
+"Wait 30 minutes",
+"Intubate at once",
+"Give atropine",
+"Give hydrocortisone only",
+"Repeat IM adrenaline and give an IV fluid bolus"
+],
+"a": 4,
+"e": "After two doses without response: adrenaline infusion with expert help.",
+"k": "repeat after 5 minutes",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Which blood test helps confirm anaphylaxis afterwards?",
+"o": [
+"Eosinophil count",
+"Mast cell tryptase at once and at 1–2 hours",
+"Complement",
+"CRP",
+"IgE level"
+],
+"a": 1,
+"e": "A rise supports anaphylaxis; refer to an allergy clinic.",
+"k": "tryptase",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient on a β-blocker has anaphylaxis that does not respond to adrenaline. What may help?",
+"o": [
+"More β-blocker",
+"Calcium",
+"Atropine only",
+"Glucagon",
+"Aminophylline"
+],
+"a": 3,
+"e": "Glucagon acts independently of β-receptors.",
+"k": "refractory",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man recovers from bee-sting anaphylaxis. What should he receive on discharge?",
+"o": [
+"Two adrenaline auto-injectors, training and referral to allergy",
+"Daily antihistamine only",
+"Nothing",
+"Antibiotics",
+"Long-term steroids"
+],
+"a": 0,
+"e": "Observe for biphasic reactions before discharge.",
+"k": "auto-injector",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Where is IM adrenaline injected?",
+"o": [
+"Into a vein",
+"Anterolateral thigh",
+"Buttock",
+"Abdomen",
+"Deltoid"
+],
+"a": 1,
+"e": "Fastest absorption.",
+"k": "anterolateral thigh",
+"s": "new",
+"d": 1,
+"x": 1
 }
 ]

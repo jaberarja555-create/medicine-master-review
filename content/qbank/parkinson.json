@@ -103,5 +103,101 @@
 "k": "use domperidone for nausea",
 "s": "new",
 "d": 1
+},
+{
+"q": "A 65-year-old has slowness, a pill-rolling tremor of the left hand at rest and cogwheel rigidity. Which feature is essential for the diagnosis?",
+"o": [
+"Tremor",
+"Bradykinesia",
+"Postural instability",
+"Loss of smell",
+"Rigidity"
+],
+"a": 1,
+"e": "Parkinsonism requires bradykinesia with tremor or rigidity.",
+"k": "Bradykinesia",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man treated with haloperidol for psychosis has symmetrical rigidity and slowness. What is the cause?",
+"o": [
+"Progressive supranuclear palsy",
+"Drug-induced parkinsonism",
+"Idiopathic Parkinson's disease",
+"Multiple system atrophy",
+"Stroke"
+],
+"a": 1,
+"e": "Dopamine-blocking drugs cause symmetrical parkinsonism; stop or change the drug.",
+"k": "haloperidol",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A patient with parkinsonism falls backwards early and cannot look down voluntarily. What is the diagnosis?",
+"o": [
+"Idiopathic Parkinson's disease",
+"Progressive supranuclear palsy",
+"Normal pressure hydrocephalus",
+"Multiple system atrophy",
+"Essential tremor"
+],
+"a": 1,
+"e": "Vertical gaze palsy and early falls; poor response to levodopa.",
+"k": "progressive supranuclear palsy",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man on ropinirole for Parkinson’s disease has started gambling heavily. What is the cause?",
+"o": [
+"Levodopa withdrawal",
+"Depression",
+"Mania unrelated to drugs",
+"Dementia of Parkinson’s",
+"Impulse-control disorder from the dopamine agonist"
+],
+"a": 4,
+"e": "Dopamine agonists cause impulse-control disorders; reduce or stop them.",
+"k": "impulse-control",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with Parkinson’s disease is admitted with pneumonia and cannot swallow tablets. What must not happen?",
+"o": [
+"Antibiotics must not be given IV",
+"Fluids must not be given",
+"Oxygen must not be given",
+"Levodopa must not be stopped suddenly",
+"Physiotherapy must not be given"
+],
+"a": 3,
+"e": "Sudden withdrawal can cause a neuroleptic-malignant-like syndrome; use NG tube or a patch.",
+"k": "levodopa",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient with Parkinson’s disease and nausea needs an antiemetic. Which is safe?",
+"o": [
+"Haloperidol",
+"Domperidone",
+"Promethazine",
+"Prochlorperazine",
+"Metoclopramide"
+],
+"a": 1,
+"e": "Domperidone does not cross the blood–brain barrier.",
+"k": "metoclopramide",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

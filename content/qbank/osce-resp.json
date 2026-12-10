@@ -88,5 +88,117 @@
 "k": "Pulmonary fibrosis (\"Velcro\")",
 "s": "new",
 "d": 2
+},
+{
+"q": "Examination: trachea central, dull percussion, bronchial breathing and increased vocal resonance at the right base. What is the diagnosis?",
+"o": [
+"Pneumothorax",
+"Emphysema",
+"Pleural effusion",
+"Collapse with a blocked bronchus",
+"Consolidation"
+],
+"a": 4,
+"e": "Pneumonia.",
+"k": "Consolidation",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Examination: trachea deviated to the left, stony dull right lower zone with absent breath sounds and vocal resonance. What is the diagnosis?",
+"o": [
+"Right fibrosis",
+"Right consolidation",
+"Left pneumothorax",
+"Right collapse",
+"Large right pleural effusion"
+],
+"a": 4,
+"e": "Large effusion pushes the trachea away.",
+"k": "Pleural effusion",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Examination: trachea pulled to the right, dull right upper zone, reduced breath sounds. What is the diagnosis?",
+"o": [
+"Left pneumothorax",
+"Normal",
+"Right effusion",
+"Right upper lobe collapse or fibrosis",
+"Right consolidation"
+],
+"a": 3,
+"e": "Volume loss pulls the trachea towards the lesion (TB fibrosis is common).",
+"k": "pulled towards",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with clubbing, fine bibasal end-inspiratory crackles and no sputum. What is the diagnosis?",
+"o": [
+"Asthma",
+"Idiopathic pulmonary fibrosis",
+"Bronchiectasis",
+"COPD",
+"Pneumonia"
+],
+"a": 1,
+"e": "Coarse crackles with copious sputum suggest bronchiectasis.",
+"k": "Fine end-inspiratory crackles",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A smoker has wasting of the small hand muscles, ptosis and a small pupil on the right. What is the lesion?",
+"o": [
+"Motor neuron disease",
+"Stroke",
+"Syringomyelia",
+"Pancoast tumour of the right apex",
+"Cervical rib"
+],
+"a": 3,
+"e": "Apical lung cancer invades the brachial plexus and sympathetic chain.",
+"k": "Pancoast",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient has a fixed monophonic wheeze over one area. What should be suspected?",
+"o": [
+"A bronchus narrowed by tumour or foreign body",
+"Heart failure",
+"Pneumonia",
+"Asthma",
+"COPD"
+],
+"a": 0,
+"e": "Asthma wheeze is polyphonic and widespread.",
+"k": "monophonic",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient with COPD has a flapping tremor and bounding pulse. What does this suggest?",
+"o": [
+"CO₂ retention",
+"Anxiety",
+"Thyrotoxicosis",
+"Liver failure only",
+"Hypoglycaemia"
+],
+"a": 0,
+"e": "Check arterial blood gases; careful oxygen (target 88–92%).",
+"k": "CO2 retention",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

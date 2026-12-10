@@ -88,5 +88,101 @@
 "k": "The most specific features are proximal myopathy",
 "s": "new",
 "d": 2
+},
+{
+"q": "A woman has central obesity, purple striae, bruising and hypertension. What is the first test?",
+"o": [
+"Random cortisol",
+"ACTH level",
+"Overnight 1 mg dexamethasone suppression test",
+"MRI pituitary",
+"CT adrenals"
+],
+"a": 2,
+"e": "First confirm cortisol excess, then find the cause.",
+"k": "dexamethasone suppression",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Cortisol excess is confirmed and ACTH is undetectable. Where is the cause?",
+"o": [
+"Lung",
+"Hypothalamus",
+"Pituitary",
+"Pancreas",
+"Adrenal gland"
+],
+"a": 4,
+"e": "Low ACTH means an adrenal tumour; CT adrenals.",
+"k": "low → adrenal",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A smoker with weight loss has rapid-onset weakness, pigmentation, hypokalaemic alkalosis and very high ACTH that does not suppress with high-dose dexamethasone. What is the cause?",
+"o": [
+"Exogenous steroids",
+"Cushing's disease",
+"Addison's disease",
+"Ectopic ACTH from small cell lung cancer",
+"Adrenal adenoma"
+],
+"a": 3,
+"e": "Pituitary adenomas partly suppress; ectopic sources do not.",
+"k": "Ectopic ACTH",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "What is the commonest cause of Cushing’s syndrome?",
+"o": [
+"Pituitary adenoma",
+"Adrenal carcinoma",
+"Lung cancer",
+"Adrenal hyperplasia",
+"Steroid medication"
+],
+"a": 4,
+"e": "Ask about steroid creams and herbal remedies too.",
+"k": "exogenous steroids",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man on prednisolone 30 mg for 3 months stops it suddenly and becomes hypotensive and vomiting. What is the cause?",
+"o": [
+"Addison's disease",
+"Gastroenteritis",
+"Adrenal crisis from suppressed adrenals",
+"Septic shock only",
+"Pituitary apoplexy"
+],
+"a": 2,
+"e": "Steroids over 3 weeks suppress the axis; taper and give IV hydrocortisone.",
+"k": "stopping long-term steroids",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Cortisol excess is confirmed; ACTH is high and suppresses with high-dose dexamethasone; MRI is normal. What is next?",
+"o": [
+"Radioiodine",
+"Inferior petrosal sinus sampling",
+"Bilateral adrenalectomy at once",
+"Repeat MRI in a year",
+"CT chest only"
+],
+"a": 1,
+"e": "Small pituitary adenomas may not show on MRI; sampling locates the source.",
+"k": "inferior petrosal sinus sampling",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

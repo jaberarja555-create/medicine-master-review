@@ -73,5 +73,101 @@
 "k": "Summary",
 "s": "new",
 "d": 1
+},
+{
+"q": "A student presenting a long case on a breathless man begins with negative findings. What is the correct order?",
+"o": [
+"Negatives first",
+"Family history first",
+"Diagnosis first, then history",
+"Investigations first",
+"Positive findings first, then relevant negatives, then summary and diagnosis"
+],
+"a": 4,
+"e": "Then a differential and a plan.",
+"k": "Positive findings first",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Which mnemonic is used to analyse pain in the history?",
+"o": [
+"DANISH",
+"CRAB",
+"DUMBELS",
+"SOCRATES",
+"FAST"
+],
+"a": 3,
+"e": "Site, onset, character, radiation, associated symptoms, timing, exacerbating and relieving factors, severity.",
+"k": "SOCRATES",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man with chest pain is being examined in OSCE. Which social history point is most relevant?",
+"o": [
+"Number of children",
+"Pets",
+"Smoking pack-years",
+"Favourite food",
+"Hobbies"
+],
+"a": 2,
+"e": "Risk factors are part of the history of the presenting illness.",
+"k": "smoking",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "In a patient with fever from rural Sudan, which history point is often forgotten but essential?",
+"o": [
+"Residence and travel (malaria, kala-azar, schistosomiasis areas)",
+"Number of siblings",
+"Shoe size",
+"Education level only",
+"Blood group"
+],
+"a": 0,
+"e": "Residence points to endemic tropical diseases.",
+"k": "residence",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with breathlessness wakes at night gasping and sleeps on 3 pillows. What do these symptoms suggest?",
+"o": [
+"Anaemia",
+"Left heart failure (PND and orthopnoea)",
+"Anxiety",
+"COPD only",
+"Asthma only"
+],
+"a": 1,
+"e": "Ask about ankle swelling and exercise tolerance.",
+"k": "PND",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "After taking a history from a patient with jaundice, which drug history item is most important?",
+"o": [
+"Eye drops",
+"Contraceptive pill only",
+"Vitamin D",
+"Inhalers",
+"Recent antibiotics, TB drugs and herbal remedies"
+],
+"a": 4,
+"e": "Many drugs cause hepatitis or cholestasis.",
+"k": "drugs",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

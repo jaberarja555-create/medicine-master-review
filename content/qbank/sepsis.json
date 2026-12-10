@@ -103,5 +103,117 @@
 "k": "Septic shock",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 70-year-old has fever, confusion, respiratory rate 26/min and systolic BP 90 mmHg with urinary symptoms. What must be done within 1 hour?",
+"o": [
+"Oral antibiotics and review tomorrow",
+"Blood cultures, IV antibiotics, lactate, fluids for hypotension",
+"Wait for urine culture",
+"Start steroids only",
+"CT head first"
+],
+"a": 1,
+"e": "qSOFA 3; every hour of antibiotic delay raises mortality.",
+"k": "Within 1 hour",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A patient with sepsis has lactate 5 mmol/L and BP 100/60 mmHg. What fluid volume is given?",
+"o": [
+"5% glucose 2 L",
+"No fluid; start vasopressor",
+"500 mL only",
+"Albumin 4 L",
+"30 mL/kg crystalloid in the first 3 hours"
+],
+"a": 4,
+"e": "Lactate 4 or more or hypotension.",
+"k": "30 mL/kg",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Septic shock is defined by:",
+"o": [
+"Temperature over 39 °C",
+"Vasopressor needed for MAP 65 mmHg and lactate over 2 mmol/L despite fluids",
+"Positive blood culture",
+"Fever with tachycardia",
+"White count over 12"
+],
+"a": 1,
+"e": "Sepsis-3 definitions.",
+"k": "Septic shock",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with abdominal sepsis is not improving after 48 hours of correct antibiotics. Lactate is rising. What is most likely needed?",
+"o": [
+"Change antibiotics only",
+"Add steroids",
+"Stop antibiotics",
+"More fluids only",
+"Imaging for an undrained source and source control"
+],
+"a": 4,
+"e": "An undrained abscess or perforation is a common cause of failure.",
+"k": "Source control",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Blood cultures grow E. coli sensitive to ceftriaxone in a patient on meropenem who is improving. What is done?",
+"o": [
+"De-escalate to ceftriaxone",
+"Continue meropenem for 3 weeks",
+"Add antifungal",
+"Add vancomycin",
+"Stop all antibiotics"
+],
+"a": 0,
+"e": "Narrow the spectrum to limit resistance; usual course 5–7 days.",
+"k": "De-escalate",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A neutropenic patient on broad-spectrum antibiotics for 5 days still has fever and new lung nodules. What should be considered?",
+"o": [
+"Tuberculosis only",
+"Invasive fungal infection (start antifungal)",
+"Viral infection only",
+"Drug fever only",
+"Stop all antibiotics"
+],
+"a": 1,
+"e": "Aspergillus in prolonged neutropenia.",
+"k": "fungal infection",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "After fluids and noradrenaline, a patient with septic shock still needs rising noradrenaline doses. What may be added?",
+"o": [
+"Bicarbonate",
+"Insulin",
+"Hydrocortisone 200 mg/day",
+"Dopamine",
+"Furosemide"
+],
+"a": 2,
+"e": "Steroids for shock needing ongoing vasopressors; vasopressin is another option.",
+"k": "hydrocortisone",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

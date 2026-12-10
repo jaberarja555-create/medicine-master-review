@@ -133,5 +133,133 @@
 "k": "A chest X-ray at 6 weeks",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 72-year-old man with pneumonia is confused; urea is 54 mg/dL (9 mmol/L), respiratory rate 32/min, BP 100/70 mmHg. What is his CURB-65 score?",
+"o": [
+"4",
+"2",
+"3",
+"5",
+"1"
+],
+"a": 0,
+"e": "Confusion 1, urea over 42 mg/dL (7 mmol/L) 1, respiratory rate 30 or more 1, age 65 or more 1; BP is not low enough: 4 = severe.",
+"k": "CURB-65",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 45-year-old man back from a hotel stay has pneumonia with confusion, diarrhoea, sodium 126 mmol/L and raised liver enzymes. Which test confirms the organism quickly?",
+"o": [
+"Pneumococcal serology",
+"Legionella urinary antigen",
+"Blood film",
+"Sputum Ziehl–Neelsen stain",
+"Cold agglutinins"
+],
+"a": 1,
+"e": "Legionella: air-conditioning, hyponatraemia, confusion, diarrhoea, abnormal liver tests; urinary antigen.",
+"k": "Legionella",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 20-year-old student has a dry cough, headache and few chest signs, but patchy shadows on X-ray. Haemoglobin falls and cold agglutinins are positive. Which antibiotic is right?",
+"o": [
+"Metronidazole",
+"Amoxicillin alone",
+"Clarithromycin",
+"Ceftriaxone alone",
+"Flucloxacillin"
+],
+"a": 2,
+"e": "Mycoplasma lacks a cell wall, so β-lactams do not work; a macrolide or doxycycline is used.",
+"k": "Mycoplasma",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man who drinks heavily has an upper-lobe pneumonia with cavitation and thick \"red-currant jelly\" sputum. Which organism is most likely?",
+"o": [
+"Klebsiella pneumoniae",
+"Haemophilus influenzae",
+"Legionella",
+"Mycoplasma pneumoniae",
+"Streptococcus pneumoniae"
+],
+"a": 0,
+"e": "Klebsiella affects alcoholics and diabetics, upper lobes, with cavitation.",
+"k": "Klebsiella",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A week after influenza, a woman develops severe pneumonia with multiple cavities on X-ray. Which organism is most likely?",
+"o": [
+"Chlamydophila",
+"Pneumocystis",
+"Moraxella",
+"Mycoplasma",
+"Staphylococcus aureus"
+],
+"a": 4,
+"e": "S. aureus pneumonia follows influenza and causes cavities and empyema.",
+"k": "after influenza",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with pneumonia still has fever on day 6 of antibiotics; ultrasound shows a loculated effusion with pleural fluid pH 7.0. What is the management?",
+"o": [
+"Change to oral antibiotics",
+"Observe",
+"Steroids",
+"Therapeutic aspiration of 3 L",
+"Chest drain and continued antibiotics"
+],
+"a": 4,
+"e": "Pleural pH under 7.2 means empyema or complicated effusion: drain it.",
+"k": "pH under 7.2",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 58-year-old smoker recovered from pneumonia. What follow-up is recommended?",
+"o": [
+"Repeat sputum culture monthly",
+"No follow-up",
+"CT chest at 1 week",
+"Repeat chest X-ray at about 6 weeks",
+"Bronchoscopy for all"
+],
+"a": 3,
+"e": "In smokers and those over 50 a 6-week X-ray checks for an underlying tumour.",
+"k": "6 weeks",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man with a recent stroke and dysphagia develops right lower lobe pneumonia with foul sputum. Which antibiotics are suitable?",
+"o": [
+"Vancomycin alone",
+"Clarithromycin alone",
+"Gentamicin alone",
+"Flucloxacillin alone",
+"Co-amoxiclav (or ceftriaxone with metronidazole)"
+],
+"a": 4,
+"e": "Aspiration pneumonia needs anaerobic cover.",
+"k": "Aspiration",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

@@ -118,5 +118,101 @@
 "k": "Diagnosis by sleep study",
 "s": "new",
 "d": 1
+},
+{
+"q": "ABG on air: pH 7.31, PaCO2 8.0 kPa, PaO2 7.2 kPa, bicarbonate 25 mmol/L. What is this?",
+"o": [
+"Metabolic acidosis",
+"Compensated respiratory acidosis",
+"Chronic type 2 respiratory failure",
+"Acute type 2 respiratory failure",
+"Type 1 respiratory failure"
+],
+"a": 3,
+"e": "Low pH with high CO2 and normal bicarbonate is acute (uncompensated) type 2 failure.",
+"k": "Acute type 2",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A heroin user is found drowsy with pinpoint pupils and respiratory rate 6/min. Which type of respiratory failure and what treatment?",
+"o": [
+"Metabolic acidosis; bicarbonate",
+"Type 1; CPAP",
+"Type 2; naloxone and support of ventilation",
+"Type 2; NIV only",
+"Type 1; high-flow oxygen only"
+],
+"a": 2,
+"e": "Opioids cause hypoventilation (type 2); reverse with naloxone.",
+"k": "opioids",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Which patient should NOT be started on NIV?",
+"o": [
+"Obesity hypoventilation",
+"Neuromuscular weakness with rising CO2",
+"Chest-wall deformity with hypercapnia",
+"COPD exacerbation with pH 7.30 and raised CO2",
+"A patient who is vomiting and cannot protect the airway"
+],
+"a": 4,
+"e": "NIV needs a patient who can protect the airway; vomiting, coma and undrained pneumothorax are contraindications.",
+"k": "Contraindications",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with severe pancreatitis develops refractory hypoxia with bilateral infiltrates; echo shows normal left ventricular function; PaO2/FiO2 is 90 mmHg on PEEP 10. What is the ventilation strategy?",
+"o": [
+"Low tidal volume (6 mL/kg), PEEP and prone positioning",
+"Steroids alone without ventilation",
+"High tidal volume 12 mL/kg",
+"Diuretics as main treatment",
+"Large fluid boluses"
+],
+"a": 0,
+"e": "Severe ARDS: lung-protective ventilation, PEEP, prone positioning and conservative fluids.",
+"k": "prone",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man with COPD on NIV has worse pH and rising PaCO2 after 2 hours, and his GCS falls to 8. What is next?",
+"o": [
+"Continue NIV for 24 hours",
+"Stop treatment",
+"IV aminophylline",
+"Intubation and mechanical ventilation",
+"Increase oxygen to 15 L/min"
+],
+"a": 3,
+"e": "Failure of NIV and falling consciousness are indications for intubation (if appropriate to the patient’s wishes).",
+"k": "intubation",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "An obese man snores loudly, falls asleep while driving and his wife reports pauses in breathing. What is the treatment after a sleep study?",
+"o": [
+"Sedatives at night",
+"Tracheostomy first",
+"CPAP and weight loss; no driving while sleepy",
+"Theophylline",
+"Long-term oxygen"
+],
+"a": 2,
+"e": "Obstructive sleep apnoea is treated with CPAP and weight loss.",
+"k": "CPAP",
+"s": "new",
+"d": 1,
+"x": 1
 }
 ]

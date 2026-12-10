@@ -118,5 +118,165 @@
 "k": "sarcoidosis and tuberculosis",
 "s": "new",
 "d": 2
+},
+{
+"q": "A woman with breast cancer has confusion, polyuria and constipation; calcium 15 mg/dL (3.75 mmol/L). What is the first treatment?",
+"o": [
+"IV bisphosphonate before fluids",
+"Furosemide first",
+"Oral fluids",
+"IV 0.9% saline 3–4 L in 24 hours, then IV bisphosphonate",
+"Calcitonin alone for a week"
+],
+"a": 3,
+"e": "Rehydration first; bisphosphonate once rehydrated.",
+"k": "Emergency treatment",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Calcium 11.6 mg/dL with albumin 2.5 g/dL. What is the corrected calcium?",
+"o": [
+"12.8 mg/dL",
+"11.6 mg/dL",
+"10.4 mg/dL",
+"9.6 mg/dL",
+"14.6 mg/dL"
+],
+"a": 0,
+"e": "11.6 + 0.8 × (4 − 2.5) = 12.8.",
+"k": "Corrected calcium",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A woman has calcium 11.2 mg/dL, low phosphate and PTH at the upper limit of normal. What is the diagnosis?",
+"o": [
+"Primary hyperparathyroidism",
+"Secondary hyperparathyroidism",
+"Malignancy",
+"Vitamin D toxicity",
+"Familial hypocalciuric hypercalcaemia only"
+],
+"a": 0,
+"e": "PTH should be suppressed in hypercalcaemia; \"normal\" is inappropriate.",
+"k": "inappropriately normal",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with CKD has low calcium, high phosphate and very high PTH. What is this?",
+"o": [
+"Pseudohypoparathyroidism",
+"Primary hyperparathyroidism",
+"Tertiary hyperparathyroidism",
+"Malignancy",
+"Secondary hyperparathyroidism"
+],
+"a": 4,
+"e": "Tertiary: autonomous PTH with high calcium after long secondary disease.",
+"k": "Secondary",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "After thyroidectomy a woman has perioral tingling and carpal spasm when the BP cuff is inflated. Calcium is 6.8 mg/dL. What is given?",
+"o": [
+"Magnesium only",
+"Bisphosphonate",
+"Vitamin D only",
+"Oral calcium only",
+"IV 10% calcium gluconate 10 mL over 10 minutes"
+],
+"a": 4,
+"e": "Trousseau's sign; symptomatic hypocalcaemia needs IV calcium with cardiac monitoring.",
+"k": "Trousseau",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Hypocalcaemia does not correct with calcium supplements. Which other level must be checked?",
+"o": [
+"Magnesium",
+"Phosphate only",
+"Chloride",
+"Sodium",
+"Potassium"
+],
+"a": 0,
+"e": "Low magnesium impairs PTH secretion and action.",
+"k": "hypomagnesaemia",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "An elderly man has bone pain, deafness and isolated very high ALP with normal calcium. What is the diagnosis?",
+"o": [
+"Osteoporosis",
+"Paget's disease of bone",
+"Osteomalacia",
+"Myeloma",
+"Hyperparathyroidism"
+],
+"a": 1,
+"e": "Bisphosphonates treat pain.",
+"k": "Paget's",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman has bone pain, proximal weakness, low calcium and phosphate and high ALP. X-ray shows Looser’s zones. What is the diagnosis?",
+"o": [
+"Osteomalacia",
+"Osteoporosis",
+"Metastases",
+"Paget's disease",
+"Primary hyperparathyroidism"
+],
+"a": 0,
+"e": "Vitamin D deficiency; replace vitamin D.",
+"k": "Osteomalacia",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with sarcoidosis has hypercalcaemia. Which treatment is particularly effective?",
+"o": [
+"Parathyroidectomy",
+"Bisphosphonates only",
+"Calcium supplements",
+"Steroids",
+"Thiazides"
+],
+"a": 3,
+"e": "Granulomas make active vitamin D; steroids also for lymphoma and vitamin D excess.",
+"k": "steroids",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A woman with osteoporosis on DEXA (T-score −3.0) has normal calcium. What is the first-line treatment?",
+"o": [
+"Teriparatide first",
+"Alendronate with calcium and vitamin D",
+"Vitamin D only",
+"Calcitonin",
+"HRT for all"
+],
+"a": 1,
+"e": "Take alendronate fasting with water, upright for 30 minutes.",
+"k": "alendronate",
+"s": "new",
+"d": 1,
+"x": 1
 }
 ]

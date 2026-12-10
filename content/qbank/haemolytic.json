@@ -103,5 +103,101 @@
 "k": "Paroxysmal nocturnal haemoglobinuria",
 "s": "new",
 "d": 2
+},
+{
+"q": "A man with G6PD deficiency develops dark urine and jaundice 2 days after starting primaquine. What does the blood film show?",
+"o": [
+"Teardrop cells",
+"Spherocytes only",
+"Bite cells and Heinz bodies",
+"Target cells",
+"Schistocytes only"
+],
+"a": 2,
+"e": "Oxidant drugs cause intravascular haemolysis in G6PD deficiency.",
+"k": "G6PD",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman with SLE has anaemia, spherocytes and a positive direct Coombs test. What is the treatment?",
+"o": [
+"Iron",
+"Folic acid alone",
+"Splenectomy first",
+"Prednisolone",
+"Plasma exchange"
+],
+"a": 3,
+"e": "Warm autoimmune haemolysis responds to steroids.",
+"k": "warm",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "After Mycoplasma pneumonia, a patient has haemolysis and blue fingers in the cold. What is the type?",
+"o": [
+"Warm IgG haemolysis",
+"G6PD deficiency",
+"Hereditary spherocytosis",
+"TTP",
+"Cold agglutinin (IgM) haemolysis"
+],
+"a": 4,
+"e": "Keep warm; steroids work poorly.",
+"k": "cold",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient has fever, confusion, kidney injury, low platelets and fragmented red cells; PT and APTT are normal. What is the treatment?",
+"o": [
+"Splenectomy",
+"Platelet transfusion",
+"Heparin",
+"Urgent plasma exchange",
+"Antibiotics only"
+],
+"a": 3,
+"e": "TTP: normal clotting distinguishes it from DIC; platelets worsen it.",
+"k": "TTP",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A young man has jaundice, splenomegaly, gallstones and spherocytes with a negative Coombs test; his father had a splenectomy. What is the diagnosis?",
+"o": [
+"Sickle cell disease",
+"Hereditary spherocytosis",
+"G6PD deficiency",
+"Thalassaemia",
+"Autoimmune haemolysis"
+],
+"a": 1,
+"e": "Autosomal dominant red cell membrane defect.",
+"k": "hereditary spherocytosis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Which result confirms that anaemia is due to haemolysis?",
+"o": [
+"Low ferritin",
+"Raised reticulocytes, raised LDH and low haptoglobin",
+"Low LDH",
+"Low reticulocytes",
+"Raised ALP"
+],
+"a": 1,
+"e": "With unconjugated bilirubin.",
+"k": "Recognition of haemolysis",
+"s": "new",
+"d": 1,
+"x": 1
 }
 ]

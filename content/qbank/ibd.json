@@ -118,5 +118,133 @@
 "k": "antidiarrhoeal drugs (loperamide)",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 25-year-old woman has 8 bloody stools a day, temperature 38.2 °C, pulse 105/min and Hb 10 g/dL. What is the first treatment?",
+"o": [
+"Oral mesalazine at home",
+"Immediate colectomy",
+"Oral antibiotics only",
+"Admit; IV hydrocortisone, LMWH and fluids",
+"Loperamide"
+],
+"a": 3,
+"e": "Acute severe UC (Truelove and Witts) needs admission and IV steroids; LMWH because of thrombosis risk.",
+"k": "Truelove and Witts",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with acute severe UC has not improved after 3 days of IV hydrocortisone. What is next?",
+"o": [
+"Add mesalazine enemas only",
+"Double the steroid dose for 2 weeks",
+"Rescue therapy with infliximab or ciclosporin, or colectomy",
+"Antidiarrhoeals",
+"Discharge"
+],
+"a": 2,
+"e": "No response by day 3: rescue medical therapy or surgery.",
+"k": "day 3",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient with colitis has abdominal distension and the transverse colon measures 8 cm on X-ray. What is the danger?",
+"o": [
+"Simple constipation",
+"Toxic megacolon with risk of perforation",
+"Pseudo-obstruction without risk",
+"Sigmoid volvulus",
+"Ileus from hypokalaemia only"
+],
+"a": 1,
+"e": "A colon over 6 cm in a severe attack is toxic megacolon; surgical review.",
+"k": "toxic megacolon",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A smoker has right iliac fossa pain, weight loss, perianal fistula and aphthous ulcers. Biopsy shows non-caseating granulomas. What is the diagnosis?",
+"o": [
+"Intestinal tuberculosis",
+"Irritable bowel syndrome",
+"Ulcerative colitis",
+"Coeliac disease",
+"Crohn's disease"
+],
+"a": 4,
+"e": "Transmural disease with fistulas, granulomas and perianal disease = Crohn's; smoking worsens it.",
+"k": "Crohn's",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Which extra-intestinal feature of ulcerative colitis runs a course independent of the bowel disease?",
+"o": [
+"Erythema nodosum",
+"Episcleritis",
+"Primary sclerosing cholangitis",
+"Peripheral arthritis",
+"Aphthous ulcers"
+],
+"a": 2,
+"e": "PSC, ankylosing spondylitis, uveitis and pyoderma gangrenosum are independent of activity.",
+"k": "primary sclerosing cholangitis",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Before starting infliximab for Crohn’s disease, which infection must be excluded?",
+"o": [
+"Schistosomiasis",
+"Giardiasis",
+"Latent tuberculosis",
+"Hepatitis A",
+"Malaria"
+],
+"a": 2,
+"e": "Anti-TNF drugs reactivate TB; screen and treat latent TB first (also hepatitis B).",
+"k": "anti-TNF",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "In Sudan, a patient has chronic diarrhoea, weight loss and an ileocaecal mass. Biopsy shows caseating granulomas. What is the diagnosis?",
+"o": [
+"Crohn's disease",
+"Intestinal tuberculosis, not Crohn's disease",
+"Amoebic colitis",
+"Ulcerative colitis",
+"Lymphoma"
+],
+"a": 1,
+"e": "Caseation and acid-fast bacilli point to TB; steroids for presumed Crohn’s would be harmful.",
+"k": "tuberculosis",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man has had extensive ulcerative colitis for 10 years and also primary sclerosing cholangitis. How often should he have colonoscopy?",
+"o": [
+"Every 5 years",
+"Never",
+"Every year",
+"Only if he bleeds",
+"Every 10 years"
+],
+"a": 2,
+"e": "PSC with colitis carries a high cancer risk: yearly colonoscopy.",
+"k": "yearly",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

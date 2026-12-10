@@ -88,5 +88,85 @@
 "k": "II nodes with lung infiltrates",
 "s": "new",
 "d": 1
+},
+{
+"q": "A 28-year-old woman has fever, painful red shins, ankle arthritis and bilateral hilar lymphadenopathy. What is the outlook?",
+"o": [
+"Sarcoidosis needing urgent lung biopsy and methotrexate",
+"Poor prognosis needing steroids for life",
+"Lymphoma needing chemotherapy",
+"Tuberculosis needing four drugs",
+"Löfgren syndrome; usually resolves without treatment"
+],
+"a": 4,
+"e": "Löfgren syndrome has a good prognosis and needs only NSAIDs.",
+"k": "Löfgren",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with sarcoidosis has calcium 12 mg/dL (3 mmol/L). What is the mechanism?",
+"o": [
+"Reduced kidney excretion only",
+"Granulomas convert vitamin D to its active form",
+"Bone metastases",
+"PTH secretion by granulomas",
+"PTHrP"
+],
+"a": 1,
+"e": "Macrophages in granulomas make 1α-hydroxylase and active vitamin D.",
+"k": "vitamin D",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Which feature of sarcoidosis is an indication for steroids?",
+"o": [
+"Arthralgia",
+"Heart block or uveitis",
+"Bilateral hilar lymphadenopathy alone",
+"Raised ACE only",
+"Erythema nodosum"
+],
+"a": 1,
+"e": "Steroids are given for heart, eye, nervous system involvement, hypercalcaemia or progressive lung disease.",
+"k": "Steroids",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A young man with sarcoidosis has bilateral facial palsy, parotid swelling, uveitis and fever. What is this called?",
+"o": [
+"Sjögren syndrome",
+"Löfgren syndrome",
+"Kartagener syndrome",
+"Heerfordt syndrome",
+"Melkersson syndrome"
+],
+"a": 3,
+"e": "Uveoparotid fever with facial palsy is Heerfordt syndrome, a form of sarcoidosis.",
+"k": "parotid",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "What is found on biopsy in sarcoidosis?",
+"o": [
+"Reed–Sternberg cells",
+"Caseating granulomas",
+"Non-caseating granulomas",
+"Eosinophilic abscesses",
+"Asbestos bodies"
+],
+"a": 2,
+"e": "Non-caseating granulomas; caseation suggests tuberculosis.",
+"k": "non-caseating",
+"s": "new",
+"d": 1,
+"x": 1
 }
 ]

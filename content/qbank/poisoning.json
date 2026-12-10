@@ -133,5 +133,165 @@
 "k": "arterial pH below 7.3",
 "s": "new",
 "d": 3
+},
+{
+"q": "A farmer is brought in sweating and drooling, with pinpoint pupils, wheeze with heavy secretions, pulse 45/min and muscle twitching. What is given first?",
+"o": [
+"Adrenaline",
+"IV atropine 1.8–3 mg, doubled every 5 minutes until secretions dry",
+"Flumazenil",
+"Activated charcoal only",
+"Naloxone"
+],
+"a": 1,
+"e": "Organophosphate poisoning; the end-point of atropine is dry chest, not pupil size.",
+"k": "Atropine",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "In organophosphate poisoning, what is the target of atropinisation?",
+"o": [
+"Clear chest, heart rate over 80/min and systolic BP over 80 mmHg",
+"Normal GCS",
+"Dry skin only",
+"Dilated pupils",
+"Heart rate over 150/min"
+],
+"a": 0,
+"e": "Pupil size is not the target; too much atropine causes delirium and hyperthermia.",
+"k": "atropinised",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Days after recovering from organophosphate poisoning, a patient develops weakness of the neck flexors and breathing muscles. What is this?",
+"o": [
+"Guillain–Barré syndrome",
+"Myasthenia gravis",
+"Atropine toxicity",
+"Delayed polyneuropathy",
+"Intermediate syndrome"
+],
+"a": 4,
+"e": "Occurs 24–96 hours after; may need ventilation.",
+"k": "intermediate",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A young woman drank hair dye an hour ago. Her face, tongue and neck are swelling. What is the priority?",
+"o": [
+"Wait for urine colour",
+"Activated charcoal",
+"Gastric lavage",
+"Haemodialysis at once",
+"Secure the airway early (intubation or tracheostomy)"
+],
+"a": 4,
+"e": "Paraphenylenediamine: airway obstruction, rhabdomyolysis, AKI.",
+"k": "airway",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A student took paracetamol 8 hours ago; the level is above the treatment line. What is given?",
+"o": [
+"Desferrioxamine",
+"Activated charcoal only",
+"N-acetylcysteine (21-hour regimen)",
+"Flumazenil",
+"Naloxone"
+],
+"a": 2,
+"e": "Most effective within 8 hours; also for staggered overdose or unknown time.",
+"k": "N-acetylcysteine",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A patient took a staggered overdose of paracetamol over 2 days. What is the plan?",
+"o": [
+"Liver transplant",
+"Give charcoal only",
+"Start N-acetylcysteine without using the nomogram",
+"Discharge if the level is low",
+"Plot the level on the nomogram"
+],
+"a": 2,
+"e": "The nomogram is valid only for a single acute ingestion with a known time.",
+"k": "staggered",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man with a tricyclic overdose has QRS 140 ms and hypotension. What is given?",
+"o": [
+"Physostigmine",
+"Flumazenil",
+"Amiodarone",
+"IV sodium bicarbonate",
+"Naloxone"
+],
+"a": 3,
+"e": "Bicarbonate narrows the QRS and treats arrhythmias.",
+"k": "sodium bicarbonate",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A comatose man with pinpoint pupils and respiratory rate 6/min was found with syringes. What is given?",
+"o": [
+"Naloxone",
+"Physostigmine",
+"Atropine",
+"Glucagon",
+"Flumazenil"
+],
+"a": 0,
+"e": "Naloxone is short-acting; repeat or infuse.",
+"k": "naloxone",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Why is flumazenil rarely used in benzodiazepine overdose?",
+"o": [
+"It causes bradycardia",
+"It can cause seizures, especially with mixed overdoses or dependence",
+"It causes liver failure",
+"It is too expensive",
+"It does not work"
+],
+"a": 1,
+"e": "Supportive care is usually enough.",
+"k": "flumazenil",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A family is found drowsy with headache in a closed room with a charcoal stove. Oxygen saturation is 99%. What is the treatment?",
+"o": [
+"Naloxone",
+"Activated charcoal",
+"Atropine",
+"No treatment; saturation is normal",
+"100% oxygen; saturation readings are falsely normal"
+],
+"a": 4,
+"e": "Carbon monoxide; measure carboxyhaemoglobin on a blood gas.",
+"k": "Carbon monoxide",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

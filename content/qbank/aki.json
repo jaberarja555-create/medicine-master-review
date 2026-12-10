@@ -118,5 +118,133 @@
 "k": "Furosemide does not treat AKI",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 70-year-old man had diarrhoea for 4 days. Creatinine has risen from 1.0 to 2.4 mg/dL. Urine sodium is 10 mmol/L and fractional sodium excretion 0.5%. What is the most likely cause and stage?",
+"o": [
+"Interstitial nephritis, stage 2",
+"Pre-renal AKI, stage 2",
+"Pre-renal AKI, stage 3",
+"Acute tubular necrosis, stage 3",
+"Post-renal AKI, stage 1"
+],
+"a": 1,
+"e": "A low urine sodium and FENa under 1% mean the tubules still conserve sodium (pre-renal); creatinine 2.4 times baseline = stage 2.",
+"k": "Pre-renal",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient with AKI has potassium 7.1 mmol/L and wide QRS complexes. What is given first?",
+"o": [
+"IV calcium gluconate 10% 30 mL",
+"Furosemide",
+"Insulin with glucose",
+"Calcium resonium",
+"Nebulised salbutamol"
+],
+"a": 0,
+"e": "Calcium protects the heart within minutes but does not lower potassium; then shift with insulin–glucose and salbutamol.",
+"k": "calcium gluconate",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A young man had prolonged seizures. Urine is dark and dipstick-positive for blood, but microscopy shows no red cells. CK is 45 000 U/L. What is the treatment?",
+"o": [
+"IV furosemide alone",
+"Immediate dialysis for all",
+"Fluid restriction",
+"Aggressive IV fluids to keep a high urine output",
+"Steroids"
+],
+"a": 3,
+"e": "Rhabdomyolysis: myoglobin gives a positive blood dipstick without red cells; aggressive fluids prevent tubular injury.",
+"k": "Rhabdomyolysis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman dyed her hair with a local black dye and has dark urine, swollen face and neck and oliguria. What is the mechanism of her kidney injury?",
+"o": [
+"Haemolysis from G6PD deficiency",
+"Interstitial nephritis",
+"Obstruction",
+"Rhabdomyolysis from paraphenylenediamine",
+"Glomerulonephritis"
+],
+"a": 3,
+"e": "Hair dye (paraphenylenediamine) poisoning causes airway oedema and rhabdomyolysis with AKI.",
+"k": "hair dye",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A 75-year-old man with AKI has a palpable bladder and a history of poor stream. What is the first step?",
+"o": [
+"Kidney biopsy",
+"Haemodialysis",
+"CT with contrast",
+"Urinary catheter",
+"IV fluids 2 L"
+],
+"a": 3,
+"e": "Post-renal AKI from prostatic obstruction is relieved by catheterisation; then ultrasound.",
+"k": "obstruction",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man with AKI has potassium 5.6 mmol/L, pH 7.08 despite bicarbonate, and pulmonary oedema not responding to furosemide. What is needed?",
+"o": [
+"Kidney biopsy",
+"Observe for 48 hours",
+"Oral potassium binder only",
+"Urgent dialysis",
+"More IV fluids"
+],
+"a": 3,
+"e": "Severe acidosis (pH under 7.15) and refractory fluid overload are indications for urgent dialysis.",
+"k": "urgent dialysis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient recovering from acute tubular necrosis passes 5 L of urine a day. What should be watched for?",
+"o": [
+"Polycythaemia",
+"Hypokalaemia and dehydration",
+"Hyperkalaemia",
+"Hypercalcaemia",
+"Fluid overload"
+],
+"a": 1,
+"e": "In the polyuric phase sodium and potassium are lost; replace fluid and electrolytes.",
+"k": "polyuric phase",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with diabetes on metformin and ramipril needs a contrast CT. Creatinine is 1.8 mg/dL. Which steps reduce the risk of contrast nephropathy?",
+"o": [
+"Give double contrast dose",
+"No precautions are needed",
+"IV saline before and after, and withhold metformin",
+"Mannitol infusion",
+"Furosemide before the scan"
+],
+"a": 2,
+"e": "Hydration with saline is the proven measure; metformin is held because of lactic acidosis if the kidneys fail.",
+"k": "Contrast nephropathy",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

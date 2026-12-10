@@ -148,5 +148,165 @@
 "k": "never stop insulin during illness",
 "s": "new",
 "d": 1
+},
+{
+"q": "A 50-year-old woman without symptoms has fasting glucose 132 mg/dL (7.3 mmol/L) on a routine test. What is the next step?",
+"o": [
+"Reassure; normal",
+"Start metformin today without confirmation",
+"Diagnose diabetes and start insulin",
+"Repeat a diagnostic test (fasting glucose or HbA1c) to confirm",
+"Do an OGTT only if glucose is over 200"
+],
+"a": 3,
+"e": "Without symptoms a second abnormal test is needed.",
+"k": "second abnormal test",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 55-year-old man with type 2 diabetes on metformin has heart failure with reduced ejection fraction; HbA1c is 7.2%. What is added?",
+"o": [
+"Insulin",
+"A sulfonylurea",
+"An SGLT2 inhibitor",
+"Nothing; HbA1c is near target",
+"Pioglitazone"
+],
+"a": 2,
+"e": "SGLT2 inhibitors are added for heart failure, CKD or atherosclerotic disease regardless of HbA1c; pioglitazone worsens heart failure.",
+"k": "regardless of HbA1c",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man with type 2 diabetes on metformin has eGFR 25 mL/min/1.73 m². What should be done with metformin?",
+"o": [
+"Give it with insulin only",
+"Double the dose",
+"Stop it",
+"Continue the full dose",
+"Change to the slow-release form at the same dose"
+],
+"a": 2,
+"e": "Metformin is stopped if eGFR is under 30 (lactic acidosis risk).",
+"k": "eGFR under 30",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man on insulin has high fasting glucose. A 3 am glucose is 50 mg/dL (2.8 mmol/L). What is the cause and action?",
+"o": [
+"Insulin allergy",
+"Dawn phenomenon; increase the evening insulin",
+"Missed dose",
+"Insulin resistance; double the dose",
+"Somogyi effect; reduce the evening insulin"
+],
+"a": 4,
+"e": "Night hypoglycaemia causes rebound morning hyperglycaemia.",
+"k": "Somogyi",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man with diabetes has sudden diplopia and ptosis; the eye is down and out and the pupil reacts normally. What is the likely lesion?",
+"o": [
+"Seventh nerve palsy",
+"Third nerve palsy with pupil sparing",
+"Third nerve palsy with a dilated pupil",
+"Optic neuritis",
+"Horner’s syndrome"
+],
+"a": 1,
+"e": "Diabetic infarction spares the outer pupillary fibres; a dilated pupil suggests a compressive aneurysm.",
+"k": "pupil spared",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "What is the earliest sign of diabetic kidney disease?",
+"o": [
+"Hyperkalaemia",
+"Small kidneys on ultrasound",
+"Albuminuria (urine albumin–creatinine ratio 30 mg/g or more)",
+"Haematuria",
+"Raised creatinine"
+],
+"a": 2,
+"e": "Screen yearly; treat with ACE inhibitor or ARB and SGLT2 inhibitor.",
+"k": "albuminuria",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A woman with type 2 diabetes on empagliflozin has vomiting and abdominal pain; glucose is 180 mg/dL, pH 7.15 and ketones 5 mmol/L. What is the diagnosis?",
+"o": [
+"Euglycaemic diabetic ketoacidosis",
+"Pancreatitis only",
+"Lactic acidosis from metformin",
+"HHS",
+"Gastroenteritis"
+],
+"a": 0,
+"e": "SGLT2 inhibitors cause DKA with near-normal glucose; stop them during acute illness.",
+"k": "euglycaemic",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man with diabetes has burning feet that disturb his sleep. Which drug is suitable?",
+"o": [
+"Prednisolone",
+"Morphine first line",
+"Carbamazepine first line",
+"Duloxetine (or amitriptyline, pregabalin)",
+"Aspirin"
+],
+"a": 3,
+"e": "Painful diabetic neuropathy: duloxetine, amitriptyline, pregabalin or gabapentin.",
+"k": "duloxetine",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 25-year-old thin man presents with weight loss and glucose 380 mg/dL; urine ketones are 3+. What is the most likely type and treatment?",
+"o": [
+"Steroid-induced; stop steroids",
+"Prediabetes; diet",
+"MODY; sulfonylurea",
+"Type 2 diabetes; metformin",
+"Type 1 diabetes; insulin"
+],
+"a": 4,
+"e": "Young, thin with ketosis = type 1; check GAD antibodies.",
+"k": "Type 1",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Which diabetic patients should receive aspirin?",
+"o": [
+"None",
+"All diabetics over 40",
+"Those with established cardiovascular disease",
+"All diabetics with retinopathy",
+"All type 1 diabetics"
+],
+"a": 2,
+"e": "Statin for all over 40; aspirin only for secondary prevention.",
+"k": "aspirin only",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

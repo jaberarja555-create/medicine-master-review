@@ -118,5 +118,133 @@
 "k": "intraperitoneal antibiotics",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 55-year-old diabetic has eGFR 38 mL/min/1.73 m² on two tests 4 months apart and urine albumin–creatinine ratio 450 mg/g. How is his CKD classified?",
+"o": [
+"G4 A3",
+"G3a A2",
+"G3b A2",
+"G2 A3",
+"G3b A3"
+],
+"a": 4,
+"e": "eGFR 30–44 is G3b; albuminuria over 300 mg/g is A3.",
+"k": "G3b",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A diabetic with CKD (eGFR 45, albuminuria) starts ramipril. Two weeks later creatinine has risen by 15%. What is correct?",
+"o": [
+"Change to verapamil",
+"Start dialysis",
+"Stop ramipril at once",
+"Add an NSAID",
+"Continue: a rise of up to 30% is accepted"
+],
+"a": 4,
+"e": "ACE inhibitors lower glomerular pressure; a rise up to 30% is expected and protective in the long term.",
+"k": "up to 30%",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Which drug added to an ACE inhibitor slows CKD progression and reduces deaths in a patient with eGFR 35?",
+"o": [
+"Allopurinol",
+"Spironolactone in all patients",
+"Aspirin",
+"Furosemide",
+"Dapagliflozin"
+],
+"a": 4,
+"e": "SGLT2 inhibitors protect the kidney for eGFR 20 or more, with or without diabetes.",
+"k": "SGLT2 inhibitor",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with CKD stage 4 has Hb 8.5 g/dL, ferritin 60 ng/mL and transferrin saturation 12%. What is the first treatment?",
+"o": [
+"Blood transfusion",
+"Folic acid only",
+"Vitamin B12",
+"Iron replacement (often IV)",
+"Erythropoietin immediately"
+],
+"a": 3,
+"e": "Iron must be replaced first; erythropoietin does not work in iron deficiency.",
+"k": "correct iron first",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A woman with CKD has low calcium, high phosphate and very high PTH. Which treatment is right?",
+"o": [
+"Phosphate binder, low-phosphate diet and alfacalcidol",
+"Calcium-free diet",
+"Vitamin D2 only and no binder",
+"High-dose phosphate",
+"Parathyroidectomy first"
+],
+"a": 0,
+"e": "CKD mineral bone disease: control phosphate and give active vitamin D (the kidney cannot hydroxylate it).",
+"k": "alfacalcidol",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with CKD stage 5 has pericardial rub and confusion. What is needed?",
+"o": [
+"NSAIDs for pericarditis",
+"Oral bicarbonate",
+"Pericardiectomy",
+"Urgent dialysis",
+"Erythropoietin"
+],
+"a": 3,
+"e": "Uraemic pericarditis and encephalopathy are indications for dialysis.",
+"k": "uraemic",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with CKD is expected to need haemodialysis within a year. What should be arranged now?",
+"o": [
+"An arteriovenous fistula, because it needs months to mature",
+"Nothing until eGFR is under 5",
+"A central venous catheter now",
+"Peritoneal dialysis is not allowed",
+"Kidney biopsy"
+],
+"a": 0,
+"e": "A fistula takes months to mature; creating it early avoids catheters and their infections.",
+"k": "arteriovenous fistula",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Which is the commonest cause of CKD?",
+"o": [
+"Diabetes",
+"Chronic pyelonephritis",
+"Schistosomiasis",
+"Polycystic kidneys",
+"Glomerulonephritis"
+],
+"a": 0,
+"e": "Diabetes is the commonest cause, followed by hypertension.",
+"k": "Diabetes",
+"s": "new",
+"d": 1,
+"x": 1
 }
 ]

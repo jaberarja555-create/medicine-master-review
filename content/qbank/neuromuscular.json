@@ -88,5 +88,101 @@
 "k": "Cholinergic crisis",
 "s": "new",
 "d": 3
+},
+{
+"q": "A 28-year-old woman has drooping eyelids and double vision worse in the evening, and difficulty chewing. Reflexes are normal. What is the first test?",
+"o": [
+"Nerve conduction for demyelination",
+"Acetylcholine receptor antibodies",
+"MRI brain",
+"CK",
+"Muscle biopsy"
+],
+"a": 1,
+"e": "Fatigable weakness of eyes and bulbar muscles = myasthenia gravis; CT chest for thymoma.",
+"k": "Acetylcholine receptor",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A woman with myasthenia gravis develops worse weakness after treatment of a urinary infection. Which antibiotic is likely responsible?",
+"o": [
+"Amoxicillin",
+"Cefalexin",
+"Trimethoprim",
+"Nitrofurantoin",
+"Gentamicin"
+],
+"a": 4,
+"e": "Aminoglycosides, magnesium, β-blockers and quinine worsen myasthenia.",
+"k": "aminoglycosides",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with myasthenia gravis has difficulty swallowing and FVC falling to 15 mL/kg. What is the treatment?",
+"o": [
+"Thymectomy today",
+"ICU, IV immunoglobulin or plasma exchange",
+"High-dose oral steroids alone at home",
+"Double the pyridostigmine at home",
+"Neostigmine eye drops"
+],
+"a": 1,
+"e": "Myasthenic crisis needs airway support and IVIG/plasma exchange.",
+"k": "Myasthenic crisis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 55-year-old woman has proximal weakness, a purple rash on the eyelids and papules over the knuckles. CK is high. What must also be done?",
+"o": [
+"Screen for an underlying cancer",
+"Nothing else",
+"Nerve conduction studies only",
+"Thymectomy",
+"Start statin"
+],
+"a": 0,
+"e": "Dermatomyositis in adults is associated with malignancy (ovary, lung, GI).",
+"k": "malignancy screen",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man started atorvastatin 80 mg and now has muscle pain and CK 10 times normal. What is done?",
+"o": [
+"Continue and add coenzyme Q10",
+"Start steroids",
+"Increase the dose",
+"Stop the statin and check kidney function",
+"Muscle biopsy at once"
+],
+"a": 3,
+"e": "Statin myopathy; risk of rhabdomyolysis and AKI.",
+"k": "statins",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A patient with myasthenia gravis and thymoma on CT. What is the definitive treatment of the thymoma?",
+"o": [
+"Radiotherapy only",
+"Thymectomy",
+"Observation",
+"Pyridostigmine only",
+"Chemotherapy only"
+],
+"a": 1,
+"e": "All thymomas are removed; thymectomy also helps generalised AChR-positive disease.",
+"k": "thymectomy",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

@@ -133,5 +133,133 @@
 "k": "may worsen active eye disease",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 30-year-old woman has weight loss, tremor, a diffuse goitre with a bruit and proptosis. TSH is suppressed, free T4 high. What is the diagnosis?",
+"o": [
+"Factitious thyrotoxicosis",
+"Toxic multinodular goitre",
+"Subacute thyroiditis",
+"Graves' disease",
+"Toxic adenoma"
+],
+"a": 3,
+"e": "Eye disease and bruit are specific to Graves’; TSH-receptor antibodies confirm.",
+"k": "Graves'",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A woman on carbimazole develops sore throat and fever. What is done?",
+"o": [
+"Give propranolol",
+"Double the dose",
+"Continue and give antibiotics",
+"Stop carbimazole and check a full blood count urgently",
+"Ignore; viral"
+],
+"a": 3,
+"e": "Agranulocytosis is a rare dangerous side effect.",
+"k": "carbimazole",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman with Graves’ disease is 8 weeks pregnant. Which drug is preferred now?",
+"o": [
+"Radioiodine",
+"Lugol’s iodine alone",
+"Propylthiouracil",
+"Thyroidectomy now",
+"Carbimazole"
+],
+"a": 2,
+"e": "Carbimazole is teratogenic in the first trimester; after it, carbimazole is used again because PTU can damage the liver.",
+"k": "Propylthiouracil",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman has a painful tender goitre and fever after a cold; thyrotoxic with high ESR and low radioiodine uptake. What is the treatment?",
+"o": [
+"Radioiodine",
+"NSAIDs (or prednisolone) and propranolol",
+"Antibiotics",
+"Carbimazole",
+"Thyroidectomy"
+],
+"a": 1,
+"e": "Subacute thyroiditis: hormone leaks out; antithyroid drugs do not help.",
+"k": "de Quervain's",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Two days after thyroid surgery a patient has fever 40 °C, pulse 160/min in AF and agitation. What is given before Lugol’s iodine?",
+"o": [
+"Propylthiouracil (at least 1 hour before iodine)",
+"Aspirin for fever",
+"Digoxin only",
+"Thyroxine",
+"Iodine first"
+],
+"a": 0,
+"e": "Block synthesis first so iodine is not used to make more hormone; propranolol and hydrocortisone.",
+"k": "Lugol's",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man with Graves’ disease and active moderate eye disease wants definitive treatment. Which should be avoided?",
+"o": [
+"Carbimazole",
+"Selenium",
+"Radioiodine",
+"Total thyroidectomy",
+"Stopping smoking"
+],
+"a": 2,
+"e": "Radioiodine worsens active eye disease.",
+"k": "radioiodine",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man on amiodarone has weight loss and palpitations; TSH is suppressed. What is a likely cause?",
+"o": [
+"Amiodarone-induced thyrotoxicosis",
+"Sick euthyroid syndrome",
+"Graves' disease only",
+"Pituitary tumour",
+"Thyroid cancer"
+],
+"a": 0,
+"e": "Amiodarone contains iodine and can cause hyper- or hypothyroidism.",
+"k": "amiodarone",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "An ICU patient with sepsis has low T3, low-normal TSH and normal free T4. What is the treatment?",
+"o": [
+"Radioiodine",
+"Carbimazole",
+"Levothyroxine",
+"IV T3",
+"No thyroid treatment; repeat after recovery"
+],
+"a": 4,
+"e": "Sick euthyroid syndrome.",
+"k": "Sick euthyroid",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

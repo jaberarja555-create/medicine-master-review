@@ -88,5 +88,101 @@
 "k": "FEV1/FVC normal or high",
 "s": "new",
 "d": 1
+},
+{
+"q": "A 68-year-old man has progressive breathlessness, clubbing and fine end-inspiratory crackles at both bases. HRCT shows basal subpleural honeycombing. What is the treatment?",
+"o": [
+"Inhaled steroid",
+"High-dose prednisolone",
+"Azathioprine with prednisolone",
+"Antibiotics",
+"Antifibrotic drug (pirfenidone or nintedanib)"
+],
+"a": 4,
+"e": "Idiopathic pulmonary fibrosis is treated with antifibrotics; steroids and immunosuppression are harmful.",
+"k": "pirfenidone",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A quarry worker has upper-zone nodules and eggshell calcification of the hilar nodes. Which infection is he at increased risk of?",
+"o": [
+"Tuberculosis",
+"Pneumocystis",
+"Histoplasmosis",
+"Legionella",
+"Aspergilloma only"
+],
+"a": 0,
+"e": "Silicosis increases the risk of tuberculosis.",
+"k": "Silicosis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A farmer has fever, cough and breathlessness 6 hours after handling mouldy hay, which settles over the next days. What is the diagnosis?",
+"o": [
+"Asbestosis",
+"Hypersensitivity pneumonitis (farmer's lung)",
+"Pneumonia",
+"Occupational asthma",
+"Silicosis"
+],
+"a": 1,
+"e": "Symptoms hours after exposure to an organic antigen are typical of hypersensitivity pneumonitis.",
+"k": "farmer's lung",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man treated with amiodarone for 2 years develops progressive breathlessness and bilateral interstitial shadows. Which other drug can cause the same?",
+"o": [
+"Paracetamol",
+"Omeprazole",
+"Methotrexate",
+"Amlodipine",
+"Metformin"
+],
+"a": 2,
+"e": "Amiodarone, methotrexate, bleomycin, nitrofurantoin and busulfan cause lung fibrosis.",
+"k": "methotrexate",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A retired shipyard worker has lower-zone fibrosis and calcified pleural plaques. Which cancer risk is raised?",
+"o": [
+"Mesothelioma and lung cancer",
+"Bladder cancer",
+"Leukaemia",
+"Hepatocellular carcinoma",
+"Thyroid cancer"
+],
+"a": 0,
+"e": "Asbestos causes asbestosis, plaques, mesothelioma and lung cancer.",
+"k": "Asbestosis",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A woman with systemic sclerosis has breathlessness. Which pattern on pulmonary function tests suggests lung fibrosis?",
+"o": [
+"FEV1/FVC 0.5",
+"Raised transfer factor",
+"Reduced FVC and transfer factor with a normal FEV1/FVC",
+"Normal volumes and raised FEV1",
+"Marked bronchodilator reversibility"
+],
+"a": 2,
+"e": "Fibrosis is restrictive with a low transfer factor; an isolated low transfer factor suggests pulmonary hypertension.",
+"k": "low transfer factor",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

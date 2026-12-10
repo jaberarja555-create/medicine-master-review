@@ -88,5 +88,101 @@
 "k": "Waterhouse–Friderichsen syndrome",
 "s": "new",
 "d": 1
+},
+{
+"q": "A man with past TB has fatigue, weight loss, pigmented palmar creases, BP 85/50 mmHg standing, Na 126 and K 5.9 mmol/L. What is the confirmatory test?",
+"o": [
+"Dexamethasone suppression test",
+"CT head",
+"9 am TSH",
+"Short Synacthen test",
+"Renin only"
+],
+"a": 3,
+"e": "Addison's disease; tuberculosis is an important local cause.",
+"k": "Synacthen",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A woman with Addison’s disease is vomiting with fever. What advice applies?",
+"o": [
+"Halve the fludrocortisone",
+"Wait 3 days",
+"Take paracetamol only",
+"Stop the hydrocortisone",
+"Double the hydrocortisone and use the IM injection if she cannot keep tablets down"
+],
+"a": 4,
+"e": "Sick-day rules prevent adrenal crisis.",
+"k": "sick-day rules",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient collapses with shock and suspected adrenal crisis. Blood is taken for cortisol. What is next?",
+"o": [
+"Fludrocortisone orally",
+"Wait for cortisol result",
+"Dexamethasone test",
+"IV hydrocortisone 100 mg at once without waiting for results",
+"Synacthen test first"
+],
+"a": 3,
+"e": "Plus 0.9% saline 1 L in the first hour and glucose.",
+"k": "Adrenal crisis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A child with meningococcal septicaemia develops shock with adrenal haemorrhage. What is this?",
+"o": [
+"Cushing’s disease",
+"Sheehan’s syndrome",
+"Waterhouse–Friderichsen syndrome",
+"Nelson’s syndrome",
+"Conn’s syndrome"
+],
+"a": 2,
+"e": "Bilateral adrenal haemorrhage in sepsis.",
+"k": "Waterhouse–Friderichsen",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Why is pigmentation present in primary but not secondary adrenal insufficiency?",
+"o": [
+"Low TSH",
+"High ACTH (with MSH) stimulates melanocytes in primary disease",
+"Iron overload",
+"High cortisol",
+"Low aldosterone"
+],
+"a": 1,
+"e": "Secondary disease has low ACTH; mineralocorticoid is usually preserved too.",
+"k": "pigmentation",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Which replacement is needed in primary but usually not in secondary adrenal insufficiency?",
+"o": [
+"Testosterone",
+"Fludrocortisone",
+"Levothyroxine",
+"Desmopressin",
+"Hydrocortisone"
+],
+"a": 1,
+"e": "Aldosterone is controlled by renin, so it is lost only in adrenal disease.",
+"k": "fludrocortisone",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

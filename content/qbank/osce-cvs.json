@@ -133,5 +133,133 @@
 "k": "Kussmaul's sign",
 "s": "new",
 "d": 3
+},
+{
+"q": "A patient has a slow-rising pulse, heaving apex and an ejection systolic murmur radiating to the carotids. Which sign shows severe disease?",
+"o": [
+"A loud first sound",
+"An opening snap",
+"A soft or absent second heart sound",
+"A loud murmur",
+"A collapsing pulse"
+],
+"a": 2,
+"e": "Severity of aortic stenosis is shown by a soft S2, narrow pulse pressure, LV failure, not loudness.",
+"k": "aortic stenosis",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient has a malar flush, irregular pulse, tapping apex and a low-pitched mid-diastolic murmur. How is the murmur best heard?",
+"o": [
+"Diaphragm at the aortic area",
+"With the patient standing",
+"Bell at the apex with the patient on the left side",
+"Diaphragm at the left sternal edge sitting forward",
+"Bell over the carotids"
+],
+"a": 2,
+"e": "Mitral stenosis.",
+"k": "left side",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient has a collapsing pulse and an early diastolic murmur. How is it best heard?",
+"o": [
+"Apex on the left side",
+"Axilla",
+"Left sternal edge, sitting forward, in expiration",
+"Back",
+"Aortic area in inspiration"
+],
+"a": 2,
+"e": "Aortic regurgitation.",
+"k": "sitting forward",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Giant V waves in the JVP and a pulsatile liver suggest:",
+"o": [
+"Tricuspid regurgitation",
+"Mitral stenosis",
+"Aortic stenosis",
+"Constrictive pericarditis",
+"Complete heart block"
+],
+"a": 0,
+"e": "Also a pansystolic murmur at the left lower sternal edge louder in inspiration.",
+"k": "tricuspid regurgitation",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Irregular cannon waves in the JVP with a pulse of 35/min suggest:",
+"o": [
+"Complete heart block",
+"Sinus bradycardia",
+"AF",
+"Tricuspid regurgitation",
+"Tamponade"
+],
+"a": 0,
+"e": "Atrium contracts against a closed tricuspid valve.",
+"k": "Cannon waves",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A raised, non-pulsatile JVP with facial swelling and dilated chest veins suggests:",
+"o": [
+"Tamponade",
+"Tricuspid regurgitation",
+"Right heart failure",
+"Superior vena cava obstruction",
+"Fluid overload"
+],
+"a": 3,
+"e": "Often from lung cancer or lymphoma.",
+"k": "SVC",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient with endocarditis may show which hand signs?",
+"o": [
+"Koilonychia",
+"Heberden’s nodes",
+"Dupuytren’s contracture",
+"Palmar erythema",
+"Splinter haemorrhages, Osler’s nodes and Janeway lesions"
+],
+"a": 4,
+"e": "Clubbing in subacute disease.",
+"k": "Osler",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "JVP rises on inspiration in a patient with ascites and oedema after TB. What is the sign and diagnosis?",
+"o": [
+"Cannon waves; heart block",
+"Giant V wave; TR",
+"Hepatojugular reflux; normal",
+"Kussmaul's sign; constrictive pericarditis",
+"Pulsus paradoxus; tamponade"
+],
+"a": 3,
+"e": "TB is a common cause of constrictive pericarditis locally.",
+"k": "Kussmaul's",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

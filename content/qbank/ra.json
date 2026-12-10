@@ -133,5 +133,149 @@
 "k": "poor prognostic factors",
 "s": "new",
 "d": 3
+},
+{
+"q": "A 40-year-old woman has 3 months of symmetrical swelling of MCP and PIP joints with morning stiffness of 2 hours; anti-CCP is positive. What is the first DMARD?",
+"o": [
+"NSAID alone",
+"Methotrexate weekly with folic acid",
+"Allopurinol",
+"Prednisolone long term alone",
+"Rituximab"
+],
+"a": 1,
+"e": "Start a DMARD as soon as the diagnosis is made.",
+"k": "methotrexate",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Before starting infliximab for RA, what screening is needed?",
+"o": [
+"Colonoscopy",
+"HLA-B27",
+"Echocardiogram",
+"TB (chest X-ray, IGRA) and hepatitis B",
+"Bone marrow"
+],
+"a": 3,
+"e": "Biologics reactivate TB and hepatitis B.",
+"k": "Screen for TB",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman with RA on methotrexate has new dry cough and breathlessness with bilateral infiltrates. What is the likely cause?",
+"o": [
+"Heart failure",
+"Sarcoidosis",
+"Methotrexate pneumonitis",
+"Lung cancer",
+"Asthma"
+],
+"a": 2,
+"e": "Stop methotrexate; exclude infection.",
+"k": "pneumonitis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with long-standing RA has a large spleen and neutrophils 0.8 × 10⁹/L with recurrent infections. What is the diagnosis?",
+"o": [
+"Methotrexate toxicity only",
+"Amyloidosis",
+"Felty's syndrome",
+"Lymphoma",
+"Sjögren's syndrome"
+],
+"a": 2,
+"e": "RA, splenomegaly and neutropenia.",
+"k": "Felty's",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with RA needs intubation for surgery. Which X-ray should be done first?",
+"o": [
+"Pelvis X-ray",
+"Chest X-ray only",
+"Skull X-ray",
+"Hand X-ray",
+"Flexion and extension views of the cervical spine"
+],
+"a": 4,
+"e": "Atlanto-axial subluxation can compress the cord during neck extension.",
+"k": "atlanto-axial",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A woman with RA wants to become pregnant. Which drug must be stopped at least 3 months before?",
+"o": [
+"Prednisolone",
+"Methotrexate",
+"Sulfasalazine",
+"Hydroxychloroquine",
+"Paracetamol"
+],
+"a": 1,
+"e": "Methotrexate is teratogenic (leflunomide also needs washout).",
+"k": "teratogenic",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "After 6 months of methotrexate 25 mg weekly, a woman with RA still has DAS28 5.5 and erosions. What is next?",
+"o": [
+"Steroids alone long term",
+"Joint replacement",
+"Stop all treatment",
+"Continue unchanged",
+"Add a biologic (e.g. anti-TNF) or JAK inhibitor"
+],
+"a": 4,
+"e": "Target not reached with poor prognostic factors: escalate.",
+"k": "biologic",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "RA pleural effusion typically shows:",
+"o": [
+"Exudate with very low glucose",
+"Transudate",
+"Chylous fluid",
+"Blood",
+"High glucose"
+],
+"a": 0,
+"e": "Low glucose (under 30 mg/dL) is typical, as in empyema.",
+"k": "low glucose",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient on hydroxychloroquine for 6 years asks about monitoring. What is needed?",
+"o": [
+"Yearly eye examination for retinopathy",
+"Monthly blood count",
+"Liver biopsy",
+"Yearly hearing test",
+"No monitoring"
+],
+"a": 0,
+"e": "Retinopathy risk rises after 5 years.",
+"k": "retinopathy",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

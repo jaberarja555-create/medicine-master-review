@@ -133,5 +133,165 @@
 "k": "Abacavir",
 "s": "new",
 "d": 2
+},
+{
+"q": "A man with HIV has 3 weeks of dry cough, breathlessness and oxygen saturation that falls from 95% to 86% on walking. Chest X-ray shows bilateral perihilar shadows. What is the treatment?",
+"o": [
+"High-dose co-trimoxazole for 21 days with prednisolone if PaO₂ is under 70 mmHg",
+"Ganciclovir",
+"Amoxicillin",
+"Fluconazole",
+"Anti-TB treatment"
+],
+"a": 0,
+"e": "Pneumocystis pneumonia; CD4 is usually under 200.",
+"k": "PCP",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A newly diagnosed HIV patient has CD4 80 and no symptoms. Which test must be done before ART?",
+"o": [
+"Brain MRI",
+"Serum cryptococcal antigen (CrAg)",
+"Toxoplasma serology only",
+"Lumbar puncture in all",
+"CMV PCR"
+],
+"a": 1,
+"e": "CrAg screening when CD4 is under 200; pre-emptive fluconazole if positive.",
+"k": "CrAg",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A woman is diagnosed with HIV today and is well. When should ART start?",
+"o": [
+"The same day if she is ready",
+"When CD4 is under 200",
+"After 3 viral loads",
+"After 6 months",
+"Only in pregnancy"
+],
+"a": 0,
+"e": "WHO: ART for everyone, rapid start.",
+"k": "same day",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Which is the first-line ART regimen recommended by WHO?",
+"o": [
+"Zidovudine and stavudine",
+"Abacavir and nevirapine",
+"Tenofovir, lamivudine and dolutegravir",
+"Efavirenz alone",
+"Lopinavir alone"
+],
+"a": 2,
+"e": "TLD; dolutegravir has a high barrier to resistance.",
+"k": "TLD",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man on ART for 2 years has viral load 3500 copies/mL. What is done first?",
+"o": [
+"Add a fourth drug",
+"Check CD4 only",
+"Stop ART",
+"Adherence support, then repeat viral load in 3 months",
+"Switch regimen at once"
+],
+"a": 3,
+"e": "Failure = 1000 or more twice, 3 months apart, after adherence support.",
+"k": "viral load",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A nurse has a needlestick injury from a patient with HIV. What is given?",
+"o": [
+"Post-exposure prophylaxis as soon as possible, within 72 hours, for 28 days",
+"Hepatitis A vaccine",
+"PEP for 7 days",
+"Nothing until her test is positive",
+"Immunoglobulin"
+],
+"a": 0,
+"e": "Start PEP within hours; test baseline and follow up.",
+"k": "PEP",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with HIV and CD4 30 has floaters and blurred vision; fundoscopy shows haemorrhages with white exudates (\"pizza pie\"). What is the diagnosis?",
+"o": [
+"Candida endophthalmitis",
+"Toxoplasma retinochoroiditis",
+"CMV retinitis",
+"Hypertensive retinopathy",
+"Diabetic retinopathy"
+],
+"a": 2,
+"e": "CMV appears at CD4 under 50; ganciclovir or valganciclovir.",
+"k": "CMV retinitis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with HIV is to start abacavir. Which test is done first?",
+"o": [
+"HLA-B*5701",
+"HLA-B27",
+"TPMT",
+"Creatinine clearance only",
+"G6PD"
+],
+"a": 0,
+"e": "HLA-B*5701 predicts abacavir hypersensitivity.",
+"k": "HLA-B*5701",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man with HIV starts tenofovir. What should be monitored?",
+"o": [
+"Kidney function and urine for proteinuria",
+"Thyroid function",
+"ECG",
+"Hearing",
+"Eye examination"
+],
+"a": 0,
+"e": "Tenofovir disoproxil causes kidney tubular injury and bone loss.",
+"k": "tenofovir",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A pregnant woman with HIV has an undetectable viral load on ART. What reduces transmission to her baby?",
+"o": [
+"Avoid all antenatal visits",
+"Continue ART, infant prophylaxis and safe feeding",
+"Stop ART in the third trimester",
+"Caesarean section is mandatory",
+"Give the baby BCG only"
+],
+"a": 1,
+"e": "PMTCT: lifelong ART for the mother and prophylaxis for the infant.",
+"k": "PMTCT",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

@@ -118,5 +118,133 @@
 "k": "cryptococcal antigen",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 20-year-old has fever, headache, neck stiffness and a non-blanching rash. In the emergency department, what is done first?",
+"o": [
+"CT head before any treatment",
+"Lumbar puncture before antibiotics",
+"Oral amoxicillin",
+"IV ceftriaxone at once, with dexamethasone",
+"Wait for blood cultures to grow"
+],
+"a": 3,
+"e": "Suspected meningococcal disease: antibiotics immediately (take blood cultures quickly but do not delay).",
+"k": "ceftriaxone",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A 72-year-old has bacterial meningitis. Which drug is added to ceftriaxone and why?",
+"o": [
+"Gentamicin, to cover E. coli",
+"Vancomycin, to cover Listeria",
+"Aciclovir, always",
+"Amoxicillin, to cover Listeria",
+"Metronidazole, to cover anaerobes"
+],
+"a": 3,
+"e": "Listeria is resistant to cephalosporins; it affects the elderly, pregnant and immunosuppressed.",
+"k": "Listeria",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "CSF: cloudy, white cells 2000/mm³ (neutrophils), protein 2.5 g/L, glucose 25% of blood. What is the diagnosis?",
+"o": [
+"Guillain–Barré syndrome",
+"Bacterial meningitis",
+"Subarachnoid haemorrhage",
+"Viral meningitis",
+"Tuberculous meningitis"
+],
+"a": 1,
+"e": "Neutrophils, high protein and low glucose = bacterial.",
+"k": "Bacterial",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man has 3 weeks of headache, fever, confusion and a sixth nerve palsy. CSF: lymphocytes, protein 3 g/L, low glucose. What is the treatment?",
+"o": [
+"Aciclovir",
+"Amphotericin",
+"Anti-TB drugs for 12 months with dexamethasone",
+"Ceftriaxone for 10 days",
+"Steroids alone"
+],
+"a": 2,
+"e": "Tuberculous meningitis: HRZE 2 months, HR 10 months; steroids for all.",
+"k": "Tuberculous meningitis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman has fever, confusion, strange behaviour and seizures; MRI shows temporal lobe change. What is started at once?",
+"o": [
+"Prednisolone",
+"IV aciclovir 10 mg/kg 8-hourly",
+"Oral aciclovir after PCR result",
+"Ceftriaxone only",
+"Phenytoin only"
+],
+"a": 1,
+"e": "Herpes simplex encephalitis: treat before PCR confirms; delay worsens outcome.",
+"k": "aciclovir",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with advanced HIV has headache and fever for 2 weeks with mild neck stiffness. Opening pressure is high; CSF cryptococcal antigen is positive. What is the treatment?",
+"o": [
+"Steroids",
+"Amphotericin B with flucytosine, therapeutic LPs for pressure",
+"Ceftriaxone",
+"Fluconazole alone, start ART at once",
+"Aciclovir"
+],
+"a": 1,
+"e": "Cryptococcal meningitis: induction antifungals, repeated LPs; delay ART 4–6 weeks.",
+"k": "cryptococcal",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A student’s roommate has meningococcal meningitis. What should the roommate receive?",
+"o": [
+"Amoxicillin for 5 days",
+"Single-dose ciprofloxacin",
+"Full IV ceftriaxone for 7 days",
+"Vaccine only after 1 month",
+"Nothing"
+],
+"a": 1,
+"e": "Close contacts get chemoprophylaxis (ciprofloxacin or rifampicin).",
+"k": "ciprofloxacin",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A patient with HIV has seizures and a ring-enhancing lesion. Toxoplasma IgG is positive. What is the first approach?",
+"o": [
+"Anti-TB treatment",
+"Radiotherapy",
+"Treat for toxoplasmosis and repeat imaging in 2 weeks",
+"Immediate brain biopsy",
+"Steroids alone"
+],
+"a": 2,
+"e": "Response to sulfadiazine–pyrimethamine confirms toxoplasmosis; biopsy if no response.",
+"k": "toxoplasmosis",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

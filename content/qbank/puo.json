@@ -73,5 +73,85 @@
 "k": "most cases are infections",
 "s": "new",
 "d": 1
+},
+{
+"q": "A man has fever over 38.3 °C for 4 weeks; basic tests including blood film, cultures and chest X-ray are normal. What is this called?",
+"o": [
+"Viral fever",
+"Pyrexia of unknown origin",
+"Factitious fever",
+"Sepsis",
+"Malaria"
+],
+"a": 1,
+"e": "Fever over 3 weeks without a diagnosis after initial tests.",
+"k": "over 3 weeks",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A patient with PUO has weight loss, night sweats, itching and enlarged nodes. What is the most useful test?",
+"o": [
+"Repeat blood film",
+"Stool examination",
+"Urine culture",
+"Excision biopsy of a lymph node",
+"Widal test"
+],
+"a": 3,
+"e": "Lymphoma is a common malignant cause; biopsy gives the diagnosis.",
+"k": "lymphoma",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with PUO has a new murmur and splinter haemorrhages. What should be done?",
+"o": [
+"Start steroids",
+"Stop all tests",
+"Three sets of blood cultures and echocardiography",
+"CT abdomen only",
+"Bone marrow biopsy"
+],
+"a": 2,
+"e": "Infective endocarditis is a cause of PUO.",
+"k": "endocarditis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "In Sudan, which three infections should be considered first in a patient with PUO and a big spleen?",
+"o": [
+"Measles, mumps and rubella",
+"Kala-azar, brucellosis and TB",
+"Tetanus, rabies and anthrax",
+"Influenza, rhinovirus and adenovirus",
+"Cholera, giardiasis and amoebiasis"
+],
+"a": 1,
+"e": "Also lymphoma, malaria and typhoid.",
+"k": "kala-azar",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient with PUO has had every test normal; he takes allopurinol and phenytoin. What should be considered?",
+"o": [
+"Start empirical anti-TB drugs",
+"Factitious fever only",
+"Splenectomy",
+"Bone marrow transplant",
+"Drug fever; stop the drugs one at a time"
+],
+"a": 4,
+"e": "Drugs are a common, reversible cause of PUO.",
+"k": "drugs",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

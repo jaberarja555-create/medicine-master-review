@@ -88,5 +88,101 @@
 "k": "Jarisch–Herxheimer",
 "s": "new",
 "d": 3
+},
+{
+"q": "A man with dengue has his fever settle on day 5, but he now has abdominal pain, vomiting and haematocrit rising from 40% to 48% with falling platelets. What is the phase?",
+"o": [
+"Recovery phase",
+"Secondary infection",
+"Febrile phase",
+"Cure",
+"Critical phase with plasma leakage"
+],
+"a": 4,
+"e": "Plasma leak begins as the fever falls; warning signs need IV fluids.",
+"k": "critical",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient with dengue has severe muscle pain. Which analgesic is avoided?",
+"o": [
+"Paracetamol",
+"Cold sponging",
+"Oral fluids",
+"Rest",
+"Ibuprofen"
+],
+"a": 4,
+"e": "NSAIDs and aspirin increase bleeding.",
+"k": "no NSAIDs",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A dengue patient with warning signs is given crystalloid at 5–7 mL/kg/hour. How is the rate adjusted?",
+"o": [
+"By platelet count only",
+"By chest X-ray",
+"By temperature only",
+"By haematocrit and urine output",
+"Fixed for 48 hours"
+],
+"a": 3,
+"e": "Reduce gradually as haematocrit falls and urine output is 0.5 mL/kg/hour or more.",
+"k": "haematocrit",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man has fever, bleeding from the gums and injection sites, and shock after slaughtering a sheep. What must be done first?",
+"o": [
+"Start chloroquine",
+"Splenectomy",
+"Discharge with paracetamol",
+"Give aspirin",
+"Isolate him and notify; suspect a viral haemorrhagic fever"
+],
+"a": 4,
+"e": "Crimean–Congo or Rift Valley fever: barrier nursing; ribavirin for Crimean–Congo.",
+"k": "isolation",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with relapsing fever develops rigors, hypotension and high fever an hour after doxycycline. What is the reaction?",
+"o": [
+"Anaphylaxis",
+"Drug fever",
+"Septic shock from a new organism",
+"Malaria",
+"Jarisch–Herxheimer reaction"
+],
+"a": 4,
+"e": "Cytokine release from killed spirochaetes; supportive care.",
+"k": "Jarisch–Herxheimer",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A traveller has fever, jaundice, bleeding and kidney failure; he was not vaccinated. Which infection is preventable by a single vaccine?",
+"o": [
+"Yellow fever",
+"Dengue",
+"Leptospirosis",
+"Malaria",
+"Typhoid"
+],
+"a": 0,
+"e": "Yellow fever vaccine gives lifelong protection.",
+"k": "Yellow fever",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

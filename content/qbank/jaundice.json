@@ -73,5 +73,101 @@
 "k": "drugs (anti-TB drugs, paracetamol)",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 55-year-old man has painless jaundice, pale stools, dark urine and itching. ALP is high. Ultrasound shows dilated bile ducts. What is the next investigation?",
+"o": [
+"Reticulocyte count",
+"Liver biopsy",
+"CT of the pancreas or MRCP",
+"Blood film",
+"Hepatitis serology only"
+],
+"a": 2,
+"e": "Obstructive jaundice with dilated ducts: find the level and cause (cancer of the pancreatic head) with CT or MRCP.",
+"k": "MRCP",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 22-year-old man becomes mildly jaundiced during a fast. Bilirubin is unconjugated, liver enzymes and blood count are normal. What is the diagnosis?",
+"o": [
+"Crigler–Najjar type 1",
+"Cholestasis",
+"Haemolytic anaemia",
+"Gilbert's syndrome",
+"Hepatitis A"
+],
+"a": 3,
+"e": "Gilbert's syndrome: mild unconjugated rise with fasting or illness; benign.",
+"k": "Gilbert's",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "In which type of jaundice is bilirubin absent from the urine?",
+"o": [
+"Hepatitis",
+"Obstructive",
+"Pre-hepatic (haemolytic)",
+"Primary biliary cholangitis",
+"Drug cholestasis"
+],
+"a": 2,
+"e": "Unconjugated bilirubin is bound to albumin and is not filtered.",
+"k": "no bilirubin in urine",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man started TB treatment 4 weeks ago and has jaundice with ALT 600 U/L. Which drugs are most likely responsible?",
+"o": [
+"Ethambutol alone",
+"Streptomycin",
+"Paracetamol",
+"Isoniazid, rifampicin and pyrazinamide",
+"Pyridoxine"
+],
+"a": 3,
+"e": "Isoniazid, rifampicin and pyrazinamide are hepatotoxic; stop them and reintroduce one at a time when liver tests improve.",
+"k": "isoniazid",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A woman has jaundice, anaemia and a raised reticulocyte count. Which finding supports haemolysis?",
+"o": [
+"Pale stools",
+"High ALT",
+"Raised LDH and low haptoglobin",
+"Dilated bile ducts",
+"Raised ALP and GGT"
+],
+"a": 2,
+"e": "Haemolysis: unconjugated bilirubin, raised LDH and reticulocytes, low haptoglobin.",
+"k": "haemolysis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man develops cholestatic jaundice 3 weeks after a course of co-amoxiclav. What is the likely cause?",
+"o": [
+"Gilbert's syndrome",
+"Drug-induced cholestasis",
+"Gallstones",
+"Hepatitis A",
+"Haemolysis"
+],
+"a": 1,
+"e": "Co-amoxiclav causes cholestasis, sometimes weeks after the course.",
+"k": "co-amoxiclav",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

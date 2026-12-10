@@ -103,5 +103,117 @@
 "k": "otherwise recheck yearly",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 75-year-old with angina has TSH 40 mU/L and low free T4. What is the starting dose of levothyroxine?",
+"o": [
+"1.6 µg/kg daily at once",
+"200 µg daily",
+"25 µg daily, increased slowly",
+"No treatment",
+"IV levothyroxine"
+],
+"a": 2,
+"e": "Start low in the elderly and with ischaemic heart disease.",
+"k": "25 µg",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman on levothyroxine becomes pregnant. What should she do?",
+"o": [
+"Increase the dose by about 30% at once and check TSH",
+"Halve the dose",
+"Switch to carbimazole",
+"Stop it during pregnancy",
+"Keep the same dose"
+],
+"a": 0,
+"e": "Requirements rise early; under-treatment harms the fetus.",
+"k": "30%",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "When should TSH be rechecked after changing the levothyroxine dose?",
+"o": [
+"6–8 weeks",
+"1 week",
+"3 days",
+"1 year",
+"6 months"
+],
+"a": 0,
+"e": "TSH takes weeks to settle.",
+"k": "6–8 weeks",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "An elderly woman is brought in winter with hypothermia, bradycardia, drowsiness and hyponatraemia. TSH is very high. What is given first?",
+"o": [
+"Oral thyroxine 25 µg",
+"Rapid active rewarming",
+"IV hydrocortisone, then IV levothyroxine",
+"Hypertonic saline",
+"IV levothyroxine alone"
+],
+"a": 2,
+"e": "Myxoedema coma: steroids first in case of adrenal insufficiency.",
+"k": "Myxoedema coma",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A woman with hypothyroidism on adequate levothyroxine has rising TSH after starting ferrous sulphate. Why?",
+"o": [
+"Laboratory error",
+"Iron reduces levothyroxine absorption",
+"Iron increases TSH secretion",
+"Pregnancy",
+"Iron causes thyroiditis"
+],
+"a": 1,
+"e": "Separate levothyroxine from iron and calcium by 4 hours.",
+"k": "levothyroxine",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient has TSH 7 mU/L with normal free T4 on two occasions and no symptoms. She is not pregnant. What is the advice?",
+"o": [
+"Start levothyroxine 100 µg",
+"Carbimazole",
+"Thyroidectomy",
+"Observe and recheck; treat if TSH is 10 or more",
+"Radioiodine"
+],
+"a": 3,
+"e": "Subclinical hypothyroidism.",
+"k": "TSH 10",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman with hypothyroidism has a high cholesterol on screening. What is done first?",
+"o": [
+"Low-fat diet only",
+"Fibrate",
+"Treat the hypothyroidism and recheck lipids",
+"Nothing",
+"High-dose statin at once"
+],
+"a": 2,
+"e": "Hypothyroidism raises cholesterol and CK; statins add myopathy risk.",
+"k": "raised cholesterol",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

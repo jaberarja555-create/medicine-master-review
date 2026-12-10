@@ -88,5 +88,117 @@
 "k": "Red flags",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 24-year-old man has low back pain and stiffness for 6 months, worse in the morning and better with exercise. What is the best first imaging?",
+"o": [
+"Bone scan",
+"Myelogram",
+"MRI of the sacroiliac joints",
+"CT abdomen",
+"Lumbar spine X-ray only"
+],
+"a": 2,
+"e": "MRI shows early sacroiliitis before X-ray changes.",
+"k": "MRI sacroiliitis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with ankylosing spondylitis continues to have pain despite two NSAIDs and physiotherapy. What is next?",
+"o": [
+"Methotrexate",
+"Oral steroids long term",
+"Anti-TNF or IL-17 inhibitor",
+"Sulfasalazine for axial disease",
+"Spinal fusion"
+],
+"a": 2,
+"e": "Methotrexate and sulfasalazine do not help axial disease.",
+"k": "anti-TNF",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Two weeks after Shigella dysentery, a man has a swollen knee, red eyes and dysuria. What is the diagnosis?",
+"o": [
+"Septic arthritis",
+"Gout",
+"Reactive arthritis",
+"Rheumatoid arthritis",
+"Behçet’s disease"
+],
+"a": 2,
+"e": "Arthritis, conjunctivitis, urethritis after GI or genital infection.",
+"k": "Reactive arthritis",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man with psoriasis has a swollen \"sausage\" finger and nail pitting. What is the likely diagnosis?",
+"o": [
+"Osteoarthritis",
+"RA",
+"Septic arthritis",
+"Gout",
+"Psoriatic arthritis with dactylitis"
+],
+"a": 4,
+"e": "DIP involvement and dactylitis are typical.",
+"k": "dactylitis",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man with ankylosing spondylitis has a new early diastolic murmur. What is the lesion?",
+"o": [
+"Tricuspid regurgitation",
+"Aortic regurgitation",
+"Mitral stenosis",
+"VSD",
+"Pulmonary stenosis"
+],
+"a": 1,
+"e": "Aortitis; also apical fibrosis and heart block.",
+"k": "aortic regurgitation",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with ankylosing spondylitis falls and has new neck pain with normal neurology. What is the danger?",
+"o": [
+"Osteoarthritis",
+"Psychogenic pain",
+"An unstable spinal fracture through the rigid spine; image urgently",
+"Disc prolapse only",
+"Simple muscle strain"
+],
+"a": 2,
+"e": "A fused osteoporotic spine fractures with minor trauma; CT or MRI.",
+"k": "spinal fracture",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient with spondyloarthritis has a painful red eye with photophobia. What is the likely cause?",
+"o": [
+"Glaucoma",
+"Scleritis",
+"Conjunctivitis",
+"Anterior uveitis",
+"Episcleritis"
+],
+"a": 3,
+"e": "Urgent ophthalmology; steroid drops.",
+"k": "Anterior uveitis",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

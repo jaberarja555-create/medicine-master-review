@@ -88,5 +88,117 @@
 "k": "Hyperlipidaemia",
 "s": "new",
 "d": 1
+},
+{
+"q": "A 6-year-old boy has generalised oedema, urine protein 4+, albumin 1.8 g/dL and normal BP and creatinine. What is the most likely diagnosis and treatment?",
+"o": [
+"IgA nephropathy; ACE inhibitor",
+"Post-streptococcal GN; antibiotics",
+"Minimal change disease; prednisolone",
+"Membranous nephropathy; rituximab",
+"FSGS; cyclophosphamide"
+],
+"a": 2,
+"e": "Minimal change is the commonest cause in children and responds to steroids.",
+"k": "Minimal change",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A 55-year-old man has nephrotic syndrome; PLA2R antibodies are positive. What is the diagnosis?",
+"o": [
+"Primary membranous nephropathy",
+"FSGS",
+"Minimal change disease",
+"Amyloidosis",
+"Diabetic nephropathy"
+],
+"a": 0,
+"e": "Anti-PLA2R antibodies are found in primary membranous nephropathy, the commonest primary cause in adults.",
+"k": "PLA2R",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with nephrotic syndrome suddenly has loin pain, haematuria and a rising creatinine. What is the likely complication?",
+"o": [
+"Kidney cancer",
+"Acute interstitial nephritis",
+"Renal vein thrombosis",
+"Pyelonephritis",
+"Kidney stone"
+],
+"a": 2,
+"e": "Loss of antithrombin in urine makes thrombosis common, especially in membranous nephropathy.",
+"k": "renal vein thrombosis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Why are patients with nephrotic syndrome prone to infection?",
+"o": [
+"Splenic atrophy",
+"High blood sugar",
+"Loss of immunoglobulins in the urine",
+"Neutropenia",
+"Low complement production by the liver"
+],
+"a": 2,
+"e": "Immunoglobulins are lost in the urine; peritonitis and cellulitis are common.",
+"k": "immunoglobulins",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A young man who uses heroin and has HIV has heavy proteinuria and steroid-resistant nephrotic syndrome. Which lesion is most likely?",
+"o": [
+"Membranous",
+"Minimal change",
+"IgA nephropathy",
+"Post-streptococcal",
+"Focal segmental glomerulosclerosis"
+],
+"a": 4,
+"e": "FSGS is linked to HIV, heroin and obesity and is often steroid resistant.",
+"k": "FSGS",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 60-year-old with long-standing rheumatoid arthritis develops nephrotic syndrome and an enlarged liver. Which test confirms the cause?",
+"o": [
+"Cryoglobulins",
+"ANCA",
+"ASO titre",
+"Anti-GBM antibodies",
+"Biopsy with Congo red stain (apple-green birefringence)"
+],
+"a": 4,
+"e": "Chronic inflammation causes AA amyloidosis, confirmed by Congo red staining.",
+"k": "amyloidosis",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "Which drug reduces proteinuria in nephrotic syndrome whatever the cause?",
+"o": [
+"Furosemide",
+"Amlodipine",
+"Statin",
+"Aspirin",
+"ACE inhibitor or ARB"
+],
+"a": 4,
+"e": "ACE inhibitors and ARBs lower glomerular pressure and proteinuria.",
+"k": "ACE inhibitor",
+"s": "new",
+"d": 1,
+"x": 1
 }
 ]

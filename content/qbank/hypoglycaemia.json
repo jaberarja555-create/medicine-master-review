@@ -88,5 +88,101 @@
 "k": "adrenal insufficiency, not a cure",
 "s": "new",
 "d": 3
+},
+{
+"q": "A man with diabetes is found unconscious; glucose is 32 mg/dL (1.8 mmol/L). There is IV access. What is given?",
+"o": [
+"IV 10% glucose 150–200 mL over 15 minutes",
+"Hydrocortisone",
+"IV 50% glucose 50 mL as first choice",
+"Oral glucose gel",
+"Insulin"
+],
+"a": 0,
+"e": "Glucagon 1 mg IM if no IV access; 50% glucose damages veins.",
+"k": "10% glucose",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "An elderly man on glibenclamide is treated for hypoglycaemia and wakes up. Why should he be admitted?",
+"o": [
+"For a CT head",
+"To start insulin",
+"Sulfonylurea hypoglycaemia lasts long and recurs",
+"To give glucagon daily",
+"He needs no admission"
+],
+"a": 2,
+"e": "Long-acting sulfonylureas cause prolonged hypoglycaemia; glucose infusion and monitoring.",
+"k": "Sulfonylurea",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A non-diabetic woman has recurrent confusion before breakfast; during an episode glucose is 40 mg/dL with high insulin and high C-peptide. What is the likely cause?",
+"o": [
+"Adrenal insufficiency",
+"Alcohol",
+"Secret insulin injection",
+"Insulinoma (or sulfonylurea misuse)",
+"Dumping syndrome"
+],
+"a": 3,
+"e": "Injected insulin gives high insulin with LOW C-peptide; check a sulfonylurea screen.",
+"k": "insulinoma",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient with hypoglycaemia is conscious. What is the first treatment?",
+"o": [
+"A slice of bread only",
+"IV 50% glucose",
+"Chocolate",
+"15–20 g fast-acting carbohydrate, recheck in 10–15 minutes",
+"IM glucagon"
+],
+"a": 3,
+"e": "Then a long-acting carbohydrate.",
+"k": "15–20 g",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Why does glucagon work poorly in a malnourished alcoholic with hypoglycaemia?",
+"o": [
+"Alcohol blocks glucagon receptors",
+"Insulin is too high",
+"It is given too late",
+"It causes vomiting",
+"Liver glycogen stores are depleted"
+],
+"a": 4,
+"e": "Give IV glucose (with thiamine first in alcoholics).",
+"k": "glucagon",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A type 1 diabetic with long disease no longer gets warning symptoms before hypoglycaemia. What is this?",
+"o": [
+"Autonomic DKA",
+"Insulin allergy",
+"Somogyi effect",
+"Dawn phenomenon",
+"Hypoglycaemia unawareness"
+],
+"a": 4,
+"e": "Recurrent hypoglycaemia blunts the adrenergic response; relax targets to restore awareness.",
+"k": "Adrenergic",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

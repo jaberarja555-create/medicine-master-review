@@ -133,5 +133,165 @@
 "k": "Hyper-reactive malarial splenomegaly",
 "s": "new",
 "d": 3
+},
+{
+"q": "A 25-year-old from Sennar has fever for 3 days and is now confused with GCS 9. Thick film shows P. falciparum 6%. What is the treatment?",
+"o": [
+"IV quinine without loading dose",
+"Primaquine",
+"Oral artemether–lumefantrine",
+"Oral chloroquine",
+"IV artesunate 2.4 mg/kg at 0, 12 and 24 hours, then daily"
+],
+"a": 4,
+"e": "Impaired consciousness = severe malaria: parenteral artesunate, then a full ACT course.",
+"k": "artesunate 2.4 mg/kg",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A comatose patient with falciparum malaria suddenly has a seizure. What must be checked first?",
+"o": [
+"EEG",
+"Blood glucose",
+"Lumbar puncture",
+"CT head",
+"Serum magnesium"
+],
+"a": 1,
+"e": "Hypoglycaemia is common in severe malaria and with quinine; check glucose 4-hourly.",
+"k": "hypoglycaemia",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman in the first trimester of pregnancy has uncomplicated falciparum malaria. What is the treatment?",
+"o": [
+"Doxycycline",
+"Primaquine",
+"Chloroquine",
+"Artemether–lumefantrine",
+"Quinine with clindamycin only"
+],
+"a": 3,
+"e": "WHO 2024: artemether–lumefantrine in all trimesters.",
+"k": "Pregnancy",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man treated for vivax malaria 2 months ago has fever again with P. vivax on film. What was missed?",
+"o": [
+"Bed nets",
+"A longer ACT course",
+"IV artesunate",
+"Primaquine to clear the liver hypnozoites after a G6PD test",
+"Quinine"
+],
+"a": 3,
+"e": "Vivax and ovale relapse from dormant liver stages; primaquine for 14 days.",
+"k": "hypnozoites",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Two weeks after IV artesunate for severe malaria, a man becomes pale with jaundice and a falling Hb. Films are negative. What is the cause?",
+"o": [
+"Delayed haemolysis after artesunate",
+"G6PD deficiency from artesunate",
+"Blackwater fever",
+"Hepatitis",
+"Recrudescence of malaria"
+],
+"a": 0,
+"e": "Infected red cells \"pitted\" by artesunate are destroyed 1–3 weeks later; check Hb after treatment.",
+"k": "delayed haemolysis",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man with falciparum malaria on quinine passes dark, cola-coloured urine and becomes oliguric. What is the diagnosis?",
+"o": [
+"Blackwater fever",
+"Hepatitis",
+"Schistosomiasis",
+"Rhabdomyolysis",
+"Nephrotic syndrome"
+],
+"a": 0,
+"e": "Massive intravascular haemolysis with haemoglobinuria and kidney failure.",
+"k": "Blackwater",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A young man from an endemic area has a massive spleen, high IgM and high malaria antibodies, but repeated films are negative. What is the treatment?",
+"o": [
+"Splenectomy",
+"Chemotherapy",
+"Long-term antimalarial prophylaxis",
+"Steroids",
+"No treatment"
+],
+"a": 2,
+"e": "Hyper-reactive malarial splenomegaly shrinks with prolonged antimalarials.",
+"k": "Hyper-reactive",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A rapid HRP2 test is positive in a man treated for falciparum malaria 2 weeks ago; he is now well. What does this mean?",
+"o": [
+"Treatment failure; give IV artesunate",
+"New infection for certain",
+"HRP2 can stay positive for weeks after cure; check a blood film",
+"G6PD deficiency",
+"Vivax infection"
+],
+"a": 2,
+"e": "Use microscopy to judge cure.",
+"k": "HRP2",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient with severe malaria has a rising respiratory rate and crackles after aggressive IV fluids. What is the danger?",
+"o": [
+"Pneumonia only",
+"Asthma",
+"Pulmonary oedema; fluids must be careful",
+"Pleural effusion",
+"Pneumothorax"
+],
+"a": 2,
+"e": "Severe malaria causes capillary leak; avoid liberal fluids.",
+"k": "careful fluids",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with severe falciparum malaria needs treatment; artesunate is not available. What is the quinine regimen?",
+"o": [
+"600 mg loading only",
+"Oral quinine only",
+"IV push over 5 minutes",
+"10 mg/kg once daily in saline",
+"20 mg/kg loading then 10 mg/kg 8-hourly in 5% glucose"
+],
+"a": 4,
+"e": "Slow infusion; watch glucose and QT.",
+"k": "Quinine",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

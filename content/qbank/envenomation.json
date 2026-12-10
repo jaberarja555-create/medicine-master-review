@@ -73,5 +73,101 @@
 "k": "immobilise the limb",
 "s": "new",
 "d": 1
+},
+{
+"q": "A farmer bitten on the foot by a snake 3 hours ago has gum bleeding; blood in a glass tube is still liquid after 20 minutes. What is given?",
+"o": [
+"Heparin",
+"Observation only",
+"Tourniquet and incision",
+"FFP only",
+"Antivenom, with adrenaline ready"
+],
+"a": 4,
+"e": "Coagulopathy is systemic envenoming; repeat 20WBCT every 6 hours.",
+"k": "20WBCT",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Which first aid for snake bite is correct?",
+"o": [
+"Cut and suck the wound",
+"Immobilise the limb and transport quickly",
+"Give alcohol",
+"Tight tourniquet",
+"Apply ice packs"
+],
+"a": 1,
+"e": "Harmful practices delay care and damage tissue.",
+"k": "no tourniquet",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Six hours after antivenom, the 20WBCT is still abnormal. What is done?",
+"o": [
+"Stop treatment",
+"Give heparin",
+"Repeat the antivenom dose",
+"Give vitamin K",
+"Platelet transfusion only"
+],
+"a": 2,
+"e": "Persistent coagulopathy means more antivenom is needed.",
+"k": "repeat 20WBCT",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient bitten by a cobra develops ptosis and difficulty breathing. Besides antivenom, what may help?",
+"o": [
+"Steroids",
+"Antibiotics",
+"Furosemide",
+"Neostigmine with atropine, and ventilation if needed",
+"Heparin"
+],
+"a": 3,
+"e": "Neurotoxic envenoming acts at the neuromuscular junction.",
+"k": "neurotoxicity",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A child stung by a scorpion has sweating, vomiting, hypertension and pulmonary oedema. What drug is used?",
+"o": [
+"Calcium gluconate",
+"Atropine",
+"Morphine",
+"Propranolol",
+"Prazosin"
+],
+"a": 4,
+"e": "Autonomic storm from catecholamine release.",
+"k": "prazosin",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "During antivenom infusion the patient develops urticaria, wheeze and hypotension. What is given?",
+"o": [
+"IM adrenaline 0.5 mg and stop the infusion",
+"Oral antihistamine only",
+"Atropine",
+"Continue the infusion faster",
+"Steroids only"
+],
+"a": 0,
+"e": "Anaphylactic reaction; restart cautiously when stable because envenoming still needs treatment.",
+"k": "adrenaline ready",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

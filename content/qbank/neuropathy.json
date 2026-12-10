@@ -88,5 +88,101 @@
 "k": "Leprosy",
 "s": "new",
 "d": 1
+},
+{
+"q": "Two weeks after diarrhoea, a man has rapidly ascending leg weakness and absent reflexes. What is monitored to decide on ICU?",
+"o": [
+"Oxygen saturation only",
+"Forced vital capacity every 4–6 hours",
+"Peak flow only",
+"Grip strength",
+"Arterial blood gas once daily"
+],
+"a": 1,
+"e": "Guillain–Barré syndrome: ventilation if FVC is under 20 mL/kg or falling; saturation falls late.",
+"k": "FVC",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Lumbar puncture in a patient with Guillain–Barré syndrome typically shows:",
+"o": [
+"High protein with a normal cell count",
+"Xanthochromia",
+"Low glucose",
+"Oligoclonal bands only",
+"High neutrophils"
+],
+"a": 0,
+"e": "Albuminocytological dissociation; it may be normal in the first week.",
+"k": "albuminocytological",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "What is the treatment of Guillain–Barré syndrome in a patient who cannot walk?",
+"o": [
+"IV immunoglobulin for 5 days or plasma exchange",
+"Pyridostigmine",
+"Antibiotics",
+"Oral prednisolone",
+"IV methylprednisolone"
+],
+"a": 0,
+"e": "Steroids do not help; IVIG 0.4 g/kg/day for 5 days.",
+"k": "immunoglobulin",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man on isoniazid develops burning feet. What could have prevented it?",
+"o": [
+"Folic acid",
+"Vitamin B12",
+"Thiamine",
+"Pyridoxine",
+"Vitamin D"
+],
+"a": 3,
+"e": "Isoniazid causes pyridoxine deficiency neuropathy.",
+"k": "pyridoxine",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A patient has sudden foot drop, then wrist drop on the other side, with fever and weight loss. Which group of causes is likely?",
+"o": [
+"Myasthenia gravis",
+"Muscular dystrophy",
+"Mononeuritis multiplex from vasculitis (e.g. PAN)",
+"Motor neuron disease",
+"Guillain–Barré syndrome"
+],
+"a": 2,
+"e": "Separate nerves affected at different times: vasculitis, diabetes, leprosy, HIV.",
+"k": "Mononeuritis multiplex",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient with Guillain–Barré syndrome has heart rate swinging from 40 to 140/min and labile BP. What does this indicate?",
+"o": [
+"Myocarditis",
+"Anxiety",
+"Steroid side effect",
+"Pulmonary embolism only",
+"Autonomic involvement; needs cardiac monitoring"
+],
+"a": 4,
+"e": "Dysautonomia causes arrhythmias and sudden death; monitor in a high-dependency unit.",
+"k": "autonomic",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

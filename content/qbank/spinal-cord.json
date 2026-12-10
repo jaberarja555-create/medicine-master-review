@@ -118,5 +118,117 @@
 "k": "ability to walk at the time of treatment",
 "s": "new",
 "d": 2
+},
+{
+"q": "A man with prostate cancer has back pain, leg weakness and a sensory level at T10. What is given first?",
+"o": [
+"Physiotherapy",
+"Chemotherapy alone",
+"Morphine and review next week",
+"Dexamethasone 16 mg with PPI, and urgent MRI of the whole spine",
+"Lumbar puncture"
+],
+"a": 3,
+"e": "Malignant cord compression: steroids, MRI within 24 hours, then radiotherapy or surgery.",
+"k": "dexamethasone 16 mg",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient has weakness and loss of joint position on the right side below T8 and loss of pain and temperature on the left. What is the lesion?",
+"o": [
+"Right hemisection of the cord (Brown-Séquard)",
+"Cauda equina",
+"Left hemisection",
+"Central cord syndrome",
+"Anterior spinal artery occlusion"
+],
+"a": 0,
+"e": "Dorsal column and corticospinal tract same side; spinothalamic opposite side.",
+"k": "Brown-Séquard",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A young man from the Gezira area has rapid weakness of both legs, urinary retention and saddle sensory loss. What is the likely cause?",
+"o": [
+"B12 deficiency",
+"Multiple sclerosis",
+"Myasthenia gravis",
+"Motor neuron disease",
+"Schistosomal myelopathy"
+],
+"a": 4,
+"e": "Conus/cauda equina lesion in endemic areas; praziquantel with steroids.",
+"k": "Schistosomal",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A 60-year-old has paraesthesia, absent ankle jerks with extensor plantars, positive Romberg’s test and macrocytic anaemia. What is the diagnosis?",
+"o": [
+"Motor neuron disease",
+"Diabetic neuropathy",
+"Tabes dorsalis",
+"Subacute combined degeneration of the cord (B12 deficiency)",
+"Cervical myelopathy"
+],
+"a": 3,
+"e": "Dorsal columns + corticospinal tracts + neuropathy; give hydroxocobalamin, not folic acid alone.",
+"k": "Subacute combined degeneration",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 55-year-old has weakness with wasting and fasciculation of the hands, brisk reflexes and extensor plantars, and normal sensation. What is the diagnosis?",
+"o": [
+"Motor neuron disease",
+"Guillain–Barré syndrome",
+"Myasthenia gravis",
+"Peripheral neuropathy",
+"Multiple sclerosis"
+],
+"a": 0,
+"e": "Mixed UMN and LMN signs without sensory loss.",
+"k": "Motor neuron disease",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A Sudanese man has months of back pain, night sweats and a gibbus, then leg weakness. What is the likely cause?",
+"o": [
+"Myeloma",
+"Ankylosing spondylitis",
+"Disc prolapse",
+"Metastases from prostate",
+"Pott's disease (spinal tuberculosis)"
+],
+"a": 4,
+"e": "Anti-TB treatment; surgery for instability or worsening weakness.",
+"k": "Pott's",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "Which feature distinguishes a cauda equina lesion from a cord lesion above L1?",
+"o": [
+"Sensory level on the chest",
+"Lower motor neuron signs in the legs with saddle anaesthesia",
+"Brisk reflexes in the legs",
+"Spasticity",
+"Extensor plantars"
+],
+"a": 1,
+"e": "The cord ends at L1; below it nerve roots give LMN signs.",
+"k": "cauda equina",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

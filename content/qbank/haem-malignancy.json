@@ -133,5 +133,181 @@
 "k": "Secondary polycythaemia has a high erythropoietin",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 60-year-old has fever and neutrophils 0.3 × 10⁹/L, 10 days after chemotherapy. What is done?",
+"o": [
+"IV piperacillin–tazobactam within 1 hour, after cultures",
+"Wait for cultures",
+"Oral amoxicillin",
+"Paracetamol and review tomorrow",
+"G-CSF only"
+],
+"a": 0,
+"e": "Neutropenic sepsis is an emergency.",
+"k": "Neutropenic sepsis",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man with Burkitt lymphoma starts chemotherapy and next day has K⁺ 6.8, high phosphate, low calcium and rising creatinine. What is the diagnosis?",
+"o": [
+"Hypercalcaemia",
+"Tumour lysis syndrome",
+"SIADH",
+"DIC",
+"Sepsis"
+],
+"a": 1,
+"e": "Prevent with fluids and allopurinol or rasburicase.",
+"k": "Tumour lysis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 70-year-old has back pain, Hb 9 g/dL, calcium 12 mg/dL, creatinine 2.5 mg/dL and very high ESR. What is the first test?",
+"o": [
+"Ultrasound kidneys only",
+"Serum protein electrophoresis with serum free light chains",
+"Bone marrow aspirate first",
+"PSA",
+"Bone scan"
+],
+"a": 1,
+"e": "Myeloma (CRAB); bone scan is often normal because lesions are lytic.",
+"k": "paraprotein",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man has a white count of 200 × 10⁹/L with myeloid cells at all stages and a massive spleen. Which test confirms the diagnosis?",
+"o": [
+"Reed–Sternberg cells",
+"Bence Jones protein",
+"Auer rods",
+"JAK2 mutation",
+"BCR-ABL (Philadelphia chromosome)"
+],
+"a": 4,
+"e": "CML; treat with imatinib.",
+"k": "Philadelphia",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 20-year-old has painless cervical nodes that hurt after drinking alcohol, and night sweats. What is the diagnosis?",
+"o": [
+"CLL",
+"Burkitt lymphoma",
+"Hodgkin lymphoma",
+"Sarcoidosis",
+"TB adenitis"
+],
+"a": 2,
+"e": "Excision biopsy shows Reed–Sternberg cells.",
+"k": "Hodgkin",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A 72-year-old has lymphocytes 40 × 10⁹/L with smudge cells and no symptoms; Hb and platelets are normal. What is the plan?",
+"o": [
+"Splenectomy",
+"Start chemotherapy now",
+"Stem cell transplant",
+"Imatinib",
+"Watch and wait"
+],
+"a": 4,
+"e": "Early CLL without symptoms is not treated.",
+"k": "watch and wait",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man has Hb 19 g/dL, itching after a hot bath, and a palpable spleen. JAK2 mutation is positive. What is the first treatment?",
+"o": [
+"Hydroxyurea only",
+"Splenectomy",
+"Iron",
+"Venesection to haematocrit under 45% and aspirin",
+"Imatinib"
+],
+"a": 3,
+"e": "Polycythaemia vera; hydroxyurea for high risk.",
+"k": "venesection",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient with acute leukaemia has gum bleeding, low fibrinogen and DIC at presentation; promyelocytes are seen. What is started at once?",
+"o": [
+"All-trans retinoic acid (ATRA)",
+"Watch and wait",
+"Rituximab",
+"Imatinib",
+"Heparin only"
+],
+"a": 0,
+"e": "Acute promyelocytic leukaemia causes DIC; ATRA with arsenic trioxide.",
+"k": "APL",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A patient with myeloma has headache, blurred vision and bleeding gums; serum viscosity is very high. What is the treatment?",
+"o": [
+"Hydroxyurea",
+"Blood transfusion",
+"Plasmapheresis",
+"Steroids alone",
+"Platelets"
+],
+"a": 2,
+"e": "Hyperviscosity syndrome; avoid transfusion before plasmapheresis.",
+"k": "Hyperviscosity",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A woman with myeloma has new back pain, leg weakness and urinary retention. What is given first?",
+"o": [
+"Bisphosphonate only",
+"Dexamethasone and urgent MRI of the spine",
+"Antibiotics",
+"Physiotherapy",
+"Lumbar puncture"
+],
+"a": 1,
+"e": "Cord compression: then radiotherapy.",
+"k": "Spinal cord compression",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with CLL develops sudden rapidly enlarging nodes, fever and weight loss. What has happened?",
+"o": [
+"TB",
+"Richter transformation to high-grade lymphoma",
+"Autoimmune haemolysis",
+"Infection only",
+"Remission"
+],
+"a": 1,
+"e": "Poor prognosis; biopsy and treat as aggressive lymphoma.",
+"k": "Richter",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

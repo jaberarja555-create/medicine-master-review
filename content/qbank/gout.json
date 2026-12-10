@@ -118,5 +118,133 @@
 "k": "haemochromatosis",
 "s": "new",
 "d": 3
+},
+{
+"q": "A 50-year-old man has sudden severe pain and redness of the big toe at night. Aspiration shows needle-shaped negatively birefringent crystals. He has CKD stage 3. What is the safest acute treatment?",
+"o": [
+"Prednisolone 30–35 mg for 5 days",
+"Aspirin",
+"Full-dose NSAID",
+"High-dose colchicine hourly",
+"Allopurinol 300 mg alone"
+],
+"a": 0,
+"e": "NSAIDs worsen kidney function; colchicine needs dose reduction.",
+"k": "prednisolone 30–35 mg",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "During an acute gout attack, serum urate is normal. What does this mean?",
+"o": [
+"Start allopurinol 900 mg",
+"Gout is excluded",
+"It is pseudogout",
+"It is septic arthritis",
+"Urate may fall during an attack; recheck 2–4 weeks later"
+],
+"a": 4,
+"e": "A normal urate in an attack does not exclude gout.",
+"k": "normal during an attack",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man has 3 attacks of gout a year. When starting allopurinol, what is given for the first months?",
+"o": [
+"Antibiotics",
+"Colchicine prophylaxis for 3–6 months",
+"Nothing",
+"Thiazide",
+"Aspirin"
+],
+"a": 1,
+"e": "Starting urate-lowering therapy can trigger attacks.",
+"k": "Prophylaxis with colchicine",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "What is the target urate on allopurinol in a patient with tophi?",
+"o": [
+"No target",
+"Over 6 mg/dL",
+"Under 9 mg/dL",
+"Under 7 mg/dL only",
+"Under 5 mg/dL"
+],
+"a": 4,
+"e": "Under 6 mg/dL for most; lower with tophi.",
+"k": "under 5 mg/dL",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with recurrent gout takes hydrochlorothiazide for hypertension. What is a better choice?",
+"o": [
+"Furosemide",
+"Losartan",
+"Bendroflumethiazide",
+"Indapamide",
+"Low-dose aspirin"
+],
+"a": 1,
+"e": "Losartan lowers urate; diuretics raise it.",
+"k": "thiazides",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A 75-year-old woman has a hot swollen knee after surgery; aspirate shows rhomboid positively birefringent crystals; X-ray shows chondrocalcinosis. What is the diagnosis?",
+"o": [
+"Gout",
+"Septic arthritis",
+"RA",
+"Pseudogout (calcium pyrophosphate)",
+"Osteoarthritis only"
+],
+"a": 3,
+"e": "Check calcium, ferritin, magnesium and TSH.",
+"k": "rhomboid",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient on azathioprine is started on allopurinol. What is the danger?",
+"o": [
+"Severe marrow suppression; azathioprine dose must be cut",
+"Hyperkalaemia",
+"Allopurinol fails",
+"No interaction",
+"Liver failure from allopurinol alone"
+],
+"a": 0,
+"e": "Allopurinol blocks xanthine oxidase, which breaks down azathioprine.",
+"k": "allopurinol",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A young man with gout and kidney stones has very high urate. Which group of causes should be considered?",
+"o": [
+"Low urate excretion only",
+"Urate overproduction, e.g. haematological malignancy or psoriasis",
+"Vitamin D excess",
+"Pregnancy",
+"Hypothyroidism"
+],
+"a": 1,
+"e": "Chemotherapy and cell turnover raise urate.",
+"k": "over-production",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

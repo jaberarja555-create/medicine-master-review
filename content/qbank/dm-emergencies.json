@@ -133,5 +133,133 @@
 "k": "Osmolality (calculated)",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 19-year-old with type 1 diabetes has vomiting and deep breathing; glucose 450 mg/dL, pH 7.1, ketones 5 mmol/L, K⁺ 5.0 mmol/L. After the first litre of saline, what insulin is started?",
+"o": [
+"No insulin until K⁺ is known after 6 hours",
+"Sliding scale by glucose",
+"Fixed-rate IV insulin 0.1 units/kg/hour",
+"IV bolus 20 units then stop",
+"Subcutaneous insulin only"
+],
+"a": 2,
+"e": "Continue long-acting insulin; potassium 40 mmol per litre when K⁺ is 3.5–5.5.",
+"k": "Fixed-rate",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "During DKA treatment, glucose falls to 230 mg/dL (13 mmol/L) but ketones are still 3 mmol/L. What is done?",
+"o": [
+"Stop insulin",
+"Give bicarbonate",
+"Switch to subcutaneous insulin",
+"Halve the insulin",
+"Add 10% glucose and continue the insulin rate"
+],
+"a": 4,
+"e": "Insulin is needed to clear ketones; glucose prevents hypoglycaemia.",
+"k": "10% glucose",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient in DKA has K⁺ 3.1 mmol/L before insulin. What is done?",
+"o": [
+"Give bicarbonate",
+"Give furosemide",
+"Start insulin at full rate at once",
+"Senior review; replace potassium before or with insulin",
+"Give no potassium"
+],
+"a": 3,
+"e": "Insulin drives potassium into cells; hypokalaemia is the commonest cause of death in treatment.",
+"k": "potassium",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "After 2 hours of treatment, ketones have fallen only 0.2 mmol/L per hour. What is done?",
+"o": [
+"Wait 6 hours",
+"Give bicarbonate",
+"Stop insulin",
+"Increase the insulin infusion rate",
+"Give more glucose"
+],
+"a": 3,
+"e": "Target fall of ketones 0.5 mmol/L/hour; check the pump and line too.",
+"k": "0.5 mmol/L/hour",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A 75-year-old has confusion after days of thirst; glucose 900 mg/dL (50 mmol/L), Na 150, urea 15 mmol/L, ketones 1 mmol/L. What is the first treatment?",
+"o": [
+"Bicarbonate",
+"IV 0.9% saline; insulin only when glucose stops falling",
+"Hypotonic saline 2 L fast",
+"Fluid restriction",
+"IV insulin 0.1 units/kg/hour at once"
+],
+"a": 1,
+"e": "HHS: fluids lower glucose; early insulin drops osmolality too fast.",
+"k": "HHS",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "Calculate serum osmolality: Na 150 mmol/L, glucose 50 mmol/L, urea 15 mmol/L.",
+"o": [
+"365 mOsm/kg",
+"300 mOsm/kg",
+"215 mOsm/kg",
+"415 mOsm/kg",
+"250 mOsm/kg"
+],
+"a": 0,
+"e": "2 × 150 + 50 + 15 = 365; 320 or more supports HHS.",
+"k": "Osmolality",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "What is the commonest precipitant of DKA?",
+"o": [
+"Infection",
+"Myocardial infarction",
+"Pregnancy",
+"Pancreatitis",
+"Steroids"
+],
+"a": 0,
+"e": "Also missed insulin and new type 1 diabetes.",
+"k": "infection",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A child in DKA develops headache, falling consciousness and bradycardia 6 hours into treatment. What is the cause and treatment?",
+"o": [
+"Meningitis; antibiotics",
+"Hypokalaemia; potassium",
+"Cerebral oedema; mannitol or hypertonic saline",
+"Hypoglycaemia; glucose only",
+"Stroke; thrombolysis"
+],
+"a": 2,
+"e": "Cerebral oedema is the main cause of death in children with DKA.",
+"k": "cerebral oedema",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

@@ -103,5 +103,117 @@
 "k": "Triptans are contraindicated",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 30-year-old man wakes each night with severe pain behind the right eye, a watering red eye and blocked nostril for 45 minutes, for 6 weeks. What is the acute treatment?",
+"o": [
+"100% oxygen and subcutaneous sumatriptan",
+"Oral paracetamol",
+"Codeine",
+"Carbamazepine",
+"Propranolol"
+],
+"a": 0,
+"e": "Cluster headache; verapamil for prevention.",
+"k": "Cluster",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 70-year-old woman has new temporal headache, jaw pain on chewing and ESR 90 mm/h. What is done first?",
+"o": [
+"Aspirin only",
+"Start high-dose prednisolone at once, then temporal artery biopsy",
+"Sumatriptan",
+"CT head",
+"Wait for biopsy before treatment"
+],
+"a": 1,
+"e": "Giant cell arteritis threatens vision; steroids before biopsy.",
+"k": "jaw claudication",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "An obese 25-year-old woman has daily headache, transient visual blurring and papilloedema. MRI is normal; LP opening pressure is 34 cmH₂O. What is the treatment?",
+"o": [
+"Triptans",
+"Craniotomy",
+"Antibiotics",
+"Steroids long term",
+"Weight loss and acetazolamide"
+],
+"a": 4,
+"e": "Idiopathic intracranial hypertension; surgery if vision is threatened.",
+"k": "acetazolamide",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A woman with migraine takes analgesics on 20 days each month and her headaches are worse. What is the diagnosis?",
+"o": [
+"Sinusitis",
+"Brain tumour",
+"Tension headache",
+"Medication-overuse headache",
+"Cluster headache"
+],
+"a": 3,
+"e": "Analgesics on 15 or more days a month (triptans/opioids 10) cause it; withdraw them.",
+"k": "Medication-overuse",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 28-year-old woman has 4 disabling migraines a month and asthma. Which preventive drug is suitable?",
+"o": [
+"Ergotamine daily",
+"Codeine daily",
+"Propranolol",
+"Sumatriptan daily",
+"Topiramate or amitriptyline"
+],
+"a": 4,
+"e": "Propranolol is contraindicated in asthma; topiramate is teratogenic, so contraception is needed.",
+"k": "topiramate",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A woman has brief electric-shock pains in the right cheek triggered by chewing and washing her face. What is the first-line drug?",
+"o": [
+"Morphine",
+"Prednisolone",
+"Propranolol",
+"Carbamazepine",
+"Sumatriptan"
+],
+"a": 3,
+"e": "Trigeminal neuralgia; MRI if young or with sensory loss (MS, tumour).",
+"k": "Trigeminal neuralgia",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man with HIV has a progressive headache worse lying down and morning vomiting. Which is the safest first step?",
+"o": [
+"Brain imaging before lumbar puncture",
+"Triptan trial",
+"EEG",
+"Reassurance",
+"Lumbar puncture at once"
+],
+"a": 0,
+"e": "Red flags (immunosuppression, raised pressure symptoms): image before LP to exclude a mass.",
+"k": "Red flags",
+"s": "new",
+"d": 2,
+"x": 1
 }
 ]

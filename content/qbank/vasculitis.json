@@ -133,5 +133,149 @@
 "k": "prednisolone 15 mg daily",
 "s": "new",
 "d": 2
+},
+{
+"q": "A 72-year-old woman has new headache, jaw pain when eating and sudden blurring in one eye. What is given at once?",
+"o": [
+"Sumatriptan",
+"Antibiotics",
+"Wait for biopsy result",
+"IV methylprednisolone, then high-dose prednisolone",
+"Aspirin only"
+],
+"a": 3,
+"e": "Giant cell arteritis with visual symptoms; steroids before the biopsy.",
+"k": "visual loss",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A 70-year-old has pain and stiffness of the shoulders and hips for 3 weeks; ESR 70 mm/h; CK normal. What is the treatment?",
+"o": [
+"Physiotherapy only",
+"Methotrexate first",
+"Prednisolone 60 mg daily",
+"NSAIDs only",
+"Prednisolone 15 mg daily"
+],
+"a": 4,
+"e": "Polymyalgia rheumatica responds dramatically within days; no response suggests another diagnosis.",
+"k": "Polymyalgia",
+"s": "new",
+"d": 1,
+"x": 1
+},
+{
+"q": "A man has sinusitis with a saddle nose, haemoptysis with cavitating nodules and haematuria. c-ANCA (PR3) is positive. What is the diagnosis?",
+"o": [
+"Granulomatosis with polyangiitis",
+"Goodpasture’s disease",
+"TB",
+"Microscopic polyangiitis",
+"Eosinophilic granulomatosis"
+],
+"a": 0,
+"e": "Induction with steroids and rituximab or cyclophosphamide.",
+"k": "Granulomatosis with polyangiitis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with late-onset asthma, eosinophilia 18% and foot drop. Which antibody?",
+"o": [
+"Anti-GBM",
+"c-ANCA",
+"Anti-CCP",
+"p-ANCA (MPO)",
+"ANA only"
+],
+"a": 3,
+"e": "Eosinophilic granulomatosis with polyangiitis.",
+"k": "Eosinophilic granulomatosis",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man with hepatitis B has hypertension, testicular pain, livedo and mononeuritis multiplex; ANCA is negative. What is the diagnosis?",
+"o": [
+"Behçet’s disease",
+"Polyarteritis nodosa",
+"Takayasu arteritis",
+"Microscopic polyangiitis",
+"Granulomatosis with polyangiitis"
+],
+"a": 1,
+"e": "Medium-vessel vasculitis sparing the lungs; angiography shows microaneurysms.",
+"k": "polyarteritis nodosa",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A young woman has absent radial pulse on the left, arm claudication and a BP difference of 40 mmHg between arms. What is the diagnosis?",
+"o": [
+"Coarctation",
+"Raynaud’s",
+"Takayasu arteritis",
+"Giant cell arteritis",
+"Thoracic outlet syndrome"
+],
+"a": 2,
+"e": "Large-vessel vasculitis of young women; steroids.",
+"k": "Takayasu",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A man has recurrent mouth ulcers, genital ulcers and uveitis; a needle prick causes a pustule. What is the diagnosis?",
+"o": [
+"Herpes simplex",
+"Behçet's disease",
+"Reactive arthritis",
+"Syphilis",
+"SLE"
+],
+"a": 1,
+"e": "Positive pathergy test; colchicine for mucocutaneous disease.",
+"k": "Behçet's",
+"s": "new",
+"d": 2,
+"x": 1
+},
+{
+"q": "A patient on steroids and cyclophosphamide for vasculitis. Which prophylaxis is given?",
+"o": [
+"Fluconazole",
+"Isoniazid for all",
+"Aciclovir for all",
+"Penicillin",
+"Co-trimoxazole against Pneumocystis"
+],
+"a": 4,
+"e": "Also bone protection with steroids.",
+"k": "co-trimoxazole",
+"s": "new",
+"d": 3,
+"x": 1
+},
+{
+"q": "A man with hepatitis C has purpura, arthralgia, neuropathy and glomerulonephritis with low C4. What is the treatment of the cause?",
+"o": [
+"Penicillin",
+"Direct-acting antivirals for hepatitis C",
+"Allopurinol",
+"Colchicine",
+"Steroids alone"
+],
+"a": 1,
+"e": "Cryoglobulinaemic vasculitis; rituximab for severe disease.",
+"k": "Cryoglobulinaemic",
+"s": "new",
+"d": 3,
+"x": 1
 }
 ]

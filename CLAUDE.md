@@ -74,6 +74,11 @@ in everything": no "exam", "MCQ" or "expected answer" in the text; Rapid Review 
   explanation to that place; w.py warns when it is not found). Options are shuffled per stem (fixed seed) so answers spread over A–E; lists
   of numbers stay in order. Re-run a chapter script after changing its topics. Original wording only (never copied from the MRCP books).
   Totals: 2,880 cards (1,353 easy, 1,377 medium, 150 hard) and 663 questions.
+- **Larger case-based question bank (owner, 10 Dec 2026: "medicine is big … make the exam-related q bank bigger; only few hard questions"):**
+  `tools/qc/x1.py … x10.py` (NEW chapter numbers: x1 Cardiology … x9 Rheumatology, x10 Emergencies and OSCE) add clinical-case questions with
+  `w.add(id, questions)` (same tuple format; the correct option is written first and shuffled per stem; stored with `"x": 1`). `w.put` keeps
+  the `x` questions, so the old chN.py scripts can still be re-run; re-running an x script replaces its own questions. Bank: 1,320 questions
+  (458 easy, 644 medium, 218 hard; 657 new).
 - **Denser pages (owner, 9 Dec 2026: "a lot of empty spaces, a whole page just has angina risk factors, over 600 pages, distortion from the
   beginning"):** 13 pt text kept; tighter base spacing (CSS block "Medicine density" before fp:start); fillNb stretches only up to --ft 4 and
   --fgap 16 px; short lists (4+ items) run in two columns (`ul.nbl.c2`, and `span.nbcg` inside two-column tables; never in 3+ column tables);
