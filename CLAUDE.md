@@ -262,3 +262,14 @@ duplicated signs), ul.c2 for short lists, then light wording only (instruction 2
 full `node tools/print/render.js` (10–15 min). Pediatrics `PRINT=1 PART=main python3 tools/nd/build.py && QUICK=1 node tools/nd/print.js`.
 Checks: `pdffonts` all embedded; look at a few pages (`pdftoppm -r 50`); no "WARNING: text past the foot".
 Then send the owner the PDFs (SendUserFile, attach) with a short Arabic report, and commit + push the branch.
+
+**Owner, 12 Dec 2026 (latest, replaces shortening as the main way to save pages):** «Instead of forcing to short important topics we shall
+focus on removing unpopular topics such as poison and scorpions bites and such things they don't come on exams, even in pediatric».
+→ To reduce print pages, REMOVE whole topics that are not examined; do NOT shorten important topics. Done so far: nothing yet.
+- Medicine: poisoning and envenomation go (see instruction 1 above; shock, sepsis, anaphylaxis move to Cardiology).
+- Pediatrics: 14.3 Poisoning and 14.4 Snake & Scorpion Envenomation go (topic ids `poisoning`, `bites`); 14.1 Triage (ETAT) and 14.2 Status
+  epilepticus stay (examined) — ask the owner where they go if chapter 14 is dissolved (e.g. ETAT to chapter 1 or 5, status to Neurology 11).
+- Look for other rarely examined topics in every book (check the MCQ banks and Khartoum/Shendi cases in resources/ for how often a topic is
+  asked) and give the owner a short list to approve BEFORE removing anything else. The removed topics' print short texts
+  (content/print/short/) can simply be left unused.
+- It is not yet confirmed whether removals are print only or also the app: ask the owner in one line (Medicine wording suggested the book itself).
