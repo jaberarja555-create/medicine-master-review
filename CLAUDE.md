@@ -212,3 +212,53 @@ Obstetrics short text ≈ 348 words a page. Rule of thumb: ~300 words a page wit
 - Why Surgery and Pediatrics PDFs were not delivered yet: both are far above 250 pages (Surgery 359 body pages, Pediatrics about 288) and
   can only come down by rewriting each topic as a print-only short text (Surgery about −35 % words in chapters 2–17, Pediatrics about −20 %);
   that is many hours of topic-by-topic work and the previous account's limit ran out first. Medicine: acs and malaria short texts done.
+
+## HANDOVER 2 (12 Dec 2026, evening) — read this first; it overrides parts of HANDOVER above
+**Owner's latest instructions (12 Dec 2026, verbatim):**
+1. «Remove emergency medicine chapter, add shock, sepsis and septic shock and anaphylaxis as topics to cardiology, no need for poisoning,
+   snakes and scorpions bites» → Medicine book: chapter 10 «Medical Emergencies» (topics poisoning, envenomation, shock, sepsis, anaphylaxis)
+   goes. `shock`, `sepsis` (title should read «Sepsis and Septic Shock») and `anaphylaxis` become topics 1.12–1.14 of Cardiology;
+   `poisoning` and `envenomation` leave the book (archive their files, as Surgery did with its drugs chapter, do not delete history).
+   NOT DONE YET. Not stated whether only the print book or also the app: the wording ("remove the chapter") reads as the book itself (app and
+   print). If unsure, ask the owner in one line. Steps for the app: book.json (move the 3 topics into chapter 1, delete chapter 10, OSCE
+   becomes chapter 10; chapter colours/CHHD/chart_<no>.jpg/logo_ch<N>.webp are keyed by chapter number: re-key 11 → 10), renumber topic
+   numbers, cross-references ("see 10.3") and figure numbers (tools/chorder.py shows how it was done once — do not re-run it as is), flashcards /
+   questions (`tools/qc/*`: decks follow topic ids, so they survive; chapter filters by number change), Rapid Review cards (content/rr/<id>.json),
+   layout.json keys, then the normal pipeline `/home/user/medbuild.sh`, `tools/to_smra.sh` to update SMRA (owner's OK before any live push).
+   Print: content/print/print.json `osce` list holds chapter numbers (11 → 10); PART=main rebuild; render.js.
+2. «Don't force to short topics, the 250 rules is not like forced fix, I don't want to short in level that affect the content it self»
+   → ≤ 250 pages is a target, NOT a hard limit. Shorten only wording, repeated points, unnecessary pictures; never cut content to reach a
+   number. A print book a little over 250 is acceptable. Surgery must NOT be cut by 35 % (that was the old plan): do only the safe levers
+   (spacing, repeated sentences, low-value pictures) and accept the page count that gives.
+3. «Make notes for the other accounts because we are reaching limit» → this section.
+
+**State of the print books (branch ccr-6365750d-48evi6 in all four repos):**
+| Book | PDF | State |
+|---|---|---|
+| Obstetrics | 175 p | done |
+| Medicine | 247 p (build/print/Medicine_Master_Review.pdf; sent to owner) | done, but must be rebuilt after instruction 1 (chapter 10 removed: about −15 pages) |
+| Pediatrics | 250 p (build/nd/Pediatric_Master_Review.pdf) | done on the branch; last render was running to fix the Contents fit (Contents is now 2 pages; at the first try the last lines ran into the footer: fixed by measuring the lowest line, `bot()` in tools/nd/print.js). Re-run `PRINT=1 PART=main python3 tools/nd/build.py && node tools/nd/print.js` (~15 min) and look at PDF pages 6–7. Not yet sent to the owner. Ask the owner whether chapter 16 Drugs stays in print (archived in the other books). |
+| Surgery | not made (QUICK 373 p) | see below |
+| OSCE book | not started | see HANDOVER above (PART=osce per book + combiner) |
+
+**Pediatrics print changes (print only, app untouched):** tools/nd/build.py `cols2()`: lists of 4+ short items in two columns (`ul.b.c2`),
+short items in narrow cells of 3+ column tables run on with " · " (`span.run`); SLIM_CSS: 10.4 pt text and tighter print spacing (h2
+4.6/1.8 mm, tables 2/3.2 mm, boxes 2.8/3.2 mm, figures 2.8/3.6 mm); topics run on after each other (`window.__runon`, MINTOPIC 70 mm);
+print.js: cost weight PW 2000, falls back to the plain layout when it is shorter, QUICK prints free space (`FREE=1` per page, `STATS=1`
+heights by element), 2-page Contents (`CT1=1` for one page). Print-only short texts content/print/short/<id>.html (36 topics): exam-trap and
+next-step lines that only repeat the topic removed automatically (tools/print/shorten.py `prunetraps`: a line goes only when every bold phrase
+and number in it is found elsewhere in the topic; boxes whose title holds a fact are kept), ~45 low-value photos removed (ORS sachets, normal
+heart, pallor, liver stigmata, extra rash/film photos…), some leads shortened (upper-airway, development, limp, haemolytic, bleeding, liver,
+constipation, etat, bites…). `python3 tools/print/numcheck.py $(ls content/print/short|sed 's/.html//')` = no number missing.
+After instruction 2, do not shorten Pediatrics further.
+
+**Surgery print:** tools/print/render.js = Medicine's (app chapter covers; `STATS=1` with QUICK added). QUICK 373 pages: tables ≈120 pages,
+pictures ≈32, callouts ≈38, headings ≈21, covers 17. Callouts hold unique facts (automatic pruning finds no repeats: `prunecall` in
+tools/print/shorten.py). Safe levers to try, in order: print spacing like Pediatrics (h2/table/box/figure margins in tools/print/print.css —
+shared copy with Medicine, change Surgery's copy only or both and re-check Medicine), drop low-value pictures (stock-type, normal anatomy,
+duplicated signs), ul.c2 for short lists, then light wording only (instruction 2). Report the resulting page count to the owner; no 35 % cut.
+
+**Commands:** Surgery/Medicine `PART=main python3 tools/print/build.py && QUICK=1 node tools/print/render.js` (pages per chapter, ~1 min),
+full `node tools/print/render.js` (10–15 min). Pediatrics `PRINT=1 PART=main python3 tools/nd/build.py && QUICK=1 node tools/nd/print.js`.
+Checks: `pdffonts` all embedded; look at a few pages (`pdftoppm -r 50`); no "WARNING: text past the foot".
+Then send the owner the PDFs (SendUserFile, attach) with a short Arabic report, and commit + push the branch.
