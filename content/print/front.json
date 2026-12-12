@@ -1,0 +1,192 @@
+{
+ "_": "Print book front pages: About the authors, About this edition, (Reviewers when the owner sends the names), References. Drawn by tools/print/frontmatter.js (same file in the Obstetrics, Surgery and Medicine repos).",
+ "book": "Medicine Master Review",
+ "edition": "1st edition",
+ "edition_ar": "الطبعة الأولى",
+ "year": "2026",
+ "photo": "content/img/authors.webp",
+ "authors": {
+  "names": [
+   [
+    "د. عبدالجليل عبدالكريم ارجا",
+    "Dr. Abdaljalil Abdalkareem Arja"
+   ],
+   [
+    "د. العباس عبدالرحمن",
+    "Dr. Alabass Abdulrahman"
+   ]
+  ],
+  "line": "خرّيجا كلية الطب، جامعة شندي · مؤسِّسا سلسلة <span class=\"en\">Student Master Note</span>",
+  "sections": [
+   {
+    "t": "من نحن",
+    "p": [
+     "نحن خرّيجا كلية الطب بجامعة شندي، ومؤسِّسا سلسلة <span class=\"en\">Student Master Note</span>. عشنا سنوات الدراسة وسهر الليالي قبل الامتحانات، وأدركنا كيف يتشتّت وقت الطالب بين المراجع المطوّلة والملخّصات المتفرّقة؛ فقرّرنا أن نُعِدّ المرجع الذي تمنّينا أن يكون بين أيدينا حين كنّا طلابًا. وكتاب <span class=\"en\">Medicine Master Review</span> هو كتاب الطب الباطني في السلسلة، بعد كتب النساء والتوليد والجراحة والأطفال."
+    ]
+   },
+   {
+    "cards": [
+     [
+      "رحلة تجمعنا",
+      "جمعتنا الجامعة، وتوطّدت بيننا صداقة تمتدّ لأكثر من ثماني سنوات، أساسها الاحترام والتقدير المتبادل. نعتزّ بقدرات بعضنا، ونتكامل في أفكارنا وجهودنا، ونتشارك رؤية واحدة: أن نقدّم علمًا نافعًا يليق بطالب الطب ويعينه في رحلته."
+     ],
+     [
+      "رسالتنا",
+      "نؤمن بأن الفهم يسبق الحفظ، وبأن المعرفة تكتمل حين ترتبط بالممارسة. نسعى إلى تقريب العلم للطالب، وربط المراجع العالمية بواقع العمل الطبي في السودان، وتوجيه جهده إلى ما ينفعه في دراسته وامتحاناته."
+     ],
+     [
+      "منهجنا في العمل",
+      "نراجع المعلومة، وندقّق العبارة، ونعيد تنظيم المحتوى وتصميمه؛ إيمانًا بأن مشاركة العلم مسؤولية، وأن الطالب يستحق أدوات واضحة ومتقنة. ونرحّب بملاحظات زملائنا وطلابنا وأساتذتنا، ونتعلّم منها لنواصل التطوير."
+     ]
+    ]
+   },
+   {
+    "t": "نيّتنا",
+    "p": [
+     "نسأل الله أن يكون هذا العمل خالصًا لوجهه الكريم، وعلمًا يُنتفع به، وصدقة جارية لنا ولوالدينا وأساتذتنا. فإن وجدت فيه نفعًا فلا تنسنا من دعوة صالحة، وإن وجدت خطأً فأعِنّا على تصحيحه."
+    ],
+    "quote": 1
+   }
+  ]
+ },
+ "about": {
+  "sections": [
+   {
+    "t": "هذه الطبعة",
+    "p": [
+     "تغطّي <b>الطبعة الأولى</b> مادة الطب الباطني لطلاب الطب في <b>10 فصول</b>: أمراض القلب، والجهاز التنفسي، والكلى، والجهاز الهضمي، والجهاز العصبي، والأمراض المعدية والمدارية، والغدد الصماء، وأمراض الدم، والروماتيزم، والطوارئ الباطنية. أما الفحص السريري ومحطات <span class=\"en\">OSCE</span> فقد جمعناها في كتاب مستقل هو <span class=\"en\">OSCE Master Review</span>.",
+     "المحتوى مبنيّ على أحدث الإرشادات العلمية والمراجع المعتمدة، مع ملاحظات قصيرة عن الإرشادات المحلية حيث تختلف. ويُكتب كل اختصار كاملًا أوّل مرة يرد فيها في الفصل، وتُشرح الكلمات الصعبة جدًا بإيجاز عند أوّل ظهور لها، وفي أوّل الكتاب قائمة بالاختصارات كلّها."
+    ]
+   },
+   {
+    "app": 1
+   },
+   {
+    "two": [
+     {
+      "t": "إخلاء المسؤولية",
+      "p": [
+       "هذا الكتاب وسيلة مراجعة لطلاب الطب، ولا يغني عن المراجع الأساسية ولا عن التدريب السريري ولا عن توجيه الأطباء المشرفين.",
+       "الطب علم متجدّد والخطأ وارد؛ لذا يجب التحقق من جرعات الأدوية وخطط العلاج من الإرشادات الحالية وبروتوكولات المستشفى قبل استخدامها مع المرضى. ولا يتحمّل المؤلفان أي مسؤولية عن ضرر أو خسارة تنتج عن استخدام هذا المحتوى."
+      ]
+     },
+     {
+      "t": "حقوق النشر والملكية الفكرية",
+      "cr": 1,
+      "p": [
+       "جميع الحقوق محفوظة للمؤلفَين. هذا الكتاب بكل محتواه — النصوص والجداول والرسومات — ملكية فكرية خاصة بهما، وهو ثمرة سنوات من العمل."
+      ]
+     }
+    ]
+   },
+   {
+    "t": "يُمنع دون إذن مكتوب من المؤلفَين",
+    "ban": 1,
+    "ul": [
+     "نسخ أي جزء من الكتاب أو طباعته أو تصويره أو نشر صور منه.",
+     "تحويله إلى ملف <span class=\"en\">PDF</span> أو أي نسخة إلكترونية أخرى.",
+     "مشاركته في مجموعات واتساب أو تيليجرام أو فيسبوك أو أي منصة أخرى.",
+     "بيعه أو توزيعه أو استخدامه في دورات أو ملخّصات تجارية."
+    ],
+    "after": "شراؤك للنسخة الأصلية يدعم المؤلفَين ويضمن استمرار السلسلة وتحديثها."
+   },
+   {
+    "t": "شكر وتقدير",
+    "p": [
+     "الحمد لله الذي بنعمته تتمّ الصالحات. نشكر والدينا على دعمهم الدائم، وأساتذتنا في كلية الطب بجامعة شندي الذين علّمونا الطب الباطني في العنابر وقاعات المحاضرات، والزملاء الذين أفادت ملخّصاتهم أجيالًا من الطلاب. وشكرًا لكل طالب يقرأ هذا الكتاب: ملاحظاتكم تجعل الطبعة القادمة أفضل — راسلونا على واتساب <b class=\"en\">0116984258</b>."
+    ]
+   }
+  ]
+ },
+ "refs": {
+  "intro": "The scientific references and teaching sources used to prepare this book.",
+  "groups": [
+   {
+    "t": "Textbooks and review notes",
+    "items": [
+     [
+      "Notes &amp; Notes for MRCP (Dr. Yousif Hamad)",
+      "3rd edition, 2022",
+      "Fact-checking and updating against current guidelines."
+     ],
+     [
+      "The Only MRCP Notes (Dr. Abuelgasim)",
+      "4th edition, 2012",
+      "Classic lists and classifications; what has changed since was updated."
+     ],
+     [
+      "El-Zohry Internal Medicine Notes",
+      "",
+      "Classifications and lists in cardiology, chest, gastroenterology, kidney, endocrine, neurology and rheumatology."
+     ]
+    ]
+   },
+   {
+    "t": "Local sources",
+    "items": [
+     [
+      "Dr. Arja's internal medicine notes",
+      "",
+      "The authors' own notes on which the book was built: the order of topics and the main points."
+     ],
+     [
+      "Kibreet Notes in Internal Medicine (parts 1 and 2)",
+      "",
+      "Khartoum reviews of the systems, haematology and emergencies: local answers and frequent questions."
+     ],
+     [
+      "University of Khartoum: Medicine long cases (Dr. Mayada)",
+      "",
+      "Long cases with their questions, for clinical reasoning and the next step in management."
+     ]
+    ]
+   },
+   {
+    "t": "Guidelines",
+    "items": [
+     [
+      "ESC (European Society of Cardiology)",
+      "",
+      "Acute and chronic coronary syndromes, heart failure, atrial fibrillation and hypertension."
+     ],
+     [
+      "NICE (UK)",
+      "",
+      "Hypertension, stroke, epilepsy and many common conditions."
+     ],
+     [
+      "GOLD · GINA",
+      "",
+      "Chronic obstructive pulmonary disease and asthma."
+     ],
+     [
+      "ADA · JBDS",
+      "",
+      "Diabetes and its acute complications."
+     ],
+     [
+      "AASLD · EASL · ACG · Baveno VII",
+      "",
+      "Liver disease, cirrhosis and gastrointestinal bleeding."
+     ],
+     [
+      "KDIGO",
+      "",
+      "Acute kidney injury, chronic kidney disease and glomerulonephritis."
+     ],
+     [
+      "WHO",
+      "",
+      "Malaria, tuberculosis, HIV and visceral leishmaniasis."
+     ],
+     [
+      "Resuscitation Council UK · EULAR · ACR",
+      "",
+      "Resuscitation and anaphylaxis, and the rheumatic diseases."
+     ]
+    ]
+   }
+  ],
+  "foot": "The text of this book is original and not copied from these references. Clinical pictures come from the authors' notes and teaching collections; the drawings and charts were made for this book."
+ }
+}

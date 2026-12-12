@@ -1,0 +1,208 @@
+/* Surgery Master Review, print book in the design of the Obstetrics print book (owner, 12 Dec 2026: «keep the surgery book images, but style
+   and features as the obstetric print book»): A4, Source Serif text 10.4 pt with closer spacing (owner, 12 Dec 2026: the book cost too much to
+   print; 10.8 pt and the Obstetrics spacing gave 485 pages), Inter titles, tables and boxes; each chapter's own light colour
+   on the title tabs and bars, table headers and list letters (--tb, --tbl, --tbline); everything else black and grey.
+   No see-through colours anywhere (owner, 10 Dec 2026: some phone PDF viewers draw fades and see-through colours as pink): gradients end
+   in white, no shadows, no transparency. Static TrueType fonts: Chromium embeds the app's CFF / variable fonts as Type 3. */
+@font-face{font-family:'Src';src:url({{FONTS}}sourceserif4-400.ttf) format('truetype');font-weight:100 500;font-style:normal}
+@font-face{font-family:'Src';src:url({{FONTS}}sourceserif4-600.ttf) format('truetype');font-weight:550 650;font-style:normal}
+@font-face{font-family:'Src';src:url({{FONTS}}sourceserif4-700.ttf) format('truetype');font-weight:651 900;font-style:normal}
+@font-face{font-family:'Inter';src:url({{FONTS}}inter-400.ttf) format('truetype');font-weight:400}
+@font-face{font-family:'Inter';src:url({{FONTS}}inter-500.ttf) format('truetype');font-weight:500}
+@font-face{font-family:'Inter';src:url({{FONTS}}inter-600.ttf) format('truetype');font-weight:600}
+@font-face{font-family:'Inter';src:url({{FONTS}}inter-700.ttf) format('truetype');font-weight:700}
+@font-face{font-family:'Inter';src:url({{FONTS}}inter-800.ttf) format('truetype');font-weight:800 900}
+@font-face{font-family:'Cairo';src:url({{FONTS}}cairo-400.ttf) format('truetype');font-weight:100 500;unicode-range:U+0600-06FF,U+FB50-FEFF}
+@font-face{font-family:'Cairo';src:url({{FONTS}}cairo-700.ttf) format('truetype');font-weight:501 900;unicode-range:U+0600-06FF,U+FB50-FEFF}
+@page{size:A4;margin:0}
+:root{--ink:#1c1917;--muted:#57534e;--ink-2:#44403c;--line:#e7e5e4;--tb:#5b9bd5;--tbl:#e4f0fa;--tbline:#a9bccf}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font-family:'Src','Inter','Cairo',serif;font-size:10.4pt;line-height:1.46;color:var(--ink);font-variant-numeric:lining-nums;hyphens:manual}
+b,strong{font-weight:650;color:var(--ink)}
+sup,sub{line-height:0}
+p{margin:0 0 4.4pt;text-align:justify}
+.chap{width:176mm}
+.abx{font-weight:400}
+.ar,[dir=rtl]{font-family:'Cairo','Src',sans-serif}
+
+/* ---------- topic title: a tab with the topic number (arrow point) running into a light bar; the title in black ---------- */
+.tt{position:relative;display:flex;align-items:stretch;margin:0 0 2.6mm;break-after:avoid}
+.tt span{position:relative;z-index:1;display:flex;align-items:center;background:var(--tb);color:#fff;border-radius:1.6mm 0 0 1.6mm;
+  padding:2.2mm 6mm 2.2mm 3.4mm;font:800 14pt/1 Inter,'Cairo',sans-serif;clip-path:polygon(0 0,calc(100% - 3.4mm) 0,100% 50%,calc(100% - 3.4mm) 100%,0 100%)}
+.tt b{flex:1;display:flex;align-items:center;margin-left:-3.4mm;padding:2.2mm 5mm 2.2mm 6.4mm;background:var(--tbl);color:var(--ink);
+  border-radius:0 6mm 6mm 0;font:800 15pt/1.15 Inter,'Cairo',sans-serif}
+.tt.bm b{margin-left:0;border-radius:6mm;padding-left:4.4mm}
+.tt.glo b{justify-content:space-between;border-left:1.6mm solid var(--tb);border-radius:0 6mm 6mm 0}
+.tt.glo b small{font:800 7.4pt Inter,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#4b5563}
+.tsub{font:500 9pt/1.4 Inter,'Cairo',sans-serif;color:var(--muted);margin:-1.4mm 0 3mm 1mm;break-after:avoid}
+p.lead{margin-bottom:6pt}
+/* ---------- part band inside a topic ---------- */
+.pb{margin:4mm 0 2mm;padding:1.3mm 3mm;border-left:1.6mm solid var(--tb);background:linear-gradient(90deg,var(--tbl) 0,var(--tbl) 45%,#fff 100%);
+  font:800 8.8pt/1.2 Inter,'Cairo',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#1f2937;break-after:avoid}
+.pb span{display:block}
+/* ---------- numbered section title: a small tab with the number (arrow point), the title on a light bar fading to the right ---------- */
+h2{position:relative;display:flex;align-items:stretch;margin:4.4mm 0 2mm;padding:0;border-radius:1.2mm 0 0 1.2mm;
+  background:linear-gradient(90deg,var(--tbl) 0,var(--tbl) 40%,#fff 100%);break-after:avoid}
+h2 .sn{flex:none;display:flex;align-items:center;margin:0 3mm 0 0;padding:1.3mm 4.6mm 1.3mm 2.6mm;background:var(--tb);color:#fff;
+  font:800 11pt/1 Inter,'Cairo',sans-serif;border-radius:1.2mm 0 0 1.2mm;clip-path:polygon(0 0,calc(100% - 2.6mm) 0,100% 50%,calc(100% - 2.6mm) 100%,0 100%)}
+h2 .st{flex:1;display:flex;align-items:center;padding:1.3mm 2mm 1.3mm 0;font:700 12.4pt/1.25 Inter,'Cairo',sans-serif;color:var(--ink)}
+.pb+h2{margin-top:2mm}
+.tt+h2,.tt+p+h2{margin-top:2.4mm}
+h3,h4{margin:3mm 0 1.2mm;font:700 11pt/1.3 Inter,'Cairo',sans-serif;color:var(--ink);break-after:avoid}
+h4{padding-bottom:.8mm;border-bottom:.6pt solid var(--tbline)}
+h2+h4{margin-top:2mm}
+h5{margin:2mm 0 1mm;font:700 10pt/1.3 Inter,'Cairo',sans-serif;color:var(--ink)}
+p.note{font:400 9.4pt/1.45 Inter,'Cairo',sans-serif;color:var(--ink-2);padding-left:3mm;border-left:1pt solid var(--tbline);text-align:left}
+/* ---------- lists ---------- */
+ul,ol{list-style:none;margin:0 0 4.4pt;padding:0}
+ul>li{position:relative;padding-left:4.5mm;margin:0 0 1.4pt}
+ul>li::before{content:'';position:absolute;left:.9mm;top:.6em;width:1.5mm;height:1.5mm;border-radius:50%;background:#57534e}
+ol{counter-reset:o}
+ol>li{position:relative;padding-left:6.4mm;margin:0 0 1.6pt;counter-increment:o}
+ol>li::before{content:counter(o);position:absolute;left:0;top:.22em;width:4.4mm;height:4.4mm;border-radius:50%;background:var(--tbl);border:.6pt solid var(--tb);
+  color:var(--ink);font:800 7.2pt/4.2mm Inter,sans-serif;text-align:center}
+ul.c2{columns:2;column-gap:7mm}
+ul.c2>li{break-inside:avoid}
+/* ---------- tables: a light header row in the chapter's colour, a visible grid ---------- */
+table.t{width:100%;border-collapse:collapse;margin:2mm 0 3mm;font:400 9.4pt/1.38 Inter,'Cairo',sans-serif;color:var(--ink)}
+table.t th{background:var(--tbl);color:var(--ink);text-align:left;font-weight:700;padding:1.2mm 2.2mm;vertical-align:middle;line-height:1.25;
+  border:.55pt solid var(--tbline);border-top:1.4pt solid var(--tb);border-bottom:.8pt solid var(--tb)}
+table.t td{padding:1.1mm 2.2mm;vertical-align:top;border:.55pt solid var(--tbline)}
+table.t:not(:has(thead)) tbody tr:first-child td{border-top:1.4pt solid var(--tb)}
+table.t tbody tr:last-child td{border-bottom:.9pt solid var(--tb)}
+table.t td:first-child{font-weight:700}
+table.t.n1 td:first-child,table.t.pl td:first-child{font-weight:400}
+table.t td ul,table.t td ol{margin:0}
+table.t td li{margin-bottom:1.2pt}
+table.t td p{margin:0 0 3pt;text-align:left}
+table.t td p:last-child{margin:0}
+table.t.fl td:first-child{width:30%}
+table.t.n5,table.t.n6,table.t.n7,table.t.n8{font-size:9pt}
+table.t.n5 th,table.t.n5 td,table.t.n6 th,table.t.n6 td,table.t.n7 th,table.t.n7 td,table.t.n8 th,table.t.n8 td{padding-left:1.8mm;padding-right:1.8mm}
+table.t th,table.t td{overflow-wrap:break-word}
+table.t td:first-child{overflow-wrap:normal}
+table.t thead{display:table-header-group}
+/* ---------- two blocks side by side (a photograph beside its text) ---------- */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:5mm;margin:0 0 2mm;align-items:start}
+.two.w21{grid-template-columns:1.35fr 1fr}.two.w12{grid-template-columns:1fr 1.35fr}
+.two>div>*:first-child{margin-top:0}
+.two>div>*:last-child{margin-bottom:0}
+.two>div{min-width:0}
+.two img.ph{max-width:100%;height:auto!important}
+.two figcaption,.two .dr,.two .frow{max-width:100%}
+.two .frow{flex-wrap:wrap}
+.two figure.fside{flex-direction:column}
+.two figure.fside figcaption{border:0;padding:1.6mm 0 0;text-align:center}
+/* ---------- boxes (Obstetrics design A): white, a fine border, a light title bar in the box colour with a small solid arrow at its
+   start, the title in black capitals, the text inside black ---------- */
+.box{--bc:#5a6fd6;margin:2.6mm 0 3mm;padding:0 0 1.6mm;background:#fff;border:.6pt solid color-mix(in srgb,var(--bc) 26%,#fff);border-radius:2mm;
+  overflow:hidden;font:400 10pt/1.45 'Src','Inter','Cairo',serif}
+.box>*:not(.bh){margin-left:3.2mm;margin-right:3.2mm}
+.box .bh{position:relative;display:block;margin:0 0 1.4mm;padding:1.2mm 3.2mm 1.2mm 7.4mm;background:color-mix(in srgb,var(--bc) 13%,#fff);color:var(--ink);
+  font:800 7.7pt/1.2 Inter,'Cairo',sans-serif;letter-spacing:.1em;text-transform:uppercase;break-after:avoid}
+.box .bh::before{content:'';position:absolute;left:0;top:0;bottom:0;width:5mm;background:var(--bc);clip-path:polygon(0 0,55% 0,100% 50%,55% 100%,0 100%)}
+.box p{margin-bottom:1.2mm}
+.box ul,.box ol{margin-top:.6mm;margin-bottom:1.6mm}
+.box>:last-child{margin-bottom:0!important}
+.box table.t{margin-top:1mm;margin-bottom:2mm;width:calc(100% - 6.4mm)}
+.box.boxcont{padding-top:2.2mm}
+.box.boxcont .bh{display:none}
+.k-key{--bc:#5a6fd6}.k-mis{--bc:#d64545}.k-cau{--bc:#b4471f}.k-nxt{--bc:#2b8fd6}.k-mnm{--bc:#1a9a9a}.k-dis{--bc:#e8892b}
+.k-exm{--bc:#64748b}.k-loc{--bc:#2f9e6b}.box.k-nb{--bc:var(--tb)}
+/* ---------- a chain of short steps ---------- */
+.flow{display:flex;gap:5mm;margin:2mm 0 3mm}
+.flow>div{flex:1;position:relative;padding:2mm 2.4mm;border:.6pt solid var(--tbline);border-top:2pt solid var(--tb);border-radius:1.6mm;background:#fff;
+  font:400 9.4pt/1.4 Inter,'Cairo',sans-serif;text-align:center}
+.flow>div b{display:block;font-weight:700;margin-bottom:.8mm}
+.flow>div+div::before{content:'›';position:absolute;left:-4.2mm;top:50%;transform:translateY(-50%);color:var(--tb);font:800 15pt/1 Inter,sans-serif}
+/* ---------- figures: the picture at its own shape, its caption under it or beside it ---------- */
+figure{margin:2.6mm 0 3.4mm}
+.fg{display:flex;flex-direction:column;align-items:center}
+.fg .fb{display:flex;justify-content:center}
+.fg .dr svg{display:block;width:100%;height:auto}
+figcaption{font:400 9.1pt/1.4 Inter,'Cairo',sans-serif;color:var(--ink-2);text-align:center;padding:1.8mm 1px 0}
+figcaption b{color:var(--ink);font-weight:700;margin-right:1mm}
+.fg figcaption{max-width:100%}
+img.ph{display:block;object-fit:fill;border-radius:1.6mm;border:.5pt solid #d6dee8}
+/* a picture that leaves room beside it takes its caption there (Obstetrics: no wide white band around a single picture) */
+figure.fside{flex-direction:row;align-items:center;justify-content:center;gap:6mm}
+figure.fside>.fb{flex:none}
+figure.fside>figcaption{flex:0 1 auto;margin:0;padding:0 0 0 4mm;text-align:left;border-left:1.2pt solid var(--tbline)}
+figure.fside>figcaption b{display:block;margin:0 0 .8mm}
+.frow{display:flex;justify-content:center;align-items:flex-start;gap:4mm;margin:2.6mm 0 3.4mm}
+.frow figure{margin:0;display:flex;flex-direction:column;align-items:center}
+/* a sequence (stages): one figure, the pictures in one row, each with its numbered label, one caption under the row */
+.fseq .fsq{display:flex;justify-content:center;align-items:flex-start;gap:2.6mm}
+.fsi{display:flex;flex-direction:column;align-items:center}
+.fsi span{display:flex;gap:1.2mm;align-items:flex-start;justify-content:center;padding-top:1.3mm;font:600 8.4pt/1.25 Inter,'Cairo',sans-serif;color:var(--ink);text-align:center}
+.fsi span b{flex:none;width:4.3mm;height:4.3mm;border-radius:50%;background:var(--tb);color:#fff;font:800 7pt/4.3mm Inter,sans-serif;text-align:center;margin:0}
+/* a photograph beside the text that explains it (paginate.js sideBy): the text on the left, the picture with its caption on the right */
+.fsb{display:flex;gap:5mm;align-items:flex-start;margin:2.6mm 0 3.4mm}
+.fsb>.fst{flex:1 1 auto;min-width:0}
+.fsb>.fst>:first-child{margin-top:0!important}
+.fsb>.fst>:last-child{margin-bottom:0!important}
+.fsb>figure{flex:none;margin:.8mm 0 0!important}
+.fsb>figure figcaption{text-align:left}
+/* ---------- the start of a chapter: one slim band at the top of its first page (owner, 12 Dec 2026: «remove the chapter beginning pages») ---------- */
+.cov{display:block;margin:0 0 4.4mm}
+.cov .chb{display:flex;align-items:center;gap:3.4mm;padding:0 0 2mm;border-bottom:1.6pt solid var(--tb)}
+.cov .cno{flex:none;padding:1.4mm 3mm;border-radius:1.4mm;background:var(--tb);color:#fff;font:800 8pt/1 Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+.cov h1{flex:1;margin:0;font:800 17pt/1.15 Inter,'Cairo',sans-serif;color:var(--ch-dark);letter-spacing:-.005em}
+.cov .cpt{flex:none;font:700 7.4pt Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+/* a topic that follows on the same page as the end of the one before */
+.pg>.tt:not(:first-child){margin-top:9mm}
+.pg>.cov+.tt{margin-top:0}
+/* ---------- the book's lists: abbreviations (a two-column table) and each chapter's glossary (bold term, its explanation after it) ---------- */
+.gll,.abl{display:block;margin:3mm 0 0}
+.lcs{display:flex;align-items:flex-start}
+.lcs>.lc{flex:1 1 0;min-width:0;display:flow-root}
+.lcs>.lc+.lc{margin-left:5mm;padding-left:5mm;border-left:.5pt solid var(--tbline);align-self:stretch}
+.abl{font:400 8.6pt/1.32 Inter,'Cairo',sans-serif;color:var(--ink)}
+.abl .ge{display:grid;grid-template-columns:19mm minmax(0,1fr);column-gap:2mm;break-inside:avoid;padding:.5mm 1mm;border-bottom:.35pt solid #e2e8ef}
+.abl .ge b{font-weight:800}
+.gll{font:400 9pt/1.42 Inter,'Cairo',sans-serif;color:var(--ink)}
+.gll .ge{break-inside:avoid;margin:0 0 1.5mm;padding-left:4mm;text-indent:-4mm}
+.gll .ge b{font-weight:800;margin-right:1.2mm}
+.gll .lt,.abl .lt{break-after:avoid;break-inside:avoid;display:block;font:800 9.4pt/1 Inter,'Cairo',sans-serif;color:var(--ink);
+  background:var(--tbl);border-left:1.2mm solid var(--tb);padding:1.1mm 2.2mm;margin:2.6mm 0 .8mm;text-indent:0}
+.gll .lt{margin-bottom:1.4mm}
+.gll .lt:first-child,.abl .lt:first-child{margin-top:0}
+/* ---------- sheets made by paginate.js (one A4 text area each) and the printed page: running head and page number ---------- */
+.pg{position:relative;width:176mm;height:262.6mm;overflow:hidden}
+.pg>:first-child{margin-top:0!important}
+.sheet{width:210mm;height:297mm;position:relative;overflow:hidden;break-after:page;background:#fff}
+.sheet:last-child{break-after:auto}
+.sheet>.pg{position:absolute;top:18mm;left:17mm}
+.sheet .rh{position:absolute;top:9mm;left:17mm;right:17mm;display:flex;justify-content:space-between;gap:6mm;padding-bottom:1.4mm;border-bottom:.5pt solid #d6d3d1;
+  font:600 7.6pt Inter,'Cairo',sans-serif;color:#78716c}
+.sheet .rh b{color:#44403c}
+.sheet .rf{position:absolute;bottom:8mm;left:17mm;right:17mm;display:flex;justify-content:space-between;font:600 7.6pt Inter,'Cairo',sans-serif;color:#78716c}
+.sheet .rf b{color:#44403c}
+.splitA{text-align-last:justify}
+.splitA.box,.splitA table,table.splitA{text-align-last:auto}
+/* ---------- the room left on a page opens the line spacing (paginate.js --px): one text size in the whole book ---------- */
+.pg>p,.pg>ul,.pg>ol,.pg .fst>p,.pg .fst>ul,.pg .fst>ol{line-height:calc(1.46 + .04*var(--px,0))}
+.pg>p,.pg .fst>p{margin-bottom:calc(4.4pt + .8pt*var(--px,0))}
+.pg>ul>li,.pg>ol>li,.pg .fst>ul>li,.pg .fst>ol>li{margin-bottom:calc(1.4pt + .6pt*var(--px,0))}
+.pg>table.t{line-height:calc(1.38 + .04*var(--px,0))}
+.pg>table.t td{padding-top:calc(1.1mm + .3mm*var(--px,0));padding-bottom:calc(1.1mm + .3mm*var(--px,0))}
+.pg>.box{line-height:calc(1.45 + .04*var(--px,0))}
+.pg>.box>p,.pg>.box>ul>li,.pg>.box>ol>li{margin-bottom:calc(1.2mm + .3mm*var(--px,0))}
+/* a page set closer so that a section ends on it (paginate.js data-sq): less space between the blocks too */
+.pg[data-sq]>h2{margin:4.4mm 0 2mm}
+.pg[data-sq]>.pb{margin:4mm 0 2mm}
+.pg[data-sq]>h3,.pg[data-sq]>h4{margin:2.6mm 0 1mm}
+.pg[data-sq]>.box{margin:2.6mm 0 3mm}
+.pg[data-sq]>table.t{margin:2mm 0 3mm}
+.pg[data-sq]>ul,.pg[data-sq]>ol{margin-bottom:4pt}
+.pg[data-sq]>figure,.pg[data-sq]>.frow,.pg[data-sq]>.fsb{margin:2.6mm 0 3.4mm}
+.pg.pg[data-sq]>:first-child{margin-top:0!important}
+/* a topic whose last page would hold only a few lines is set a little tighter (render.js) */
+.pg>p.tg{margin-bottom:4.5pt;line-height:1.47}
+.pg>h2.tg{margin:5mm 0 2.2mm}
+.pg>.box.tg{margin:3mm 0 3.4mm}
+.pg>table.t.tg{margin:2.2mm 0 3.4mm}
+.pg>table.t.tg td{padding-top:1.3mm;padding-bottom:1.3mm}
+.pg>figure.tg,.pg>.frow.tg{margin:3mm 0 4mm}
+.pg>ul.tg li,.pg>ol.tg li{margin-bottom:1.6pt}
