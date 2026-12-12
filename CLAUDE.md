@@ -273,3 +273,9 @@ focus on removing unpopular topics such as poison and scorpions bites and such t
   asked) and give the owner a short list to approve BEFORE removing anything else. The removed topics' print short texts
   (content/print/short/) can simply be left unused.
 - It is not yet confirmed whether removals are print only or also the app: ask the owner in one line (Medicine wording suggested the book itself).
+**Owner answers (12 Dec 2026):** «Yes both app and pdf and yes move to related chapters» → the removals apply to the APP and the PRINT books.
+Pediatrics: chapter 14 is dissolved; ETAT (`etat`) moves to a related chapter (Chapter 5 Infectious Diseases next to the febrile/seriously ill
+child, or Chapter 1) and Status epilepticus (`status`) to Chapter 11 Neurology after Epilepsy; `poisoning` and `bites` leave the book
+(archive the files with their cards/questions/RR cards, as Surgery's drugs). Medicine: chapter 10 removed, shock / sepsis and septic shock /
+anaphylaxis → Cardiology, poisoning and envenomation archived. Renumber chapters, topics, cross-references, figures, chapter covers and
+the print `osce` chapter numbers; rebuild apps and PDFs; the live apps change only after the owner sees a preview.
