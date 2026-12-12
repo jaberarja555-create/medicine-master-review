@@ -237,7 +237,7 @@ Obstetrics short text ≈ 348 words a page. Rule of thumb: ~300 words a page wit
 |---|---|---|
 | Obstetrics | 175 p | done |
 | Medicine | 247 p (build/print/Medicine_Master_Review.pdf; sent to owner) | done, but must be rebuilt after instruction 1 (chapter 10 removed: about −15 pages) |
-| Pediatrics | 250 p (build/nd/Pediatric_Master_Review.pdf) | done on the branch; last render was running to fix the Contents fit (Contents is now 2 pages; at the first try the last lines ran into the footer: fixed by measuring the lowest line, `bot()` in tools/nd/print.js). Re-run `PRINT=1 PART=main python3 tools/nd/build.py && node tools/nd/print.js` (~15 min) and look at PDF pages 6–7. Not yet sent to the owner. Ask the owner whether chapter 16 Drugs stays in print (archived in the other books). |
+| Pediatrics | 250 p (build/nd/Pediatric_Master_Review.pdf; body 243, Contents 2 pages, fonts embedded) | DONE and sent to the owner on 12 Dec 2026. Open question for the owner: does chapter 16 Drugs stay in print (archived in the other books), and does the Medicine instruction (no emergency chapter) also apply to Pediatrics chapter 14? |
 | Surgery | not made (QUICK 373 p) | see below |
 | OSCE book | not started | see HANDOVER above (PART=osce per book + combiner) |
 
