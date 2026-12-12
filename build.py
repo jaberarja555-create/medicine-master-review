@@ -963,7 +963,7 @@ def topic_page(book, ch, t, sub, main, side, pno, pid):
             f'{tabs(book, ch, pno)}{footer(book)}</section>\n')
 
 
-CH_IMG = {n: f'chart_{n}' for n in range(1, 12)}   # chapter art (owner's mock-ups, 9 Dec 2026)  # faded picture at the right end of each chapter band in the contents
+CH_IMG = {n: f'chart_{n}' for n in range(1, 11)}   # chapter art (owner's mock-ups, 9 Dec 2026)  # faded picture at the right end of each chapter band in the contents
 N_CONTENTS = 2  # Medicine (Dec 2026): 11 chapters fit on two pages; three pages spread them with big gaps
 LOGO = ('<svg viewBox="0 0 64 46" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round">'
         '<path d="M31 41C24 35 14 33 5 34V9C14 8 24 10 31 16" stroke="#fff" stroke-width="3.6"/><path d="M33 41C40 35 50 33 59 34V9C50 8 40 10 33 16" stroke="#fff" stroke-width="3.6"/>'
@@ -1018,7 +1018,7 @@ TICO = {'angina': 'heart', 'acs': 'heartpulse', 'heart-failure': 'heart', 'rheum
         'joint-approach': 'joint', 'ra': 'joint', 'osteoarthritis': 'bone', 'sle': 'shield', 'ctd': 'shield', 'spa': 'bone', 'gout': 'joint',
         'vasculitis': 'drop', 'poisoning': 'poison', 'envenomation': 'poison', 'shock': 'siren', 'sepsis': 'virus', 'anaphylaxis': 'siren',
         'osce-history': 'clip'}
-CHICO = {1: 'heartpulse', 2: 'lungs', 3: 'kidney', 4: 'liver', 5: 'brain', 6: 'virus', 7: 'thyroid', 8: 'drop', 9: 'joint', 10: 'siren', 11: 'steth'}
+CHICO = {1: 'heartpulse', 2: 'lungs', 3: 'kidney', 4: 'liver', 5: 'brain', 6: 'virus', 7: 'thyroid', 8: 'drop', 9: 'joint', 10: 'steth'}
 
 
 def ico(name, cls=''):
@@ -1027,8 +1027,8 @@ def ico(name, cls=''):
 
 
 CHHD = {1: ('#3a0508', '#8e1b1b'), 2: ('#012949', '#0b5a72'), 3: ('#03301b', '#0e5f30'), 4: ('#0b1e2e', '#173d5a'), 5: ('#04265a', '#0b4ea0'),
-        6: ('#5a1800', '#b84a00'), 7: ('#36063f', '#64168a'), 8: ('#4a0120', '#8f0a3e'), 9: ('#18293d', '#2c4560'), 10: ('#1f2a33', '#3b4b58'),
-        11: ('#141c5e', '#2f3d9c')}   # header and band shades of each chapter (owner's mock-ups, 9 Dec 2026)
+        6: ('#5a1800', '#b84a00'), 7: ('#36063f', '#64168a'), 8: ('#4a0120', '#8f0a3e'), 9: ('#18293d', '#2c4560'),
+        10: ('#141c5e', '#2f3d9c')}   # header and band shades of each chapter (owner's mock-ups, 9 Dec 2026)
 
 
 def chapter_open(book, ch, pno, part_no, part, tops):
@@ -1051,7 +1051,7 @@ def chapter_open(book, ch, pno, part_no, part, tops):
     rows = ''.join(f'<div class="cvr" data-p="{t["p"]}"><i>{t["no"]}</i><s></s><u>{ico(TICO.get(t["id"], CHICO.get(n, "steth")), "c2i")}</u>'
                    f'<div><b>{t["title"]}</b><span>{t.get("sub", "")}</span></div><em>{t["p"]}</em></div>' for t in tops)
     intro = f'<p class="c2intro">{ch.get("intro", "")}</p>' if len(tops) <= 5 and ch.get('intro') else ''
-    k = (' few' if len(tops) <= 5 else '') + (' long' if len(ch['title']) > 22 else '') + (' lots' if len(tops) > 9 else '')
+    k = (' few' if len(tops) <= 5 else '') + (' long' if len(ch['title']) > 22 else '') + (' lots' if len(tops) > 9 else '') + (' many' if len(tops) > 12 else '')
     wave = 'M0 262C150 300 270 250 410 232 560 214 690 300 816 236'
     foot = 'M0 1062C170 1022 320 1078 470 1054 610 1032 720 1006 816 1030'
     return (f'<section class="page chcov cop{k} c{n}" id="p{pno}" data-id="p{pno}" style="--hd1:{h1};--hd2:{h2}">'

@@ -3437,6 +3437,8 @@ html .page.chcov.cop{background:linear-gradient(180deg,#f6f8fa 0,#fbfcfd 45%,col
 .cop .cvr span{display:block;margin-top:2px;font:400 9.6pt/1.3 Inter;color:#3e4a54}
 .cop.few .cvr b{font-size:14pt}.cop.few .cvr span{font-size:10.4pt}
 .cop.lots .c2band{margin-top:14px}.cop.lots .c2in{margin:14px 0 9px}.cop.lots .c2list{padding:4px 16px}.cop.lots .cvr{padding:2px 0}.cop.lots .cvr b{font-size:12.4pt}.cop.lots .cvr span{font-size:9.1pt;line-height:1.25}.cop.lots .cvr u{width:40px;height:40px}.cop.lots .cvr .c2i{width:26px;height:26px}
+/* Medicine, 12 Dec 2026: Cardiology has 14 topics (shock, sepsis and anaphylaxis joined it): tighter rows so the list ends above the footer */
+.cop.many .c2band{margin-top:8px}.cop.many .c2in{margin:9px 0 6px}.cop.many .c2list{padding:2px 14px}.cop.many .cvr{padding:1px 0;gap:10px}.cop.many .cvr b{font-size:11.6pt;line-height:1.15}.cop.many .cvr span{font-size:8.5pt;line-height:1.2;margin-top:1px}.cop.many .cvr u{width:32px;height:32px;border-radius:9px}.cop.many .cvr .c2i{width:22px;height:22px}.cop.many .cvr i{padding:3px 0;width:52px}.cop.many .cvr s{height:22px}.cop.many .cvr em{padding:3px 8px}
 .cop .cvr em{flex:none;min-width:52px;padding:6px 8px;border-radius:16px;background:linear-gradient(180deg,color-mix(in srgb,var(--ch) 9%,#fff),color-mix(in srgb,var(--ch) 20%,#fff));
   color:var(--hd2);font:800 12.5pt Inter;font-style:normal;text-align:center;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ch) 25%,#fff)}
 .cop .c2foot{position:absolute;left:0;right:0;bottom:36px;z-index:3;display:flex;justify-content:center;align-items:center;gap:22px;color:#fff;font:600 11pt Inter;letter-spacing:3.5px}

@@ -1,0 +1,28 @@
+{
+ "removed": [
+  {
+   "id": "poisoning",
+   "title": "Poisoning",
+   "sub": "General approach · toxidromes · organophosphates · hair dye · paracetamol · antidotes",
+   "short": "Poisoning",
+   "no": "10.1",
+   "nb": true
+  },
+  {
+   "id": "envenomation",
+   "title": "Snake Bite and Scorpion Sting",
+   "sub": "Snake bite · antivenom · scorpion sting",
+   "short": "Envenomation",
+   "no": "10.2",
+   "nb": true
+  }
+ ],
+ "chapter10": {
+  "no": 10,
+  "title": "Medical Emergencies",
+  "short": "Emergency",
+  "color": "#455A64",
+  "part": "Acute Medicine",
+  "intro": "Medical emergencies require rapid assessment and treatment before a full diagnosis is made. Poisoning, shock, sepsis and anaphylaxis are managed by structured protocols, and the first hour of treatment often decides the outcome."
+ }
+}

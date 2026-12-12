@@ -199,12 +199,12 @@ def authors():
 def about():
     parts = L(('طب الأطفال العام (النمو والتطور والتطعيم، والتغذية، وحديثو الولادة، والوراثة)، والأمراض المعدية، وأمراض الأجهزة، '
                'والطوارئ والتسمم، والفحص السريري ومحطات OSCE، وأدوية الأطفال وجرعاتها') if PED else (
-               'أمراض القلب، والجهاز التنفسي، والغدد الصماء والسكري، والجهاز الهضمي والكبد، والكلى، والجهاز العصبي، وأمراض الدم، '
-               'والأمراض المعدية والمدارية، والروماتيزم، والطوارئ الباطنية، والفحص السريري ومحطات OSCE'),
+               'أمراض القلب (مع الصدمة والإنتان والحساسية المفرطة)، والجهاز التنفسي، والكلى، والجهاز الهضمي والكبد، والجهاز العصبي، '
+               'والأمراض المعدية والمدارية، والغدد الصماء والسكري، وأمراض الدم، والروماتيزم، والفحص السريري ومحطات OSCE'),
               ('general paediatrics (growth, development and immunisation, nutrition, the newborn and genetics), infectious diseases, '
                'the systems, emergencies and poisoning, clinical examination and OSCE stations, and paediatric drugs and doses') if PED else (
-               'cardiology, respiratory medicine, endocrinology and diabetes, gastroenterology and hepatology, nephrology, neurology, '
-               'haematology, infectious and tropical diseases, rheumatology, medical emergencies, and clinical examination and OSCE stations'))
+               'cardiology (with shock, sepsis and anaphylaxis), respiratory medicine, nephrology, gastroenterology and hepatology, neurology, '
+               'infectious and tropical diseases, endocrinology and diabetes, haematology, rheumatology, and clinical examination and OSCE stations'))
     base = L(('المحتوى مبنيّ على الممارسة المعمول بها في المستشفيات السودانية والبرامج الوطنية، وتمّت مراجعته على أحدث إرشادات منظمة الصحة '
               'العالمية والمراجع المعتمدة في طب الأطفال.') if PED else (
               'المحتوى مبنيّ على أحدث الإرشادات العلمية والمراجع المعتمدة في الطب الباطني، مع ملاحظات قصيرة عن الممارسة المحلية حيث تختلف.'),

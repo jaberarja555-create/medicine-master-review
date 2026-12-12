@@ -1,18 +1,18 @@
 {
-  "name": "Medicine Master Review",
-  "subject": "Medicine",
-  "edition": "1st edition",
-  "year": "2026",
-  "stem": "med_print",
-  "pdf": "Medicine_Master_Review.pdf",
-  "print_color": {},
-  "osce": [
-    11
-  ],
-  "front_ids": [
-    "p1"
-  ],
-  "cover_app": "img/cover_med.jpg",
-  "cover_print": "content/img/cover_med.jpg",
-  "cover_pic": "chart_%d.jpg"
+ "name": "Medicine Master Review",
+ "subject": "Medicine",
+ "edition": "1st edition",
+ "year": "2026",
+ "stem": "med_print",
+ "pdf": "Medicine_Master_Review.pdf",
+ "print_color": {},
+ "osce": [
+  10
+ ],
+ "front_ids": [
+  "p1"
+ ],
+ "cover_app": "img/cover_med.jpg",
+ "cover_print": "content/img/cover_med.jpg",
+ "cover_pic": "chart_%d.jpg"
 }

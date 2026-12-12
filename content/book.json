@@ -110,10 +110,34 @@
      "short": "Aorta",
      "no": "1.11",
      "nb": true
+    },
+    {
+     "id": "shock",
+     "title": "Shock",
+     "sub": "Types of shock · general management",
+     "short": "Shock",
+     "no": "1.12",
+     "nb": true
+    },
+    {
+     "id": "sepsis",
+     "title": "Sepsis and Septic Shock",
+     "sub": "Definitions · recognition · Surviving Sepsis Campaign · antibiotics · monitoring",
+     "short": "Sepsis",
+     "no": "1.13",
+     "nb": true
+    },
+    {
+     "id": "anaphylaxis",
+     "title": "Anaphylaxis",
+     "sub": "Triggers · clinical features · adrenaline · monitoring",
+     "short": "Anaphylaxis",
+     "no": "1.14",
+     "nb": true
     }
    ],
    "part": "Systems",
-   "intro": "Cardiology deals with diseases of the heart and great vessels. Ischaemic heart disease, heart failure, rheumatic valve disease and hypertension are the commonest cardiac conditions in adult medical wards, and they provide many of the long cases and OSCE stations in the final examination."
+   "intro": "Cardiology deals with diseases of the heart and great vessels. Ischaemic heart disease, heart failure, rheumatic valve disease and hypertension are the commonest cardiac conditions in adult medical wards, and they provide many of the long cases and OSCE stations in the final examination. Shock, sepsis and anaphylaxis, the circulatory emergencies seen in every acute medical ward, close the chapter."
   },
   {
    "no": 2,
@@ -741,56 +765,6 @@
   },
   {
    "no": 10,
-   "title": "Medical Emergencies",
-   "short": "Emergency",
-   "color": "#455A64",
-   "topics": [
-    {
-     "id": "poisoning",
-     "title": "Poisoning",
-     "sub": "General approach · toxidromes · organophosphates · hair dye · paracetamol · antidotes",
-     "short": "Poisoning",
-     "no": "10.1",
-     "nb": true
-    },
-    {
-     "id": "envenomation",
-     "title": "Snake Bite and Scorpion Sting",
-     "sub": "Snake bite · antivenom · scorpion sting",
-     "short": "Envenomation",
-     "no": "10.2",
-     "nb": true
-    },
-    {
-     "id": "shock",
-     "title": "Shock",
-     "sub": "Types of shock · general management",
-     "short": "Shock",
-     "no": "10.3",
-     "nb": true
-    },
-    {
-     "id": "sepsis",
-     "title": "Sepsis",
-     "sub": "Definitions · recognition · Surviving Sepsis Campaign · antibiotics · monitoring",
-     "short": "Sepsis",
-     "no": "10.4",
-     "nb": true
-    },
-    {
-     "id": "anaphylaxis",
-     "title": "Anaphylaxis",
-     "sub": "Triggers · clinical features · adrenaline · monitoring",
-     "short": "Anaphylaxis",
-     "no": "10.5",
-     "nb": true
-    }
-   ],
-   "part": "Acute Medicine",
-   "intro": "Medical emergencies require rapid assessment and treatment before a full diagnosis is made. Poisoning, shock, sepsis and anaphylaxis are managed by structured protocols, and the first hour of treatment often decides the outcome."
-  },
-  {
-   "no": 11,
    "title": "Clinical Examination & OSCE",
    "short": "OSCE",
    "color": "#3949AB",
@@ -800,7 +774,7 @@
      "title": "History Taking in Medicine",
      "sub": "Structure · systems review · Arabic phrases",
      "short": "History",
-     "no": "11.1",
+     "no": "10.1",
      "nb": true
     },
     {
@@ -808,7 +782,7 @@
      "title": "Cardiovascular Examination",
      "sub": "Hands to heart · murmurs",
      "short": "CVS exam",
-     "no": "11.2",
+     "no": "10.2",
      "nb": true
     },
     {
@@ -816,7 +790,7 @@
      "title": "Respiratory Examination",
      "sub": "Inspection · percussion · auscultation",
      "short": "Resp exam",
-     "no": "11.3",
+     "no": "10.3",
      "nb": true
     },
     {
@@ -824,7 +798,7 @@
      "title": "Abdominal Examination",
      "sub": "Liver · spleen · ascites",
      "short": "Abdomen exam",
-     "no": "11.4",
+     "no": "10.4",
      "nb": true
     },
     {
@@ -832,7 +806,7 @@
      "title": "Neurological Examination",
      "sub": "Cranial nerves · limbs · gait",
      "short": "Neuro exam",
-     "no": "11.5",
+     "no": "10.5",
      "nb": true
     }
    ],
@@ -851,7 +825,6 @@
    "anaemia",
    "malaria",
    "joint-approach",
-   "poisoning",
    "osce-history"
   ],
   "free_cards": "all",
