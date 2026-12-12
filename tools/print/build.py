@@ -616,15 +616,27 @@ def flat(src, name=None):
 
 
 def opener(ch):
-    """the start of a chapter: one slim band at the top of its first page, «Chapter N», the title and the part (owner, 12 Dec 2026: «remove
-    the chapter beginning pages»; chapters used to open with a cover page, then with a half-page opener). The Contents lists the topics."""
+    """the chapter cover, on its own page (owner, 12 Dec 2026: «keep the chapter covers in every print book»): the SMRA logo and the book's
+    name, Part, Chapter N, the title, the chapter picture and «In this chapter» with each topic's page (render.js fills the pages)."""
     pn = PARTS.get(ch['no'])
     part = 'Part %s · %s' % (ROMAN[pn[0]], pn[1]) if pn else ''
     no, title = ch['no'], ch['title']
     if PART == 'osce':           # in the OSCE book the part is named by its subject (Surgery, Medicine …)
         no, title, part = OSCE_NO or ch['no'], CFG['subject'], 'From %s' % CFG['name']
-    return ('<section class="cov"><div class="chb"><span class="cno">Chapter %d</span><h1>%s</h1><span class="cpt">%s</span></div></section>') % (
-        no, html.escape(title), html.escape(part))
+    pic = CFG.get('cover_pic', 'chcover_%d.jpg') % ch['no']        # the chapter picture (Medicine: chart_<no>.jpg)
+    has_pic = os.path.exists(os.path.join(ROOT, 'content', 'img', pic))
+    rows = ''.join('<li><i>%d.%d</i><span>%s</span><em data-pg="%d.%d"></em></li>' % (no, k + 1, html.escape(t['title']), no, k + 1)
+                   for k, t in enumerate(ch['topics']))
+    two = len(ch['topics']) > 5 and max(len(t['title']) for t in ch['topics']) <= 36
+    book = CFG['name'] if PART != 'osce' else 'OSCE Master Review'
+    return ('<section class="cov"%s><div class="ctop"><img src="%s" alt="SMRA"><div><b>%s</b>'
+            '<span>Student Master Note Series · %s · %s</span></div></div>'
+            '<div class="cpart">%s</div><div class="cno">Chapter %d</div><h1>%s</h1>%s'
+            '<div class="cin"><h3>In this chapter</h3><ol>%s</ol></div>'
+            '<div class="cbot"><span>%s</span><span>Chapter %d</span></div></section>') % (
+        ' style="--cc:2"' if two else '', flat('content/print/logo-smra.webp'), html.escape(book), html.escape(str(CFG.get('edition', '1st edition'))),
+        html.escape(str(CFG.get('year', '2026'))), html.escape(part), no, html.escape(title),
+        '<div class="cpic"><img src="%s%s" alt=""></div>' % (IMG, pic) if has_pic else '<div class="cpic none"></div>', rows, html.escape(book), no)
 
 
 # ---------------------------------------------------------------- abbreviations ----------------------------------------------------------

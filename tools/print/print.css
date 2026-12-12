@@ -144,15 +144,30 @@ figure.fside>figcaption b{display:block;margin:0 0 .8mm}
 .fsb>.fst>:last-child{margin-bottom:0!important}
 .fsb>figure{flex:none;margin:.8mm 0 0!important}
 .fsb>figure figcaption{text-align:left}
-/* ---------- the start of a chapter: one slim band at the top of its first page (owner, 12 Dec 2026: «remove the chapter beginning pages») ---------- */
-.cov{display:block;margin:0 0 4.4mm}
-.cov .chb{display:flex;align-items:center;gap:3.4mm;padding:0 0 2mm;border-bottom:1.6pt solid var(--tb)}
-.cov .cno{flex:none;padding:1.4mm 3mm;border-radius:1.4mm;background:var(--tb);color:#fff;font:800 8pt/1 Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase}
-.cov h1{flex:1;margin:0;font:800 17pt/1.15 Inter,'Cairo',sans-serif;color:var(--ch-dark);letter-spacing:-.005em}
-.cov .cpt{flex:none;font:700 7.4pt Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+/* ---------- the chapter cover, on its own page (owner, 12 Dec 2026: «keep the chapter covers in every print book») ---------- */
+.cov{height:262mm;display:flex;flex-direction:column}
+.cov .ctop{display:flex;align-items:center;justify-content:space-between;gap:5mm;padding-bottom:4mm;border-bottom:.6pt solid var(--line)}
+.cov .ctop img{height:19mm;width:auto}
+.cov .ctop div{text-align:right}
+.cov .ctop b{font:800 11pt/1.1 Inter,'Cairo',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.cov .ctop span{display:block;font:500 8pt Inter,'Cairo',sans-serif;color:var(--muted);margin-top:.8mm;letter-spacing:.04em}
+.cov .cpart{margin:9mm 0 0;font:700 8.4pt Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.cov .cno{margin:3mm 0 0;font:800 10pt Inter,'Cairo',sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--ch)}
+.cov .cno::after{content:'';display:block;width:16mm;height:1.6pt;background:var(--tb);margin-top:3mm}
+.cov h1{font:800 31pt/1.08 Inter,'Cairo',sans-serif;color:var(--ch-dark);margin:5mm 0 8mm;letter-spacing:-.01em;white-space:nowrap}
+.cov .cpic{flex:1;min-height:60mm;border-radius:3mm;overflow:hidden;background:var(--tbl)}
+.cov .cpic img{display:block;width:100%;height:100%;object-fit:cover}
+.cov .cin{margin-top:8mm}
+.cov .cin h3{font:800 8.5pt Inter,'Cairo',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--ch);margin:0 0 2mm}
+.cov ol{list-style:none;margin:0;padding:0;columns:var(--cc,1);column-gap:8mm}
+.cov li{display:flex;align-items:baseline;gap:3mm;padding:2.2mm 0;margin:0;border-top:.5pt solid var(--tbline);break-inside:avoid;font:600 10.5pt/1.3 Inter,'Cairo',sans-serif}
+.cov li::before{content:none}
+.cov li i{font-style:normal;font-weight:800;color:var(--ch);min-width:9mm}
+.cov li span{flex:1}
+.cov li em{font:700 10pt Inter,'Cairo',sans-serif;font-style:normal;color:var(--ch-dark);min-width:8mm;text-align:right}
+.cov .cbot{margin-top:6mm;padding-top:3mm;border-top:1.4pt solid var(--tb);display:flex;justify-content:space-between;font:600 8pt Inter,'Cairo',sans-serif;color:var(--muted)}
 /* a topic that follows on the same page as the end of the one before */
 .pg>.tt:not(:first-child){margin-top:9mm}
-.pg>.cov+.tt{margin-top:0}
 /* ---------- the book's lists: abbreviations (a two-column table) and each chapter's glossary (bold term, its explanation after it) ---------- */
 .gll,.abl{display:block;margin:3mm 0 0}
 .lcs{display:flex;align-items:flex-start}
@@ -161,6 +176,13 @@ figure.fside>figcaption b{display:block;margin:0 0 .8mm}
 .abl{font:400 8.6pt/1.32 Inter,'Cairo',sans-serif;color:var(--ink)}
 .abl .ge{display:grid;grid-template-columns:19mm minmax(0,1fr);column-gap:2mm;break-inside:avoid;padding:.5mm 1mm;border-bottom:.35pt solid #e2e8ef}
 .abl .ge b{font-weight:800}
+/* the list set a little closer when that saves a page (paginate.js: no last page with only a few rows) */
+.abl.abt1{font-size:8.3pt;line-height:1.25}
+.abl.abt1 .ge{padding:.3mm 1mm}
+.abl.abt1 .lt{margin:2mm 0 .6mm;padding:.9mm 2.2mm}
+.abl.abt2{font-size:8pt;line-height:1.18}
+.abl.abt2 .ge{padding:.12mm 1mm}
+.abl.abt2 .lt{margin:1.6mm 0 .5mm;padding:.8mm 2.2mm}
 .gll{font:400 9pt/1.42 Inter,'Cairo',sans-serif;color:var(--ink)}
 .gll .ge{break-inside:avoid;margin:0 0 1.5mm;padding-left:4mm;text-indent:-4mm}
 .gll .ge b{font-weight:800;margin-right:1.2mm}

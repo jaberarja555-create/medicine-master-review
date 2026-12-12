@@ -23,7 +23,7 @@ const fm = require('./frontmatter');
   const SRC = process.env.SRC || CFG.stem + (PART === 'osce' ? '_osce' : '') + '.html';     // SRC: another build of the book (build.py with OUTNAME), to compare layouts side by side
   const load = async () => { await p.goto('file://' + path.join(OUT, SRC), { waitUntil: 'load' }); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(250); };
   // every title on one line (owner, 9 Dec 2026): a title that wraps is set a little smaller, step by step, down to its floor
-  const FIT = [['.cov h1', .6], ['.tt b', .7], ['h2 .st', .74], ['h4', .78], ['.box .bh', .8], ['.pb', .8]];
+  const FIT = [['.cov h1', .6], ['.cov li span', .72], ['.tt b', .7], ['h2 .st', .74], ['h4', .78], ['.box .bh', .8], ['.pb', .8]];
   const fitTitles = () => p.evaluate((FIT) => {
     const nl = el => { const r = document.createRange(), tops = []; const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
       for (let t = w.nextNode(); t; t = w.nextNode()) { if (!t.textContent.trim()) continue; r.selectNodeContents(t);
@@ -161,21 +161,73 @@ const fm = require('./frontmatter');
       k++;
       const sh = document.createElement('div'); sh.className = 'sheet'; sh.setAttribute('style', pg.getAttribute('style') || ''); pg.before(sh); sh.appendChild(pg);
       const cov = pg.querySelector('.cov');
-      // a chapter starts with a slim band at the top of its first page (that page has no running head, only its number)
-      if (cov) out.push({ n: pg.dataset.ch, name: cov.querySelector('h1').textContent, part: (cov.querySelector('.cpt') || {}).textContent || '', style: pg.getAttribute('style') || '', page: k, topics: [] });
+      // a chapter starts with its cover page (no running head, no page number)
+      if (cov) out.push({ n: pg.dataset.ch, name: cov.querySelector('h1').textContent, part: (cov.querySelector('.cpart,.cpt') || {}).textContent || '', style: pg.getAttribute('style') || '', page: k, topics: [] });
       const c = out[out.length - 1];
       if (pg.dataset.head === 'Abbreviations') { if (!out.ab) out.ab = k; }
       else if (c) { pg.querySelectorAll('.tt:not(.bm)').forEach(t => c.topics.push({ no: t.querySelector('span').textContent.trim(), title: t.querySelector('b').textContent.trim(), page: k }));
         if (pg.querySelector('.tt.glo') && !c.glo) c.glo = k; c.last = k; }
       if (!cov) { sh.insertAdjacentHTML('afterbegin', '<div class="rh"><span>' + BOOKHEAD + '</span><span></span></div>');
         sh.querySelector('.rh span:last-child').textContent = pg.dataset.head || ''; }
-      sh.insertAdjacentHTML('beforeend', '<div class="rf"><span>Student Master Note Series</span><b>' + (k + START - 1) + '</b></div>');
+      if (!cov) sh.insertAdjacentHTML('beforeend', '<div class="rf"><span>Student Master Note Series</span><b>' + (k + START - 1) + '</b></div>');
     });
     // «In this chapter» rows link to their topic
     [...document.querySelectorAll('.sheet')].forEach((s, i) => s.querySelectorAll('.cov li').forEach(li => { const em = li.querySelector('em'), t = +(em && em.textContent);
       const r = li.getBoundingClientRect(), o = s.getBoundingClientRect(); if (t) links.push({ body: i, x: r.left - o.left, y: r.top - o.top, w: r.width, h: r.height, to: t }); }));
     return { chapters: out, ab: out.ab || 0, pages: k, links };
   }, [BOOKHEAD, START]);
+  // ---- chapter covers: the app's own chapter cover pages (owner, 12 Dec 2026: «don't make up bad looking covers, I want the originals»),
+  // taken from docs/index.html at three times the screen size with each topic's PRINT page written in, put on the cover's sheet ----
+  {
+    const cvs = await p.evaluate(() => [...document.querySelectorAll('.sheet')].map((s, i) => s.querySelector('.cov') ? i : -1).filter(i => i >= 0));
+    const appNo = c => PART === 'osce' ? (CFG.osce || [])[0] : +c.n;
+    const g = await b.newPage({ viewport: { width: 816, height: 1152 }, deviceScaleFactor: 3 });
+    await g.addInitScript(() => { try { for (const k of Object.keys(localStorage)) if (/-lang$/.test(k)) localStorage.removeItem(k);
+      ['mrr', 'srr', 'prr', 'orr'].forEach(x => localStorage.setItem(x + '-lang', 'en')); localStorage.setItem('smr-langown', '1'); } catch (e) {} });
+    await g.goto('file://' + path.join(ROOT, 'docs', 'index.html'));
+    await g.waitForTimeout(2500);
+    const want = toc.chapters.map(c => ({ app: appNo(c), tops: c.topics.map(t => ({ no: t.no, title: t.title, page: t.page + START - 1 })) }));
+    const r = await g.evaluate((want) => {
+      const t = document.getElementById('bookPagesTxt'), d = document.createElement('div');
+      d.innerHTML = t ? t.textContent.replace(/<\\\/script/g, '</script').replace(/<\\!--/g, '<!--') : document.getElementById('bookPages').innerHTML;
+      document.body.innerHTML = ''; document.body.className = '';
+      const st = document.createElement('style');
+      st.textContent = `html,body{margin:0;padding:0;background:#fff;overflow:visible!important;height:auto!important}.pp{position:relative;width:816px;height:1152px;overflow:hidden}`;
+      document.head.appendChild(st);
+      const miss = [], hold = document.createElement('div'); hold.id = 'pages'; document.body.appendChild(hold);
+      want.forEach((w, k) => {
+        const sec = [...d.querySelectorAll('section.page.chcov')].find(x => x.classList.contains('c' + w.app));
+        if (!sec) { miss.push(w.app); return; }
+        const rows = [...sec.querySelectorAll('.cvr')];
+        rows.forEach((row, j) => { const tp = w.tops[j] || w.tops.find(x => (row.querySelector('b') || {}).textContent === x.title); const em = row.querySelector('em'); if (em) em.textContent = tp ? tp.page : ''; });
+        const pp = document.createElement('div'); pp.className = 'pp bk'; pp.dataset.k = k; pp.appendChild(sec); hold.appendChild(pp);
+      });
+      return { miss };
+    }, want);
+    if (r.miss.length) { console.error('STOP: app chapter cover missing for chapter', r.miss.join(' ')); process.exit(1); }
+    await g.evaluate(() => document.fonts.ready);
+    await g.evaluate(() => Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; }))));
+    await g.waitForTimeout(1500);
+    const pps = await g.$$('.pp'), rects = [];
+    for (let i = 0; i < pps.length; i++) {
+      const fn = 'chcover_print_' + (i + 1) + '.jpg';
+      await pps[i].screenshot({ path: path.join(OUT, fn), type: 'jpeg', quality: 92 });
+      rects.push(await pps[i].evaluate((pp, tops) => { const o = pp.getBoundingClientRect();
+        return [...pp.querySelectorAll('.cvr')].map((row, j) => { const q = row.getBoundingClientRect(); return { x: q.left - o.left, y: q.top - o.top, w: q.width, h: q.height, j }; }); }));
+    }
+    await g.close();
+    // the cover sheets show the pictures; their «In this chapter» rows link to the topics
+    const W = await p.evaluate(([cvs, OUTDIR]) => {
+      const sh = [...document.querySelectorAll('.sheet')];
+      cvs.forEach((i, k) => { sh[i].innerHTML = '<img src="file://' + OUTDIR + '/chcover_print_' + (k + 1) + '.jpg" style="position:absolute;left:0;top:0;width:100%;height:100%;display:block" alt="">'; });
+      return sh[0].getBoundingClientRect().width;
+    }, [cvs, OUT]);
+    const sc = W / 816;
+    toc.links = toc.links.filter(l => !cvs.includes(l.body));
+    cvs.forEach((i, k) => { const c = toc.chapters[k]; (rects[k] || []).forEach(q => { const tp = c && c.topics[q.j]; if (tp) toc.links.push({ body: i, x: q.x * sc, y: q.y * sc, w: q.w * sc, h: q.h * sc, to: tp.page }); }); });
+    await p.evaluate(() => Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; }))));
+    console.log('chapter covers from the app:', cvs.length);
+  }
   // anything wider than the sheet would make Chrome shrink EVERY page (Obstetrics, 1 Dec 2026): list it and stop
   const wide = await p.evaluate(() => { const W = document.querySelector('.sheet').getBoundingClientRect().width, out = [];
     document.querySelectorAll('.sheet *').forEach(e => { const r = e.getBoundingClientRect(); if (r.width && r.right > W + 2 && out.length < 8) out.push('page ' + ([...document.querySelectorAll('.sheet')].indexOf(e.closest('.sheet')) + 1) + ' ' + (e.getAttribute('src') || e.className || e.tagName) + ' ' + Math.round(r.right)); });

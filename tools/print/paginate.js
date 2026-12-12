@@ -348,9 +348,9 @@ window.paginate = function () {
   document.querySelectorAll('section.chap').forEach(chap => {
     H = HT = HFOOT = HMAX; tpName = ''; tpK = 0;
     const cov = chap.querySelector('.cov');
+    if (cov) { const cp = newPage(chap); cp.classList.add('cvp'); cp.appendChild(cov); }      // the chapter cover on its own page
     const bl = blocksOf(chap);
     let pg = newPage(chap);
-    if (cov) { pg.classList.add('cvp'); pg.appendChild(cov); }
     const setHT = () => { const pc = PCUT[tpName + '|' + tpK]; HT = pc || HLIM[tpName] || HMAX; HFOOT = pc || HMAX; if (pc) pg.dataset.pcut = pc; };
     const turn = () => { pg.dataset.mid = '1'; pg = newPage(chap); tpK++; setHT(); };     // filled and spread when every page is made
     // the block that opens the next page takes along the titles (and introducing sentence) left at the foot of this one
@@ -484,8 +484,30 @@ window.paginate = function () {
       }
       if (b.matches('.abl,.gll')) {
         pg.appendChild(b);
-        const room = H - (b.getBoundingClientRect().top - pg.getBoundingClientRect().top) - 2;
+        let room = H - (b.getBoundingClientRect().top - pg.getBoundingClientRect().top) - 2;
         if (room < 25 * MM && pg.children.length > 1) { b.remove(); turnFor(); continue; }
+        // (owner, 12 Dec 2026, on the Medicine abbreviations: «don't want to see such abbreviation end, just few in a whole page»): the
+        // list is first tried set a little closer (abt1, abt2) when that saves a page; if its last page would still be under 60 % full,
+        // every page of the list takes the same column height (the lowest that keeps the same number of pages), so no page holds a few rows
+        if (!b.dataset.planned) {
+          const full = H - 2, room0 = room;
+          const sim = (cls, cap) => {
+            let c = b.cloneNode(true); if (cls) c.classList.add(cls); b.replaceWith(c);
+            let n = 1, r = Math.min(room0, cap), rest;
+            while ((rest = columns(c, r))) { c.replaceWith(rest); c = rest; n++; r = Math.min(full, cap); if (n > 40) break; }
+            const last = c.getBoundingClientRect().height; c.replaceWith(b); return { n, last };
+          };
+          let best = null;
+          for (const cls of ['', 'abt1', 'abt2']) { const r = sim(cls, 1e9); if (!best || r.n < best.n) best = { cls, ...r }; }
+          if (best.cls) b.classList.add(best.cls);
+          if (best.n > 1 && best.last < 0.6 * full) {
+            let lo = full * 0.4, hi = full;
+            for (let k = 0; k < 12; k++) { const m = (lo + hi) / 2; if (sim(best.cls, m).n <= best.n) hi = m; else lo = m; }
+            b.dataset.cap = Math.ceil(hi + 1);
+          }
+          b.dataset.planned = '1';
+        }
+        if (b.dataset.cap) room = Math.min(room, +b.dataset.cap);
         const rest = columns(b, room);
         if (rest) { turn(); bl[i] = rest; continue; }
         i++; continue;
@@ -662,7 +684,7 @@ window.paginate = function () {
   sheets.forEach(s => { const c = s.dataset.ch; if (!c) return; ce[c] = ce[c] || { ch: c, pages: 0, fill: 0 }; ce[c].pages++; ce[c].fill = Math.round(100 * used(s) / H); });
   window.__chapEnds = Object.values(ce);
   // pages whose text runs past the foot of the text area (render.js stops the build)
-  window.__over = sheets.map((s, i) => { if (s.querySelector('.cov') && s.children.length < 2) return null; const top = s.getBoundingClientRect().top; let m = 0;
+  window.__over = sheets.map((s, i) => { if (s.querySelector('.cov')) return null; const top = s.getBoundingClientRect().top; let m = 0;
     for (const c of s.children) m = Math.max(m, c.getBoundingClientRect().bottom - top); return m > H + 2 ? (i + 1) + ':' + Math.round(m - H) + 'px' : null; }).filter(Boolean);
   // the room left on a page goes into the text first (line spacing, a little paragraph, list and table-row spacing: --px, owner, 1 Dec 2026:
   // «why is the text forced up there, small and congested, while there is empty space»), then a little between the blocks (at most
@@ -677,7 +699,7 @@ window.paginate = function () {
         // (a title with only a few lines under it is not pushed lower at all)
         const under = ks[ks.length - 1].getBoundingClientRect().bottom - t.getBoundingClientRect().bottom;
         const lim = under < UNDERMIN ? top0() + 6 : Math.max(top0(), 0.70 * HMAX); okT = () => top0() <= lim + 1; } }
-    if (!pg.querySelector('.gll,.abl') && pg.children.length) {
+    if (!pg.querySelector('.cov,.gll,.abl') && pg.children.length) {
       const kids = [...pg.children], tp = (kids.find(k => k.dataset.tp) || {}).dataset?.tp || '';
       const set = d => kids.forEach(k => k.style.setProperty('--px', d));
       const sq = pg.dataset.sq ? +pg.dataset.sq : 0;          // a page set closer keeps at least that (it may open up again when it can)
