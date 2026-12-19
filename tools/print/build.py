@@ -630,7 +630,7 @@ def opener(ch):
     two = len(ch['topics']) > 5 and max(len(t['title']) for t in ch['topics']) <= 36
     book = CFG['name'] if PART != 'osce' else 'OSCE Master Review'
     return ('<section class="cov"%s><div class="ctop"><img src="%s" alt="SMRA"><div><b>%s</b>'
-            '<span>Student Master Note Series · %s · %s</span></div></div>'
+            '<span>Student Master Review Series · %s · %s</span></div></div>'
             '<div class="cpart">%s</div><div class="cno">Chapter %d</div><h1>%s</h1>%s'
             '<div class="cin"><h3>In this chapter</h3><ol>%s</ol></div>'
             '<div class="cbot"><span>%s</span><span>Chapter %d</span></div></section>') % (

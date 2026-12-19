@@ -26,3 +26,55 @@ def dropfig(s, imgs):
     return s.replace('Figure @', 'Figure ')
 def save(tid, s):
     p = os.path.join(ROOT, 'print', 'short', tid + '.html'); open(p, 'w', encoding='utf-8').write(s)
+
+
+def _plain(x):
+    import html as H
+    return re.sub(r'\s+', ' ', H.unescape(re.sub(r'<[^>]+>', ' ', x))).lower().strip()
+def _callouts(s, kinds):
+    out = []
+    for m in re.finditer(r'<div class="nbx (%s)">' % '|'.join(kinds), s):
+        i = m.start(); depth = 0
+        for t in re.finditer(r'<(/?)div\b[^>]*>', s[i:]):
+            depth += -1 if t.group(1) else 1
+            if depth == 0: out.append((i, i + t.end())); break
+    return out
+def _dup(unit, rest, bigr):
+    """a unit repeats the topic when every number and bold phrase in it, and most of its word pairs, are found in the rest"""
+    p = _plain(unit)
+    for n in re.findall(r'\d+(?:[.,]\d+)?', p):
+        if not re.search(r'(?<![\d.])%s(?![\d.])' % re.escape(n), rest): return False
+    for b in re.findall(r'<b>(.*?)</b>', unit, re.S):
+        k = _plain(b)
+        if k and k not in ('not', 'no', 'all', 'never', 'only', 'except') and k not in rest: return False
+    w = re.findall(r'[a-z0-9]+', p); pairs = [(a, b) for a, b in zip(w, w[1:]) if len(a) > 2 or len(b) > 2]
+    if len(pairs) < 3: return False
+    return sum(1 for x in pairs if x in bigr) / len(pairs) >= bigr_min
+bigr_min = 0.7
+def prunecall(s, kinds=('trap', 'dist', 'next', 'cau'), keypoint=True, verbose=False):
+    """print: callout lines (or whole one-paragraph callouts) that only repeat the topic text go; a callout left empty goes"""
+    body = re.sub(r'<aside>.*?</aside>', '', s, flags=re.S)
+    ks = list(kinds) + (['pat'] if keypoint else [])
+    boxes = _callouts(s, ks)
+    rest = body
+    for a, b in reversed(_callouts(body, ks)): rest = rest[:a] + rest[b:]
+    rest = _plain(rest); w = re.findall(r'[a-z0-9]+', rest); bigr = set(zip(w, w[1:]))
+    for a, b in reversed(boxes):
+        box = s[a:b]
+        lab = re.match(r'<div class="nbx \w+"><span>(.*?)</span>', box)
+        if lab and 'Mnemonic' in lab.group(1): continue
+        lis = re.findall(r'<li>.*?</li>', box, re.S)
+        if lis:
+            keep = [li for li in lis if not _dup(li, rest, bigr)]
+            if verbose: [print('  drop li:', _plain(li)[:110]) for li in lis if li not in keep]
+            if not keep: s = s[:a] + s[b:]
+            elif len(keep) < len(lis):
+                for li in lis:
+                    if li not in keep: box = box.replace(li, '', 1)
+                s = s[:a] + box + s[b:]
+        else:
+            inner = re.sub(r'^<div class="nbx \w+"><span>.*?</span>', '', box, flags=re.S)
+            if _dup(inner, rest, bigr):
+                if verbose: print('  drop box:', _plain(inner)[:110])
+                s = s[:a] + s[b:]
+    return s

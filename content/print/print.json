@@ -6,9 +6,7 @@
  "stem": "med_print",
  "pdf": "Medicine_Master_Review.pdf",
  "print_color": {},
- "osce": [
-  10
- ],
+ "osce": [],
  "front_ids": [
   "p1"
  ],

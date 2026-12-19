@@ -15,7 +15,9 @@
 @font-face{font-family:'Cairo';src:url({{FONTS}}cairo-400.ttf) format('truetype');font-weight:100 500;unicode-range:U+0600-06FF,U+FB50-FEFF}
 @font-face{font-family:'Cairo';src:url({{FONTS}}cairo-700.ttf) format('truetype');font-weight:501 900;unicode-range:U+0600-06FF,U+FB50-FEFF}
 @page{size:A4;margin:0}
-:root{--ink:#1c1917;--muted:#57534e;--ink-2:#44403c;--line:#e7e5e4;--tb:#5b9bd5;--tbl:#e4f0fa;--tbline:#a9bccf}
+:root{--ink:#1c1917;--muted:#57534e;--ink-2:#44403c;--line:#e7e5e4;--tb:#5b9bd5;--tbl:#e4f0fa;--tbline:#a9bccf;--fg:#1c1917;--paper:#fff;--card:#fff}
+/* colours the app drawings use that the print had not defined (an undefined fill prints black; owner, 14 Dec 2026) */
+.chap,section,body{--ch-wash:color-mix(in srgb,var(--ch-tint,#e6ecf4) 45%,#fff)}
 *{box-sizing:border-box}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{margin:0;font-family:'Src','Inter','Cairo',serif;font-size:10.4pt;line-height:1.46;color:var(--ink);font-variant-numeric:lining-nums;hyphens:manual}

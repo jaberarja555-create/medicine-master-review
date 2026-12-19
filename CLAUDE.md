@@ -279,3 +279,13 @@ child, or Chapter 1) and Status epilepticus (`status`) to Chapter 11 Neurology a
 (archive the files with their cards/questions/RR cards, as Surgery's drugs). Medicine: chapter 10 removed, shock / sepsis and septic shock /
 anaphylaxis → Cardiology, poisoning and envenomation archived. Renumber chapters, topics, cross-references, figures, chapter covers and
 the print `osce` chapter numbers; rebuild apps and PDFs; the live apps change only after the owner sees a preview.
+
+## Print book in the Surgery style, with OSCE (19 Dec 2026, owner: «Bring back the osce to the pediatric book and also start on medicine»)
+- The print tools are again the SAME files as Surgery's (tools/print/build.py, render.js, paginate.js, print.css, frontmatter.js, shorten.py,
+  shelf.py, cover_text.py, cover1line.py copied from surgery-rapid-review ccr-6365750d-48evi6); fixes.py and hardwords.json stay Medicine's.
+- The OSCE chapter is in the print book again (content/print/print.json `osce: []`); build with `python3 tools/print/build.py && node
+  tools/print/render.js` (no PART). → build/print/Medicine_Master_Review.pdf, 267 pages (6 front + 261 body, with 5 Abbreviations pages
+  first and chapter 10 Clinical Examination & OSCE), all fonts embedded.
+- «Student Master Review Series» everywhere: cover_med.jpg series line redrawn (tools/print/cover_text.py; the app uses the same picture).
+- Front pages in Surgery's format (content/print/front.json): «هذه الطبعة» with the 10 chapters, the series shelf with the Obstetrics, Surgery
+  and Pediatric covers (content/img/series_*.jpg) and the QR panel, disclaimer and copyright with the short ban list, thanks on the authors page.

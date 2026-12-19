@@ -373,7 +373,32 @@ window.paginate = function () {
         chain.forEach(c => pg.appendChild(c));
         let ok = fits(pg);
         if (b.matches('.tt') && before && ok && H - (chain[0].getBoundingClientRect().top - pg.getBoundingClientRect().top) < TTROOM) ok = false;   // room for the start of the topic
-        if (ok && before && chain[0].getBoundingClientRect().top - pg.getBoundingClientRect().top > HEADMAX) ok = false;   // no title low on a page
+        // (owner, 18 Dec 2026: «you started the postoperative in a page with just some lines and then the whole topic in another page»): a
+        // topic starts at the foot of a page only when its first section starts there too: its titles and the first lines, items or rows
+        if (b.matches('.tt') && before && ok) {
+          const u0 = used(pg), add = []; let k = j;
+          while (k < bl.length && (isHead(bl[k]) || bl[k].matches('p.lead'))) { add.push(bl[k]); k++; }
+          const first = bl[k]; add.forEach(x => pg.appendChild(x));
+          let room = fits(pg);
+          if (room && first) {
+            const u1 = used(pg); pg.appendChild(first);
+            room = fits(pg) || (isText(first) && u1 + parseFloat(getComputedStyle(first).marginTop || 0) + minStart(first) <= H - 2);
+            first.remove();
+          }
+          add.forEach(x => x.remove());
+          if (!room) ok = false;
+        }
+        if (ok && before && chain[0].getBoundingClientRect().top - pg.getBoundingClientRect().top > HEADMAX) {   // no title low on a page
+          // (owner, 18 Dec 2026, «every page handled on its own»): unless its whole section, to the next title of its rank, ends on this page
+          let whole = false;
+          if (!b.matches('.tt') && chain[0].matches('h2,.pb')) {
+            const add = []; let k = j;
+            while (k < bl.length && !bl[k].matches('h2,.pb,.tt')) { pg.appendChild(bl[k]); add.push(bl[k]); if (!fits(pg)) break; k++; }
+            whole = (k >= bl.length || bl[k].matches('h2,.pb,.tt')) && fits(pg) && k > j;
+            add.forEach(x => x.remove());
+          }
+          if (!whole) ok = false;
+        }
         // below HEADSOFT: only with its whole section, or with its section filling the page to within SECGAP of the foot
         let lowBad = false, lowY = 0, lowUnder = 0;
         if (ok && before && !b.matches('.tt') && isHead(chain[0])) {
@@ -382,7 +407,16 @@ window.paginate = function () {
             const add = []; let k = j, foot = used(pg), whole = false;
             const endSec = chain[0].matches('h2,.pb') ? (x => x.matches('h2,.pb,.tt')) : (x => isHead(x));
             while (k < bl.length && !endSec(bl[k])) {
-              let x = bl[k]; if (isHead(x)) break;                     // a sub-title starts a part of its own (judged when it comes)
+              let x = bl[k];
+              // (owner, 18 Dec 2026, «handle every page»): the sub-titles of a section count with it when the whole section fits here
+              // (2.3.8 with its sub-title «Complications» left half of page 37 empty); otherwise a sub-title starts a part of its own
+              if (isHead(x) && x.matches('h3,h4,h5') && chain[0].matches('h2,.pb')) {
+                const sub = [x]; let m = k + 1; while (m < bl.length && keepNext(bl[m - 1], bl[m]) && !endSec(bl[m])) { sub.push(bl[m]); m++; }
+                sub.forEach(z => { pg.appendChild(z); add.push(z); });
+                if (fits(pg)) { k = m; if (k >= bl.length || endSec(bl[k])) { foot = used(pg); whole = true; } continue; }
+                sub.forEach(z => { z.remove(); add.pop(); }); break;
+              }
+              if (isHead(x)) break;                     // a sub-title starts a part of its own (judged when it comes)
               // a short sentence that introduces a table or list goes with it: both, or the first part of the table, must fit
               let intro = false;
               if (keepNext(x, bl[k + 1]) && !isHead(bl[k + 1])) {
@@ -476,8 +510,16 @@ window.paginate = function () {
             }
           }
         }
-        if (window.__dbg && b.dataset.tp === window.__dbg) console.log('chain', chain.map(c => c.textContent.trim().slice(0, 30)).join(' | '), 'ok', ok, 'used', Math.round(used(pg)), 'next', next && next.tagName, next && Math.round(next.getBoundingClientRect().height));
-        if (!ok && before) { chain.forEach(c => c.remove()); if (b.matches('.tt')) pg.dataset.tend = '1'; turn(); chain.forEach(c => pg.appendChild(c)); }
+        if (window.__dbg && b.dataset.tp === window.__dbg) console.log('chain', b.matches('.tt') ? [...pg.children].map(c => c.tagName + ':' + c.textContent.trim().slice(0, 18) + ':' + Math.round(c.getBoundingClientRect().height)).join(' / ') : '', chain.map(c => c.textContent.trim().slice(0, 30)).join(' | '), 'ok', ok, 'used', Math.round(used(pg)), 'next', next && next.tagName, next && Math.round(next.getBoundingClientRect().height));
+        if (!ok && before) {
+          chain.forEach(c => c.remove()); if (b.matches('.tt')) pg.dataset.tend = '1';
+          // (owner, 18 Dec 2026, 2.2 on page 28): a topic title and its opening lines left at the foot go with their first section
+          const tail = []; let l = pg.lastElementChild;
+          while (l && (l.matches('p.lead') || isHead(l)) && !l.matches('.tt')) { tail.unshift(l); l = l.previousElementSibling; }
+          if (l && l.matches('.tt') && l.previousElementSibling) { tail.unshift(l); tail.forEach(x => x.remove()); pg.dataset.tend = '1'; }
+          else tail.length = 0;
+          turn(); if (tail.length) { tpK = 0; setHT(); } tail.forEach(x => pg.appendChild(x)); chain.forEach(c => pg.appendChild(c));
+        }
         else if (b.matches('.tt') && tpK < 0) { tpK = 0; setHT(); }
         chain.forEach(c => { c.dataset.keep = '1'; });
         i = j; continue;
@@ -651,7 +693,7 @@ window.paginate = function () {
     let k = 0; while (k < nk.length && !isHead(nk[k])) k++;
     if (k > 0 && (k < nk.length || nx.dataset.tend)) {
       const h = nk[k - 1].getBoundingClientRect().bottom - nx.getBoundingClientRect().top;
-      if (h < 200) { (tails[tp] = tails[tp] || []).push(Math.round(h)); (tbid[tp] = tbid[tp] || []).push(kids[kids.length - 1].dataset.bid); }
+      if (h < 200) { console.log('TAIL p' + (i + 2), tp, Math.round(h), '| prev gap', Math.round(H - used(s)), '|', nk[0].textContent.trim().slice(0, 50)); (tails[tp] = tails[tp] || []).push(Math.round(h)); (tbid[tp] = tbid[tp] || []).push(kids[kids.length - 1].dataset.bid); }
     }
   });
   // pictures whose text runs on to the next page: 'apart' (the picture ends its page) or 'split' (some of its text is under it); bid = the

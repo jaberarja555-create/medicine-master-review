@@ -41,14 +41,14 @@ const fm = require('./frontmatter');
   const lay = async (tight, hlim, tabp, cutx, pcut) => { await load(); const still = await fitTitles(); if (still.length && !lay.said) { lay.said = 1; console.log('titles on two lines:', still.join(' | ')); }
     await p.evaluate(([t, h, tp, cx, dbg, fs, nf, fm, ul, lx, pc]) => { window.__pcut = pc || {}; window.__tight = t; window.__loose = {}; window.__hlim = h || {}; window.__tabp = tp || {}; window.__cutx = cx || {}; window.__dbg = dbg; window.__figswap = fs; window.__nofigtext = nf; if (fm !== '') window.__figmove = +fm; window.__underlow = ul; window.__lxpage = lx; }, [tight, hlim || {}, tabp || {}, cutx || {}, process.env.DBG || '', +(process.env.FIGSWAP || 0), +(process.env.NOFIGTEXT || 0), process.env.FIGMOVE || '', +(process.env.UNDERLOW || 0), +(process.env.LXPAGE || 0), pcut || {}]);
     await p.addScriptTag({ path: path.join(__dirname, 'paginate.js') }); return p.evaluate(() => window.paginate()); };
-  if (process.env.DBG) p.on('console', m => { if (/^(chain|low|sq)/.test(m.text())) console.log(m.text()); });
+  if (process.env.DBG || process.env.DUMPENDS) p.on('console', m => { if (/^(chain|low|sq|TAIL)/.test(m.text())) console.log(m.text()); });
   const ends = () => p.evaluate(() => Object.fromEntries((window.__topicEnds || []).filter(t => !/^(Abbreviations|Glossary)/.test(t.tp)).map(t => [t.tp, t])));
   let n;
   // each topic is judged on its own (a topic follows on the same page when there is room, so its choice also moves the next one): a topic whose last page holds only a few lines is first tried a
   // little tighter; then every topic is laid out with its pages cut at a few heights (CUTS × page) and keeps the one that leaves the least
   // badly empty page feet (a gap beyond ABSORB counts by its square; a nearly empty last page, each extra page, table stubs, low titles,
   // section ends carried to the top of the next page and pictures parted from their text count too)
-  const ABSORB = 85, CUTS = [1, 0.97, 0.94, 0.91, 0.88, 0.85, 0.82];
+  const ABSORB = 85, CUTS = process.env.CUTS ? process.env.CUTS.split(',').map(Number) : [1];   // (owner, 18 Dec 2026: «why divide it and put it in the next page»: pages are no longer cut shorter to share a topic evenly)
   const SEPW = (+process.env.SEPW || 210) ** 2;
   const cost = t => t.gaps.reduce((a, g) => a + Math.max(0, g - ABSORB) ** 2, 0) + (t.fill < 40 ? ((40 - t.fill) * 10) ** 2 : 0) + t.pages * (+process.env.PAGEW || 360) ** 2 + t.stubs * 150 ** 2 + t.low
     + (t.tails || []).reduce((a, h) => a + ((190 - h) * 2) ** 2, 0)
@@ -84,10 +84,15 @@ const fm = require('./frontmatter');
     const pl = JSON.parse(fs.readFileSync(path.join(OUT, 'plan' + TAG + '.json'), 'utf8'));
     tight = pl.tight || []; hlim = pl.hlim || {}; tabp = pl.tabp || {}; const cutx = pl.cutx || {}, pcut = process.env.REBAL ? {} : (pl.pcut || {});
     n = await lay(tight, hlim, tabp, cutx, pcut); console.log('laid out with the last plan · pages', n);
+    if (process.env.DUMPENDS) { const e = await ends(); Object.values(e).forEach(t => console.log('END', t.tp, '| pages', t.pages, '| fill', Math.round(t.fill), '| gaps', (t.gaps || []).map(Math.round).join(','), '| hlim', hlim[t.tp] || '-', '| tails', (t.tails || []).join(','), '| seps', (t.seps || []).map(x => x.k).join(','), '| low', t.low)); }
     if (process.env.REBAL) { await balance(cutx, pcut, await ends()); fs.writeFileSync(path.join(OUT, 'plan' + TAG + '.json'), JSON.stringify({ tight, hlim, tabp, cutx, pcut })); }
   } else {
     n = await lay([]);
     console.log('pages', n);
+    if (process.env.STATS) console.log(JSON.stringify(await p.evaluate(() => { const o = {};
+      document.querySelectorAll('.pg>*, .pg>*>*').forEach(e => { if (!e.parentElement.matches('.pg') && !e.parentElement.parentElement.matches('.pg')) return;
+        const k = (e.parentElement.matches('.pg') ? '' : '  ') + e.tagName + '.' + (e.className || '').toString().split(' ').filter(c => !/split|tg/.test(c)).slice(0, 2).join('.');
+        const r = e.getBoundingClientRect(); o[k] = (o[k] || 0) + Math.round(r.height); }); return Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, 30); })));
     if (process.env.QUICK) { console.log('chapters:', (await p.evaluate(() => window.__chapEnds)).map(c => c.ch + ':' + c.pages).join(' ')); await b.close(); return; }      // QUICK=1: one layout only, for comparing page counts
     const e1 = await ends();
     const cand = Object.values(e1).filter(t => t.pages > 1 && t.fill < 25).map(t => t.tp);
@@ -123,6 +128,21 @@ const fm = require('./frontmatter');
     }
     const pcut = {};
     cur = await balance(cutx, pcut, cur);
+    // a topic set shorter than the page (hlim) can push the topic that follows it on the same page onto an extra page: each such topic is
+    // tried again at the full page height and kept so when its chapter ends a page sooner (judging a topic alone does not see this)
+    if (!process.env.NOCHAP) {
+      const chp = async () => Object.fromEntries((await p.evaluate(() => window.__chapEnds || [])).map(c => [String(c.ch), c.pages]));
+      let base = await chp(), kept = [];
+      for (const tp of Object.keys(hlim)) {
+        const ch = tp.split('.')[0], h0 = hlim[tp]; delete hlim[tp];
+        const pc = {}; Object.keys(pcut).forEach(k => { if (k.split('|')[0] !== tp) pc[k] = pcut[k]; });
+        n = await lay(tight, hlim, tabp, cutx, pc); const c2 = await chp();
+        if (c2[ch] < base[ch]) { base = c2; kept.push(tp); Object.keys(pcut).forEach(k => { if (k.split('|')[0] === tp) delete pcut[k]; }); }
+        else hlim[tp] = h0;
+      }
+      n = await lay(tight, hlim, tabp, cutx, pcut); cur = await ends();
+      console.log('topics set to the full page height to save a chapter page:', kept.join(' · ') || 'none');
+    }
     console.log('pictures with their text on the next page:', Object.values(cur).reduce((a, t) => a + (t.seps || []).length, 0));
     console.log('section ends under 190 px at the top of a page:', Object.values(cur).reduce((a, t) => a + (t.tails || []).length, 0),
       '· small (under 130 px):', Object.values(cur).reduce((a, t) => a + (t.tails || []).filter(h => h < 130).length, 0));
@@ -169,7 +189,7 @@ const fm = require('./frontmatter');
         if (pg.querySelector('.tt.glo') && !c.glo) c.glo = k; c.last = k; }
       if (!cov) { sh.insertAdjacentHTML('afterbegin', '<div class="rh"><span>' + BOOKHEAD + '</span><span></span></div>');
         sh.querySelector('.rh span:last-child').textContent = pg.dataset.head || ''; }
-      if (!cov) sh.insertAdjacentHTML('beforeend', '<div class="rf"><span>Student Master Note Series</span><b>' + (k + START - 1) + '</b></div>');
+      if (!cov) sh.insertAdjacentHTML('beforeend', '<div class="rf"><span>Student Master Review Series</span><b>' + (k + START - 1) + '</b></div>');
     });
     // «In this chapter» rows link to their topic
     [...document.querySelectorAll('.sheet')].forEach((s, i) => s.querySelectorAll('.cov li').forEach(li => { const em = li.querySelector('em'), t = +(em && em.textContent);
@@ -189,7 +209,7 @@ const fm = require('./frontmatter');
     const want = toc.chapters.map(c => ({ app: appNo(c), tops: c.topics.map(t => ({ no: t.no, title: t.title, page: t.page + START - 1 })) }));
     const r = await g.evaluate((want) => {
       const t = document.getElementById('bookPagesTxt'), d = document.createElement('div');
-      d.innerHTML = t ? t.textContent.replace(/<\\\/script/g, '</script').replace(/<\\!--/g, '<!--') : document.getElementById('bookPages').innerHTML;
+      d.innerHTML = (t ? t.textContent.replace(/<\\\/script/g, '</script').replace(/<\\!--/g, '<!--') : document.getElementById('bookPages').innerHTML).replace(/Student Master Note Series/g, 'Student Master Review Series');   // the series is «Review» (owner, 13 Dec 2026)
       document.body.innerHTML = ''; document.body.className = '';
       const st = document.createElement('style');
       st.textContent = `html,body{margin:0;padding:0;background:#fff;overflow:visible!important;height:auto!important}.pp{position:relative;width:816px;height:1152px;overflow:hidden}`;
@@ -233,6 +253,22 @@ const fm = require('./frontmatter');
     document.querySelectorAll('.sheet *').forEach(e => { const r = e.getBoundingClientRect(); if (r.width && r.right > W + 2 && out.length < 8) out.push('page ' + ([...document.querySelectorAll('.sheet')].indexOf(e.closest('.sheet')) + 1) + ' ' + (e.getAttribute('src') || e.className || e.tagName) + ' ' + Math.round(r.right)); });
     document.documentElement.style.cssText += ';width:210mm;overflow:hidden'; document.body.style.cssText += ';width:210mm;overflow:hidden;margin:0'; return out; });
   if (wide.length) { console.error('STOP: wider than the page:', wide.join(' · ')); process.exit(1); }
+  // a colour named in a drawing or a style that the print does not define (an undefined fill prints black: Hinchey and Strasberg
+  // drawings, 14 Dec 2026)
+  const undef = await p.evaluate(() => { const out = new Set();
+    document.querySelectorAll('.sheet [fill*="var("],.sheet [stroke*="var("],.sheet [style*="var("]').forEach(e => {
+      const cs = getComputedStyle(e);
+      [e.getAttribute('fill'), e.getAttribute('stroke'), e.getAttribute('style')].forEach(v => (v || '').replace(/var\((--[\w-]+)\s*(,[^)]*)?\)/g, (m, n, f) => {
+        if (!f && !cs.getPropertyValue(n).trim()) out.add(n + ' in ' + (e.closest('.pg') ? 'page ' + ([...document.querySelectorAll('.pg')].indexOf(e.closest('.pg')) + 1) : '?')); })); });
+    return [...out]; });
+  if (undef.length) { console.error('STOP: colours not defined in print:', undef.slice(0, 20).join(' · ')); if (!process.env.CUTOK) process.exit(1); }
+  // anything running past the right edge of its text area is cut off by it (13 Dec 2026: on a narrower page a wide table lost its last column)
+  const cut = await p.evaluate(() => { const out = [];
+    document.querySelectorAll('.pg').forEach((g, i) => { const R = g.getBoundingClientRect().right;
+      g.querySelectorAll('table,figure,img,svg,.box,p,li').forEach(e => { const r = e.getBoundingClientRect();
+        if (r.width && r.right > R + 1.5 && !e.parentElement.closest('table,figure,svg')) out.push('page ' + (i + 1) + ' ' + e.tagName + '.' + (e.className.baseVal ?? e.className) + ' +' + Math.round(r.right - R) + 'px ' + (e.textContent || '').trim().slice(0, 40)); }); });
+    return out; });
+  if (cut.length) { console.error('STOP: past the right edge of the text:', cut.length, '\n' + cut.join('\n')); if (!process.env.CUTOK) process.exit(1); }
   // no see-through shades in the PDF (owner, 10 Dec 2026: «please remove these pink from the book»): a drawing that uses a half-clear
   // colour is replaced, in the same box, by a sharp picture of itself taken at three times the screen size
   const cdp = await p.context().newCDPSession(p);
@@ -353,7 +389,7 @@ const fm = require('./frontmatter');
     return `<section class="ctc"><div class="ctc-h"><div><b>Contents</b><span>${CFG.name} · ${chs.length} chapters · ${ntop} topics${of > 1 ? ' · ' + k + ' of ' + of : ''}</span></div><img src="flat/smra-mark.png" alt=""></div>` +
       `<div class="ctc-l">${first && toc.ab ? `<div class="ctc-ab">${row('', 'Abbreviations', toc.ab, 'ab')}</div>` : ''}` +
       `<div class="ctc-c"><div>${L.map(chapBlock).join('')}</div><div>${R.map(chapBlock).join('')}</div></div></div>` +
-      `<div class="ctc-f"><span>${CFG.name} · ${CFG.edition} · ${CFG.year}</span><span>Student Master Note Series</span></div></section>`; };
+      `<div class="ctc-f"><span>${CFG.name} · ${CFG.edition} · ${CFG.year}</span><span>Student Master Review Series</span></div></section>`; };
   const FM = fm.build(JSON.parse(fs.readFileSync(path.join(ROOT, 'content/print/front.json'), 'utf8')), { root: ROOT });
   const frontHtml = pagesHtml => `<!doctype html><html><head><meta charset="utf-8"><style>${css}
     .fp{width:210mm;height:297mm;break-after:page;overflow:hidden}.fp img{width:100%;height:100%;object-fit:fill;display:block}
